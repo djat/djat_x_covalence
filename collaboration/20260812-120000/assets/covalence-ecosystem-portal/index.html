@@ -597,7 +597,7 @@ const TABS = [
   ["playbooks", "Playbooks"],
   ["ccdp", "CCDP"],
   ["mechanisms", "Mechanisms"],
-  ["bundle", "History Bundle"],
+  ["bundle", "History"],
 ];
 const GROUP_SUBS = {
   bundle: [
@@ -856,7 +856,7 @@ function renderOverview() {
         <h1>${esc(w.title)}</h1>
         <p class="lede"><strong>Covalence</strong> ${esc((w.subtitle || "").replace(/^Covalence is /, "is "))}</p>
         ${(w.intro || []).map(p => `<p class="lede">${esc(p)}</p>`).join("")}
-        <p class="lede"><a href="#gsai">GSAI briefing</a> · <a href="#fabric">Incident fabric</a> · <a href="#prizes">Prizes</a> · <a href="#pathways">Pathways / PTP / TEE</a> · <a href="#playbooks">Use-case playbooks</a> · <a href="#ccdp">CCDP</a> · <a href="#mechanisms">Mechanisms</a> · <a href="#bundle">History Bundle</a> (deck, assets, people, Notion, code, references, map)</p>
+        <p class="lede"><a href="#gsai">GSAI briefing</a> · <a href="#fabric">Incident fabric</a> · <a href="#prizes">Prizes</a> · <a href="#pathways">Pathways / PTP / TEE</a> · <a href="#playbooks">Use-case playbooks</a> · <a href="#ccdp">CCDP</a> · <a href="#mechanisms">Mechanisms</a> · <a href="#bundle">History</a> (deck, assets, people, Notion, code, references, map)</p>
       </div>
       <div class="hero-card">
         <div class="logo-wrap">
@@ -1948,7 +1948,7 @@ function renderPrizesPane() {
       <p class="section-sub">Contract sha256 match: ${inv.any_diverged === false ? "any_diverged false" : "see rows"}.</p>
       <table><thead><tr><th>Path</th><th>sha256 prefix</th><th>Vs Artlery</th></tr></thead><tbody>${invRows}</tbody></table>
       ${wiki.href ? `<p class="section-sub" style="margin-top:1rem">Wiki node: <a href="${esc(wiki.href)}">${esc(wiki.title || "Covalence Prizes")}</a> (223 inbound links in the archive).</p>` : ""}
-      <p class="section-sub"><a href="#code">History Bundle → Code</a> still holds covalence.info beside this repo.</p>
+      <p class="section-sub"><a href="#code">History → Code</a> still holds covalence.info beside this repo.</p>
     </div>
 
     <p class="section-sub" style="margin-top:2rem">${esc(p.honesty || "")}</p>

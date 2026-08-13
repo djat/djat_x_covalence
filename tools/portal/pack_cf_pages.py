@@ -34,9 +34,12 @@ def main() -> None:
     lock.mkdir(exist_ok=True)
     shutil.copy2(LOGO, lock / "logo.png")
 
-    fn = DIST / "functions"
-    fn.mkdir(exist_ok=True)
-    shutil.copy2(SRC / "functions/_middleware.js", fn / "_middleware.js")
+    # Functions stay at cf-pages/functions (sibling of dist). Putting them
+    # inside dist makes Pages treat /__gate as a static path and return 405 on POST.
+    (DIST / "_routes.json").write_text(
+        '{\n  "version": 1,\n  "include": ["/*"],\n  "exclude": []\n}\n',
+        encoding="utf-8",
+    )
 
     files = sum(1 for p in DIST.rglob("*") if p.is_file())
     print(f"packed {DIST} ({files} files)")
