@@ -1,0 +1,516 @@
+{
+  "blocks": [
+    {
+      "block_id": "c39cd618-9a97-4fad-b760-ceba363a57be",
+      "text": "2024W10 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ab52344b-7a2c-4a2e-8dfd-e6eb187c0124",
+      "text": "2024W11 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "36af9f36-6e16-4257-bb16-e637d6eb57a7",
+      "text": "2024W13 ragtag",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7c180c17-3441-4ee3-b18d-9950f12eb8b3",
+      "text": "2024W24 dev sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "93ace70b-329f-40a8-96e7-722eeec69211",
+      "text": "2024W13 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c39cd618-9a97-4fad-b760-ceba363a57be",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c39cd618-9a97-4fad-b760-ceba363a57be",
+      "text": "2024W10 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "c39cd618-9a97-4fad-b760-ceba363a57be",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 212,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "c39cd618-9a97-4fad-b760-ceba363a57be",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 250,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "c39cd618-9a97-4fad-b760-ceba363a57be",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 288,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "c39cd618-9a97-4fad-b760-ceba363a57be",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 383,
+        "y": 412,
+        "width": 708,
+        "height": 27
+      }
+    },
+    {
+      "block_id": "5221569e-bae1-4aa8-80f1-30442f6a37ef",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6c642868-0a5d-4710-95bd-bd4e71a7c1a2",
+      "text": "Weekly project sync methodology",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e56dce7c-e827-4320-af32-3a3a43cc9854",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "41ff8897-4e2f-4ae2-9222-70100a466fcc",
+      "text": "Artlery",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 588,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ec93b268-5374-450d-8cbd-0201a320ec1d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 628,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6138e8dd-0735-4b6d-acac-50de1dfb4616",
+      "text": "Cyberplatonics",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 668,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c0c450d0-e3a8-46e2-b6dd-fef5d55fc92b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 708,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9e3b0f8a-2ced-40ef-a42d-64f35c4228b7",
+      "text": "Other consulting opportunity: collaborative coding for developer\nhttps://www.codetogether.com/\niff bonuses, awards, quality, incentives\nHQ product\nweighted distributations or oracles",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 748,
+        "width": 720,
+        "height": 200
+      }
+    },
+    {
+      "block_id": "f11dd96d-8de9-4f1d-800a-5f3e20cce952",
+      "text": "https://www.codetogether.com/",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 782,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a7a3564a-bdfc-422c-af55-63967e5cd21b",
+      "text": "iff bonuses, awards, quality, incentives",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 822,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fa02e6a1-0fc9-4e63-aac3-1f289081409b",
+      "text": "HQ product",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 862,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4c42d751-b1dd-4e98-841b-019a37fc7229",
+      "text": "weighted distributations or oracles",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 902,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e339f763-dfd4-4b64-9c2e-0a04da67e10b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 948,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4a0c0a6d-3eda-4379-9cfb-0f00aa524cf1",
+      "text": "how much the incentives",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 988,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ae11d35b-49e6-4064-a8fa-ed2089d99a0f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1028,
+        "width": 720,
+        "height": 80
+      }
+    },
+    {
+      "block_id": "751b5650-1dc0-41f0-9557-5c3e47a155a7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1062,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e2d2320c-cf52-4928-a5dd-8132828e08fd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1108,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/2024W10-Project-sync-c39cd6189a974fadb760ceba363a57be?pvs=28",
+    "/p/covalenceteam/2024W11-Project-sync-ab52344b7a2c4a2e8dfde6eb187c0124?pvs=28",
+    "/p/covalenceteam/2024W13-ragtag-36af9f366e164257bb16e637d6eb57a7?pvs=28",
+    "/p/covalenceteam/2024W24-dev-sync-7c180c1734414ee3b18d9950f12eb8b3?pvs=28",
+    "/p/covalenceteam/2024W13-Project-sync-93ace70b329f40a896e7722eeec69211?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=18",
+    "/p/Weekly-project-sync-methodology-d062c9890a424b31bf8d632622add44f?pvs=24",
+    "https://www.codetogether.com/"
+  ]
+}

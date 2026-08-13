@@ -1,0 +1,10 @@
+package: COVALENCE_CAPTABLE_PRICED_ROUND@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- CapTable.Round.Configure@v1
+- CapTable.Instrument.ConvertSAFE@v1
+- CapTable.Pool.Refresh@v1
+- CapTable.Waterfall.PricedRound@v1
+- CapTable.CCDP.AdvisorIP@v1
+- CapTable.Export.CounselPack@v1
+compose_external: []

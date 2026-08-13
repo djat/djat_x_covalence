@@ -1,0 +1,1576 @@
+{
+  "blocks": [
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3c8f31ed-2d72-4fdb-9873-006b5b693de8",
+      "text": "Accessibility",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4c1303b6-8423-4a98-b927-e5ad22fb0d89",
+      "text": "UI toolkits",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f2f6dedf-6710-453f-9fda-6ce9ccee0929",
+      "text": "WIP related concepts",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "07ae3a19-a541-45a5-991d-921f43cd3f8e",
+      "text": "Reciprocal Stakeholding: A New Economic Networking Primitive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "Notes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 258,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "0439fcfb-befd-4fc2-8fef-a8312ae79f86",
+      "text": "Welcome to the Covalence Wiki!",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 322,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a9915c20-a6bd-48ad-8f17-437886f52528",
+      "text": "Feel free to add or edit anything, in the spirit of collaborative truthseeking.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 362,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e9c4894b-d985-4e78-8a94-0ea108127ad5",
+      "text": "Currently, it's a varia of notes without much further structure, and it is an internal wiki.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 402,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "df5accd9-3c40-4bbf-9b64-adfc9d39072a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 442,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7f53f925-6171-4925-b79d-af83f8bbfc5b",
+      "text": "Questioning assumptions and choices",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 482,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "bc48d8eb-a020-4bbf-8dfe-549e253f5d89",
+      "text": "Aztec",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 517,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f6dd17ab-709d-4b37-886d-a88c2e4c3487",
+      "text": "Privacy-Preserving Smart Contract-Based Customer Feedback System",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 547,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e64f3af8-f08f-4ac9-b650-a2c65a91a811",
+      "text": "Covalence Prizes blog post (DRAFT)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 577,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b7513bd7-35b6-4567-b40d-baa0398b20b1",
+      "text": "Valence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 607,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b6fd21d8-0d74-4b78-a97e-db81f86b7d7b",
+      "text": "Onboarding",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 637,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b33af09a-0156-4990-9184-9cfad25e69b9",
+      "text": "Carbon black",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 667,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4c1303b6-8423-4a98-b927-e5ad22fb0d89",
+      "text": "UI toolkits",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 697,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8735b95d-b8cb-4fa0-8586-9a66e41f528d",
+      "text": "Related projects",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 727,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a0911f05-b4ef-49b6-b0fe-fb85b8694a99",
+      "text": "User stories",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 757,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "40db2a1c-9d1b-4671-bc36-2a13868d5d0c",
+      "text": "Events tracker",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 787,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0229a39f-221a-4ca8-8b7b-3d116784e985",
+      "text": "🔀\nService dependencies",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 817,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16db3c8d-1d8e-41c4-a77e-2eac9ea98f47",
+      "text": "Methodology",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 847,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fad827f0-773e-49a1-b29d-4fbb7bf37f6b",
+      "text": "📓\nReadings",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 877,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "25d72654-4f72-4c14-875c-5b1cea4f618d",
+      "text": "FHE",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 907,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9695d5ee-6d94-4a63-a3ad-eef0cd880e2b",
+      "text": "Covalence papers",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 937,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "723f1af4-acba-4ba2-b942-32635b303fb4",
+      "text": "Selection of smart contracts toolkit",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 967,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0e41ec8c-fc82-4061-85d5-aca93d98664c",
+      "text": "High Level Design Goals and System Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 997,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1a453ba8-e54e-469c-901b-2f3acbe3b448",
+      "text": "Filecoin EVM",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1027,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7e5e0e46-a217-44d9-9122-4f361c43b08b",
+      "text": "Theory of change",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1057,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7c8e8cf4-33c4-41fb-b7ed-19cfea31c7ab",
+      "text": "fhevm - Confidential EVM Smart Contracts using Fully Homomorphic Encryption",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1087,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f960d816-95df-4651-b8f3-13d0d20884f1",
+      "text": "Greathan Toolbox",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1117,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1946b8dd-67e5-4149-9a64-4bcd696c7ee9",
+      "text": "Covalence Product Scientific Hypotheses",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1147,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "839fd057-5971-478e-9909-88f360020dc9",
+      "text": "Covalence Soroban Grant",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1177,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "721d74b4-d0be-4ecb-a27c-cde6e0d59677",
+      "text": "Elliptic curves",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1207,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "48443c1e-9419-41c9-b662-a68c372a1dac",
+      "text": "fhevm",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1237,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a05a85e1-168d-4a2f-a9b6-44a6cda32694",
+      "text": "Gaia",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1267,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3c8f31ed-2d72-4fdb-9873-006b5b693de8",
+      "text": "Accessibility",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1297,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8fe5ecbd-aaa3-43af-b9d4-730bbd7b270f",
+      "text": "Prior work",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1327,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "19b31d2a-f24e-4efc-ab44-75331de95085",
+      "text": "smart contract formal verification",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1357,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b040999d-2f92-4a6c-b9d7-1b14af6547a9",
+      "text": "Protocol studies",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1387,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d51fe364-5e22-4b02-9bbf-008ca88265f8",
+      "text": "Rust smart contract",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1417,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9787fd2e-a69d-46c6-b784-f93baeaf9801",
+      "text": "Liked websites",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1447,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a525bf0d-7fda-4755-9f3a-c9273cd90a73",
+      "text": "Potential use cases",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1477,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9efeff39-3688-40d9-af14-d816280cf781",
+      "text": "Plural tech",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1507,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6bff4156-25be-497a-847c-51dc12438368",
+      "text": "AI governance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1537,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8026589c-df0a-470b-96f0-f0b0e9a28c20",
+      "text": "Metagov",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1567,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5996b673-8950-4aee-99d1-41ac9a8ed6d6",
+      "text": "Adjacent projects",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1597,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "65abdeb3-3af8-44aa-b59c-72c5c0ce5fd8",
+      "text": "FHE.org Toronto 2024 Conference",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1627,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "648dfeea-f020-4f2b-9957-b82457647f69",
+      "text": "Systems of private equity",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1657,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "952bc010-9817-448b-bab3-4ff68c99e3d4",
+      "text": "https://otonomos.com/",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1687,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d8f97419-b63b-479d-b28c-556616318950",
+      "text": "https://discourse.org/",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1717,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8ac8bb93-07a4-4f65-afd7-e7cd42be2a52",
+      "text": "https://github.com/unprotocols/rfc/blob/master/2/README.md",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1747,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2e9f6874-e692-4aed-a9a7-bff6303e2133",
+      "text": "https://rfc.vac.dev/spec/1/",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1777,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0a7e36f3-1eee-4e20-aac8-3c5f3e2a8b1d",
+      "text": "https://medium.com/block-science/introducing-neural-quorum-governance-e31dda71e81c",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1807,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f4c2ca0e-f2a2-46af-866c-b24464345b9a",
+      "text": "DAO science",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1837,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e417ff46-1283-43bc-99ff-69d4b3ef1054",
+      "text": "DAO DAO",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1867,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "44becf3f-97e4-431a-83f5-f7b2d6a6dea4",
+      "text": "UX we love",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1897,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1c2bae5a-527e-4e49-b04e-f0750b89cfb7",
+      "text": "Covalence as data generator for ML",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1927,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4a9fafb6-3d89-437e-9957-3a48df08b39e",
+      "text": "Web3 Grants initiative",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1957,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c1b8cf97-2296-4447-8f79-7c068dfbba28",
+      "text": "Cooperative game theory",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1987,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3a1be4ce-a1fc-4e83-bdf4-e47216c8ba4e",
+      "text": "Importance, Neglectedness, and Tractability",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2017,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "089f0c59-d76d-4664-8642-cbd9226b7f37",
+      "text": "AI for institutions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2047,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7d852683-a0b8-4765-91aa-1784ecae2dbd",
+      "text": "The Collective Intelligence Project",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2077,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9a0818a2-2dfa-457f-b738-dbecad322f99",
+      "text": "Cooperative AI",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2107,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f2f6dedf-6710-453f-9fda-6ce9ccee0929",
+      "text": "WIP related concepts",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2137,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fa130a1d-6a33-4823-a50e-07f7c8740fcb",
+      "text": "Collaborative finance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2167,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "863a51de-4c15-482c-a6b8-ab6e147b9180",
+      "text": "Mutual credit",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2197,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4cfda8f2-8806-4a1c-9abd-bf76b61634c0",
+      "text": "UX patterns",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2227,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a2c15694-dafc-4bc9-95e8-814efbc8446d",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2257,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7b813a67-89f7-4602-8d9f-76637c7d0d3b",
+      "text": "S-process",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2287,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d574e1a1-d417-4d3f-8ba7-d0cba0bb7bf8",
+      "text": "Methodologies",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2317,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "db2e54b7-d363-4b57-aaae-7998b07a07b3",
+      "text": "Search for a Nash bargaining solution with respect to the random dictator policy",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2347,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7269b407-767f-4684-8722-a71cd5169113",
+      "text": "a game of Nash bargaining for creative collaboration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2377,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "438c1162-b044-4835-a0ff-545c9a4a6334",
+      "text": "various links",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2407,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "996c86da-30b2-4510-aeeb-377b16088448",
+      "text": "collaboration network properties",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2437,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ecead1f0-0dee-4937-92e9-2e8430f34dd0",
+      "text": "VCG auction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2467,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fc95da59-0286-43bd-9caf-dd6b3eb34e5a",
+      "text": "Foundations of blockchains lectures",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2497,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a365b81f-7fd0-40a8-9586-acaab76fc3f4",
+      "text": "Algorithmic Game Theory (Roughgarden lectures)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2527,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f0a86707-5806-424c-8bff-d9fddd244d9f",
+      "text": "Foundations of Cooperative AI",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2557,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7f9b4097-9fd7-494a-8c04-df4cb1a826a5",
+      "text": "original position / veil of ignorance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2587,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ebc13c8b-ef95-49e2-9379-0d3bcaca6764",
+      "text": "Global institutions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2617,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15390bd1-bef8-4301-92f4-77045f8d22b6",
+      "text": "Contract theory",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2647,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "171d7410-915d-49c3-a241-b3a2f2c955d5",
+      "text": "Leading and following",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2677,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1bbdf8c1-affd-4b9e-a72d-3805ea61f327",
+      "text": "Request for proposals",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2707,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f065e9bf-177c-4042-95f0-77a78ba65674",
+      "text": "Model-Based Institutional Design",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2737,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "afe3d090-5850-4bf4-83b9-f5000ded3f8a",
+      "text": "Generalized Dynamical Systems blockscience series",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2767,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "540b259c-7265-4b61-bb32-5b953b03d06e",
+      "text": "Complex Systems Modeling of Community Inclusion Currencies",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2797,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "987d1cad-a936-4aa7-bce2-ca3648c4a220",
+      "text": "Market Design Lessons for ‘Safety First’ Institutional Engineering",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2827,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "07ae3a19-a541-45a5-991d-921f43cd3f8e",
+      "text": "Reciprocal Stakeholding: A New Economic Networking Primitive",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2857,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "12af1752-69f9-48c9-9d14-e9fd8b482ac3",
+      "text": "Sardex",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2887,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b2128532-1473-43dd-8226-a02f664cb812",
+      "text": "Markets and the Future of the Circular Economy",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2917,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "78c4ed85-afab-4813-aa88-19e04610a5e3",
+      "text": "open mutual credit system",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2947,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "21ce1843-c261-49c8-9153-9848ea380b9a",
+      "text": "Brainstorming meeting DJ Natalia Orpheus Feb 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2977,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c73fffb5-5687-4198-bbfc-7e5db494e7c4",
+      "text": "AMMs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3007,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a250eff9-ceb9-4c94-b5f6-955b0a463259",
+      "text": "zk actions over treasury",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3037,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "237efdc9-a01a-4892-a825-0ce835c961a1",
+      "text": "FHE virtual call for call-privacy",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3067,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2a93ce37-d6b4-49aa-a6cc-858075f152ad",
+      "text": "IP framework",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3097,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1c42478f-3099-4bc5-959a-c005a05f340c",
+      "text": "LEGALBENCH: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3127,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "76743f2c-be46-42d7-a085-3149c216cd45",
+      "text": "IAP: Decentralized Society, Cooperation, and Plurality",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3157,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ff392f79-381e-4004-b32e-8289f52750b9",
+      "text": "Exactera",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3187,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3d6e0ffb-ab3a-4c9c-ab37-54605e093f86",
+      "text": "Reflexive Mutual Series-LLC",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3217,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "355c98f4-51e0-4c04-a731-0db1f080e440",
+      "text": "gov4git",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3247,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e0fa6f51-9f4e-4d31-8840-22191e6089a8",
+      "text": "discussion experiments",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3277,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0f9cd129-18af-4ef0-b94c-c4bec7bbcb18",
+      "text": "TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3307,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7086a95d-29ed-4f7a-bb98-7f2eab7f9773",
+      "text": "mercury software stack study",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3337,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "beb36e97-33af-4ad0-837a-44a840c132cf",
+      "text": "Pulley",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3367,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "93490b48-058c-4525-833d-1da1186fb7ff",
+      "text": "WeFunder",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3397,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "42d52db9-3446-4f69-8dc1-9ed449465ba6",
+      "text": "RWC 2024 and FHE conf",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3427,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b8ea0a4d-a94a-412b-b86d-1153426169cf",
+      "text": "Magna",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3457,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "31693eb6-a92e-4d45-ad99-23e7617e424b",
+      "text": "Clerkly Handbooks",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3487,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "32cf30f6-9bfe-4311-b87f-d4a4a6b75307",
+      "text": "Covalence Prizes – fhenix grant application",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3517,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5c8e6215-2b09-4cd7-a999-7500b5c858a8",
+      "text": "Covalence product mini-draft",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3547,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4b36fc1c-81bf-4e18-b500-25786f19db56",
+      "text": "FHE Summit 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3577,
+        "width": 720,
+        "height": 35
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=28",
+    "/p/covalenceteam/Accessibility-3c8f31ed2d724fdb9873006b5b693de8?pvs=28",
+    "/p/covalenceteam/UI-toolkits-4c1303b684234a98b927e5ad22fb0d89?pvs=28",
+    "/p/covalenceteam/WIP-related-concepts-f2f6dedf6710453f9fda6ce9ccee0929?pvs=28",
+    "/p/covalenceteam/Reciprocal-Stakeholding-A-New-Economic-Networking-Primitive-07ae3a19a54145a5991d921f43cd3f8e?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/Questioning-assumptions-and-choices-7f53f92561714925b79daf83f8bbfc5b?pvs=25",
+    "/p/covalenceteam/Aztec-bc48d8eba0204bbf8dfe549e253f5d89?pvs=25",
+    "/p/covalenceteam/Privacy-Preserving-Smart-Contract-Based-Customer-Feedback-System-f6dd17ab709d4b37886da88c2e4c3487?pvs=25",
+    "/p/covalenceteam/Covalence-Prizes-blog-post-DRAFT-e64f3af8f08f4ac9b650a2c65a91a811?pvs=25",
+    "/p/covalenceteam/Valence-b7513bd735b64567b40dbaa0398b20b1?pvs=25",
+    "/p/covalenceteam/Onboarding-b6fd21d80d744b78a97edb81f86b7d7b?pvs=25",
+    "/p/covalenceteam/Carbon-black-b33af09a0156499091849cfad25e69b9?pvs=25",
+    "/p/covalenceteam/UI-toolkits-4c1303b684234a98b927e5ad22fb0d89?pvs=25",
+    "/p/covalenceteam/8735b95db8cb4fa085869a66e41f528d?v=a5dbebbec18a4bb480b646d351318d55&pvs=25",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25",
+    "/p/covalenceteam/Events-tracker-40db2a1c9d1b4671bc362a13868d5d0c?pvs=25",
+    "/p/covalenceteam/Service-dependencies-0229a39f221a4ca88b7b3d116784e985?pvs=25",
+    "/p/covalenceteam/Methodology-16db3c8d1d8e41c4a77e2eac9ea98f47?pvs=25",
+    "/p/covalenceteam/Readings-fad827f0773e49a1b29d4fbb7bf37f6b?pvs=25",
+    "/p/covalenceteam/FHE-25d726544f724c14875c5b1cea4f618d?pvs=25",
+    "/p/covalenceteam/Covalence-papers-9695d5ee6d944a63a3adeef0cd880e2b?pvs=25",
+    "/p/covalenceteam/723f1af4acba4ba2b94232635b303fb4?v=dc21eaa394b14e5881f546fb5b368c07&pvs=25",
+    "/p/covalenceteam/High-Level-Design-Goals-and-System-Overview-0e41ec8cfc82406185d5aca93d98664c?pvs=25",
+    "/p/covalenceteam/Filecoin-EVM-1a453ba8e54e469c901b2f3acbe3b448?pvs=25",
+    "/p/covalenceteam/Theory-of-change-7e5e0e46a21744d991224f361c43b08b?pvs=25",
+    "/p/covalenceteam/fhevm-Confidential-EVM-Smart-Contracts-using-Fully-Homomorphic-Encryption-7c8e8cf433c441fbb7ed19cfea31c7ab?pvs=25",
+    "/p/covalenceteam/Greathan-Toolbox-f960d81695df4651b8f313d0d20884f1?pvs=25",
+    "/p/covalenceteam/Covalence-Product-Scientific-Hypotheses-1946b8dd67e541499a644bcd696c7ee9?pvs=25",
+    "/p/covalenceteam/Covalence-Soroban-Grant-839fd0575971478e990988f360020dc9?pvs=25",
+    "/p/covalenceteam/Elliptic-curves-721d74b4d0be4ecba27ccde6e0d59677?pvs=25",
+    "/p/covalenceteam/fhevm-48443c1e941941c9b662a68c372a1dac?pvs=25",
+    "/p/covalenceteam/Gaia-a05a85e1168d4a2fa9b644a6cda32694?pvs=25",
+    "/p/covalenceteam/Accessibility-3c8f31ed2d724fdb9873006b5b693de8?pvs=25",
+    "/p/covalenceteam/Prior-work-8fe5ecbdaaa343afb9d4730bbd7b270f?pvs=25",
+    "/p/covalenceteam/smart-contract-formal-verification-19b31d2af24e4efcab4475331de95085?pvs=25",
+    "/p/covalenceteam/Protocol-studies-b040999d2f924a6cb9d71b14af6547a9?pvs=25",
+    "/p/covalenceteam/Rust-smart-contract-d51fe3645e224b029bbf008ca88265f8?pvs=25",
+    "/p/covalenceteam/Liked-websites-9787fd2ea69d46c6b784f93baeaf9801?pvs=25",
+    "/p/covalenceteam/Potential-use-cases-a525bf0d7fda47559f3ac9273cd90a73?pvs=25",
+    "/p/covalenceteam/Plural-tech-9efeff39368840d9af14d816280cf781?pvs=25",
+    "/p/covalenceteam/AI-governance-6bff415625be497a847c51dc12438368?pvs=25",
+    "/p/covalenceteam/Metagov-8026589cdf0a470b96f0f0b0e9a28c20?pvs=25",
+    "/p/covalenceteam/Adjacent-projects-5996b67389504aee99d141ac9a8ed6d6?pvs=25",
+    "/p/covalenceteam/FHE-org-Toronto-2024-Conference-65abdeb33af844aab59c72c5c0ce5fd8?pvs=25",
+    "/p/covalenceteam/Systems-of-private-equity-648dfeeaf0204f2b9957b82457647f69?pvs=25",
+    "https://otonomos.com/",
+    "https://discourse.org/",
+    "https://github.com/unprotocols/rfc/blob/master/2/README.md",
+    "https://rfc.vac.dev/spec/1/",
+    "https://medium.com/block-science/introducing-neural-quorum-governance-e31dda71e81c",
+    "/p/covalenceteam/DAO-science-f4c2ca0ef2a246af866cb24464345b9a?pvs=25",
+    "/p/covalenceteam/DAO-DAO-e417ff46128343bc99ff69d4b3ef1054?pvs=25",
+    "/p/covalenceteam/UX-we-love-44becf3f97e4431a83f5f7b2d6a6dea4?pvs=25",
+    "/p/covalenceteam/Covalence-as-data-generator-for-ML-1c2bae5a527e4e49b04ef0750b89cfb7?pvs=25",
+    "/p/covalenceteam/Web3-Grants-initiative-4a9fafb63d89437e99573a48df08b39e?pvs=25",
+    "/p/covalenceteam/Cooperative-game-theory-c1b8cf97229644478f797c068dfbba28?pvs=25",
+    "/p/covalenceteam/Importance-Neglectedness-and-Tractability-3a1be4cea1fc4e83bdf4e47216c8ba4e?pvs=25",
+    "/p/covalenceteam/AI-for-institutions-089f0c59d76d46648642cbd9226b7f37?pvs=25",
+    "/p/covalenceteam/The-Collective-Intelligence-Project-7d852683a0b8476591aa1784ecae2dbd?pvs=25",
+    "/p/covalenceteam/Cooperative-AI-9a0818a22dfa457fb738dbecad322f99?pvs=25",
+    "/p/covalenceteam/WIP-related-concepts-f2f6dedf6710453f9fda6ce9ccee0929?pvs=25",
+    "/p/covalenceteam/Collaborative-finance-fa130a1d6a334823a50e07f7c8740fcb?pvs=25",
+    "/p/covalenceteam/Mutual-credit-863a51de4c15482ca6b8ab6e147b9180?pvs=25",
+    "/p/covalenceteam/UX-patterns-4cfda8f288064a1c9abdbf76b61634c0?pvs=25",
+    "/p/covalenceteam/a2c15694dafc4bc995e8814efbc8446d?pvs=25",
+    "/p/covalenceteam/S-process-7b813a6789f746028d9f76637c7d0d3b?pvs=25",
+    "/p/covalenceteam/Methodologies-d574e1a1d4174d3f8ba7d0cba0bb7bf8?pvs=25",
+    "/p/covalenceteam/Search-for-a-Nash-bargaining-solution-with-respect-to-the-random-dictator-policy-db2e54b7d3634b57aaae7998b07a07b3?pvs=25",
+    "/p/covalenceteam/a-game-of-Nash-bargaining-for-creative-collaboration-7269b407767f46848722a71cd5169113?pvs=25",
+    "/p/covalenceteam/various-links-438c1162b0444835a0ff545c9a4a6334?pvs=25",
+    "/p/covalenceteam/collaboration-network-properties-996c86da30b24510aeeb377b16088448?pvs=25",
+    "/p/covalenceteam/VCG-auction-ecead1f00dee493792e92e8430f34dd0?pvs=25",
+    "/p/covalenceteam/Foundations-of-blockchains-lectures-fc95da59028643bd9cafdd6b3eb34e5a?pvs=25",
+    "/p/covalenceteam/Algorithmic-Game-Theory-Roughgarden-lectures-a365b81f7fd040a89586acaab76fc3f4?pvs=25",
+    "/p/covalenceteam/Foundations-of-Cooperative-AI-f0a867075806424c8bffd9fddd244d9f?pvs=25",
+    "/p/covalenceteam/original-position-veil-of-ignorance-7f9b40979fd7494a8c04df4cb1a826a5?pvs=25",
+    "/p/covalenceteam/Global-institutions-ebc13c8bef9549e293790d3bcaca6764?pvs=25",
+    "/p/covalenceteam/Contract-theory-15390bd1bef8430192f477045f8d22b6?pvs=25",
+    "/p/covalenceteam/Leading-and-following-171d7410915d49c3a241b3a2f2c955d5?pvs=25",
+    "/p/covalenceteam/Request-for-proposals-1bbdf8c1affd4b9ea72d3805ea61f327?pvs=25",
+    "/p/covalenceteam/Model-Based-Institutional-Design-f065e9bf177c404295f077a78ba65674?pvs=25",
+    "/p/covalenceteam/Generalized-Dynamical-Systems-blockscience-series-afe3d09058504bf483b9f5000ded3f8a?pvs=25",
+    "/p/covalenceteam/Complex-Systems-Modeling-of-Community-Inclusion-Currencies-540b259c72654b61bb325b953b03d06e?pvs=25",
+    "/p/covalenceteam/Market-Design-Lessons-for-Safety-First-Institutional-Engineering-987d1cada9364aa7bce2ca3648c4a220?pvs=25",
+    "/p/covalenceteam/Reciprocal-Stakeholding-A-New-Economic-Networking-Primitive-07ae3a19a54145a5991d921f43cd3f8e?pvs=25",
+    "/p/covalenceteam/Sardex-12af175269f948c99d14e9fd8b482ac3?pvs=25",
+    "/p/covalenceteam/Markets-and-the-Future-of-the-Circular-Economy-b2128532147343dd8226a02f664cb812?pvs=25",
+    "/p/covalenceteam/open-mutual-credit-system-78c4ed85afab4813aa8819e04610a5e3?pvs=25",
+    "/p/covalenceteam/Brainstorming-meeting-DJ-Natalia-Orpheus-Feb-2024-21ce1843c26149c891539848ea380b9a?pvs=25",
+    "/p/covalenceteam/AMMs-c73fffb556874198bbfc7e5db494e7c4?pvs=25",
+    "/p/covalenceteam/zk-actions-over-treasury-a250eff9ceb94c94b5f6955b0a463259?pvs=25",
+    "/p/covalenceteam/FHE-virtual-call-for-call-privacy-237efdc9a01a4892a8250ce835c961a1?pvs=25",
+    "/p/covalenceteam/IP-framework-2a93ce37d6b449aaa6cc858075f152ad?pvs=25",
+    "/p/covalenceteam/LEGALBENCH-A-Collaboratively-Built-Benchmark-for-Measuring-Legal-Reasoning-in-Large-Language-Models-1c42478f30994bc5959ac005a05f340c?pvs=25",
+    "/p/covalenceteam/IAP-Decentralized-Society-Cooperation-and-Plurality-76743f2cbe4642d7a0853149c216cd45?pvs=25",
+    "/p/covalenceteam/Exactera-ff392f79381e4004b32e8289f52750b9?pvs=25",
+    "/p/covalenceteam/Reflexive-Mutual-Series-LLC-3d6e0ffbab3a4c9cab3754605e093f86?pvs=25",
+    "/p/covalenceteam/gov4git-355c98f451e04c04a7310db1f080e440?pvs=25",
+    "/p/covalenceteam/discussion-experiments-e0fa6f519f4e4d31884022191e6089a8?pvs=25",
+    "/p/covalenceteam/TBD-0f9cd12918af4ef0b94cc4bec7bbcb18?pvs=25",
+    "/p/covalenceteam/mercury-software-stack-study-7086a95d29ed4f7abb987f2eab7f9773?pvs=25",
+    "/p/covalenceteam/Pulley-beb36e9733af4ad0837a44a840c132cf?pvs=25",
+    "/p/covalenceteam/WeFunder-93490b48058c4525833d1da1186fb7ff?pvs=25",
+    "/p/covalenceteam/RWC-2024-and-FHE-conf-42d52db934464f698dc19ed449465ba6?pvs=25",
+    "/p/covalenceteam/Magna-b8ea0a4da94a412bb86d1153426169cf?pvs=25",
+    "/p/covalenceteam/Clerkly-Handbooks-31693eb6a92e4d45ad9923e7617e424b?pvs=25",
+    "/p/covalenceteam/Covalence-Prizes-fhenix-grant-application-32cf30f69bfe4311b87fd4a4a6b75307?pvs=25",
+    "/p/covalenceteam/Covalence-product-mini-draft-5c8e62152b094cd7a9997500b5c858a8?pvs=25",
+    "/p/covalenceteam/FHE-Summit-2024-4b36fc1c81bf4e18b50025786f19db56?pvs=25"
+  ]
+}

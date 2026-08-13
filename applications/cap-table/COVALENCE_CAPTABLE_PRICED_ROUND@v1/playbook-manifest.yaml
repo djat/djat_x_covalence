@@ -1,0 +1,53 @@
+manifest_version: '1.0'
+playbook_id: COVALENCE_CAPTABLE_PRICED_ROUND@v1
+display_name: COVALENCE_CAPTABLE_PRICED_ROUND@v1
+user_type: Founder / CFO
+category: cap-table
+conformance_target: S
+thesis: Series A SAFE conversion, option-pool refresh, pro-rata, plus CCDP overlay
+  for advisor IP.
+mechanism_slugs:
+- waterfall
+- vesting
+- option
+- peer-review
+- lottery
+compose_recipe: priced-round-advisor-ip
+sdg_nodes:
+- collaborative_ownership
+- waterfall_tranches
+- ccdp_protocol
+- allocation_strategies
+stacks:
+- name: python-fastapi-react-sqlite
+  note: FastAPI + React + SQLite CoTable
+- name: ember-studio-cvm
+  note: Ember Studio CVM + AquaTree attested build
+- name: carta-csv-local
+  note: Carta-class CSV ingest + local waterfall (no chain)
+experimental_stack:
+  name: fhevm-prize-safe
+  note: fhEVM PrizeManager minting converted SAFEs as sealed rate inputs
+chapters:
+- id: home
+  title: Home
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Home@v1
+- id: workbench
+  title: Workbench
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Workbench@v1
+- id: mechanisms
+  title: Mechanisms
+  mode: NORMATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Mechanisms@v1
+  - Covalence.Mechanism.Search@v1
+  - Covalence.Mechanism.Compose@v1
+- id: runs
+  title: Run viewer
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.RunViewer@v1

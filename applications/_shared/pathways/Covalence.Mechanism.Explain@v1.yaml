@@ -1,0 +1,24 @@
+# pathway: Covalence.Mechanism.Explain@v1
+# bound_agents: [mechanism_palette]
+# requires_appendix_F: [mechanism_palette]
+# narrative_anchor: chapter:3
+
+domain: Covalence
+subdomain: Mechanism
+action: Explain
+version: 1
+display_name: "Explain a mechanism binding"
+description: |
+  Derived explanation of why a slug is bound: Covalence/Artlery fields only, no MI prose.
+autonomy_band: A2
+boundary_class: synthesis
+input_contract:
+  slug: string
+  book_id: string
+output_contract:
+  explanation: json
+steps:
+  - agent_id: mechanism_palette
+    order: 1
+    skill: explain
+tags: ["covalence", "playbook"]

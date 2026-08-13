@@ -1,0 +1,14 @@
+keys/
+.DS_Store
+*.swp
+*.swo
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.pem
+collaboration/*/assets/notion-archive/auth/
+tools/portal/cf-pages/dist/
+tools/aqua/node_modules/

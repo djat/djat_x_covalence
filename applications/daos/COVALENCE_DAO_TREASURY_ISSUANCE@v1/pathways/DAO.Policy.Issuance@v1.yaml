@@ -1,0 +1,26 @@
+# pathway: DAO.Policy.Issuance@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: DAO
+subdomain: Policy
+action: Issuance
+version: 1
+display_name: "DAO Policy Issuance"
+description: |
+  Domain pathway for COVALENCE_DAO_TREASURY_ISSUANCE@v1: Issuance schedule, vesting, capture-risk across intersecting modules, guardian pause.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+steps:
+  - agent_id: application
+    order: 1
+    skill: issuance
+    config:
+      book_id: COVALENCE_DAO_TREASURY_ISSUANCE@v1
+    expected_output: "DAO.Policy.Issuance@v1 completed"
+tags: ["covalence", "playbook"]

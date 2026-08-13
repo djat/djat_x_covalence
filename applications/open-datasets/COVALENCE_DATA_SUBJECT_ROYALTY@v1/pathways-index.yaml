@@ -1,0 +1,11 @@
+package: COVALENCE_DATA_SUBJECT_ROYALTY@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- Data.Cohort.Join@v1
+- Data.Subject.SealContribute@v1
+- Data.FHE.Royalty@v1
+- Data.Privacy.Floor@v1
+- Data.Statement.Serve@v1
+- Data.Exit.Forget@v1
+compose_external:
+- Editorial.Dataset.ConsentAggregate@v1

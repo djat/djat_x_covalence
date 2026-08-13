@@ -1,0 +1,31 @@
+ledger_version: "1.0"
+sdg_domain: ccdp
+pathway: Hypergraph.AnchorAcross@v1
+merge_policy: hash_linked_cross_reference_only
+
+anchors:
+  - local_node: ccdp_implementation
+    remote_graph: djat_x_covalence
+    remote_channel: djat-covalence-20260812
+    remote_ids: [ccdp_protocol, collaborative_ownership, fhe_valuation, allocation_strategies]
+    relation: genesis_composition
+    sidecar: sidecars/covalence-genesis-pointer.v1.yaml
+
+  - local_node: ccdp
+    remote_graph: djat_x_covalence
+    remote_channel: djat-covalence-20260812
+    remote_path: collaboration/20260812-120000
+    relation: origin_substrate
+
+  - local_node: ccdp_implementation
+    remote_graph: djat_x_open_earth
+    remote_channel: djat-open-earth-20260727
+    remote_ids: [institutional-co-innovation.03-collaborative-valuation]
+    relation: conceptual_neighbor
+    note: "Sealed Emergence valuation: different mechanism from CCDP KL+Bayesian"
+
+  - local_node: ccdp_implementation
+    remote_graph: djat_x_artlery
+    remote_channel: djat-artlery-20260717
+    remote_ids: [Artlery.Ownership.DynamicMechanism@v1]
+    relation: composable_palette

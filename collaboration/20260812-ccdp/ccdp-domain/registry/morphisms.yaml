@@ -1,0 +1,12 @@
+registry_version: "1.0"
+sdg_domain: ccdp
+
+morphisms:
+  - { source: baseline_contributions, target: kl_surprise, label: "feeds", type: pipeline }
+  - { source: kl_surprise, target: bayesian_adjustment, label: "prior for", type: pipeline }
+  - { source: bayesian_adjustment, target: ccdp_implementation, label: "composes", type: pipeline }
+  - { source: ccdp, target: baseline_contributions, label: "starts with", type: pipeline }
+  - { source: ccdp_implementation, target: case_studies, label: "illustrated by", type: evidence }
+  - { source: ccdp_implementation, target: python_architecture, label: "appendix ref", type: appendix }
+  - { source: ccdp_implementation, target: collaborative_ownership, label: "allocates for", type: anchor, anchor_ref: "covalence:collaborative_ownership" }
+  - { source: ccdp_implementation, target: allocation_strategies, label: "selects", type: anchor, anchor_ref: "covalence:allocation_strategies" }

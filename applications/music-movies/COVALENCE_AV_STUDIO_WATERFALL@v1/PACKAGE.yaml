@@ -1,0 +1,15 @@
+package_version: '1.0'
+package_id: covalence_av_studio_waterfall-v1
+book_id: COVALENCE_AV_STUDIO_WATERFALL@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+channel: djat-covalence-usecase-playbooks-20260812
+conformance_target_default: S
+playbook: APPLICATION_PLAYBOOK.md
+pathways_index: pathways-index.yaml
+mechanism_slugs:
+- waterfall
+- royalty
+- usage-based-revenue-share
+- peer-review
+- work-token
+compose_recipe: attested-edit-to-residual

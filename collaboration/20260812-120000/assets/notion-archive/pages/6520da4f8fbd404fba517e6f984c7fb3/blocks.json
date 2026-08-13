@@ -1,0 +1,541 @@
+{
+  "blocks": [
+    {
+      "block_id": "6520da4f-8fbd-404f-ba51-7e6f984c7fb3",
+      "text": "Service dependencies",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6520da4f-8fbd-404f-ba51-7e6f984c7fb3",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6520da4f-8fbd-404f-ba51-7e6f984c7fb3",
+      "text": "Service dependencies",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 80,
+        "width": 347.078125,
+        "height": 38.3984375
+      }
+    },
+    {
+      "block_id": "6520da4f-8fbd-404f-ba51-7e6f984c7fb3",
+      "text": "Table\nNew",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 126.3984375,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6520da4f-8fbd-404f-ba51-7e6f984c7fb3",
+      "text": "Name\nStatus\nCurrent payor\nNotes\nTags\ncost\nURL\nNotion\nActive (paying)\nOrpheus Lummis\nInternal\nCritical\nPorkbun\nActive (paying)\nOrpheus Lummis\ndomain name and email\nInternal\nCritical\nDiscourse deployment via Hetzner\nActive (paying)\nOrpheus Lummis\nCritical\nExternal\nGithub\nActive\nInternal\nCritical\nExternal\ngithub.com/Cov…etwork\nVercel\nActive\ndeployment of covalence.info\nInternal\nCritical\nGoogle Drive\nActive\nInternal\nFigma\nActive\nInternal\nAsana\nActive\nproject management\nInternal\nBluesky\nActive\nExternal\nbsky.app/pro…e.info\nTBD Global hiring / EOR\nontop vs deel\nInternal\nTBD accounting\nquickbooks?\nInternal\nGithub Copilot\ndeveloper productivity, opt-in\nInternal\nChatGPT Team\nproductivity, opt-in\nInternal\n300 USD per seat per year\nTBD secrets management\nCritical\nInternal\nTwitter\nExternal\ntwitter.com/Cov…eWorld\nLuma\nevent management\nExternal\nlu.ma/cov…etwork\nParagraph\nBlog\nExternal\nparagraph.xyz/@covalence\nGitbook\nTechnical documentation\nExternal\nInternal\nYoutube\nTODO setup\nExternal\nLoom\nNew page",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 166.3984375,
+        "width": 1261,
+        "height": 898
+      }
+    },
+    {
+      "block_id": "6520da4f-8fbd-404f-ba51-7e6f984c7fb3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 202.3984375,
+        "width": 1261,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3c80dedf-d69b-42a6-a8f2-e36b07ab83f6",
+      "text": "Notion\nActive (paying)\nOrpheus Lummis\nInternal\nCritical",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 202.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "1c509649-64a4-4763-9db2-720af3c9e04b",
+      "text": "Porkbun\nActive (paying)\nOrpheus Lummis\ndomain name and email\nInternal\nCritical",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 240.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "969aa9b7-349d-4b67-b23d-4b049f8e6f33",
+      "text": "Discourse deployment via Hetzner\nActive (paying)\nOrpheus Lummis\nCritical\nExternal",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 278.3984375,
+        "width": 1261,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "583a6999-e078-4c4f-a61f-a9755640d915",
+      "text": "Github\nActive\nInternal\nCritical\nExternal\ngithub.com/Cov…etwork",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 336.3984375,
+        "width": 1261,
+        "height": 63
+      }
+    },
+    {
+      "block_id": "e62e248c-8d6f-4135-8930-46ff5858010b",
+      "text": "Vercel\nActive\ndeployment of covalence.info\nInternal\nCritical",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 399.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "385af62c-50d2-44ef-835f-981835574275",
+      "text": "Google Drive\nActive\nInternal",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 437.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "fab7c662-0b07-4d21-aafa-f77dad5ac743",
+      "text": "Figma\nActive\nInternal",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 475.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "ffe87b08-30ac-4794-b83d-2cc404b94383",
+      "text": "Asana\nActive\nproject management\nInternal",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 513.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "835e78c6-6cb0-48f0-9364-93edcfb96b8c",
+      "text": "Bluesky\nActive\nExternal\nbsky.app/pro…e.info",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 551.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "9d5721d4-066b-49d2-a2c7-feb74921734d",
+      "text": "TBD Global hiring / EOR\nontop vs deel\nInternal",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 589.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "730990dd-85d5-404e-838c-4b29592182c0",
+      "text": "TBD accounting\nquickbooks?\nInternal",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 627.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "6b586c0e-ccbf-4a57-8cb0-6cd28fa4111a",
+      "text": "Github Copilot\ndeveloper productivity, opt-in\nInternal",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 665.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "b18fa0ce-1268-423a-b1b3-066ce6647deb",
+      "text": "ChatGPT Team\nproductivity, opt-in\nInternal\n300 USD per seat per year",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 703.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "02d79182-62e9-4533-a368-5dda43ad962d",
+      "text": "TBD secrets management\nCritical\nInternal",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 741.3984375,
+        "width": 1261,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "d123e887-4534-450f-b28b-3df4d4691b08",
+      "text": "Twitter\nExternal\ntwitter.com/Cov…eWorld",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 799.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "eef9857f-92fb-41a2-845e-e71a4b63af20",
+      "text": "Luma\nevent management\nExternal\nlu.ma/cov…etwork",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 837.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "287a150f-fda1-4f62-8642-ee6f4268664b",
+      "text": "Paragraph\nBlog\nExternal\nparagraph.xyz/@covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 875.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "2d64dcff-12fd-4786-aa94-754f7c1bf938",
+      "text": "Gitbook\nTechnical documentation\nExternal\nInternal",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 913.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "45e84fd2-e7d3-471b-b80e-c4c89d37dc3a",
+      "text": "Youtube\nTODO setup\nExternal",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 951.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "77cb504b-64df-4b88-a2fa-1ca581d2cd7c",
+      "text": "Loom",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 989.3984375,
+        "width": 1261,
+        "height": 38
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/6520da4f8fbd404fba517e6f984c7fb3?v=967bc20df4b74f4b81032caacbf14b6c&pvs=28",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=28",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=28",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=28",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Service-dependencies-0229a39f221a4ca88b7b3d116784e985?pvs=18",
+    "https://github.com/CovalenceNetwork",
+    "https://bsky.app/profile/covalence.info",
+    "https://twitter.com/CovalenceWorld",
+    "https://lu.ma/covalencenetwork",
+    "https://paragraph.xyz/@covalence"
+  ]
+}

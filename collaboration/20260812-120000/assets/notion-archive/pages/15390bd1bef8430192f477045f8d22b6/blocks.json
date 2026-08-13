@@ -1,0 +1,1109 @@
+{
+  "blocks": [
+    {
+      "block_id": "15390bd1-bef8-4301-92f4-77045f8d22b6",
+      "text": "Contract theory",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0f9cd129-18af-4ef0-b94c-c4bec7bbcb18",
+      "text": "TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "21ce1843-c261-49c8-9153-9848ea380b9a",
+      "text": "Brainstorming meeting DJ Natalia Orpheus Feb 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "540b259c-7265-4b61-bb32-5b953b03d06e",
+      "text": "Complex Systems Modeling of Community Inclusion Currencies",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "721d74b4-d0be-4ecb-a27c-cde6e0d59677",
+      "text": "Elliptic curves",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15390bd1-bef8-4301-92f4-77045f8d22b6",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15390bd1-bef8-4301-92f4-77045f8d22b6",
+      "text": "Contract theory",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "3deece49-1844-4149-b0a6-0cc2fc08b3d1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "23f23e2c-7b49-4550-a11e-f17e72b8ad1d",
+      "text": "parts\nOne party makes an offer to do something or refrain from doing something, and another party accepts this offer. This mutual consent is essential for the formation of a contract.\nlegal relations\ncapacity\nConsideration: This refers to the value that is exchanged between the parties involved in the contract.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 287.1953125,
+        "width": 720,
+        "height": 218
+      }
+    },
+    {
+      "block_id": "d4b7dc4c-37f3-4635-b4d9-a118e7406868",
+      "text": "One party makes an offer to do something or refrain from doing something, and another party accepts this offer. This mutual consent is essential for the formation of a contract.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 321.1953125,
+        "width": 684,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "d4b7dc4c-37f3-4635-b4d9-a118e7406868",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 437,
+        "y": 379.1953125,
+        "width": 646,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "370cf011-523b-45f9-bcb4-42e7ac8a5227",
+      "text": "legal relations",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 380.1953125,
+        "width": 684,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "370cf011-523b-45f9-bcb4-42e7ac8a5227",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 437,
+        "y": 409.1953125,
+        "width": 646,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "52567a2e-ff1f-4661-9452-d355b00770a0",
+      "text": "capacity",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 410.1953125,
+        "width": 684,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "52567a2e-ff1f-4661-9452-d355b00770a0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 437,
+        "y": 439.1953125,
+        "width": 646,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e0ab4c9a-6700-418a-aa06-b9d2b5da2dfd",
+      "text": "Consideration: This refers to the value that is exchanged between the parties involved in the contract.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 440.1953125,
+        "width": 684,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "e0ab4c9a-6700-418a-aa06-b9d2b5da2dfd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 437,
+        "y": 493.1953125,
+        "width": 646,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "bd63a674-62e8-4774-8c05-7a822f66d07c",
+      "text": "tools for reducing uncertainty and stabilizing expectations in exchanges that could otherwise be fraught with risks related to trust and performance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 505.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "bf7e9a36-a22a-4bcd-9d25-86e93c10b66a",
+      "text": "By delineating the rights and obligations of each party, contracts facilitate coordination and cooperation by making outcomes more predictable and providing legal recourse in cases of non-compliance.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 569.1953125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "6282d56a-4f55-4813-8733-f73ed40d8422",
+      "text": "efficient allocation of resources by enabling complex transactions that might not be feasible in an environment of high uncertainty.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 657.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "3647d5fe-37de-4be3-8aac-ead2e5e5d304",
+      "text": "They allow for the specialization and division of labor",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 721.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "be028685-725c-4730-875d-68772984935d",
+      "text": "investment in long-term projects",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 761.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "dc9f2f45-65ed-433c-a1eb-a8f0ea937fed",
+      "text": "management of risk in ways that can enhance overall economic welfare",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 801.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d6124335-a906-495e-a30c-5da53144564f",
+      "text": "contracts embody the principle of autonomy and the respect for individual choice within the bounds of the law,  reflecting a balance between personal freedom and social order",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 841.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "4cb50e65-9406-4946-9a7b-8aa629e7b3dc",
+      "text": "consensual approach to structuring interactions in a way that respects the agency of all parties involved",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 905.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "84643412-3b7e-4a3e-95ff-e6916daa60f5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 969.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7787aecf-7dc7-47fb-801c-ad44b47a0753",
+      "text": "benchmark\nFunctional Completeness flexibility, expressiveness, privacy features, automatability, efficiency.\n…\nhttps://chat.openai.com/share/12f87625-b5f3-447a-9124-061edb53b0ce",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1009.1953125,
+        "width": 720,
+        "height": 164
+      }
+    },
+    {
+      "block_id": "fe033f64-0ec7-4d78-94e4-8ec734b1683a",
+      "text": "Functional Completeness flexibility, expressiveness, privacy features, automatability, efficiency.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1043.1953125,
+        "width": 684,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "fe033f64-0ec7-4d78-94e4-8ec734b1683a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 437,
+        "y": 1101.1953125,
+        "width": 646,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "48c93733-90ea-4030-b867-e113470cfd1f",
+      "text": "…",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1102.1953125,
+        "width": 684,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "48c93733-90ea-4030-b867-e113470cfd1f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 437,
+        "y": 1131.1953125,
+        "width": 646,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "27b45427-230a-468f-9027-f36f92060fd2",
+      "text": "https://chat.openai.com/share/12f87625-b5f3-447a-9124-061edb53b0ce",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1132.1953125,
+        "width": 684,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "27b45427-230a-468f-9027-f36f92060fd2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 437,
+        "y": 1161.1953125,
+        "width": 646,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2a5e9490-adae-4398-ad07-495e35d052ac",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1173.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "543794e6-4dc7-428b-bb95-acf3709485e5",
+      "text": "the kind of institution that makes you want to ban nukes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1213.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d48421e2-f6ac-4f2f-b271-3fb6b417f26a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1253.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7c699b5d-b958-45b7-9887-dabaafe3a5b5",
+      "text": "agree gradually to a continuum of contracts",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1293.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0ae87a3e-736e-45f2-93e6-e40d0f0470b4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1333.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e407cb5e-feed-47dd-adae-55712c572027",
+      "text": "currently there is not enough freedom of contract, because of the transaction cost",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1373.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "77b64fe3-87a4-4231-ae6d-3836f749a0d8",
+      "text": "new institutions appear when the cost goes low",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1413.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "226b4645-b9d8-496e-b69e-6a00cdfd947e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1453.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "876aeb21-c0a1-4403-9699-fe0ca7cc2464",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1493.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13900761-7fe5-4733-bcc8-1d84e2e39ffd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1533.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c182d8d5-1609-4b1d-94ba-2de2a8b13cc2",
+      "text": "principle",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1573.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9830fdb8-8c1f-457f-aff4-30fd922f2c89",
+      "text": "mutual assent - meeting of the minds - common understanding and voluntary agreement, signatures, actions and conduct  Mutuality (Consensus ad idem)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1613.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "18601270-2ad0-4629-b6de-3c7fba234406",
+      "text": "Consensualism: a contract is a meeting of minds, where the parties reach an agreement through offer and acceptance. mutual consent is the fundamental basis for the formation of contracts.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1677.1953125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "756a30a1-391b-4a4f-8c8b-33c6ddab47a7",
+      "text": "Relational: contracts are not merely discrete transactions but involve a complex interplay of social and economic interactions over time",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1765.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "36cd136a-a8e6-44b0-99b3-8969da597845",
+      "text": "Efficiency and Wealth Maximization: contracts as tools for the efficient allocation of resources and risk, aiming to maximize wealth and welfare\nreduce transaction costs and resolve information asymmetries",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1829.1953125,
+        "width": 720,
+        "height": 104
+      }
+    },
+    {
+      "block_id": "9c8a6706-d831-4a9b-ad31-9c464a09e750",
+      "text": "reduce transaction costs and resolve information asymmetries",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1887.1953125,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "82408ed5-5a3d-415e-8f10-8ec296d41f47",
+      "text": "Moral and Ethical Considerations: ethical commitments between parties.  fairness, justice, and respecting the autonomy of individuals.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1933.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "087fe96c-d5c5-42e3-ab2d-81f424d2452d",
+      "text": "Power Dynamics and Inequality:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1997.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fb012ac5-d35e-490d-8714-fc3d32b49ee2",
+      "text": "Integration of Multiple Perspectives",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2037.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6ee144af-77b2-42b4-b6b3-23b0e69d094f",
+      "text": "legality of purpose",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2077.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6c0493f8-f4fc-44a0-b042-db5112da783c",
+      "text": "Autonomy of Will Description: Parties have the freedom to enter into agreements and determine the content of their contracts within the limits of the law.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2117.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "03c81fd5-f847-4aa6-9f03-0044aaafad26",
+      "text": "Formality: Promotes clarity, reduces fraud, and ensures that parties give due consideration to the agreement.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2181.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "5702de79-a1a4-4a32-b42e-e285c0363519",
+      "text": "fairness",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2245.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7f6f1b1c-8bc6-44d4-8f6f-79f4dc3ad09c",
+      "text": "the objective manifestation of their will to enter into a binding agreement",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2285.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cf015c1b-8608-4813-8552-10a213bab517",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2325.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "be85044c-bdc0-4cbb-a97e-3b834dd59182",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2365.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a020d650-e2e7-429a-9266-11dadeb82227",
+      "text": "Structure",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2405.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "763ff250-0738-4bf3-a8a3-e8855d99a024",
+      "text": "parties involved, roles and responsibilities",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2445.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fc24703d-af61-4e08-82dc-05296ca75545",
+      "text": "terms and conditions: agreement, actions to be performed, goods or services to be exchanged, timelines, milestones",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2485.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "f4c5d6d3-44ef-4def-8ba5-6aee9ac637b8",
+      "text": "preconditions, postconditions, expected outcomes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2549.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "21131069-f616-4683-bab9-ab5b661f2cd8",
+      "text": "obligations and rights",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2589.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "91a7625e-8c4b-44be-b42e-ae7bb0e0e573",
+      "text": "governance and dispute resolution",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2629.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "92260ee4-6d94-478e-9c49-41a5eac065e6",
+      "text": "incentives and penalties",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2669.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0a113653-4d7b-4ab2-a1df-e8f24ea887ab",
+      "text": "privacy and security specifications",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2709.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c90b6cce-ecba-42ab-a283-50835d21246c",
+      "text": "interoperability and integration points",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2749.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13e7434f-ea1b-43dc-b3a0-ad1c3280d60f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2789.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "61e6b975-1b62-4a26-b83a-d0d9be3d7163",
+      "text": "Operations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2829.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cc5d0530-ecf3-46c1-b4b9-806fdaaaaf57",
+      "text": "1. Initialization and Negotiation: Processes for creating a new contract instance, including negotiation phases where terms and conditions are agreed upon.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2869.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "a2d22115-e0b7-4b36-9691-20bcf3e859bf",
+      "text": "2. Validation and Verification: Operations to ensure that all preconditions are met before contract execution and that parties' inputs are valid.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2933.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "d93e0c24-ef7c-4d86-88d1-cb55daa59415",
+      "text": "3. Execution and Enforcement: Mechanisms to automatically or semi-automatically carry out the terms of the contract and enforce compliance.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2997.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "0b4b1faa-29a1-4ba0-9e95-1b7fd79ee95d",
+      "text": "4. Monitoring and Reporting: Continuous or periodic assessment of contract performance, including tracking progress towards milestones and reporting to relevant stakeholders.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3061.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "a32b53a0-e0d8-41b0-ba03-c81e88d75d27",
+      "text": "5. Adaptation and Modification: Procedures for updating the contract in response to changes in circumstances, including renegotiation of terms and conditions.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3125.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "a44ecb56-7eb8-449d-9a06-751248a3a391",
+      "text": "6. Termination and Settlement: Processes for concluding the contract, including the final exchange of assets, resolution of outstanding obligations, and handling of residual rights and data.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3189.1953125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "0f59ed96-dbdf-420c-9dac-cf83b02ef484",
+      "text": "7. Auditability and Traceability: Features to log and review contract actions and changes, supporting transparency, compliance checks, and dispute resolution.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3277.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "020c0c34-7973-4795-8301-3687a1e1edfc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3341.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6a19f30f-7f48-4246-81fc-fcc7eeaec66a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3381.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b5228116-9ae5-4e90-944c-a1cd8bc4d7b1",
+      "text": "frameworks for defining the rights and obligations of the parties involved",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3421.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ee50ffdb-8d73-4362-92e2-5c49ca962031",
+      "text": "mechanism for planning and managing expectations in various contexts",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3461.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "54a4f92f-3f74-40a0-ad2f-70842e004d70",
+      "text": "risk management tools, allowing parties to allocate responsibilities and remedies for non-performance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3501.1953125,
+        "width": 720,
+        "height": 64
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Contract-theory-15390bd1bef8430192f477045f8d22b6?pvs=28",
+    "/p/covalenceteam/TBD-0f9cd12918af4ef0b94cc4bec7bbcb18?pvs=28",
+    "/p/covalenceteam/Brainstorming-meeting-DJ-Natalia-Orpheus-Feb-2024-21ce1843c26149c891539848ea380b9a?pvs=28",
+    "/p/covalenceteam/Complex-Systems-Modeling-of-Community-Inclusion-Currencies-540b259c72654b61bb325b953b03d06e?pvs=28",
+    "/p/covalenceteam/Elliptic-curves-721d74b4d0be4ecba27ccde6e0d59677?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "https://chat.openai.com/share/12f87625-b5f3-447a-9124-061edb53b0ce"
+  ]
+}

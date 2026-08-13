@@ -1,0 +1,591 @@
+{
+  "blocks": [
+    {
+      "block_id": "ebc13c8b-ef95-49e2-9379-0d3bcaca6764",
+      "text": "Global institutions",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "996c86da-30b2-4510-aeeb-377b16088448",
+      "text": "collaboration network properties",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16db3c8d-1d8e-41c4-a77e-2eac9ea98f47",
+      "text": "Methodology",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "25d72654-4f72-4c14-875c-5b1cea4f618d",
+      "text": "FHE",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a2c15694-dafc-4bc9-95e8-814efbc8446d",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ebc13c8b-ef95-49e2-9379-0d3bcaca6764",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ebc13c8b-ef95-49e2-9379-0d3bcaca6764",
+      "text": "Global institutions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "a03ce1f2-425c-4583-8be1-5a0e7ac6b3fc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ce5f3bd3-fc3c-4e99-b6ef-5a5599f3a8e3",
+      "text": "existing use cases",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "aa623488-a50b-4c4a-b37d-bc5f0e456689",
+      "text": "peacekeeping and conflict resolution",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 300,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3ea9b600-28d7-4a2d-9c31-73fa8e086e74",
+      "text": "global health initiatives",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 340,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2584a412-0d20-419f-b268-bc564535b5cb",
+      "text": "economic stability and development",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 380,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f5f1e324-411c-4dd9-b3fa-d2c9b2995a75",
+      "text": "trade regulation and facilitation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 420,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0d3899dc-987f-47f5-a61c-009c5db094b0",
+      "text": "environmental protection and climate action",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 460,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0d91c6bb-431b-4f1d-a2b8-6cdf0a1aceb4",
+      "text": "human rights, humanitarian aid",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 500,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "95ac3e5d-22fb-4305-abb6-6244c79d30ad",
+      "text": "eduction and cultural preservation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 540,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1b50d535-fe1f-464a-9b52-25a6e6d0c9cc",
+      "text": "labor standards and protection",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 580,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c391c893-be6a-411f-8018-c06a8f28c9cd",
+      "text": "financial regultion and transparency",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 620,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f21b0ae4-6035-431e-8076-7fa4e5c2099a",
+      "text": "safety\nnuclear safety and non-proliferation\nAI safety",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 660,
+        "width": 720,
+        "height": 160
+      }
+    },
+    {
+      "block_id": "05ad0264-d637-4baf-9642-2189f299efea",
+      "text": "nuclear safety and non-proliferation",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 694,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "31c0e569-45b2-4f0f-af47-71fc3691d92a",
+      "text": "AI safety",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 734,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d65234ba-ade7-4cc7-98b1-2b1346f449cc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 774,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bbe41442-5493-4141-9186-fcb7a93bc1da",
+      "text": "…",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 820,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d3ac97db-342f-4ea5-b61e-bcbaf1870d7e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 860,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "10379ac4-5157-4070-8d4d-e4efdd1a71c0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 900,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "68af6bda-c73c-4ee2-baf6-0424c6791076",
+      "text": "United Nations Convention on Contracts for the International Sale of Goods (CISG)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 940,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "136277d9-1176-4595-8512-7652072ca42b",
+      "text": "Principles of International Commercial Contracts (UNIDROIT Principles)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 980,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3ce5d2aa-38f9-4c09-8cf0-0e1fda64e4b8",
+      "text": "Model Laws of UNCITRAL",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1020,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c12d2f27-54aa-4cc8-a4a4-8f95012ac93a",
+      "text": "EU Consumer Rights Directive",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1060,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b968befe-672d-4f0a-a143-2f24076c5f8e",
+      "text": "Common Principles in Contract Law\nsuch as the importance of offer and acceptance, the necessity of consideration (or a similar concept like cause in civil law systems), and the requirement of intention to create legal relations.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1100,
+        "width": 720,
+        "height": 128
+      }
+    },
+    {
+      "block_id": "e72c202e-7635-48c9-961c-fee9409ba229",
+      "text": "such as the importance of offer and acceptance, the necessity of consideration (or a similar concept like cause in civil law systems), and the requirement of intention to create legal relations.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1134,
+        "width": 684,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "662cceb1-099d-4153-ae73-2cf585fa577a",
+      "text": "International Commercial Arbitration\nNew York Convention on the Recognition and Enforcement of Foreign Arbitral Awards.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1228,
+        "width": 720,
+        "height": 80
+      }
+    },
+    {
+      "block_id": "87b7777e-b40b-44ef-9464-6f5ad4421b20",
+      "text": "New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1262,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "407b70fc-8d32-4adf-8060-43979ca76118",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1308,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "265e4668-8754-4923-9b78-a78289027da0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1348,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Global-institutions-ebc13c8bef9549e293790d3bcaca6764?pvs=28",
+    "/p/covalenceteam/collaboration-network-properties-996c86da30b24510aeeb377b16088448?pvs=28",
+    "/p/covalenceteam/Methodology-16db3c8d1d8e41c4a77e2eac9ea98f47?pvs=28",
+    "/p/covalenceteam/FHE-25d726544f724c14875c5b1cea4f618d?pvs=28",
+    "/p/covalenceteam/a2c15694dafc4bc995e8814efbc8446d?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18"
+  ]
+}

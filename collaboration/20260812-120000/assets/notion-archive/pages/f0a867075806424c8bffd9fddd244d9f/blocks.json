@@ -1,0 +1,680 @@
+{
+  "blocks": [
+    {
+      "block_id": "32cf30f6-9bfe-4311-b87f-d4a4a6b75307",
+      "text": "Covalence Prizes – fhenix grant application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1bbdf8c1-affd-4b9e-a72d-3805ea61f327",
+      "text": "Request for proposals",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5996b673-8950-4aee-99d1-41ac9a8ed6d6",
+      "text": "Adjacent projects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9695d5ee-6d94-4a63-a3ad-eef0cd880e2b",
+      "text": "Covalence papers",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f6dd17ab-709d-4b37-886d-a88c2e4c3487",
+      "text": "Privacy-Preserving Smart Contract-Based Customer Feedback System",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f0a86707-5806-424c-8bff-d9fddd244d9f",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f0a86707-5806-424c-8bff-d9fddd244d9f",
+      "text": "Foundations of Cooperative AI",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "b09f9569-2a0d-42bb-bebd-a9728013ef42",
+      "text": "https://www.cs.cmu.edu/~conitzer/FOCALAAAI23.pdf",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0febee28-b0cd-4ea4-ba24-d67eb8946b23",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "df2c367d-7dea-4f14-8eb1-eb9233be0ef4",
+      "text": "re game theorical empirical dilemna of Traveler’s Dilemma (Basu 1994): perhaps collective optimism is a strong human attractor? could AI have collective optimism? in any case, if that’s not robust, the default attractor is Nash equilibria?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 300,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "164ef652-2930-48eb-9c68-63909fbb9c8a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 388,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f979204a-4507-4fca-8e66-3fb24237d399",
+      "text": "infinitely repeated games",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 428,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f29c5437-ec37-4244-ab02-a34e5d3e6daa",
+      "text": "grim trigger strategy",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8a607694-2647-453f-8124-2793a67bb0f2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "39fb8fa7-106b-4069-afa3-5a5ffc4bfc42",
+      "text": "some games are not repeated, e.g. nuclear war",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ef4739f6-a509-4fe6-b423-e69a7ace1d75",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 588,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9ac70714-0e35-4b99-ab3b-5963932c33de",
+      "text": "problem of equilibrium selection – as a player in a repeated game, which of the many equilibria should you play?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 628,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "e0b217b7-f75f-4634-929a-c3ec8909887e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 692,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "25fd3cbb-bd53-424d-aaed-d2d04c429d80",
+      "text": "folk theorems of characterizing which pay-off profiles are possible to sustain in equilibria of repeated games, including ones other than the Prisoner’s Dilemma.\nconstraints\nwhat payoffs are feasible in the game\nutility lower bound\ncan facilitate equilibrium computation, which, at least for two players, is easier in repeated games than in one-shot games (Littman and Stone 2005; Andersen and Conitzer 2013). (For three or more players, the story be- comes more complicated (Borgs et al. 2010; Kontogiannis and Spirakis 2008).)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 732,
+        "width": 720,
+        "height": 296
+      }
+    },
+    {
+      "block_id": "f3089529-79e2-49e3-8480-24a3e667017d",
+      "text": "constraints\nwhat payoffs are feasible in the game\nutility lower bound",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 790,
+        "width": 684,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "d5c3ed43-5024-495c-a6eb-7b8a49d88bc3",
+      "text": "what payoffs are feasible in the game",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 824,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "64912cc2-74f7-48a2-a960-be28b1bc645b",
+      "text": "utility lower bound",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 864,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "edd1fcfe-77d0-4c40-a48d-347549ee3660",
+      "text": "can facilitate equilibrium computation, which, at least for two players, is easier in repeated games than in one-shot games (Littman and Stone 2005; Andersen and Conitzer 2013). (For three or more players, the story be- comes more complicated (Borgs et al. 2010; Kontogiannis and Spirakis 2008).)",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 910,
+        "width": 684,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "d7672614-c990-4017-b42e-843ac21ca809",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1028,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "61d69168-1f91-425f-8d94-2643930848e1",
+      "text": "Even assuming the equilibrium selection problem can be resolved, repeated games allow for cooperative equilibria only under certain conditions. The lower the discount factor and the lower the benefit of cooperation, the less cooperation can be sustained.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1068,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "d3110b5c-2e94-41c5-b96a-9ad51adfd0f7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1156,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d2e7784d-3c60-48b1-9119-ebab7cafdc09",
+      "text": "(the ai can look at this text and classify my ideas vs the paper?)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1196,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e610c9c4-4b17-4990-bd50-b21a7158a619",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1236,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2235b5f3-0589-44a7-a4a4-e47bcee025ae",
+      "text": "reputation in social network can affect disincentive of defection",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1276,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b6bdb1bb-1251-4870-806b-67c51f7d0ff8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1316,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6d7716b7-9437-4636-9626-3efde482509e",
+      "text": "disarmament in game theory: the players alternatingly and verifiably reduce their options, and each does so for the reason that this will induce the other to continue with this process as well.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1356,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "e3ae16b8-fc42-4678-8f2f-bfcb989b0c2c",
+      "text": "program game.\neg a program that cooperates if the other program gives a proof they can cooperate.  εGroundedFairBot\nshows that transparency allows for new cooperative equilibria\nselective transparency",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1444,
+        "width": 720,
+        "height": 184
+      }
+    },
+    {
+      "block_id": "00c61f3b-1f1e-426c-a3ab-c535a51fa71d",
+      "text": "eg a program that cooperates if the other program gives a proof they can cooperate.  εGroundedFairBot",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1478,
+        "width": 684,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "4952196c-49c2-4a31-b324-31159c97d207",
+      "text": "shows that transparency allows for new cooperative equilibria\nselective transparency",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1542,
+        "width": 684,
+        "height": 80
+      }
+    },
+    {
+      "block_id": "0bdf1ff3-bb5a-4f15-b07a-497066f97258",
+      "text": "selective transparency",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 1576,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3e77727f-0a8d-40c3-8833-5ba1b0be0aa2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1628,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f09049ec-c9d3-47ac-93e5-90e7fe4ae700",
+      "text": "self-locating beliefs\n(In game-theoretic parlance, these situations correspond to the game\ntree having multiple nodes in the same information set, including along the same path down the tree.)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1668,
+        "width": 720,
+        "height": 128
+      }
+    },
+    {
+      "block_id": "9d186347-b883-4c37-b8f2-e817ac8119d0",
+      "text": "(In game-theoretic parlance, these situations correspond to the game\ntree having multiple nodes in the same information set, including along the same path down the tree.)",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1702,
+        "width": 684,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "08c40e38-50ba-4d2e-b6df-22bd68b00919",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1796,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "75188e65-2e16-466e-a8f3-c997fbb11f13",
+      "text": "equilibrium selection",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1836,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d9e74458-f1c2-4b21-af75-2da8d260545a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1876,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "ddd7e981-7505-4cad-82e2-069d2bed3e6a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1964,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "205b9d99-752f-4989-ad1e-e21b28db4c6c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2004,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Covalence-Prizes-fhenix-grant-application-32cf30f69bfe4311b87fd4a4a6b75307?pvs=28",
+    "/p/covalenceteam/Request-for-proposals-1bbdf8c1affd4b9ea72d3805ea61f327?pvs=28",
+    "/p/covalenceteam/Adjacent-projects-5996b67389504aee99d141ac9a8ed6d6?pvs=28",
+    "/p/covalenceteam/Covalence-papers-9695d5ee6d944a63a3adeef0cd880e2b?pvs=28",
+    "/p/covalenceteam/Privacy-Preserving-Smart-Contract-Based-Customer-Feedback-System-f6dd17ab709d4b37886da88c2e4c3487?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "https://www.cs.cmu.edu/~conitzer/FOCALAAAI23.pdf"
+  ]
+}

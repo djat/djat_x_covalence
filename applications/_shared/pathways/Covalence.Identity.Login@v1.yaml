@@ -1,0 +1,24 @@
+# pathway: Covalence.Identity.Login@v1
+# bound_agents: [auth, persist]
+# requires_appendix_F: [auth, persist]
+# narrative_anchor: chapter:5
+
+domain: Covalence
+subdomain: Identity
+action: Login
+version: 1
+display_name: "Log in"
+description: |
+  Verify credentials and mint an HTTP-only session cookie.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  email: string
+  password: string
+output_contract:
+  session_id: string
+steps:
+  - agent_id: auth
+    order: 1
+    skill: login
+tags: ["covalence", "playbook"]

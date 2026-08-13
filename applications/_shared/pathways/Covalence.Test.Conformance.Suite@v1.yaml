@@ -1,0 +1,21 @@
+# pathway: Covalence.Test.Conformance.Suite@v1
+# bound_agents: [test_runner]
+# requires_appendix_F: [test_runner]
+# narrative_anchor: chapter:8
+
+domain: Covalence
+subdomain: Test.Conformance
+action: Suite
+version: 1
+display_name: "Conformance suite"
+description: |
+  NT fixtures plus canon MT/ST; write conformance-test-results.json.
+autonomy_band: A2
+boundary_class: deterministic
+steps:
+  - agent_id: test_runner
+    order: 1
+    skill: conformance
+    config:
+      out: artifacts/conformance-test-results.json
+tags: ["covalence", "playbook"]

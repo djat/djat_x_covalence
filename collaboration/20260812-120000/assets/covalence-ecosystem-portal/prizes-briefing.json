@@ -1,0 +1,117 @@
+{
+  "title": "Covalence Prizes",
+  "subtitle": "Contribution in. Sealed valuation. Allocation as a plug-in. Distribution out.",
+  "persona": "PrizeManager · PrizeContractFHE · StrategyRegistry · Orpheus, primary technical credit",
+  "catalogued": "2026-08-12",
+  "fit": "A prize is not a one-off split. PrizeManager opens the pot, PrizeContractFHE holds encrypted submissions, CCDP scores stay sealed, StrategyRegistry plugs the allocation, PrizeContract pays. The chain proves which encrypted evaluation produced which payout. It does not prove two operators implemented the same pathway. That is Fabric / Sealed Emergence.",
+  "honesty": "This tab encodes the product loop and the hash-linked contract inventory. It is not a live fhEVM deployment from this portal. FHE-in-TEE is not implemented. A PrizeManager event is not a PTP PSV. Dual inventory any_diverged: false as of 2026-08-12.",
+  "loop": [
+    {
+      "id": "open",
+      "step": "1 Open",
+      "label": "PrizeManager",
+      "pathway": "PrizeManager.sol · Covalence.Prize.Open@v1 (shape)",
+      "exchanged": "Prize id, pot, parties, and the rule that allocation is a registered strategy rather than a hardcoded split.",
+      "never": "Contributor notes. Individual rates. The strategy body as copied Mechanism Institute prose.",
+      "contract": "PrizeManager.sol"
+    },
+    {
+      "id": "seal",
+      "step": "2 Seal inputs",
+      "label": "PrizeContractFHE",
+      "pathway": "PrizeContractFHE.sol · Covalence.FheOwnershipSubstrate@v1",
+      "exchanged": "Encrypted submissions, rates, bids, or scores. Ciphertext shape only.",
+      "never": "Plaintext rates on chain or to the operator. Decrypt without party consent or Sealed Accord scope.",
+      "contract": "PrizeContract.sol / PrizeContractFHE.sol"
+    },
+    {
+      "id": "value",
+      "step": "3 Value",
+      "label": "CCDP (sealed)",
+      "pathway": "Covalence.Valuation.CCDP@v1 · baseline → KL surprise → Bayesian adjust",
+      "exchanged": "Sealed contribution scores. Role baselines stay distributions. Surprise is a derived number, not a log dump.",
+      "never": "Another party's worklog. Peer-review notes in the clear. A claim that FHE compared two playbook YAMLs.",
+      "contract": "CCDP sibling · Graph → CCDP"
+    },
+    {
+      "id": "plug",
+      "step": "4 Plug strategy",
+      "label": "StrategyRegistry",
+      "pathway": "StrategyRegistry.sol · LinearAllocationStrategyFHE.sol · IAllocationStrategyFHE.sol",
+      "exchanged": "Which registered strategy evaluates the sealed weights. CCDP scores can select a strategy without copying MI prose.",
+      "never": "A silent one-off split. Two operators sharing contributor notes to 'check they plugged in the same thing' (that compare is Fabric).",
+      "contract": "StrategyRegistry.sol"
+    },
+    {
+      "id": "pay",
+      "step": "5 Pay",
+      "label": "PrizeContract",
+      "pathway": "PrizeContract mint / distribute · bind payout to auction or report digest",
+      "exchanged": "Payout. On-chain event plus hashes (auction digest, report digest, compose hash) so ledgers can be bound without being conflated.",
+      "never": "A PrizeManager event treated as a PTP PSV. TEE decrypt of FHE ciphertexts. A live Phala+Zama hybrid claimed as shipped.",
+      "contract": "PrizeContract.sol"
+    }
+  ],
+  "contracts": [
+    {
+      "name": "PrizeManager.sol",
+      "role": "Creates and administers prizes. Allocation is a mechanism, not a one-off split."
+    },
+    {
+      "name": "PrizeContract.sol / PrizeContractFHE.sol",
+      "role": "Per-prize instance. FHE variant holds encrypted submissions and evaluations."
+    },
+    {
+      "name": "StrategyRegistry.sol",
+      "role": "Plugin point. CCDP scores can select a strategy without copying Mechanism Institute prose."
+    },
+    {
+      "name": "LinearAllocationStrategy.sol / LinearAllocationStrategyFHE.sol",
+      "role": "Reference strategy. FHE variant evaluates encrypted weights."
+    },
+    {
+      "name": "IAllocationStrategyFHE.sol",
+      "role": "Interface so new strategies stay composable under the same encrypted input shape."
+    }
+  ],
+  "constraint": "Covalence.FheOwnershipSubstrate@v1: encrypted inputs MUST NOT be decrypted without party consent or Sealed Accord scope. Live deployment is optional; this portal encodes structure.",
+  "credit": "Orpheus: prizes system development, primary technical credit. Inventory: Covalence/covalence-prizes, dual hash-linked with the Artlery vendored copy.",
+  "compose": [
+    {
+      "to": "Incident fabric",
+      "href": "#fabric/loop",
+      "from": "FHE keeps rates encrypted through evaluation.",
+      "why": "Fabric / Sealed Emergence proves two operators implemented the same allocation pathway without opening notes. Neither proof substitutes for the other."
+    },
+    {
+      "to": "CCDP",
+      "href": "#ccdp",
+      "from": "Sealed baseline, KL surprise, Bayesian adjust.",
+      "why": "CCDP is valuation. StrategyRegistry is the plug-in. PrizeContract is payout. Do not collapse the three."
+    },
+    {
+      "to": "Pathways FHE compositions",
+      "href": "#pathways",
+      "from": "Eight crystals that sit prizes next to a TEE compare.",
+      "why": "This tab is the product loop. Pathways still holds the FHE × Sealed Emergence compositions (DAO issuance, dilution, auctions, royalties, NAV, JV)."
+    },
+    {
+      "to": "Playbooks",
+      "href": "#playbooks",
+      "from": "Crystals that mint via PrizeManager.",
+      "why": "DAO contribution issue, treasury issuance, priced-round SAFE conversion. Open a crystal; do not treat this tab as the playbook."
+    }
+  ],
+  "anti_confusion": [
+    "Do not say the TEE decrypts FHE ciphertexts. It does not, unless a future measured pathway names a decrypt-with-consent step (Sealed Accord, A0, non_delegable).",
+    "Do not say FHE proves two playbooks are the same. Homomorphic evaluation does not compare pathway YAML. EmergenceCompare does.",
+    "Do not say a PrizeManager event is a PTP PSV. Bind ledgers with hashes rather than conflating them.",
+    "Do not claim Phala plus Zama hybrid as shipped. INDEX.yaml marks it experimental on the data-license crystal."
+  ],
+  "wiki": {
+    "title": "Covalence Prizes",
+    "page_id": "11560dc098c180af9630ed853b7f5d56",
+    "href": "#notion/11560dc098c180af9630ed853b7f5d56"
+  },
+  "repo": "https://github.com/CovalenceNetwork/covalence-prizes"
+}

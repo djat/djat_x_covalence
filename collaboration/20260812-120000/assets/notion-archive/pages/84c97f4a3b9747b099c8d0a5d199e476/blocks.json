@@ -1,0 +1,550 @@
+{
+  "blocks": [
+    {
+      "block_id": "9b6a72e4-3ae2-40db-8f45-5d020407ca51",
+      "text": "Shapley value",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6520da4f-8fbd-404f-ba51-7e6f984c7fb3",
+      "text": "Service dependencies",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84c97f4a-3b97-47b0-99c8-d0a5d199e476",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84c97f4a-3b97-47b0-99c8-d0a5d199e476",
+      "text": "Harsanyi dividend",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "862a005e-9905-4762-a8b0-db87ff685f83",
+      "text": "https://doi.org/10.1007%2F978-94-017-2527-9_3",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "cde32094-2c36-4775-a022-a96be43039a1",
+      "text": "https://en.wikipedia.org/wiki/Cooperative_game_theory#Harsanyi_dividend",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 255,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b6d6004f-a315-40ff-9476-7e8d48d09895",
+      "text": "https://link.springer.com/chapter/10.1007/978-94-017-2527-9_3",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 285,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ece61e88-fb0e-4f31-a8d6-3da109ca772a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 320,
+        "width": 720,
+        "height": 245.4921875
+      }
+    },
+    {
+      "block_id": "9ebd14a7-e006-47f9-88e4-1f461f1e8e38",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 565.4921875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "09dfe2b3-dba9-438b-aaff-54a3491760db",
+      "text": "The Harsanyi dividend is instrumental in generalizing the Shapley value to games with non-transferable utility by allowing the calculation of the Shapley value through these unique contributions.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 605.4921875,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "9a9cb1aa-dbe5-4728-b83a-6016cfa88462",
+      "text": "Each player's Shapley value is then the sum of their weighted contributions across all coalitions, where the weights are determined by the number of players in the coalition and the total number of players, reflecting the probability of each coalition forming in a random order of player aggregation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 693.4921875,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "053b06d4-ee73-412e-9a39-eb1a464bae28",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 805.4921875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0c1f9365-dca5-4ab5-8eef-fa292717915f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 845.4921875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "00b007bd-936e-47f6-9039-d33fef93c7d6",
+      "text": "Fair Distribution: It provides a systematic way to quantify the surplus generated by each coalition, facilitating a fair distribution of the total game value among the players based on their contributions.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 885.4921875,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "e34c8203-4735-4499-ad58-ce9f4b3a9210",
+      "text": "Coalition Formation Analysis: It helps in analyzing the incentives for players to form or join different coalitions, based on the surplus these coalitions can uniquely generate.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 973.4921875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "b22a80b0-56f9-4e09-9a29-bd4a1a555322",
+      "text": "Extension to NTU Games: By identifying unique contributions of coalitions, the Harsanyi dividend allows the Shapley value concept to be applied more broadly, including in contexts where utility cannot be freely transferred among players.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1037.4921875,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "90cd67f2-dc3b-4333-be7f-ba791a8d3204",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1125.4921875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e69d23e8-7fbc-40b8-88f5-62e3205e4259",
+      "text": "Challenges",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1165.4921875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "a133b4d0-c0e6-4dde-81a9-a4e864214b98",
+      "text": "complexity",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1232.6875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "27715d1e-3e5a-4456-a210-0df23ee71961",
+      "text": "nvolves a level of complexity due to the need to consider all possible coalitions and their sub-coalitions within a game.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1272.6875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "1a147cb8-57bd-4d9c-9ab5-9b0415ee9840",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1336.6875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f9f9cdbb-55f9-40b4-8e96-195708f0f4b8",
+      "text": "computational",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1376.6875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "84d64354-e434-4362-9d7c-6c8e78b7ccfa",
+      "text": "function calculateHarsanyiDividends(N, v):\n    # N is the set of all players\n    # v is the characteristic function mapping coalitions to their values\n    # Initialize a dictionary to store the Harsanyi dividends for each coalition\n    dividends = {}\n\n    # Sort players or use an ordered structure if necessary to ensure consistent ordering\n\n    # Iterate over all possible coalitions\n    for S in powerSet(N):\n        # Complexity: O(2^n) for generating all subsets (coalitions)\n\n        if S is empty:\n            dividends[S] = 0\n            continue\n\n        totalValue = v(S)\n        sumOfSubCoalitionDividends = 0\n\n        # Iterate over all proper subsets of S to subtract their dividends from total value\n        for T in properSubsets(S):\n            # Complexity: O(2^k) for each coalition S, where k = |S|\n            sumOfSubCoalitionDividends += dividends[T]\n\n        # Calculate the Harsanyi dividend for coalition S\n        dividends[S] = totalValue - sumOfSubCoalitionDividends\n\n    return dividends\n\nfunction powerSet(N):\n    # Generate all possible coalitions (subsets) of the set of players N\n    # Complexity: O(2^n), where n is the number of players\n\nfunction properSubsets(S):\n    # Generate all proper subsets of the coalition S\n    # Complexity: O(2^k), where k = |S|\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1443.8828125,
+        "width": 720,
+        "height": 822.34375
+      }
+    },
+    {
+      "block_id": "7f075540-51a0-4d25-9701-d68736f8cdd4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2266.2265625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2edca65d-5773-4c27-b1bf-b3b7f1a855ad",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2306.2265625,
+        "width": 720,
+        "height": 546.828125
+      }
+    },
+    {
+      "block_id": "041aeb5d-051f-4537-975e-8a1858a59927",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2853.0546875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "96a527c1-b05d-4ae1-9cf4-6ac2a34c568f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2893.0546875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "869ba1bc-6e1a-41c5-abc7-2c37c250923b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2933.0546875,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Shapley-value-9b6a72e43ae240db8f455d020407ca51?pvs=28",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=28",
+    "/p/covalenceteam/6520da4f8fbd404fba517e6f984c7fb3?v=967bc20df4b74f4b81032caacbf14b6c&pvs=28",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=28",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Cooperative-game-theory-c1b8cf97229644478f797c068dfbba28?pvs=18",
+    "https://doi.org/10.1007%2F978-94-017-2527-9_3",
+    "https://en.wikipedia.org/wiki/Cooperative_game_theory#Harsanyi_dividend",
+    "https://link.springer.com/chapter/10.1007/978-94-017-2527-9_3"
+  ]
+}

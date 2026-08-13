@@ -1,0 +1,15 @@
+package_version: '1.0'
+package_id: covalence_av_media_bundle_rights-v1
+book_id: COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+channel: djat-covalence-usecase-playbooks-20260812
+conformance_target_default: S
+playbook: APPLICATION_PLAYBOOK.md
+pathways_index: pathways-index.yaml
+mechanism_slugs:
+- vickrey-auction
+- blind-auction
+- access-token
+- hashed-data
+- escrow
+compose_recipe: sealed-territory-rate-cards

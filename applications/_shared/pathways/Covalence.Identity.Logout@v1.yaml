@@ -1,0 +1,19 @@
+# pathway: Covalence.Identity.Logout@v1
+# bound_agents: [auth]
+# requires_appendix_F: [auth]
+# narrative_anchor: chapter:5
+
+domain: Covalence
+subdomain: Identity
+action: Logout
+version: 1
+display_name: "Log out"
+description: |
+  Invalidate the active session.
+autonomy_band: A2
+boundary_class: deterministic
+steps:
+  - agent_id: auth
+    order: 1
+    skill: logout
+tags: ["covalence", "playbook"]

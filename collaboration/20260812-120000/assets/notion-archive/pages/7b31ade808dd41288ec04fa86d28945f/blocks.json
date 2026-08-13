@@ -1,0 +1,561 @@
+{
+  "blocks": [
+    {
+      "block_id": "7b31ade8-08dd-4128-8ec0-4fa86d28945f",
+      "text": "🌀\nCovalence on Covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "576734de-be0c-443c-911b-14bd104cb193",
+      "text": "🔄\nWeekly cycles 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "09cb1fcb-268b-4a18-8b0d-c56a4a9fa8b2",
+      "text": "on ETH Online 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a659b035-9221-4440-a072-f2c322db92bf",
+      "text": "Code snippets",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "edeeda3f-34d5-452c-8ac9-bb419b699e34",
+      "text": "on Artizen",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7b31ade8-08dd-4128-8ec0-4fa86d28945f",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7b31ade8-08dd-4128-8ec0-4fa86d28945f",
+      "text": "Covalence on Covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 258,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "a28d8847-2eb5-44b0-a6f1-1fcbc5a3d332",
+      "text": "https://docs.google.com/document/d/10ekcA3uN6Y-8VdolhgAJd5BZiPjriyswpubw2DXN1M4/edit#heading=h.6iv99can3kmq",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 322,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "170652c8-e686-4660-8b8c-871b82d401e2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 385,
+        "y": 386,
+        "width": 700,
+        "height": 228.1328125
+      }
+    },
+    {
+      "block_id": "c91113e7-db18-49eb-a54c-23ce65824bc4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 385,
+        "y": 614.1328125,
+        "width": 700,
+        "height": 488.890625
+      }
+    },
+    {
+      "block_id": "1fffb213-001d-4dc6-8606-76f706e1d5d2",
+      "text": "2. Tiered Selection",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1103.0234375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "69b70375-42ce-43b2-bf22-65600ef26af8",
+      "text": "Create tiers or categories of pp, each reflecting a different balance between individual payout and other dimensions (e.g., project success). Allow agents to choose a tier that aligns with their preferences.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1161.0234375,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "ef08dce3-9a8e-4096-a91a-783218682cc1",
+      "text": "Tier 1: High Individual Payout",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1249.0234375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "eacad549-8805-46be-a2d2-017110e0ace7",
+      "text": "Value of pp: 0.20 (20%)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1307.0234375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "eacad549-8805-46be-a2d2-017110e0ace7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1341.0234375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4ab1aea7-c51a-4481-b959-d2bf6e473d6b",
+      "text": "Explanation: Prioritizes a high payout to early adopters, providing strong immediate incentives for participation. This tier may be suitable for agents focusing on short-term gains but might reduce the funds available for long-term project success.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1342.0234375,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "4ab1aea7-c51a-4481-b959-d2bf6e473d6b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1419.0234375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "dd9ba76c-697c-415d-927f-4d0907aee337",
+      "text": "Tier 2: Balanced Payout and Project Success",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1425.0234375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "365d828e-c1c9-4ec9-82cd-492e8088e895",
+      "text": "Value of pp: 0.10 (10%)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1483.0234375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "365d828e-c1c9-4ec9-82cd-492e8088e895",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1517.0234375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ad42e623-a9fa-4ac6-92fd-9cb85d8ce6b3",
+      "text": "Explanation: Strikes a balance between individual payouts and retaining funds for project development. This tier may appeal to agents who value both immediate rewards and the long-term success and sustainability of the project.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1518.0234375,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "ad42e623-a9fa-4ac6-92fd-9cb85d8ce6b3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1595.0234375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c2f601cb-11c1-4f66-baa2-c1a0a6cedbd4",
+      "text": "Tier 3: Moderate Payout with Emphasis on Project Success",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1601.0234375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "44941f5e-cc8f-4661-9667-0644245c0296",
+      "text": "Value of pp: 0.05 (5%)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1659.0234375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "44941f5e-cc8f-4661-9667-0644245c0296",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1693.0234375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "59cea5ba-5829-45fd-95b4-8f3bc53c1c47",
+      "text": "Explanation: Lowers the immediate payout to individuals to conserve more funds for project growth and success. This tier might be chosen by agents who are more invested in the overall goals and future potential of the project.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1694.0234375,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "59cea5ba-5829-45fd-95b4-8f3bc53c1c47",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1771.0234375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "537204b2-e969-413b-a744-4d8f408dadfd",
+      "text": "Tier 4: Minimal Payout, Maximum Project Investment",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1777.0234375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "4654a435-671e-48e9-a97c-4e64f0baebea",
+      "text": "Value of pp: 0.02 (2%)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1835.0234375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "4654a435-671e-48e9-a97c-4e64f0baebea",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1869.0234375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d43401fc-c80a-474b-99c3-7e665f91bcc7",
+      "text": "Explanation: Minimizes individual payouts to maximize investment in the project's development, research, and other success factors. This tier is geared towards agents who prioritize the long-term impact and success of the project over immediate financial rewards.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1870.0234375,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "d43401fc-c80a-474b-99c3-7e665f91bcc7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1947.0234375,
+        "width": 682,
+        "height": 0
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/Covalence-on-Covalence-7b31ade808dd41288ec04fa86d28945f?pvs=28",
+    "/p/covalenceteam/Weekly-cycles-2023-576734debe0c443c911b14bd104cb193?pvs=28",
+    "/p/covalenceteam/on-ETH-Online-2023-09cb1fcb268b4a188b0dc56a4a9fa8b2?pvs=28",
+    "/p/covalenceteam/Code-snippets-a659b03592214440a072f2c322db92bf?pvs=28",
+    "/p/covalenceteam/on-Artizen-edeeda3f34d5452c8ac9bb419b699e34?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=18",
+    "https://docs.google.com/document/d/10ekcA3uN6Y-8VdolhgAJd5BZiPjriyswpubw2DXN1M4/edit#heading=h.6iv99can3kmq"
+  ]
+}

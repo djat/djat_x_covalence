@@ -1,0 +1,94 @@
+domain: Covalence
+subdomain: Session
+action: DevelopPortal
+version: 1
+channel: djat-covalence-20260812-session
+display_name: "2026-08-12 portal development session"
+autonomy_band: A2
+boundary_class: synthesis
+
+description: >
+  Parent recipe for the 2026-08-12 Cursor session on djat_x_covalence:
+  GSAI briefing, Pathways framing, cross-anchored incident fabric,
+  invitation letter, portal IA, prizes flow, password gate, Cloudflare
+  Pages deploy, AquaTree attestation, and private org push.
+
+technique_lineage:
+  - Covalence.Portal.BriefAndCopy@v1
+  - Covalence.Portal.FramePathways@v1
+  - Covalence.Incident.CrossAnchorFabric@v1
+  - Covalence.GSAI.InviteCooperativeTraining@v1
+  - Covalence.Portal.ConsolidateNav@v1
+  - Covalence.Portal.CreditAuthors@v1
+  - Covalence.Portal.PrizesFlow@v1
+  - Covalence.Portal.FabricContext@v1
+  - Covalence.Portal.GateAndDeploy@v1
+  - Covalence.Catalog.CensusPathways@v1
+  - Covalence.Attestation.AquafySession@v1
+  - Covalence.Release.PushPrivateOrg@v1
+
+input_contract:
+  workspace: string
+  transcript_id: string
+output_contract:
+  child_run_ids: list
+  portal_url: string
+  org_repo: string
+
+steps:
+  - agent_id: portal_copy
+    order: 1
+    skill: brief_and_copy
+    pathway_ref: Covalence.Portal.BriefAndCopy@v1
+  - agent_id: pathways_canon
+    order: 2
+    skill: frame_pathways
+    pathway_ref: Covalence.Portal.FramePathways@v1
+  - agent_id: incident_fabric
+    order: 3
+    skill: cross_anchor_tabletop
+    pathway_ref: Covalence.Incident.CrossAnchorFabric@v1
+  - agent_id: gsai_outreach
+    order: 4
+    skill: invite_cooperative_training
+    pathway_ref: Covalence.GSAI.InviteCooperativeTraining@v1
+  - agent_id: portal_ia
+    order: 5
+    skill: consolidate_nav
+    pathway_ref: Covalence.Portal.ConsolidateNav@v1
+  - agent_id: ccdp_credit
+    order: 6
+    skill: credit_authors
+    pathway_ref: Covalence.Portal.CreditAuthors@v1
+  - agent_id: prizes_ux
+    order: 7
+    skill: prizes_flow
+    pathway_ref: Covalence.Portal.PrizesFlow@v1
+  - agent_id: fabric_copy
+    order: 8
+    skill: fabric_context
+    pathway_ref: Covalence.Portal.FabricContext@v1
+  - agent_id: pages_gate
+    order: 9
+    skill: gate_and_deploy
+    pathway_ref: Covalence.Portal.GateAndDeploy@v1
+    boundary_class: boundary-crossing
+  - agent_id: catalog
+    order: 10
+    skill: census_pathways
+    pathway_ref: Covalence.Catalog.CensusPathways@v1
+    boundary_class: deterministic
+  - agent_id: aqua
+    order: 11
+    skill: aquafy
+    pathway_ref: Covalence.Attestation.AquafySession@v1
+    boundary_class: deterministic
+  - agent_id: github
+    order: 12
+    skill: push_private_org
+    pathway_ref: Covalence.Release.PushPrivateOrg@v1
+    boundary_class: boundary-crossing
+    config:
+      autonomy_band: A0
+
+tags: [covalence, session, portal, pathways]

@@ -1,0 +1,1197 @@
+{
+  "blocks": [
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1946b8dd-67e5-4149-9a64-4bcd696c7ee9",
+      "text": "Covalence Product Scientific Hypotheses",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "355c98f4-51e0-4c04-a731-0db1f080e440",
+      "text": "gov4git",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "44becf3f-97e4-431a-83f5-f7b2d6a6dea4",
+      "text": "UX we love",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4cfda8f2-8806-4a1c-9abd-bf76b61634c0",
+      "text": "UX patterns",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-8059-9bd7-ed0d1270ca62",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-8069-9a35-d3b8291cffe4",
+      "text": "Demo with Ragtag",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-80ef-918e-c1e26a235cff",
+      "text": "October 1, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 300,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-80fa-b4cf-cdcd9ba0959f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 340,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-8062-b238-f1c464d1ee24",
+      "text": "In attendance: Tim Ellis, Natalia Velez, Tom Fellenz, Cameron Sajedi, Gasper Chiaramonte, Mariale Montenegro",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 380,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-8082-aae0-c51a3616b0ef",
+      "text": "Ideas and feedback: Natalia suggested a way for funders to get an idea of what they are funding, before they are asked to commit to funding a pool.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 444,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8044-82ef-eff9c6035bba",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-8009-854b-e664ec3dfab2",
+      "text": "Demo with Quorum1",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-801d-9074-df48811000d1",
+      "text": "October 8, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 588,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-800d-af8b-ca370904b050",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 628,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8036-9ca4-fbfaa5d03d54",
+      "text": "In attendance: Hank Holiday",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 668,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80e7-b74c-dd4231309451",
+      "text": "He generally really liked the demo, and suggested that they are developing a new member experience, which will consist of core services and apps that can be easily installed for project and incentive management, and that he could easily imagine Covalence being one of the core apps provided to its member base. They expect to have 2,000-3,000 members by the end of the year, representing a great distribution channel.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 708,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8091-b339-f1eefd46b5e0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 844,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8093-9d9d-cc1e831547af",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 884,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80b0-9da9-e307ad0334a9",
+      "text": "Demo with ABC Sciences",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 924,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-8037-a9f7-f1823cfddb22",
+      "text": "October 7, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 964,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-80b1-ace0-f77e837f6527",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1004,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-8001-85b6-e1a1da25ea36",
+      "text": "In attendance: Clayton Turner, Benjamin Gasser",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1044,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-80b2-8308-ca7eb5bc4cdd",
+      "text": "Lots of good feedback, here are a few assets that came out of the demo",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1084,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-80ec-b130-f62bb4b8ab46",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1124,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-801a-8e6d-d3525eac6f83",
+      "text": "Zoom Meeting Transcript.txt\n59.6KB",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1164,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-805d-a254-fde4201e31e6",
+      "text": "Zoom Meeting Summary.txt\n9.4KB",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1204,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-80b8-a7b0-f1b9df5f5104",
+      "text": "Covalence Plan.pdf\n1147.2KB",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1244,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11860dc0-98c1-8077-b4c0-ee64170c60fb",
+      "text": "Beautiful.ai - Covalence Empowering Secure Collaboration.pptx\n29957.8KB",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1284,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80c8-8427-c053d8bb9b2a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1324,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80b0-a0f8-f075e5f4d536",
+      "text": "Demo with GPU Stakes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1364,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-804a-8922-f0620608a574",
+      "text": "October 9, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1404,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8030-bf4f-fa4d2f7f2fca",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1444,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80bb-974c-dade3725541a",
+      "text": "In attendance: Alex Strauss",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1484,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8017-ade0-ecebe54fb112",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1524,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80eb-9b43-d4d98a5bfe85",
+      "text": "Inside of another system as a complimentary decision engine, but independently hard to determine what user base you’d directly roll it out to for what purpose. Couple of auction mechanisms for mining, as a tool for overall economic design and flow of decision and investment and allocation, hard to see a B to C play at the moment. https://economicsdesign.com. Strongly believes that “Award” would be a more generic and open and less “whimsical” and “trivial” sounding cognitive anchor.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1564,
+        "width": 720,
+        "height": 160
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80b6-a0ea-c767ee5cd6a5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1724,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8023-9fca-ea671b343eb9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1764,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ae-9503-cf072bacfdd4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1777,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8061-8b10-fc1eb847bc3b",
+      "text": "@October 9, 2024 DJ + Orpheus conversation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1817,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80fb-8914-e1c36501fbf1",
+      "text": "pooling & collaboration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1884.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80fb-8914-e1c36501fbf1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1918.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80e3-b896-f3a03ecb597c",
+      "text": "eg DOE prizes contestant community – governance over the award",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1919.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80e3-b896-f3a03ecb597c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1948.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80ad-8046-e2257bac419d",
+      "text": "pre-funding commitments, phasing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1949.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80ad-8046-e2257bac419d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1978.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80b0-b451-c6201fc4cf36",
+      "text": "? contestants have claim to the IP\nlegal considerations, contract\nlegal risk\n<250K contractor - maintains all the IP - in state of washington",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1979.1953125,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8039-a6e5-c33ea6ab73a7",
+      "text": "legal considerations, contract",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2008.1953125,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8039-a6e5-c33ea6ab73a7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2038.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8026-bc13-d7376fdc1a35",
+      "text": "legal risk",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2039.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8026-bc13-d7376fdc1a35",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2068.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8057-8770-de55b3a32296",
+      "text": "<250K contractor - maintains all the IP - in state of washington",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2069.1953125,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8057-8770-de55b3a32296",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2098.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80de-bdcc-cf7d4169cf08",
+      "text": "unlisted or private prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2099.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80de-bdcc-cf7d4169cf08",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2128.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-801d-8258-fe80d6ebbf9d",
+      "text": "when a prize is useful vs is not",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2129.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-801d-8258-fe80d6ebbf9d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2158.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8096-9b66-d46161a771f7",
+      "text": "covalence rating",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2159.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8096-9b66-d46161a771f7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2188.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8008-a35c-fd5e50577b0d",
+      "text": "standalone : unanchored",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2189.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8008-a35c-fd5e50577b0d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2218.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80b2-b996-e0e03d672925",
+      "text": "internal use case - determining bonuses",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2219.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80b2-b996-e0e03d672925",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2248.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8066-ab19-c85eee27003b",
+      "text": "andrew - grant system for arbitrum",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2249.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8066-ab19-c85eee27003b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2278.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-808c-8e5f-caac1d83bcc3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2284.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8033-be7c-d897a130de88",
+      "text": "https://jokerace.io/",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2324.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80d6-a18d-eae28f07a905",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2364.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8030-b02e-f7d159444cf0",
+      "text": "templates for specific types of contests (research paper submissions - every single event) – saturation in a specific market",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2404.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8056-bc03-fdc611f38f8a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2468.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8016-b3b4-c19feed4ea02",
+      "text": "claims → award",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2508.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8062-9528-e1443f47e062",
+      "text": "personal notebook",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2548.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-801e-a08e-c06a780e1f18",
+      "text": "show their work",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2588.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80d9-a775-ead86b39c1b9",
+      "text": "provenance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2628.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80a1-9e4f-c50ba1784f53",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2668.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8003-9deb-e2222168d1e9",
+      "text": "explain the value of the web3 layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2708.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-80bb-9feb-e1f3e644007c",
+      "text": "selective privacy",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2748.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8082-940e-f3793585e195",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2788.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8033-b63e-cbd5c5d1c07b",
+      "text": "employee reviews - totally private - incentivize that feedback",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2828.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8027-8a57-dc9088323d00",
+      "text": "pseudoanonymizing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2868.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8016-904d-d8db842bb356",
+      "text": "anonymous but verified feedback",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2908.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-801c-9a95-cc8e5ffedf09",
+      "text": "anonymize fingerprint of writing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2948.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-805d-bad6-f1ab10fdf27a",
+      "text": "negation tool between labor and management",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2988.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8064-950f-e31aa3b5210f",
+      "text": "private feedback",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3028.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8093-bcb1-f350e6e06b64",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3068.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8060-8e8d-fb0f13e0a2eb",
+      "text": "collaborative budget allocation tool",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3108.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-8020-8b18-ede48dc783c3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3148.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11a60dc0-98c1-806a-9c9f-d0849e9d157b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3188.1953125,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=28",
+    "/p/covalenceteam/Covalence-Product-Scientific-Hypotheses-1946b8dd67e541499a644bcd696c7ee9?pvs=28",
+    "/p/covalenceteam/gov4git-355c98f451e04c04a7310db1f080e440?pvs=28",
+    "/p/covalenceteam/UX-we-love-44becf3f97e4431a83f5f7b2d6a6dea4?pvs=28",
+    "/p/covalenceteam/UX-patterns-4cfda8f288064a1c9abdbf76b61634c0?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "https://economicsdesign.com/",
+    "https://jokerace.io/"
+  ]
+}

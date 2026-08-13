@@ -1,0 +1,11 @@
+fixture_id: NT-3
+book_id: COVALENCE_FUND_MUTUAL_CREDIT@v1
+asserts: Mechanisms search returns bound slugs
+expect: every bound slug is a hit
+inherits: applications/_shared/fixtures/NT-3.yaml
+pathway: Covalence.Mechanism.Search@v1
+bound_slugs:
+- mutual-credit
+- automated-market-maker
+- demurrage
+- swapper

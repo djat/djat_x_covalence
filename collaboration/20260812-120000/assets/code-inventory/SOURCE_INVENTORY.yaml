@@ -1,0 +1,44 @@
+schema: covalence-source-inventory/1.0
+generated_at: "2026-08-12T17:29:08Z"
+
+standalone_root: /Users/djathomson/Projects/Covalence
+
+reference_artifacts:
+  - basename: "Covalence Ownership Stakeholder CoTable for the Covalence Project.pdf"
+    content_sha256: "fb5531cc42631b0b7112366b33cd8621e06321327fc6acb49213abb48cf6de00"
+    source_path: "/Users/djathomson/Projects/Covalence/Covalence Ownership Stakeholder CoTable for the Covalence Project.pdf"
+  - basename: "Covalence CoTable for the Covalence Project (1).pdf"
+    content_sha256: "761f22ee726dbe1bbad609cebe09cfea41267027b9c3221706d3090ac44e5764"
+    source_path: "/Users/djathomson/Downloads/Covalence CoTable for the Covalence Project (1).pdf"
+  - basename: "Covalence Resources - Sheet1.csv"
+    content_sha256: "a81c1edae5e4bb132a1f2bb413dd10a169b5330664f6bed65e590e5eae5a0620"
+    source_path: "/Users/djathomson/Downloads/Covalence Resources - Sheet1.csv"
+  - basename: "covalence-prizes-fhevm-main.zip"
+    content_sha256: "f4463618b77c477a771c3f86db0d86c15fed046f7705456a267d2f150a87bb46"
+    source_path: "/Users/djathomson/Projects/Covalence/covalence-prizes-fhevm-main.zip"
+  - basename: "fheauction-main.zip"
+    content_sha256: "672dce1e73bb13d36970cdf46c90adf454aed9922d47c8d52da97384f0670f54"
+    source_path: "/Users/djathomson/Projects/Covalence/fheauction-main.zip"
+  - basename: "2024april_experiment-main.zip"
+    content_sha256: "c5309779015f2f3e9f49d3c19848a628724653f2b4ff1d31b00ef5faca3ff0ac"
+    source_path: "/Users/djathomson/Projects/Covalence/2024april_experiment-main.zip"
+  - basename: "covalence_logo.xcf"
+    content_sha256: "b28a10543322a28d1e28d7a83d74869549559c1eaafe415e3364144f7d5ee1d2"
+    source_path: "/Users/djathomson/Projects/Covalence/covalence_logo.xcf"
+
+covalence_prizes:
+  standalone:
+    head: "24fe1451bc28cb4855d66ee37cc07255a2b06545"
+    remote: "https://github.com/CovalenceNetwork/covalence-prizes"
+  artlery_vendored:
+    head: "092d8d79a4425a9afea125f30db235ac165cd6d2"
+  any_contract_divergence: false
+
+covalence_info:
+  standalone:
+    head: "f82e125fa8828a1189ae000fbb496efe5b3225ec"
+    remote: "https://github.com/CovalenceNetwork/covalence.info"
+    source_file_count: 115
+    corpus_root_hash: "d3aa5f8d58a155c1877f7d5edb403c53e1fdd6f6873e4cab19ff75f631253781"
+  framework: astro@4
+  deploy_targets: [vercel, netlify]

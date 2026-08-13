@@ -1,0 +1,384 @@
+{
+  "blocks": [
+    {
+      "block_id": "6bff4156-25be-497a-847c-51dc12438368",
+      "text": "AI governance",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c73fffb5-5687-4198-bbfc-7e5db494e7c4",
+      "text": "AMMs",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7f9b4097-9fd7-494a-8c04-df4cb1a826a5",
+      "text": "original position / veil of ignorance",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1c2bae5a-527e-4e49-b04e-f0750b89cfb7",
+      "text": "Covalence as data generator for ML",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3c8f31ed-2d72-4fdb-9873-006b5b693de8",
+      "text": "Accessibility",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6bff4156-25be-497a-847c-51dc12438368",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6bff4156-25be-497a-847c-51dc12438368",
+      "text": "AI governance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "10e32d6b-8876-4af2-ae35-8ab238149c43",
+      "text": "we require cryptography, software, social institutions, culture, …",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9d675197-d995-4461-adbf-38c3f4ae51f7",
+      "text": "Computing Power and the Governance of Artificial Intelligence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "eaf199d0-1350-4c33-9eec-5d24d85cf925",
+      "text": "We use the term “policymaker” generically to refer to (ideally legitimate) authorities that can implement changes to norms, policies, processes, laws, and specific behaviors.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 327.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "2593a844-f2f8-47c3-b442-a9a5d733a31a",
+      "text": "For example, national security policymakers, decision-makers at AI companies, lawmakers, standard-setting bodies, and international coalitions of governments are all included.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 391.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "1db177f1-b959-4ad0-a935-f33b99c47fe6",
+      "text": "“AI governance” refers to the study or practice of local and global governance systems— including norms, policies, laws, processes, and institutions—that govern or should govern AI research, development, deployment, and use (Hua and Belfield 2021).18",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 455.1953125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "c75cfe37-7d87-4471-ac42-cebdab2916be",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 543.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f2802c08-fd3a-4906-8db3-ea297d5aa83c",
+      "text": "“The governance structure of a CERN for AI would be an important determinant of how desirable it is, and it is far from clear whether existing proposals provide a satisfactory answer.”",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 583.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "a82dfe78-61ef-4dbc-ac7b-9da50433cd29",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 647.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "405f1257-417b-42bf-979f-5f35ff08d379",
+      "text": "security-privacy tradeoff",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 687.1953125,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/AI-governance-6bff415625be497a847c51dc12438368?pvs=28",
+    "/p/covalenceteam/AMMs-c73fffb556874198bbfc7e5db494e7c4?pvs=28",
+    "/p/covalenceteam/original-position-veil-of-ignorance-7f9b40979fd7494a8c04df4cb1a826a5?pvs=28",
+    "/p/covalenceteam/Covalence-as-data-generator-for-ML-1c2bae5a527e4e49b04ef0750b89cfb7?pvs=28",
+    "/p/covalenceteam/Accessibility-3c8f31ed2d724fdb9873006b5b693de8?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18"
+  ]
+}

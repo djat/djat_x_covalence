@@ -1,0 +1,14 @@
+package_version: '1.0'
+package_id: covalence-application-substrate
+book_id: COVALENCE_APPLICATION_SUBSTRATE@v1
+title: "Covalence Application Substrate \u2014 inherited canon for use-case crystals"
+channel: djat-covalence-usecase-playbooks-20260812
+conformance_target_default: S
+pathways_index: pathways-index.yaml
+playbook: COVALENCE_APPLICATION_SUBSTRATE@v1.md
+inherits:
+  spec: legal-services-crew/PATHWAYS_REFERENCE_IMPLEMENTATION_SPEC.md@1.2.0
+  ember_bundle_contract: "SEALED_EMERGENCE@v1 \xA76"
+  novella_media_bundle: MEDIA_BUNDLE_TECHNIQUE.md
+  artlery_dynamic_mechanism: Artlery.Ownership.DynamicMechanism@v1
+  ccdp: Covalence.Valuation.CCDP@v1

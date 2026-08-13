@@ -1,0 +1,767 @@
+{
+  "blocks": [
+    {
+      "block_id": "1f6c84a9-d758-485d-888b-0d2de8c5f024",
+      "text": "with 100 Builders",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "222325b2-0d0a-48bc-aac3-33d3679b3d9a",
+      "text": "💾\nCovalence OpenDataHack",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2ec10423-8d0d-434e-b653-398074211280",
+      "text": "Work journal",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8708f39c-000a-44f8-9ad5-8cc59c3e9fa0",
+      "text": "demo sep 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e93a49c2-331a-4025-a83f-b152095e20bd",
+      "text": "ndao",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5956bff4-4ebf-4c93-aeb1-dba897b2d042",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5956bff4-4ebf-4c93-aeb1-dba897b2d042",
+      "text": "demo video script sep 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "313794d6-7f96-4b0a-bfca-ad5304d10b03",
+      "text": "Introduction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "b169c519-58aa-45a6-b9f7-662173237460",
+      "text": "Hello, we're the creators of Covalence. Ever wondered how to fairly distribute revenue for an open-source project, a new song or movie, or even a company? What if you could do it transparently, privately, and customized to your needs? That's the world we're creating. Stick with us for the next 2 minutes to find out about the next generation of valuation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 278,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "c5871dda-41e5-4c7c-a621-b47d91e58b7a",
+      "text": "—",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 390,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ec373271-2702-4a7c-ada3-8acb8080779e",
+      "text": "\"Hello, we're the Covalence team. We're tackling the issue of fair and flexible value distribution in group projects and organizations. Our platform lets you determine and allocate value while keeping your data private. Let’s get into the specifics.”",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 430,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "3e542712-9096-4ec4-b168-d7a27dfadeec",
+      "text": "Problem Statement",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 518,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "9d6ed3ab-93f6-491b-a571-9d3c7e0739c4",
+      "text": "Here’s the problem. Value determination and distribution is often a one-size-fits-all game, opaque and inflexible. Whether it's dividing profits from an indie film or allocating shares in a tech startup, the current systems are often inadequate. Picture a local artist getting unfairly compensated due to lack of transparent mechanisms—that's what we're tackling.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 576,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "377d24a6-8d45-4f93-a25c-98b993440c32",
+      "text": "—",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 688,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5ea026b2-15f4-4947-a056-dd15a62a8a35",
+      "text": "\"Traditional ways of splitting value, like company shares or project revenue, are often fixed and unclear. This is problematic, especially in dynamic settings where multiple contributors have diverse roles, such as a collaborative R&D project.”",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 728,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "50364773-f24d-4324-99d6-cd2993c55e74",
+      "text": "Vision",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 816,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "1bf6b181-2bb6-4f0d-bb87-75f8faea3c10",
+      "text": "\"Covalence aims to offer a better way. We provide a platform where you can set your own rules for determining value, run them securely, and then produce clear, fair outcomes.”",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 874,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "df6b4fca-fbc8-4310-86af-7e38df3fe556",
+      "text": "—",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 938,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "26a85a2e-5380-43fc-b4f6-971d71a64452",
+      "text": "Enter Covalence, a tool tailored for flexible and collaborative value definition. OK, it’s not just a tool; it’s an enabler for groups of all sizes to empower themselves.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 978,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "3adbb6d1-ebdb-49c0-9648-dfb0ac690d71",
+      "text": "Imagine setting your valuation rules through a user-friendly web app, running it securely, and then generating a clear ownership table. That's Covalence in action.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1042,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "a3312b4c-8575-4d90-b401-317ae76c7d8d",
+      "text": "Highlights of features",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1106,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bbc4bca1-c44d-41f7-84b6-661d14018a0d",
+      "text": "\"Custom Methodologies: Tweak your valuation parameters—no more square pegs in round holes.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1146,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "bbc4bca1-c44d-41f7-84b6-661d14018a0d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1204,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "fc63c868-c079-451c-bea2-b26ef92f8e53",
+      "text": "\"Homomorphic Encryption: Keep your data confidential even during computation.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1205,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fc63c868-c079-451c-bea2-b26ef92f8e53",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1234,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d26e36e9-b244-4fa7-b6a0-20b17dc89470",
+      "text": "\"Multi-Round Valuation: Iterate to refine your outcomes.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1235,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d26e36e9-b244-4fa7-b6a0-20b17dc89470",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1264,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8988f609-c0c7-4ae7-887d-de28781e1d85",
+      "text": "\"Data Control: Your choice, public or private, aligning with data governance needs.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1265,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8988f609-c0c7-4ae7-887d-de28781e1d85",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1294,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "fecb58fb-2ab1-4c08-806e-3fc1a2e59b8c",
+      "text": "\"Personalized Rules: Create your own value-distribution guidelines tailored to your specific situation.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1295,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "fecb58fb-2ab1-4c08-806e-3fc1a2e59b8c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1348,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6591ee01-10a2-46c6-8c43-84daa44527d5",
+      "text": "\"Secure Processing: Your data remains confidential during calculations.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1349,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6591ee01-10a2-46c6-8c43-84daa44527d5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1378,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "58c1c428-4d57-47de-8729-807beb71e8c4",
+      "text": "\"Iterative Adjustments: Fine-tune your distribution with multiple rounds of evaluation.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1379,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "58c1c428-4d57-47de-8729-807beb71e8c4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1408,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e289d359-a16e-4201-85e4-177b77621362",
+      "text": "\"Data Privacy Options: You control who sees what, keeping in line with your privacy needs.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1409,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "e289d359-a16e-4201-85e4-177b77621362",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1438,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b7397015-b19e-4693-bc45-9632985ed4a1",
+      "text": "Use Cases",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1444,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "210b96b2-1643-486f-8c9c-2364d924d512",
+      "text": "Consider a DAO aiming to allocate voting power based on a complex set of contributions. Covalence simplifies this, making the process transparent and secure. And this is just the tip of the iceberg; Covalence is for anyone who deals with dynamic and complex value distribution.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1502,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "bdc712f0-4cc6-4071-aa32-208d1d1cc457",
+      "text": "—",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1590,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2cedd66f-7be6-4012-8026-99a51754a1e9",
+      "text": "\"Here’s an example. Imagine a team of freelancers and full-timers collaborating on a software project. Covalence can help allocate revenue shares based on everyone's individual input and role, all the while ensuring that sensitive data remains encrypted.”",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1630,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "75877bae-33bc-4df2-8c68-01f02f9b6b68",
+      "text": "How to Contribute",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1718,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "46303f1e-0cda-432f-bfcb-685f69fcf4c9",
+      "text": "\"Are you a blockchain enthusiast, data privacy advocate, or someone with a keen interest in equitable value distribution? We need your insights on GitHub, or you can join our Matrix room for real-time collaboration.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1776,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "c4711c67-a68e-4c0f-affd-c0b65e914b5b",
+      "text": "\"All contributors gain in-kind recognition through Covalence’s own valuation models—it's meta, but it works.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1864,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "9cfb2567-9dad-49e6-a97c-ffdbfaa01720",
+      "text": "—",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1928,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c9e95108-9c24-4f81-b7b4-1b7134536f7f",
+      "text": "\"Whether you're interested in secure computing, ethical business practices, or just believe in fairer systems, we'd love your input. You can pitch in with code or suggestions on GitHub or join us for live discussions in our Matrix room.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1968,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "d5b4402a-8de0-48a4-8784-4011f8623f01",
+      "text": "\"All contributors are recognized using our platform’s own evaluation mechanisms, making your impact directly visible.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2056,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "c538c4a5-43f2-493b-9000-b5b99dddb51e",
+      "text": "Call to Action & What to Test",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2120,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "c32b6907-8ad4-4150-a836-411c21ffd1b5",
+      "text": "\"Let's redefine value allocation. We're inviting you to beta test our platform, especially focusing on the intuitiveness of our user interface and the adaptability of our valuation models. Head to our website to get started.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2178,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "6d8801e6-f8cb-4bcc-9c4d-448348c6232f",
+      "text": "—",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2266,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5848c002-fd7c-47a4-a907-d90bab1a01ef",
+      "text": "\"We're opening up our beta phase and we want your involvement. We're particularly interested in how our platform adapts to complex scenarios. Visit our website to get started.”",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2306,
+        "width": 720,
+        "height": 64
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/with-100-Builders-1f6c84a9d758485d888b0d2de8c5f024?pvs=28",
+    "/p/covalenceteam/Covalence-OpenDataHack-222325b20d0a48bcaac333d3679b3d9a?pvs=28",
+    "/p/covalenceteam/Work-journal-2ec104238d0d434eb653398074211280?pvs=28",
+    "/p/covalenceteam/demo-sep-2023-8708f39c000a44f89ad58cc59c3e9fa0?pvs=28",
+    "/p/covalenceteam/ndao-e93a49c2331a4025a83fb152095e20bd?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=18"
+  ]
+}

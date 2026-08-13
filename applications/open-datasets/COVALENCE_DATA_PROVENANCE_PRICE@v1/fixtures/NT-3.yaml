@@ -1,0 +1,12 @@
+fixture_id: NT-3
+book_id: COVALENCE_DATA_PROVENANCE_PRICE@v1
+asserts: Mechanisms search returns bound slugs
+expect: every bound slug is a hit
+inherits: applications/_shared/fixtures/NT-3.yaml
+pathway: Covalence.Mechanism.Search@v1
+bound_slugs:
+- research-object
+- hashed-data
+- verifiable-credential
+- impact-certificate
+- royalty

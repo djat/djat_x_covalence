@@ -1,0 +1,26 @@
+# pathway: Covalence.CoTable.Waterfall.Project@v1
+# bound_agents: [cotable, ccdp_valuation]
+# requires_appendix_F: [cotable, ccdp_valuation]
+# narrative_anchor: chapter:6
+
+domain: Covalence
+subdomain: CoTable.Waterfall
+action: Project
+version: 1
+display_name: "Project the CoTable waterfall"
+description: |
+  Deterministic projection of distribution given roster, tranches, and optional CCDP weights.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  roster_digest: string
+  tranche_digest: string
+  ccdp_weights: object
+output_contract:
+  projection: json
+  projection_digest: string
+steps:
+  - agent_id: cotable
+    order: 1
+    skill: project_waterfall
+tags: ["covalence", "playbook"]

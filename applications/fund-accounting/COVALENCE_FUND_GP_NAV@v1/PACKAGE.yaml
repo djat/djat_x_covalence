@@ -1,0 +1,15 @@
+package_version: '1.0'
+package_id: covalence_fund_gp_nav-v1
+book_id: COVALENCE_FUND_GP_NAV@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+channel: djat-covalence-usecase-playbooks-20260812
+conformance_target_default: S
+playbook: APPLICATION_PLAYBOOK.md
+pathways_index: pathways-index.yaml
+mechanism_slugs:
+- waterfall
+- vesting
+- token-lockup
+- capped-returns
+- yield-delegation
+compose_recipe: gp-nav-carry

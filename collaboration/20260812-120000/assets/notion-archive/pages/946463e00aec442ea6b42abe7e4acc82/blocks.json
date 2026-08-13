@@ -1,0 +1,771 @@
+{
+  "blocks": [
+    {
+      "block_id": "03b32ac4-1378-4211-b4bb-6ccbe6cb6159",
+      "text": "📆\nEvents",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "836fe719-3791-4918-b871-3bd166087592",
+      "text": "👋\nMarketing",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "63e7af9b-9fae-41b7-a37e-8fc2bc9695a0",
+      "text": "2024W04 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7e9d312e-de56-4f16-a95d-86552eb0e778",
+      "text": "2024W03 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a9e6d9e1-94dc-4287-943c-61ea21135e3b",
+      "text": "2024W04 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "946463e0-0aec-442e-a6b4-2abe7e4acc82",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "946463e0-0aec-442e-a6b4-2abe7e4acc82",
+      "text": "Offer system",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "eda9af13-5e8d-4e25-ab1b-6e1a6ea734c6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "581ca84d-5239-45c1-8cbe-1c059d67d73a",
+      "text": "Offer system Task board\nNew\nTo-do\n2\nIn progress\n0\nComplete\n0\nProject document\nOrpheus Lummis\nMeet with David and Jennifer Kenny to discuss next steps \nDavid Thomson\nNew page\nNew page\nNew page",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 338.5
+      }
+    },
+    {
+      "block_id": "581ca84d-5239-45c1-8cbe-1c059d67d73a",
+      "text": "Offer system Task board\nNew",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 708,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "581ca84d-5239-45c1-8cbe-1c059d67d73a",
+      "text": "To-do\n2\nIn progress\n0\nComplete\n0\nProject document\nOrpheus Lummis\nMeet with David and Jennifer Kenny to discuss next steps \nDavid Thomson\nNew page\nNew page\nNew page",
+      "tag": "div",
+      "geometry": {
+        "x": 383,
+        "y": 300,
+        "width": 864,
+        "height": 298.5
+      }
+    },
+    {
+      "block_id": "581ca84d-5239-45c1-8cbe-1c059d67d73a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 391,
+        "y": 348,
+        "width": 260,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d82afe45-35b4-4f9a-8a42-d37eaeaa9c15",
+      "text": "Project document\nOrpheus Lummis",
+      "tag": "div",
+      "geometry": {
+        "x": 391,
+        "y": 351,
+        "width": 260,
+        "height": 72.5
+      }
+    },
+    {
+      "block_id": "ec19d23d-558a-414c-bc10-b883b937aede",
+      "text": "Meet with David and Jennifer Kenny to discuss next steps \nDavid Thomson",
+      "tag": "div",
+      "geometry": {
+        "x": 391,
+        "y": 431.5,
+        "width": 260,
+        "height": 95
+      }
+    },
+    {
+      "block_id": "581ca84d-5239-45c1-8cbe-1c059d67d73a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 679,
+        "y": 348,
+        "width": 260,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "581ca84d-5239-45c1-8cbe-1c059d67d73a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 967,
+        "y": 348,
+        "width": 260,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8fbc83d2-f864-44fd-8e01-79faa6784948",
+      "text": "Project charter 2024Q1",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 598.5,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "0149570c-871c-46ed-8fb6-8d9d34cb95a2",
+      "text": "draft a UX",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 665.6953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7becc642-1ca2-40f1-a269-7f9529bb0582",
+      "text": "draft a underlying system",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 705.6953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5ccd2d07-a99c-4a8f-9637-3229d2023b2c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 745.6953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1a4f54dc-d996-4948-8990-13cbedfcf15a",
+      "text": "WIP",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 785.6953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "7ed5e8b8-f61d-47d7-9dca-b8375d211dfb",
+      "text": "ofr.ai, 100capacity.com",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 852.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "80a30390-9257-4608-885f-ca31f037ce29",
+      "text": "https://www.figma.com/proto/3HVEn9rel4qfOv4xlfjkkI/100%25-Capacity?type=design&node-id=7-30&t=NcBkwuX2HV9LXRf6-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 892.890625,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "58d08598-f94c-42a3-a394-37cc71f2281d",
+      "text": "relating to existing IP / prior work / prior art",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 980.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c40d778f-91ce-455f-bce2-96db3b3dabaf",
+      "text": "name",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1020.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "aa7514f8-4bb8-4016-bd23-ce84673690ae",
+      "text": "domain",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1060.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e2c62f29-b365-468c-90c2-cf71ef9730c9",
+      "text": "data structure",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1100.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6dc45a71-8dd4-47b4-9cbf-f4b0568fd34b",
+      "text": "tools list",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1140.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b2965f84-489b-44c5-b97f-f1199b325e56",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1180.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "efc390f5-0a51-4317-8033-142cb62af720",
+      "text": "contribution data → offer → contributions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1220.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5c59377a-8604-4202-b3be-81129159b7f6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1260.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "36c8874f-8c7f-4bb0-abfc-908f6166db92",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1300.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "59491282-a498-4d2e-a496-36988b60be25",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1340.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c64a7fc9-d538-46cc-8583-deac1d2113ac",
+      "text": "offer: suggested gift bit of effort\nin service to a particular desired outcome",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1380.890625,
+        "width": 720,
+        "height": 80
+      }
+    },
+    {
+      "block_id": "8a1f9d85-2fc2-4fc4-8eaa-69bc0715a7df",
+      "text": "in service to a particular desired outcome",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1414.890625,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "909632ad-78cd-4649-90cb-bb1f9ca12732",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1460.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ba586d2e-8b62-4fda-bd51-b0055d05e1d7",
+      "text": "request an offer: \nsatisfaction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1500.890625,
+        "width": 720,
+        "height": 80
+      }
+    },
+    {
+      "block_id": "d14239ee-b6ed-49d8-b76a-532316876fad",
+      "text": "satisfaction",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1534.890625,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2e4ff6f7-63e6-4a77-bf90-f283dd370785",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1580.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "716786c9-6399-4538-a122-6cc39cf6c5df",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1620.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "257a111c-c14f-4b0b-9e32-0344bd2732b4",
+      "text": "suggestions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1660.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ac98b996-e02d-46de-b6f8-ed00c5296f55",
+      "text": "what to do",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1700.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0d1012ac-f712-40a8-b1da-50c734f3165b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1740.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "14aa0186-38f4-4047-9890-8fe7b111da2f",
+      "text": "workflow engine for how to do the project management for the film",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1780.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b1287e14-6256-4ab1-be1b-90cc4ddb13ed",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1820.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ca701251-7286-442a-b8c8-c0502f4c24a1",
+      "text": "Covalence module toolkit",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1860.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "dbd03f71-9e49-46b6-a76e-46e0911ce20f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1900.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "89ed72bb-cb58-425e-846f-152dda180a24",
+      "text": "make offer for a venue",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1940.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "77fba2fb-a354-4cec-9619-4d5b2fc7c5a3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1980.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7399074a-c2d0-46fc-a7f0-08819c54c5f1",
+      "text": "treasury",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2020.890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0ca6ff12-6f2e-4f72-aaba-58cec2345e19",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2060.890625,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Events-03b32ac413784211b4bb6ccbe6cb6159?pvs=28",
+    "/p/covalenceteam/Marketing-836fe71937914918b8713bd166087592?pvs=28",
+    "/p/covalenceteam/2024W04-R-D-sync-63e7af9b9fae41b7a37e8fc2bc9695a0?pvs=28",
+    "/p/covalenceteam/2024W03-Project-sync-7e9d312ede564f16a95d86552eb0e778?pvs=28",
+    "/p/covalenceteam/2024W04-Project-sync-a9e6d9e194dc4287943c61ea21135e3b?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=18",
+    "/p/covalenceteam/581ca84d523945c18cbe1c059d67d73a?v=e1a582f57a2042a58a141827a377482b&pvs=23",
+    "/p/covalenceteam/Project-document-d82afe4535b44f9a8a42d37eaeaa9c15?pvs=25",
+    "/p/covalenceteam/Meet-with-David-and-Jennifer-Kenny-to-discuss-next-steps-ec19d23d558a414cbc10b883b937aede?pvs=25",
+    "https://www.figma.com/proto/3HVEn9rel4qfOv4xlfjkkI/100%25-Capacity?type=design&node-id=7-30&t=NcBkwuX2HV9LXRf6-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2"
+  ]
+}

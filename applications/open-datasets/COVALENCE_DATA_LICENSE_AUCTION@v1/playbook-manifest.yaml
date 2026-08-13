@@ -1,0 +1,51 @@
+manifest_version: '1.0'
+playbook_id: COVALENCE_DATA_LICENSE_AUCTION@v1
+display_name: COVALENCE_DATA_LICENSE_AUCTION@v1
+user_type: Model trainer / buyer
+category: open-datasets
+conformance_target: S
+thesis: FHE auction for training rights; provenance-gated eligibility; consent_scope
+  fail-closed.
+mechanism_slugs:
+- vickrey-auction
+- blind-auction
+- batch-auction
+- allow-block-list
+compose_recipe: consent-gated-training-lot
+sdg_nodes:
+- fhe_valuation
+- prize_mechanisms
+- novella_media_bridge
+stacks:
+- name: covalence-fheauction
+  note: covalence-prizes / fheauction lineage
+- name: ember-auction-digest
+  note: Ember ceremony around auction digest
+- name: python-commit-reveal
+  note: FastAPI + commit-reveal (no FHE)
+experimental_stack:
+  name: phala-zama-hybrid
+  note: Phala CVM + Zama FHE hybrid
+chapters:
+- id: home
+  title: Home
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Home@v1
+- id: workbench
+  title: Workbench
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Workbench@v1
+- id: mechanisms
+  title: Mechanisms
+  mode: NORMATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Mechanisms@v1
+  - Covalence.Mechanism.Search@v1
+  - Covalence.Mechanism.Compose@v1
+- id: runs
+  title: Run viewer
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.RunViewer@v1

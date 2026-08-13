@@ -1,0 +1,10 @@
+fixture_id: NT-4
+book_id: COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+asserts: Compose recipe succeeds in applicable_contexts
+expect: compose succeeds
+inherits: applications/_shared/fixtures/NT-4.yaml
+pathway: Covalence.Mechanism.Compose@v1
+compose_recipe: sealed-holder-dilution-query
+applicable_contexts:
+- option-holder
+- employee-grant

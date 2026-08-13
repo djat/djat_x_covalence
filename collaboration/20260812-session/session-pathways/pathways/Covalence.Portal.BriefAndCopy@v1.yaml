@@ -1,0 +1,27 @@
+domain: Covalence
+subdomain: Portal
+action: BriefAndCopy
+version: 1
+channel: djat-covalence-20260812-session
+display_name: "Briefing copy into the ecosystem portal"
+autonomy_band: A2
+boundary_class: synthesis
+
+description: >
+  Place GSAI and related briefing copy into the portal, strip em dashes,
+  give substantial treatment to playbook construction, Pathways Trusted
+  Peering, TEE use, and Sealed Emergence with Covalence Prizes FHE.
+
+steps:
+  - agent_id: portal_copy
+    order: 1
+    skill: strip_emdashes_and_ingest_briefing
+  - agent_id: portal_copy
+    order: 2
+    skill: write_peering_tee_fhe_treatment
+
+output_contract:
+  briefing_json: string
+  pathways_briefing_json: string
+
+tags: [covalence, portal, gsai, copy]

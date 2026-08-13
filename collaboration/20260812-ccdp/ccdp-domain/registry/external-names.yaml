@@ -1,0 +1,19 @@
+registry_version: "1.0"
+
+anchors:
+  - id: tm:ccdp-protocol
+    proper_name: "Collaborative Contribution Distribution Protocol (CCDP)"
+    stewards: [Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis]
+    credit: equal
+    engagement_url: null
+    poc_domains: [ccdp:ccdp, covalence:ccdp_protocol]
+    stops_short: >
+      Valuation methodology paper; authors credited equally in listed order.
+      Formulas and full prose in reference/CCDP.pdf only.
+
+  - id: tm:covalence-genesis
+    proper_name: "Covalence Genesis Bundle"
+    steward: "djat_x_covalence"
+    engagement_url: null
+    poc_domains: [covalence]
+    stops_short: "Hash-linked sibling bundle: not merged."

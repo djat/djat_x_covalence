@@ -1,0 +1,26 @@
+# pathway: OSS.Levy.Allocate@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: OSS
+subdomain: Levy
+action: Allocate
+version: 1
+display_name: "OSS Levy Allocate"
+description: |
+  Domain pathway for COVALENCE_OSS_DEPENDENCY_LEVY@v1: SaaS pays a levy across the transitive graph weighted by usage and support risk.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+steps:
+  - agent_id: application
+    order: 1
+    skill: allocate
+    config:
+      book_id: COVALENCE_OSS_DEPENDENCY_LEVY@v1
+    expected_output: "OSS.Levy.Allocate@v1 completed"
+tags: ["covalence", "playbook"]

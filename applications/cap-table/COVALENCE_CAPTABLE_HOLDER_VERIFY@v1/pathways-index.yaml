@@ -1,0 +1,9 @@
+package: COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- CapTable.Grant.Import@v1
+- CapTable.Holder.SealQuery@v1
+- CapTable.FHE.Dilution@v1
+- CapTable.Privacy.AssertDerived@v1
+- CapTable.WhatIf.Round@v1
+compose_external: []

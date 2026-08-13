@@ -1,0 +1,1476 @@
+{
+  "blocks": [
+    {
+      "block_id": "ce96e7f7-211b-4740-bd18-b8a2b6fadd10",
+      "text": "2024W27 sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11ffae22-1b67-4a0d-86c8-4cc9c0957c25",
+      "text": "Related users",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13d218a9-dad5-4014-86f8-10b5b04124e5",
+      "text": "Ragtag Ecosystem",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "33405bd5-45f4-495b-8e20-e3494ee35b74",
+      "text": "User CRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6fdf12bf-3dbe-4123-96a5-97a0913f14e5",
+      "text": "Decentralized social infrastructure in AISU 2025",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ce96e7f7-211b-4740-bd18-b8a2b6fadd10",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ce96e7f7-211b-4740-bd18-b8a2b6fadd10",
+      "text": "2024W27 sync",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "ce96e7f7-211b-4740-bd18-b8a2b6fadd10",
+      "text": "Orpheus Lummis\nDavid Thomson",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 212,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "ce96e7f7-211b-4740-bd18-b8a2b6fadd10",
+      "text": "July 1, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 250,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "ce96e7f7-211b-4740-bd18-b8a2b6fadd10",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 288,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "ce96e7f7-211b-4740-bd18-b8a2b6fadd10",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 383,
+        "y": 412,
+        "width": 708,
+        "height": 27
+      }
+    },
+    {
+      "block_id": "1a66d2a0-71f5-4ec6-8f8b-c11314e58801",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b891f109-b5f3-41e9-8c9b-a55c4d837c2f",
+      "text": "geo cyber atlas protocol",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7b0a3ab4-a1da-45ca-ae52-c30a7efbffef",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ea201104-7df3-4d61-a126-430fd6078abf",
+      "text": "great",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 588,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e1106298-c6c3-4574-b141-85131d3002c4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 628,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "be1389ec-5a1b-453e-9103-d71424fe415f",
+      "text": "symposium congo",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 668,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fec9a310-e8e9-4d67-ba1b-5fd22f6b7c01",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 708,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b1f3e71b-5c4a-42d4-b4c7-a6e3e8901bac",
+      "text": "50M of bonds committed",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 748,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5dbf2d26-a7c5-4793-b553-de0c8296dd16",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 788,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a269b5b2-66e4-4929-9c91-4f12137f53a3",
+      "text": "github repo",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 828,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c16a953c-ec43-439b-a4e6-debfdac2d762",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 868,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "296f7fb2-3e61-43c9-b522-17b74e2c3104",
+      "text": "way of handling location",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 908,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5244246e-9138-4397-98e2-c67258f95261",
+      "text": "boundaries of the",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 948,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "715f7b5c-4de9-49e4-8032-83012a598d87",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 988,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8e1d3c27-6dbd-46ba-af17-5633290ccc8f",
+      "text": "mini phase zero",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1028,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e1bbe777-79b5-453a-85ba-5ecb4b404c50",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1068,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "32ff7524-a693-4fb0-ae8f-a7748fea58de",
+      "text": "delegate governance of the owners of the  – delegates of each country",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1108,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fa09f1c0-7150-4cb1-a097-74db00dc2e78",
+      "text": "define the boundaries in their own country",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1148,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "99044c20-545f-46bc-916b-f6ed3181f07d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1188,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8a54881b-e55a-4fdf-9c14-fb7a750047bb",
+      "text": "symposium Congo",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1228,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a48dcba7-db0b-4f25-ae2e-3ba496555611",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1268,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "00795da5-7a59-476d-a13a-d63f487423e7",
+      "text": "Covalence Labs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1308,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "625a43c6-3657-47f9-8ebd-4983d802f28a",
+      "text": "home for you",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1348,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "156b7b05-13ef-449d-a51f-9e9cdd2a4c2d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1388,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8f7e62ed-b491-453a-99ad-4d99d95c845e",
+      "text": "Jean follow-up",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1428,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c1dc9e2b-ec94-44b4-a3a5-42a04efb7bb3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "75fa8dd8-646d-4341-86b3-f6cd5c205d0a",
+      "text": "35% of the 10% on all revenue",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cd6da405-1006-4579-9329-2b0939a8fabf",
+      "text": "6.5 Million in yeraly revenue",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "38a3df8d-a87f-4ac6-add0-3304817810e0",
+      "text": "6500000*.1*0.35 = 227",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1588,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "25512a3f-d5e2-4a42-9475-7493823796cc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1628,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "669a1f9d-6603-417c-87f5-b2eb11186f92",
+      "text": "facilitating IP management",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1668,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "80edeefd-a61d-4da4-b2cd-32c39de12520",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1708,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "51c6fd74-7a3a-4907-b8cf-d7628ad6b3ec",
+      "text": "digital gaia maybe down the road too",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1748,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "632e0fb0-9b34-4f88-99ea-91481084fa9c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1788,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c8a44144-91f7-41ca-9c6a-a4b2f484af82",
+      "text": "claim engine –",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1828,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c2ec989f-43d1-47ba-9653-45584fa68b11",
+      "text": "scientific claims",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1868,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d5225b4d-631a-4e5b-862b-0a417eb49b8a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1908,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "39e6e355-3dc8-41cb-bdae-6cca6518fabb",
+      "text": "graphene with off the shelf hardware",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1948,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "55ab3c04-20ec-4538-a353-d8b39cc59053",
+      "text": "microwave",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1988,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bc706586-aac0-46a2-8b8f-6dcc8cbd8146",
+      "text": "ceramic case",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2028,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ac4b6778-8f19-430f-85fb-6535e46b23b3",
+      "text": "graphene from plants in this way",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2068,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e363099c-d432-486c-a07b-1db48974c12a",
+      "text": "what are the series of steps",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2108,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ef746df4-8616-458f-8586-1182525ddde0",
+      "text": "parameterize this",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2148,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a78b840b-c897-48eb-8db6-241146b678af",
+      "text": "weighting",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2188,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "941005dd-6395-4bcd-9668-e0075e2717de",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2228,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c350ddb7-9939-47fd-9373-86859b0912ef",
+      "text": "tracking all these base variables",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2268,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "97df44b2-de52-41ae-846b-b91aa350bfb0",
+      "text": "in model space",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2308,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "16acce6b-6b55-415f-ae1c-8eae6d34c538",
+      "text": "measurement",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2348,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c3283a7b-740e-4968-a113-ee742b3e6e8b",
+      "text": "actions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2388,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f405ce26-1aa1-4301-bf3f-81cd1f67613c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2428,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9d352159-9f74-438f-a38e-23c1ae4a4d1f",
+      "text": "in a graph",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0c59ff54-6a4f-4da5-aa2c-e47108aedef5",
+      "text": "understand the correlation between all these units of measurements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "863c4894-5f09-4af9-b710-24b78bf79640",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "156836e5-5785-4090-83e8-abc8aeb45091",
+      "text": "ownership table for the entire name space",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2588,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6e8f2cea-4815-49b3-a784-4632794c3a06",
+      "text": "those that provide science, experimentation, IP, …",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2628,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5b9bcf6c-6079-45f0-8d75-071efb935185",
+      "text": "all of that gets valued",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2668,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c7801aa5-aeee-4f49-802c-8aed53a6202b",
+      "text": "if you contribute to graphene production, you participate in the royalty",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2708,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4cf68064-455b-4938-8f3d-bb4bfc1e8332",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2748,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a81f32cc-5dce-4740-97da-c9ae57f16abc",
+      "text": "prize",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2788,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f8ffaf9d-f849-4f3b-a840-3201b751d1f4",
+      "text": "what",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2828,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "62544d0c-a61d-4048-901d-f3e95315060f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2868,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "073bdb8a-58d6-4320-aa2a-4b9ea339d471",
+      "text": "https://www.youtube.com/watch?v=zwRdO9_GGhY",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2908,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "891862ae-db21-4f9c-8438-c8e5e226fb5a",
+      "text": "https://github.com/rmcelreath",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2943,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "aae0489b-6a6d-49b9-afbc-783ee115b770",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2978,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fd1435ef-c56e-4863-baa5-bb1860d831b9",
+      "text": "2 micro particle size of carbon size",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3018,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2ca940aa-24da-4f88-82cd-47a7bf8f66c2",
+      "text": "high quality",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3058,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "832bf820-c093-496a-8a23-1669e8ec614d",
+      "text": "it will brick a",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3098,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ce78aefb-1660-441d-8721-7197fc675c81",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3138,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fe0f6fec-ff5b-4fda-9fa8-b4c87bf18c64",
+      "text": "expose this in Covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3178,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3c5667b3-afc0-4f84-8c67-93220ad34f31",
+      "text": "use Covalence to track and validate all money that goes in",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3218,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e1ea861b-3326-4843-87c4-2617c9f44206",
+      "text": "value of avoiding externality",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3258,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7b9a0ad7-064d-4a40-8ac3-74e979ee7ccf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3298,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9c35d3ad-4e5f-49bd-97f4-c63dcb4b05cf",
+      "text": "Covalence track contribution and how to value them",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3338,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "50339bd7-712a-44ba-8c43-b6570fc500dd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3378,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4ad2cf05-2e77-4a38-b96c-6e3af96d43cb",
+      "text": "multi-party agreements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3418,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e2a60dff-4417-4491-87b0-f5bd3180e953",
+      "text": "financing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3458,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2845058f-3f21-4f68-82a6-74c95097f15b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3498,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "aa81ece6-e9b3-43bb-b7e8-b04383360957",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3538,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b58c7968-34d4-4caa-aaba-316e5001a0b0",
+      "text": "building a product",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3578,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4188956e-5a49-489c-bdca-da40797f4e9b",
+      "text": "tip of the spear for",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3618,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6c419607-1a3e-421d-a49c-3b2e0b2035cc",
+      "text": "Adopta",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3658,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a4064d9c-aedd-4467-8acb-065170cdbaaf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3698,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0384b5da-0125-4bd9-b71e-11db1dfca617",
+      "text": "conditional graph of financing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3738,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9745af67-6a1d-4600-b5df-161c2116f5d8",
+      "text": "lots of integrations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3778,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "16b2cbf7-1a7b-4d78-8496-592caf2d8742",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3818,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "62375786-7181-4a49-b5ad-9aa533d59b87",
+      "text": "workflow for entire ecosystem",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3858,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "98700af3-4854-48e1-ba78-1f348f419276",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3898,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cbf2c79c-8612-41e6-a0d2-130325977f2f",
+      "text": "node, team, entities",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3938,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d7608431-8dac-4d3c-91c7-dea6e8934501",
+      "text": "one might be to fill a captal profile",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3978,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6f87adb0-e4db-4499-8356-c9356e8a35ee",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4018,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "366ae8d7-d370-4e45-b9e3-eafba0dedd60",
+      "text": "ecomap.tech",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4058,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "99eed550-22ab-443e-a5c3-b948b97d4334",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4098,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "da3d1724-60f3-4ea3-837b-6a460251d36d",
+      "text": "underwriting process where tokenize and we escrow the funds",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4138,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ec16843e-8e7f-428a-827e-1df2bf054ced",
+      "text": "the moment you get ecosystem map, you trigger",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4178,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f6e70508-6842-4b46-981d-ad3f3677d5d1",
+      "text": "tranche this money",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4218,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "650abdaf-accb-464e-bbf0-ef3975852827",
+      "text": "flow",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4258,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cdfe2991-086d-46aa-a602-27c1ad8644aa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4298,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "de691146-c803-4f70-8481-4cc2ee59dd06",
+      "text": "https://calendly.com/djat",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4338,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "243e870a-248e-44df-8fcf-5c6b61562ef4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4378,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bfaa3b6f-fc42-4cc8-bc49-73261839e316",
+      "text": "various platforms that would be involved at different stages",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4418,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3169268c-5883-4998-9fdb-ead777ec208f",
+      "text": "partners in financing and software",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4458,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "be82fd01-9075-4abb-a31a-791b062fa08f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4498,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f0e561a3-5417-46a5-aa0c-12c9d94a06f4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4538,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "752c76d4-59c0-4441-89a9-f2c188224eba",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4578,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/2024W27-sync-ce96e7f7211b4740bd18b8a2b6fadd10?pvs=28",
+    "/p/covalenceteam/Related-users-11ffae221b674a0d86c84cc9c0957c25?pvs=28",
+    "/p/covalenceteam/Ragtag-Ecosystem-13d218a9dad5401486f810b5b04124e5?pvs=28",
+    "/p/covalenceteam/33405bd545f4495b8e20e3494ee35b74?v=72a9935308be4549a8c73dfb785768c8&pvs=28",
+    "/p/covalenceteam/Decentralized-social-infrastructure-in-AISU-2025-6fdf12bf3dbe412396a597a0913f14e5?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=18",
+    "https://www.youtube.com/watch?v=zwRdO9_GGhY",
+    "https://github.com/rmcelreath",
+    "https://calendly.com/djat"
+  ]
+}

@@ -1,0 +1,1881 @@
+{
+  "blocks": [
+    {
+      "block_id": "78c4ed85-afab-4813-aa88-19e04610a5e3",
+      "text": "open mutual credit system",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "78c4ed85-afab-4813-aa88-19e04610a5e3",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "78c4ed85-afab-4813-aa88-19e04610a5e3",
+      "text": "open mutual credit system",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "3dc3630d-3fc4-48f1-a6c0-e13d4075d92f",
+      "text": "goals\nsystem\nnotes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 106.5859375
+      }
+    },
+    {
+      "block_id": "d05482f4-582e-47ec-9421-0f6fdb525e7d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 326.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "14b1022e-b924-4465-a29a-074a72ff7cd6",
+      "text": "goals",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 366.5859375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "1280f7e5-1748-42a2-874f-a6831269b087",
+      "text": "TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 433.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5e0eee64-d49e-47e7-a6a1-a30f208de923",
+      "text": "trust",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 473.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ddcae0eb-e595-4215-932d-baed593ecf38",
+      "text": "cooperation, collaboration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 513.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "aad3b435-0951-4e12-a5da-213381edf99c",
+      "text": "internal money with lower transaction cost",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 553.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e68396d8-e550-4874-b3bc-b5ef49834949",
+      "text": "more profit, economic activity",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 593.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4875f5e6-dce2-4d9d-ae42-ba0ccaa9d8c7",
+      "text": "liquidity",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 633.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "14400eec-f4e1-44e9-ad20-df67d7a16ad1",
+      "text": "culture of reciprocity and responsibility, where members contribute to the well-being of the network",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 673.78125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "bb207c75-17b3-4e1e-b832-0b79715bd73b",
+      "text": "community based on mutual trust and collaboration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 737.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "01b27db3-59ca-43ec-99ca-53cc20d323f1",
+      "text": "alternative financial system that offers wider access to credit, particularly for underserved communities",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 777.78125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "7e5cdd3b-5b62-4d9a-b0b0-cc5951b021b4",
+      "text": "Reduce dependence on traditional financial institutions and associated fees, empowering members to manage their finances independently.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 841.78125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "94e2a768-162c-43f5-a5bb-8989a61d887c",
+      "text": "Facilitate local trade and exchange, promoting the circulation of resources within the community.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 905.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3edf482a-fd47-4c67-84c9-78c4ac0d58ed",
+      "text": "Encourage the creation and consumption of local goods and services, contributing to local economic resilience.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 945.78125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "6bc07832-18fb-401b-9560-0b129664692d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1009.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f768a8c4-a472-4687-a5a6-af1323a0fbdf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1049.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1a11214a-aed5-4a9b-9526-3a33ba45faeb",
+      "text": "system",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1089.78125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "c6c56218-da28-4e03-a0a4-2f885aeb8665",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1156.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "83262d23-b4ed-4807-8634-9fe368286415",
+      "text": "𝐶\n𝑖\nC\ni\n\t​\n\n : credit limit for participant \n𝑖\ni​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1196.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "95819d23-ab85-4bd4-b049-58352fc9a674",
+      "text": "𝐵\n𝑖\nB\ni\n\t​\n\n: balance of participant \n𝑖\ni​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1236.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0a77ee55-0657-4429-8257-9e72431b462c",
+      "text": "𝑇\n𝑖\n𝑗\nT\nij\n\t​\n\n: transaction amount from participant \n𝑖\ni to participant \n𝑗\nj​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1276.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3c5c23ab-65e0-4179-bfef-af56c263fa25",
+      "text": "𝑁\nN: total number of participants",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1316.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "af57251d-5198-42b9-ba8b-c339101d45fb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1356.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ad446b0f-d6e9-4ef8-9322-7686e8a59180",
+      "text": "participant borrowing can’t exceed \n𝐶\n𝑖\nC\ni\n\t​\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1396.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b58da158-1dea-49d9-aca2-8f184bef1985",
+      "text": "sum of all balances sums to zero: \n∑\n𝑖\n=\n1\n𝑁\n𝐵\n𝑖\n=\n0\n∑\ni=1\nN\n\t​\n\nB\ni\n\t​\n\n=0​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1436.9765625,
+        "width": 720,
+        "height": 41
+      }
+    },
+    {
+      "block_id": "c2726fbc-cd69-4bc0-86e1-85608585082d",
+      "text": "𝐶\n𝑖\n=\n𝑓\n(\n𝑟\n𝑒\n𝑝\n𝑢\n𝑡\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n𝑖\n,\n𝑏\n𝑒\nℎ\n𝑎\n𝑣\n𝑖\n𝑜\n𝑟\n𝑖\n,\n𝑐\n𝑜\n𝑛\n𝑡\n𝑟\n𝑖\n𝑏\n𝑢\n𝑡\n𝑖\n𝑜\n𝑛\n𝑠\n𝑖\n,\n.\n.\n.\n)\nC\ni\n\t​\n\n=f(reputation\ni\n\t​\n\n,behavior\ni\n\t​\n\n,contributions\ni\n\t​\n\n,...)​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1477.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "362e2abd-7ac9-4ebf-b837-739ba0da1acb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1517.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "dbfb0eae-ff80-4b1f-80c7-1018449483b4",
+      "text": "member screening",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1557.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "484bebf9-70c2-423c-9396-72d11be0fc93",
+      "text": "reputation system and decentralized ‘internal credit scoring’\ninitial credit line\nadjust credit limits based on members' transaction histories, repayment behaviors, and contributions to the network\nconsider various factors such as transaction volume, diversity of trades, and engagement in community services",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1597.9765625,
+        "width": 720,
+        "height": 208
+      }
+    },
+    {
+      "block_id": "88064ff9-8838-4334-ba49-05c367f08d2a",
+      "text": "initial credit line",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1631.9765625,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e1b62fa9-30b8-461a-a46b-5942e6d62b11",
+      "text": "adjust credit limits based on members' transaction histories, repayment behaviors, and contributions to the network",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1671.9765625,
+        "width": 684,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "4c7af7fb-c2a3-48d5-b21b-8b5291a1bf51",
+      "text": "consider various factors such as transaction volume, diversity of trades, and engagement in community services",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1735.9765625,
+        "width": 684,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "b2e72eaf-48b5-41cb-8f2f-1ccf63848127",
+      "text": "broker, matchmaking service",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1805.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cee4dc75-b18d-4e03-86c5-db79e2dc94a4",
+      "text": "community services, events, education",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1845.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4753560f-be1a-4741-8ea6-d7f5d6fcf2ca",
+      "text": "insurance and reserve fund",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1885.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c97f45af-01b1-47f5-8c67-363d03fb7c03",
+      "text": "conflict resolution",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1925.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0b8a7dc4-5860-49fd-a3c0-ee255c1c7c14",
+      "text": "transparent and inclusive governance\nclear metrics for creditworthiness that are transparent and agreed upon by the community.\nethics",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1965.9765625,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "c662688d-bd3e-4730-b2ac-ac8d5f219cb7",
+      "text": "clear metrics for creditworthiness that are transparent and agreed upon by the community.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1999.9765625,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ad055e39-c683-4b88-ae6d-785d43dc70e2",
+      "text": "ethics",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2039.9765625,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "43e5a84b-9b2a-44aa-957f-b9a1b8970e57",
+      "text": "integration with underlying legal frameworks",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2085.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b5ab5835-8a74-409e-9c7d-f33f4c51e343",
+      "text": "incentives",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2125.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5a3a7609-e1b0-4688-91e9-f28a54f30ff8",
+      "text": "theory of change\nmeasurement\ntransaction volume\nmember growth and activity\ncredit utilization rate \n∑\n𝑖\n=\n𝑖\n𝑁\n∣\n𝐵\n𝑖\n∣\n∑\n𝑖\n=\n𝑖\n𝑁\n𝐶\n𝑖\n∑\ni=i\nN\n\t​\n\nC\ni\n\t​\n\n∑\ni=i\nN\n\t​\n\n∣B\ni\n\t​\n\n∣\n\t​\n\n​\ndefault rate\nmember satisfaction\nbaseline data\nmonitoring and reporting\ncommunity feedback loops\ncase studies and success stories\nbranding\nadaptative management",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2165.9765625,
+        "width": 720,
+        "height": 531.484375
+      }
+    },
+    {
+      "block_id": "63b56d8b-a257-4643-a1ae-a7c5681e3f8f",
+      "text": "measurement\ntransaction volume\nmember growth and activity\ncredit utilization rate \n∑\n𝑖\n=\n𝑖\n𝑁\n∣\n𝐵\n𝑖\n∣\n∑\n𝑖\n=\n𝑖\n𝑁\n𝐶\n𝑖\n∑\ni=i\nN\n\t​\n\nC\ni\n\t​\n\n∑\ni=i\nN\n\t​\n\n∣B\ni\n\t​\n\n∣\n\t​\n\n​\ndefault rate\nmember satisfaction",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2199.9765625,
+        "width": 684,
+        "height": 251.484375
+      }
+    },
+    {
+      "block_id": "e04b6ed9-9da5-400a-8fbb-c146c94dce7e",
+      "text": "transaction volume",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 2233.9765625,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8dad8c89-2d73-4de1-89f6-99a30ebbe93b",
+      "text": "member growth and activity",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 2273.9765625,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0d970a43-f5e5-41d1-b39e-72ed053e251f",
+      "text": "credit utilization rate \n∑\n𝑖\n=\n𝑖\n𝑁\n∣\n𝐵\n𝑖\n∣\n∑\n𝑖\n=\n𝑖\n𝑁\n𝐶\n𝑖\n∑\ni=i\nN\n\t​\n\nC\ni\n\t​\n\n∑\ni=i\nN\n\t​\n\n∣B\ni\n\t​\n\n∣\n\t​\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 2313.9765625,
+        "width": 648,
+        "height": 51.484375
+      }
+    },
+    {
+      "block_id": "3a3c3363-2f05-4e54-8255-559f4bd1501e",
+      "text": "default rate",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 2365.4609375,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6ca53bf5-aeee-43a4-bec7-11faf5f1f671",
+      "text": "member satisfaction",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 2405.4609375,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5740c1f7-9e27-462c-9989-a3647d6a90dc",
+      "text": "baseline data",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2451.4609375,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "22afcaf6-1838-4046-a3c1-4e044509f4cb",
+      "text": "monitoring and reporting",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2491.4609375,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7dcd0350-4823-4170-861c-18d4cfc53d51",
+      "text": "community feedback loops",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2531.4609375,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d9ee7838-dece-4544-9dd5-53fa28b2be65",
+      "text": "case studies and success stories",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2571.4609375,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "66275521-024d-4b05-9b23-18e3aa88ec66",
+      "text": "branding",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2611.4609375,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "afb85976-bbaf-4fbf-b271-acf63fd1126b",
+      "text": "adaptative management",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2651.4609375,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7a2b0f93-7848-471d-a355-b6f04971a9df",
+      "text": "risk-adjusted pricing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2697.4609375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "66b6749a-8c9a-4439-b4ea-4a51890ded16",
+      "text": "compliance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2737.4609375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a6308685-b4f5-4204-a7c1-92c608c80107",
+      "text": "tech infrastructure and security",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2777.4609375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "66c9aa49-a7f8-4044-ab4f-175cc0c00d16",
+      "text": "pilot programs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2817.4609375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1dcea1aa-358d-4e1b-abd0-f4cfadeea2aa",
+      "text": "partnerships and external relations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2857.4609375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "707812ac-471c-4a5c-a390-ee344ea20794",
+      "text": "crisis management and contingency planning",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2897.4609375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5985d17a-913e-43dc-b749-9fcc891c69e0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2937.4609375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3103c7b1-a63f-48f8-ad8c-afac80fc2e0b",
+      "text": "Reserve Ratio, \n𝑅\n=\n𝛼\n×\n∑\n𝑖\n=\n1\n𝑁\nTransaction Fees\n𝑖\n+\n𝛽\n×\n∑\n𝑖\n=\n1\n𝑁\n𝐶\n𝑖\nReserve Ratio, R=α×∑\ni=1\nN\n\t​\n\nTransaction Fees\ni\n\t​\n\n+β×∑i=1\nN\nC\ni\n\t​\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2977.4609375,
+        "width": 720,
+        "height": 41
+      }
+    },
+    {
+      "block_id": "0f178229-7fab-4430-b683-94b37a5af0ab",
+      "text": "Default rate \n𝐷\n=\n∑\nDefaults\n∑\n𝑇\n𝑖\n𝑗\nD=\n∑T\nij\n\t​\n\n∑Defaults\n\t​\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3018.4609375,
+        "width": 720,
+        "height": 46.046875
+      }
+    },
+    {
+      "block_id": "741ed3e1-bc11-4004-8247-53b88ff4fa40",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3064.5078125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "57311a5e-3402-4edf-a329-74d48890e26e",
+      "text": "notes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3104.5078125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "92d885a1-f9cd-4e50-b810-e6ee12a740fd",
+      "text": "risks in early phases",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3171.703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1a558456-3995-4428-a71c-3d5ba310a2b0",
+      "text": "trust is paramount",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3211.703125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "1a558456-3995-4428-a71c-3d5ba310a2b0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3245.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "75d64bb1-d027-43a3-8220-ce4c3e8f7818",
+      "text": "initial liquidity might be low",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3246.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "75d64bb1-d027-43a3-8220-ce4c3e8f7818",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3275.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "701e60ff-0ed8-4df4-82e2-aaf851478769",
+      "text": "credit risk management",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3276.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "701e60ff-0ed8-4df4-82e2-aaf851478769",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3305.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7e804398-36cb-410a-bc97-b5f20eda6f82",
+      "text": "regulatory uncertainty",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3306.703125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "7e804398-36cb-410a-bc97-b5f20eda6f82",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3335.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f9e16c58-b2c1-45ee-ac43-164db04c30b6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3341.703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4b5e8f40-1784-430a-9f3f-dc5f4309b443",
+      "text": "risks in later phases",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3381.703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "daff26b3-acd0-49aa-aafa-2a5fb151386d",
+      "text": "market saturation and diversity",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3421.703125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "daff26b3-acd0-49aa-aafa-2a5fb151386d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3455.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ee19a26f-327b-4e18-bc26-f9472cf2898b",
+      "text": "systemic risk, stability",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3456.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ee19a26f-327b-4e18-bc26-f9472cf2898b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3485.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "cba099ad-2a9b-435e-ad22-8b7256f0539a",
+      "text": "governance and dispute resolution",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3486.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "cba099ad-2a9b-435e-ad22-8b7256f0539a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3515.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "966e804d-7d9a-4b17-8251-74ce6c77996b",
+      "text": "tech infrastructure",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3516.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "966e804d-7d9a-4b17-8251-74ce6c77996b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3545.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "da77cd47-21f7-4014-b504-66ba410d7d39",
+      "text": "external competitive pressures",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3546.703125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "da77cd47-21f7-4014-b504-66ba410d7d39",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3575.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1ebda2f7-5546-495a-89f0-49b2decb0845",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3581.703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e6aa2573-0e58-4329-980e-278080cd2edb",
+      "text": "benefits",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3621.703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "95512119-8354-4229-8275-790c73e5bd92",
+      "text": "access to credit on a valuation and trust basis",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3661.703125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "95512119-8354-4229-8275-790c73e5bd92",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3695.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1370d47d-b9ac-4aea-b1c0-baa22b4a4e72",
+      "text": "economic resilience",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3696.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1370d47d-b9ac-4aea-b1c0-baa22b4a4e72",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3725.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4fba5bd6-6b06-4301-bbce-35847ee7f133",
+      "text": "lower transaction costs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3726.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4fba5bd6-6b06-4301-bbce-35847ee7f133",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3755.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b9c883cf-dca7-4aa4-b876-519ec8142763",
+      "text": "if local, can improve sustainability",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3756.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b9c883cf-dca7-4aa4-b876-519ec8142763",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3785.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ad0cfda9-bd09-4001-9ffd-2ae345d6d421",
+      "text": "financial inclusion and mitigating wealth inequality",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3786.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ad0cfda9-bd09-4001-9ffd-2ae345d6d421",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3815.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5d7ebd11-a0f9-4ad2-8baa-ccfa9380c550",
+      "text": "encouraging collaboration, cooperation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3816.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5d7ebd11-a0f9-4ad2-8baa-ccfa9380c550",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3845.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c8281abb-059e-43fe-96fe-04e179502dea",
+      "text": "reducing dependence on conventional money",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3846.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c8281abb-059e-43fe-96fe-04e179502dea",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3875.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f1de37fc-2c29-4677-98c7-612bc79ddd8d",
+      "text": "social network",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3876.703125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "f1de37fc-2c29-4677-98c7-612bc79ddd8d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3905.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f4761c51-8ddc-4310-b60b-4a0710414bb6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3911.703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f0f72408-dc50-4203-9fb0-fa8f8a53aa99",
+      "text": "limitations and challenges",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3951.703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "68dafca4-1758-40de-8ba1-b49bc75c7799",
+      "text": "liquidity issues and challenges in maintaining trust and enforcing commitments when scaling.\nsolution:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3991.703125,
+        "width": 720,
+        "height": 65
+      }
+    },
+    {
+      "block_id": "96213eff-9f63-4c31-9108-af30cf32dd99",
+      "text": "solution:",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4025.703125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "96213eff-9f63-4c31-9108-af30cf32dd99",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4055.703125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "718883c1-5612-49c7-9cd7-e10228018bc3",
+      "text": "risk of default\nsolution: comprehensive risk management framework, including credit limits, insurance mechanisms, and a clear process for dealing with defaults",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4056.703125,
+        "width": 720,
+        "height": 84
+      }
+    },
+    {
+      "block_id": "a5d85802-071a-41f6-80e7-aaa1ca97e8f7",
+      "text": "solution: comprehensive risk management framework, including credit limits, insurance mechanisms, and a clear process for dealing with defaults",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4085.703125,
+        "width": 682,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "a5d85802-071a-41f6-80e7-aaa1ca97e8f7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4139.703125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "55f07a08-00cf-4c8b-8db9-fdf9b157132d",
+      "text": "economic isolation\nEncouraging diversity in membership and establishing partnerships with external entities",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4140.703125,
+        "width": 720,
+        "height": 84
+      }
+    },
+    {
+      "block_id": "aa659a54-ea21-4c70-b1a8-596178727f3e",
+      "text": "Encouraging diversity in membership and establishing partnerships with external entities",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4169.703125,
+        "width": 682,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "aa659a54-ea21-4c70-b1a8-596178727f3e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4223.703125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f0835a7c-73f8-478e-b475-c7e5dbb2ec46",
+      "text": "inflation and value stability",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4224.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f0835a7c-73f8-478e-b475-c7e5dbb2ec46",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4253.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "54d43a1d-dd28-412c-b5a0-e9c9579014b8",
+      "text": "legal and regulatory compliance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4254.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "54d43a1d-dd28-412c-b5a0-e9c9579014b8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4283.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ff78001f-7c17-4b96-9e65-acf10243c3a8",
+      "text": "participation inequality",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4284.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ff78001f-7c17-4b96-9e65-acf10243c3a8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4313.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1129a698-3236-40d2-abef-91c0f64ba36a",
+      "text": "cultural and behavioral change\nContinuous education, community building, and showcasing success stories can help cultivate the necessary shift in mindset.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4314.703125,
+        "width": 720,
+        "height": 135
+      }
+    },
+    {
+      "block_id": "fd4c69a4-c7bd-488a-b782-f88bffb205ae",
+      "text": "Continuous education, community building, and showcasing success stories can help cultivate the necessary shift in mindset.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4343.703125,
+        "width": 682,
+        "height": 60
+      }
+    },
+    {
+      "block_id": "fd4c69a4-c7bd-488a-b782-f88bffb205ae",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4397.703125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "adf0ea6b-f44f-4f1f-9a68-ef3a5e691f20",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4403.703125,
+        "width": 682,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fc155898-d22c-4287-8733-c4fd3507ca06",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4449.703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1161b699-b7f5-4d00-9201-be1a3f6ddce7",
+      "text": "system ideas",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4489.703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "57daa633-fccc-4b68-a1fe-d57beca60fe2",
+      "text": "Matching algorithms could be further refined to consider not only creditworthiness but also transaction compatibility and network effects. This can ensure efficient matching, minimizing risk and maximizing network efficiency.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4529.703125,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "57daa633-fccc-4b68-a1fe-d57beca60fe2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4611.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "99daec1e-c732-4f57-b88b-5da6733fb344",
+      "text": "Machine learning algorithms could analyze transaction history, repayment behavior, and other relevant data to generate a dynamic credit score for each participant. This score would reflect their trustworthiness and creditworthiness, informing lending decisions and influencing credit limits.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4612.703125,
+        "width": 720,
+        "height": 102
+      }
+    },
+    {
+      "block_id": "99daec1e-c732-4f57-b88b-5da6733fb344",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4713.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7c62a909-4275-4664-beba-2b25c56b3080",
+      "text": "Community-based reputation systems could be implemented where participants can provide feedback on their experience interacting with others. This can be anonymized and aggregated to complement quantitative credit scores with qualitative assessments of trust and reliability.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4714.703125,
+        "width": 720,
+        "height": 102
+      }
+    },
+    {
+      "block_id": "7c62a909-4275-4664-beba-2b25c56b3080",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4815.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1de3f473-e49d-4ce0-8b2c-744b7bdff0a6",
+      "text": "incentive programs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4816.703125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1de3f473-e49d-4ce0-8b2c-744b7bdff0a6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4845.703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8ffb6ae9-537d-45da-87ed-6715a8c443b7",
+      "text": "ongoing monitoring and evaluation mechanisms\nmeasure the social and environmental impact of the system\nMarket analysis algorithms could track trends in transaction volume, credit demand, and resource availability. This information can be used to adjust system parameters and optimize resource allocation to improve overall market efficiency.\nPredictive modeling algorithms could analyze various factors to identify participants with a high risk of defaulting on their loans. This information can be used to adjust credit limits, require additional collateral, or offer alternative financing options.\nEarly warning systems could use historical data and real-time network activity to identify potential risks and trigger preventative measures to avoid defaults.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4846.703125,
+        "width": 720,
+        "height": 275
+      }
+    },
+    {
+      "block_id": "942baddf-4beb-48a1-b0e8-0fb7bf64ebe8",
+      "text": "measure the social and environmental impact of the system",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4875.703125,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "942baddf-4beb-48a1-b0e8-0fb7bf64ebe8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4905.703125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4aca1f23-abc6-4bca-9a8d-5fbe7dd787ac",
+      "text": "Market analysis algorithms could track trends in transaction volume, credit demand, and resource availability. This information can be used to adjust system parameters and optimize resource allocation to improve overall market efficiency.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4906.703125,
+        "width": 682,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "4aca1f23-abc6-4bca-9a8d-5fbe7dd787ac",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4983.703125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0e65052b-db7b-483f-b438-3347136026ff",
+      "text": "Predictive modeling algorithms could analyze various factors to identify participants with a high risk of defaulting on their loans. This information can be used to adjust credit limits, require additional collateral, or offer alternative financing options.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4984.703125,
+        "width": 682,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "0e65052b-db7b-483f-b438-3347136026ff",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5061.703125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7f328abd-c99f-412c-a548-28e229f36d9f",
+      "text": "Early warning systems could use historical data and real-time network activity to identify potential risks and trigger preventative measures to avoid defaults.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5062.703125,
+        "width": 682,
+        "height": 53
+      }
+    },
+    {
+      "block_id": "7f328abd-c99f-412c-a548-28e229f36d9f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5115.703125,
+        "width": 644,
+        "height": 0
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/open-mutual-credit-system-78c4ed85afab4813aa8819e04610a5e3?pvs=28",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=28",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=28",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=28",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "/p/covalenceteam/open-mutual-credit-system-78c4ed85afab4813aa8819e04610a5e3?pvs=25#14b1022eb9244465a29a074a72ff7cd6",
+    "/p/covalenceteam/open-mutual-credit-system-78c4ed85afab4813aa8819e04610a5e3?pvs=25#1a11214aaed54a9b95263a33ba45faeb",
+    "/p/covalenceteam/open-mutual-credit-system-78c4ed85afab4813aa8819e04610a5e3?pvs=25#57311a5e34024edfa32974d48890e26e"
+  ]
+}

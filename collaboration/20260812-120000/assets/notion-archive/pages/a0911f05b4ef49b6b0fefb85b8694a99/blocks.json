@@ -1,0 +1,1963 @@
+{
+  "blocks": [
+    {
+      "block_id": "a0911f05-b4ef-49b6-b0fe-fb85b8694a99",
+      "text": "User stories",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8026589c-df0a-470b-96f0-f0b0e9a28c20",
+      "text": "Metagov",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "07ae3a19-a541-45a5-991d-921f43cd3f8e",
+      "text": "Reciprocal Stakeholding: A New Economic Networking Primitive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8fe5ecbd-aaa3-43af-b9d4-730bbd7b270f",
+      "text": "Prior work",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16db3c8d-1d8e-41c4-a77e-2eac9ea98f47",
+      "text": "Methodology",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a0911f05-b4ef-49b6-b0fe-fb85b8694a99",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a0911f05-b4ef-49b6-b0fe-fb85b8694a99",
+      "text": "User stories",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "5c15cfbd-40f5-4753-adaf-0bd1384ee538",
+      "text": "Notes on the contract system\nCovalence$^2$\nHorizon Omega Talent Network (HOT)\nHorizon Events\nMatrix Foundation\n“ecosystem raise”\nBFI\nGreat Green Wall of Africa\nparv’s movie collab\nEhsan\ncarbon ecosystem\nIARPA programs\nOpportunity Spectrum Related to Re-GenR8\nOpportunity Spectrum Related to Beneficial Biochar\nOpportunity Spectrum Related to Ragtag\nan app for the gifting (offers and asks) of goods in a local context\nwell-organized giving institution\n12 butterflies\nnext-gen game company\nworkshop\ncoworking space\nHΩ contract\nCommons Economy Roadmap",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 710.4921875
+      }
+    },
+    {
+      "block_id": "74d3f0ac-cc83-4264-996a-4620fb0648c3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 930.4921875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7961e48a-0b57-4aa3-913b-b731b8d47da7",
+      "text": "You are invited to contribute to user stories we are considering for a Covalence contract system.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 970.4921875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "46e76402-6d1d-45e7-84d9-9a74bbdb7c4e",
+      "text": "What’s good to know in a user story is what problems they have with collaborative contract flows they currently have (what’s valuable for them), how do they get aligned, how is the contract system used to potentially solve a valuable problem,",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1010.4921875,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "f6a6f491-4d66-4bb5-ae28-83fd2fcb9de4",
+      "text": "This document is internal to the Covalence core team.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1098.4921875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3f63a05f-e992-43f3-8911-2e4a53cd3854",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1138.4921875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3d6035c9-5f10-444d-8b6e-958e9e791921",
+      "text": "Notes on the contract system",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1178.4921875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "ea921320-8e2c-4aa6-b66b-45c5e5bcba5c",
+      "text": "System to build and use contracts for collaborative projects.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1245.6875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "720815a9-4dbe-4b6e-bce8-ee3e40329a86",
+      "text": "A contract structured like {plan, outcome, value distribution functions, evaluations, rights, notes and data}, where the plan includes {parties, timeline, scope, …), and outcome includes measurables.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1285.6875,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "341b1c02-92e2-4f1f-90dd-f8461eb5e0de",
+      "text": "Contract basic operations are: distribute tokens, access control, compute, verify proofs, do private (FHE) computation, receive oracle data, interact with other contracts, hold stakes,",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1373.6875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "7d52c181-3c44-4b2f-804d-6904da4e5558",
+      "text": "It is part of a broader institutional framework, is building up social contract, an alignment process.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1437.6875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "d64bf103-fbf6-4de7-ab0a-b695bae183f6",
+      "text": "TBD diagram, ontology, specification",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1501.6875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "73f6dfab-7756-42e4-9705-2e2b9aa2ddbf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1541.6875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "62a2d757-9766-4713-9a24-dae8da2c197d",
+      "text": "Potential ideas of use cases",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1581.6875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "94b5132d-bba6-46cf-997a-e1762c681752",
+      "text": "multi-party project",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1621.6875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "94b5132d-bba6-46cf-997a-e1762c681752",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1655.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b4b85e94-315a-47b3-a402-bfff27e6c0a6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1656.6875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "b4b85e94-315a-47b3-a402-bfff27e6c0a6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1685.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "65439769-9534-4e63-82ff-a352cff01e0b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1691.6875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "132d0567-9a1b-48af-8e2a-efaef1133370",
+      "text": "Covalence\n2\n2\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1731.6875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "4a831403-498b-444b-9056-fdaf4cb5c84d",
+      "text": "(part of Covalence is the contract system)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1798.8828125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6fe6790a-9602-4f51-aab8-e9a26dd33b51",
+      "text": "formalising the contributions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1838.8828125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "aed337cc-e77c-4fab-a853-ad24220fbe5a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1878.8828125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c6480411-d5a1-4d78-99c1-0853f1a3fb4e",
+      "text": "Horizon Omega Talent Network (HOT)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1918.8828125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "cf71b012-8ff2-4d6b-8da6-7e01fea98479",
+      "text": "Similar to a consulting firm for talent focused on AI safety R&D, facilitating work between a talent network and R&D projects.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1986.078125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "d536bc00-6550-45b0-a74a-27545e5aae97",
+      "text": "Contract types",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2050.078125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4aff96d6-0316-4d58-bba6-2433cbc0b9a3",
+      "text": "between HOT and client projects",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2090.078125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "4aff96d6-0316-4d58-bba6-2433cbc0b9a3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2124.078125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "91aceb14-2bfd-4663-85d6-8608f418505d",
+      "text": "between Covalence and HOT for platform access",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2125.078125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "91aceb14-2bfd-4663-85d6-8608f418505d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2154.078125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "50c5376e-7701-4083-977c-a901ba661aa0",
+      "text": "between contributors, to assemble into a project structure",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2155.078125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "50c5376e-7701-4083-977c-a901ba661aa0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2184.078125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a7aa1bff-8547-47de-ad21-da689aed1a30",
+      "text": "between a contributor group and HOT, for HOT service",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2185.078125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "a7aa1bff-8547-47de-ad21-da689aed1a30",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2214.078125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1f1b8ec3-cea1-46ec-8fae-f80e24c6b7be",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2220.078125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "30bd4122-7ceb-4b5b-ab7a-7c7faca37441",
+      "text": "Horizon Events",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2260.078125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "ea8dd198-91df-4a25-9c33-a1d569744a44",
+      "text": "contracts between HE and clients",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2327.2734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "af0657ad-2757-4147-bfa2-9c1f9ec08084",
+      "text": "contracts for collaborative events",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2367.2734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "eb56f488-006f-4fcc-a0ae-76e32002a152",
+      "text": "collaborative workshops",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2407.2734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f9610958-9503-49fc-a05c-04aecdd176eb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2447.2734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4168c7a3-4822-4dfb-8c13-331bf5d2a599",
+      "text": "VAISU 2024 example\nroles\nspeakers\nparticipants\nhosts team\nevent management team",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2487.2734375,
+        "width": 720,
+        "height": 240
+      }
+    },
+    {
+      "block_id": "935a05eb-0298-49ac-a6a9-0c83ca1e0f75",
+      "text": "roles\nspeakers\nparticipants\nhosts team\nevent management team",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2521.2734375,
+        "width": 684,
+        "height": 200
+      }
+    },
+    {
+      "block_id": "65863db8-7ecd-4a71-bcd1-6632f12e5b95",
+      "text": "speakers",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 2555.2734375,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9264f898-d7e6-4152-b5fb-82bce805e798",
+      "text": "participants",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 2595.2734375,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0e1143b6-9683-45fe-991a-b9cfc9c123d3",
+      "text": "hosts team",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 2635.2734375,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "89681b2c-394f-452b-9714-35f874e6f35b",
+      "text": "event management team",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 2675.2734375,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "80f93c94-d48b-414f-a807-1c96db473ea3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2727.2734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b4d2f1a8-0796-47ab-bf36-5f22d6b5fb45",
+      "text": "Matrix Foundation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2767.2734375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "c5684058-c62a-414f-8266-bb02afcc8ae4",
+      "text": "TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2834.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1ef479e4-53cf-4e42-9842-51bfae0345f1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2874.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "10789450-dac5-4d11-88f8-c6784a3ac877",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2914.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17634db5-73ca-4af3-a7df-eef76a6aedc9",
+      "text": "“ecosystem raise”",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2954.46875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "3e79e5ab-3304-487e-927b-7edb1af012d9",
+      "text": "TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3021.6640625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "71a2a224-f010-46f4-a044-5fa8e6649b3c",
+      "text": "funding if outcomes are met",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3061.6640625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b10b232f-861b-4d5f-a1df-11b5280ba8dc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3101.6640625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c597d7df-00fe-4972-bf0b-0d258509b6ec",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3141.6640625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "71f39066-ecb8-42a4-b9e3-848705ac8a4d",
+      "text": "BFI",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3181.6640625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "96604001-e55a-43b7-841b-fd88a939e66c",
+      "text": "TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3248.859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "891c829b-630e-4738-b99c-5af2497b359c",
+      "text": "contracts for allowing for ‘metaprojects’ in a BFI cohort, where multiple projects of the cohorts collaborate together in a broader project.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3288.859375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "ca7cfce5-be59-4a70-955e-7982b4ca8880",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3352.859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f29bb238-67f0-45ec-a56c-38458d994999",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3392.859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8620ada0-02ad-4f7c-a6bf-f7e780183c28",
+      "text": "Great Green Wall of Africa",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3432.859375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "996deddd-df1a-4d56-a028-75c71bbf83b3",
+      "text": "TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3500.0546875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "66bf3495-34a0-4c6c-b358-4b8d1f97aff9",
+      "text": "contribution surface\ndefine a roadmap\nwe have a 5 minutes pitch video for the project\nthe project is to define the contracts using Covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3540.0546875,
+        "width": 720,
+        "height": 160
+      }
+    },
+    {
+      "block_id": "86f28882-41f6-40dc-945f-ee9783c68f53",
+      "text": "define a roadmap",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 3574.0546875,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ee2d0633-84b6-4e5b-b810-569d975b2c8e",
+      "text": "we have a 5 minutes pitch video for the project",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 3614.0546875,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bb297919-549e-423d-9c6c-af6bcc045bf3",
+      "text": "the project is to define the contracts using Covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 3654.0546875,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5998141f-b6fb-414a-9cc0-5c325a33a870",
+      "text": "contracts between ‘developers’ and countries and the coalition",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3700.0546875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "78c96f9a-cbfc-4b6a-9538-2617cdc755a2",
+      "text": "contracts countries",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3740.0546875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2aa21558-fab0-4895-b3df-755c3b90043a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3780.0546875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f7f9b6d2-15a0-44a5-9274-8f5917d2887e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3820.0546875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "18f24a5c-2328-4f49-95c5-da7b6bcdd9a4",
+      "text": "parv’s movie collab",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3860.0546875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "553c63cb-9d2b-4123-987f-f33fd852e04c",
+      "text": "ask for request: please redesign my deck",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3927.25,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "75a17956-7780-4021-ad19-0be7f158e024",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3967.25,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "23683ff6-b6c4-49fd-979b-d314496abb0d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4007.25,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "44323260-4d22-4b7b-8af0-5c2f818dca41",
+      "text": "Ehsan",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4047.25,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "02ea28d1-a726-4365-9ed7-cb3bfb601a67",
+      "text": "2000 items in inventory, merchandising",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4114.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6f6490ca-cf5c-4fa6-aaab-ac03d9648e36",
+      "text": "big painting",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4154.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e06eec76-0086-47e2-8778-280fdaaf4129",
+      "text": "merch designed by art",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4194.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5c5a49c7-c1f3-49cd-9f5f-b9ce17da4571",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4234.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "97ce68cf-0aa3-46b1-887f-5b5d1444f012",
+      "text": "carbon ecosystem",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4274.4453125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "18992eb6-8ff5-478f-8055-8bcbb4a47e87",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4341.640625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c1475ba6-f48a-4304-9746-6cecd6c93330",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4381.640625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "521e3983-8180-45ec-9b18-7b220c13fb40",
+      "text": "IARPA programs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4421.640625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "ab99fc43-48f1-41a3-b8fe-16b32cac5130",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4488.8359375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d4c592d8-f072-4559-a81a-63314f2b9b3b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4528.8359375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "291217ee-2c88-422e-b3b0-844e88238694",
+      "text": "Opportunity Spectrum Related to Re-GenR8",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4568.8359375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "56797342-df73-47bb-b8c8-2aa66acfbcfc",
+      "text": "The ecosystem alliance comprises Re-GenR8 LLC, with partnerships with two other companies, Namastate LLC and OOD LLC.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4636.03125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "3625867f-166c-4e78-b02e-4324cad38079",
+      "text": "There is a presentation and treatment for an episodic television series that has been co-developed by eight individuals with significant experience in the entertainment industry.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4700.03125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "e0a02518-b4e6-430e-a45c-957148988dd0",
+      "text": "The contract states that the three individuals associated with the OOD LLC entity have one year to sell the show to a streaming platform or production company to maintain 50% of the entity, otherwise their percentage goes down to 15% each.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4764.03125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "18c164dd-f072-4802-97c2-b6543be84478",
+      "text": "OOD is offering ownership stake of its platform for those participating in the show, including any streamers that might decide to develop the show. The premise is that items from the show, as well as other items from the brands and designers that are featured on the show, can be listed on the platform for sale.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4852.03125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "1ed996c4-b468-4638-8bbb-a25ba08e13ae",
+      "text": "OOD has received over $1MM in investment, and outsourced technology development company Kiwi Tech owns a $500K note in the company for services rendered in building the first version of the platform.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4964.03125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "5ac6e51a-08af-4843-a5cf-eea05c6ff0e9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5052.03125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8aad3dab-a949-4a9e-93ac-9ea858e2d08e",
+      "text": "Potential Actions to Take (OFFER?)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5092.03125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0b5896fa-9455-446a-b3c8-d2baa9cd8043",
+      "text": "Introduction to Ehsan, PREMISE, possible value spectrum that he uses Namastate for the regenerative materials for their merchandise, OOD could utilize their inventory for their platform as leverage.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5132.03125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "0a86ce53-3f34-4d36-8ad8-12c5c1f930cc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5220.03125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "188d369f-5aa2-46cb-97bf-3e989d3fa3bc",
+      "text": "Opportunity Spectrum Related to Beneficial Biochar",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5260.03125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "2beed9aa-610a-4d33-82e4-27eab65c62f2",
+      "text": "There are two entities, Beneficial Biochar LLC, a Vermont “Blockchain LLC”, which has two joint ventures, one in Alaska with a group called Capital Alaska in partnership with the Knik Tribe. Capital Alaska originally setup the Alaska Permanent Fund (APF), where there is significant interest in creating a modern tokenized version of the APF to avoid issues such as this.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5327.2265625,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "b6ee0d5c-982a-4567-8696-993673cfe21d",
+      "text": "Furthermore, there is a SPV entity called Biochar Locus LLC, created specifically for a partnership with REG-CF crowdfunding platform Raise Green.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5439.2265625,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "7f7e4406-f25c-4c9f-809d-d8708a4c562f",
+      "text": "There is a sponsor company called Intersection Capital that has shown some interest in either investing or licensing the  core technology at one of the locations in Texas operated by one of their portfolio companies called OK Stone Engineering. Additionally, there is another company called Global BioCarbon that can be a development partner, which currently has a location near Las Vegas they are approaching.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5503.2265625,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "cc00ed5e-a11b-4fcb-87a3-05efc0f226df",
+      "text": "There are multiple partner companies for “offtake agreements” in areas such as plastic, rubber, electronics, batteries, and forest services, such as Becks, Alternegy Solutions, Molecular Rebar, and Faster Forests.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5639.2265625,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "17d5f0a7-0b2d-4c18-9b06-b2524758d063",
+      "text": "Opportunity Spectrum Related to Ragtag",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5727.2265625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "abd27aae-1bca-4a21-a17f-35175e4416d0",
+      "text": "There are several highly compelling early stage companies involved in the ecosystem already, namely Disrupt3rs, MetaJax, Novella (currently raising on WeFunder), ECCO, MusicSoul, Arc-H1ve, Kagami, and HRDRV. There are also collaborators from Riot Games, Warner Bros, FINOS, and others.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5794.421875,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "723f5b04-a9c7-4282-8317-726bfcdf72c7",
+      "text": "The organization is being considered as a 501c6 membership organization, with different tiers of membership for community, collaborator, and committer membership levels.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5906.421875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "a1af4cca-49ec-4615-ab84-e21c7af89df8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5970.421875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7cfe5ca2-3858-4eda-8454-3ba808755861",
+      "text": "Covalence Functionality Relative to Above",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6010.421875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "608a3157-8976-415a-934a-5d694ef0311c",
+      "text": "Sealed bid auction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6050.421875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "547466d3-3a84-4c07-9851-adc2c089ee95",
+      "text": "Nash Equilibrium",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6090.421875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e6c64f95-d135-480e-80b4-7613925dd1a5",
+      "text": "Proposed project and collaborative process",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6130.421875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e8ed33c0-559c-4ff1-bd78-6126b61c7961",
+      "text": "E.G. Molecular rebar would potentially acquire the carbon nanotubes in X amount for testing on the track",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6170.421875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "164b00e6-91ce-461b-86d5-0976bb8a2f2a",
+      "text": "Client relationship behind this is Goodyear, also possibly Michelin, representing X dollars, proof points?? Validated claims??",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6234.421875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "fe9a2544-e977-4445-8261-2ee863406699",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6298.421875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2cf62a3e-5a50-4e77-ae83-dc86bdf385d2",
+      "text": "an app for the gifting (offers and asks) of goods in a local context",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6338.421875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "18596b9b-b808-46d3-8a2b-96a278ebd2d7",
+      "text": "wants to give away thing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6405.6171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "45e83a11-c82b-4fdd-9b34-11694b1f2021",
+      "text": "understand local giving practices, cultural nuances, and the social dynamics that influence the gift of goods",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6445.6171875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "39370a1b-36d6-43e1-ace3-61f35ad56154",
+      "text": "wants a thing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6509.6171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "88e4c07b-4948-41ef-8723-4c82c91469b3",
+      "text": "challenge is how other non-monetary types be exchanged in the system, services,",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6549.6171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "19d860cd-c9cb-4908-83c2-c3ab79fd342e",
+      "text": "sharing economy",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6589.6171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "668ac8bf-6fa6-49a1-b0c9-34e4130979a3",
+      "text": "special UX",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6629.6171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f47ce282-e910-4765-82ce-d8819f28a995",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6669.6171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3c6ae374-3610-4808-80a2-5459085b9203",
+      "text": "well-organized giving institution",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6709.6171875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "e5f00e89-90a1-403d-b249-9c60b6fb658b",
+      "text": "facilitating wealth transfer globally",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6776.8125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "eda171fc-1c66-4722-885b-693f1178d2b2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6816.8125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "dfcc971a-bbf4-4f54-aefc-4f0efbf04276",
+      "text": "12 butterflies",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6856.8125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "c16cf39c-1d0a-49e1-a1f6-e3ee4fdcc604",
+      "text": "ESG contracts",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6924.0078125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "59a6541a-073a-496c-a31f-8ad9e3e7393c",
+      "text": "service contract",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6964.0078125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "696cdf06-c021-4d8f-8a04-73acf630b634",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7004.0078125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "47464499-885f-486e-a6d2-9af9a158db59",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7044.0078125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8e3685c0-7f93-4a93-a06a-4d57e1e39004",
+      "text": "next-gen game company",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7084.0078125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "8092726e-ac18-4135-b589-3d64686118e2",
+      "text": "what are the current pain points of the organization, structurally?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7151.203125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3c28b314-c48b-4ea4-9938-844ae48bdac0",
+      "text": "trying to understand the complexity of the ‘next-gen game company’ use case, where the company is actually an open network of contributors, but they also share this massive campus",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7191.203125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "af58cf66-34c0-4518-8161-31a02c42a5aa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7255.203125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "69e21ca1-df4a-476e-9711-8469e22482e3",
+      "text": "workshop",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7295.203125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "b88f130e-fdda-444f-8c82-51d96a00d541",
+      "text": "Collaborative projects",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7362.3984375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "b88f130e-fdda-444f-8c82-51d96a00d541",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7396.3984375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6de9f353-c6f5-4f0b-88dc-ef88ba6eb3c0",
+      "text": "In-house events and community building activities",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7397.3984375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "6de9f353-c6f5-4f0b-88dc-ef88ba6eb3c0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7426.3984375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "45cb3cd4-168d-48b2-93f2-2cad6590db8f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7432.3984375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a8a88802-67ed-4aab-a113-422bc4da6aa4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7472.3984375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2ae2e6df-ff59-47b6-818e-12b692bcf51d",
+      "text": "coworking space",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7512.3984375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "a4dcb750-58f3-4b84-a3a4-70554d2c64b2",
+      "text": "sharing real estate",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7579.59375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "93227b3b-391e-4e39-80b0-11465640b756",
+      "text": "i",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7619.59375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1672da8e-b21e-48d0-9493-341490f051a3",
+      "text": "HΩ contract",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7659.59375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "6b724c78-eaf2-4cb2-856a-9acd66d8f220",
+      "text": "there are open projects in HO",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7726.7890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d0655cd7-58fb-4551-aec7-d15d55c30aee",
+      "text": "call for contributors, in the Covalence app\nGreat Green Wall of Africa collaboration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7766.7890625,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "af58e1fb-c601-42c2-a50d-7006238fed66",
+      "text": "Great Green Wall of Africa collaboration",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 7800.7890625,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d39a2b61-1bd8-4be6-8a0e-a5a8e5cf8a66",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 7840.7890625,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ca229fe9-0da7-4596-bd2d-f0dc9b0fe7d5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7886.7890625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "81486cd1-e387-4dd4-aee9-964f3ea8ab2a",
+      "text": "Commons Economy Roadmap",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7926.7890625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "7dd748de-9455-4dbb-a701-33ed956ec326",
+      "text": "“research partners and trusted networks”",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7993.984375,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=28",
+    "/p/covalenceteam/Metagov-8026589cdf0a470b96f0f0b0e9a28c20?pvs=28",
+    "/p/covalenceteam/Reciprocal-Stakeholding-A-New-Economic-Networking-Primitive-07ae3a19a54145a5991d921f43cd3f8e?pvs=28",
+    "/p/covalenceteam/Prior-work-8fe5ecbdaaa343afb9d4730bbd7b270f?pvs=28",
+    "/p/covalenceteam/Methodology-16db3c8d1d8e41c4a77e2eac9ea98f47?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#3d6035c95f10444d8b6e958e9e791921",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#132d05679a1b48af8e2aefaef1133370",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#c6480411d5a14d7899c10853f1a3fb4e",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#30bd41227ceb4b5bab7a7c7faca37441",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#b4d2f1a8079647abbf365f22d6b5fb45",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#17634db573ca4af3a7dfeef76a6aedc9",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#71f39066ecb842a4b9e3848705ac8a4d",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#8620ada002ad4f7ca6bff7e780183c28",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#18f24a5c23284f4995c5da7b6bcdd9a4",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#443232604d224b7b8af05c2f818dca41",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#97ce68cf0aa346b1887f5b5d1444f012",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#521e3983818045ec9b187b220c13fb40",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#291217ee2c88422eb3b0844e88238694",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#188d369f5aa246cb97bf3e989d3fa3bc",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#17d5f0a70b2d4c189b06b2524758d063",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#2cf62a3e5a504e77ae83dc86bdf385d2",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#3c6ae3743610480880a25459085b9203",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#dfcc971abbf44f54aefc4f0efbf04276",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#8e3685c07f934a93a06a4d57e1e39004",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#69e21ca1df4a476e97118469e22482e3",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#2ae2e6dfff5947b6818e12b692bcf51d",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#1672da8eb21e48d09493341490f051a3",
+    "/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99?pvs=25#81486cd1e3874dd4aee9964f3ea8ab2a",
+    "https://www.kiwitech.com/",
+    "https://www.coindesk.com/markets/2018/05/31/vermont-governor-signs-bill-clearing-way-for-blockchain-companies/",
+    "https://en.wikipedia.org/wiki/Alaska_Permanent_Fund",
+    "https://mustreadalaska.com/jim-crawford-the-people-and-the-permanent-fund/",
+    "https://www.raisegreen.com/",
+    "https://intersectioncapital.com/",
+    "https://okstoneinc.com/"
+  ]
+}

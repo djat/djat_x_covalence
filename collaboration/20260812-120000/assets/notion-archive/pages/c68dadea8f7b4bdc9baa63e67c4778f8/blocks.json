@@ -1,0 +1,642 @@
+{
+  "blocks": [
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "Org admin",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 258,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "dab47020-dfc9-4896-9f2f-e2f4efdac092",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 322,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "10dc931f-0496-4ba5-a025-2efee888a14d",
+      "text": "1) Operating agreement",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 362,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "55ae1001-8a08-4b86-b93b-75ab639b0832",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 402,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "05f70e73-18d1-413c-a3f1-601c0691860f",
+      "text": "2) File Form 8832 (Entity Classification Election): It should be a Partnership. That's because we're multiple members and since I'm from Canada (and potentially other reasons) it can't be a S corp. https://www.irs.gov/forms-pubs/about-form-8832",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 442,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "64c59955-e142-4455-9880-77af39b7d239",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 530,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "04dcf3dd-14ce-41d9-bcb1-3b6e95d5f207",
+      "text": "3) Opening up bank account",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 570,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "302e7e18-e039-4104-8185-75e7090f9d72",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 610,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3b928c79-e91f-485a-a933-43c4e4e58b66",
+      "text": "4) Keep proper records",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 650,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "06cc0e52-c8da-44f2-9438-72c41b897c6d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 690,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2fa6e956-4648-4ff5-a822-0ff7c36bfde4",
+      "text": "5) In terms of tax filings, that entails at least that income and expenses are reported on Form 1065, and individual partners report their share on Schedule K-1.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 730,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "f268064a-7642-45a0-b429-50e92424ffea",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 794,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "12c9be6b-bb56-4195-b79f-bb9ce8ebf0d0",
+      "text": "Accounting support",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 834,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "555957e9-f2d4-4e55-aa95-1347d18a2d62",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 874,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8876f60e-7455-4c36-ada5-821d704f6c85",
+      "text": "incorporation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 914,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "6835d86e-a35b-44d9-bdd8-76036b29402b",
+      "text": "wyobiz.wyo.gov​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 981.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "aed738da-b8d5-4a75-b701-dc9063d25d41",
+      "text": "CovalenceLabs_FilingInfo.pdf\n16.8KB",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1021.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4eaa553d-d1d2-4f5a-94e5-2755547f8e9f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1061.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "631b8b80-3f77-4800-a844-3b169a9a658e",
+      "text": "references",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1101.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "278c7a7c-65b1-4087-b038-ad0989583d02",
+      "text": "https://www.irs.gov/businesses/partnerships",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1168.390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "278c7a7c-65b1-4087-b038-ad0989583d02",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1202.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "bb7d93af-f62e-40a4-9d99-3ff7110ae5c4",
+      "text": "https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1203.390625,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "bb7d93af-f62e-40a4-9d99-3ff7110ae5c4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1256.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d02791a5-166b-4c48-87ba-f039aa4f9429",
+      "text": "https://www.irs.gov/instructions/i1065",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1257.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d02791a5-166b-4c48-87ba-f039aa4f9429",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1286.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a5fd1c51-2575-4333-9a44-b34f332a683f",
+      "text": "https://www.irs.gov/forms-pubs/about-form-1065",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1287.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a5fd1c51-2575-4333-9a44-b34f332a683f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1316.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "cfb1f33e-4fbf-4844-8681-211e365aa67b",
+      "text": "https://www.irs.gov/forms-pubs/about-form-8832",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1317.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "cfb1f33e-4fbf-4844-8681-211e365aa67b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1346.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "12d0437a-8025-4da3-b4aa-760072bb554c",
+      "text": "https://www.irs.gov/businesses/small-businesses-self-employed/llc-filing-as-a-corporation-or-partnership",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1347.390625,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "12d0437a-8025-4da3-b4aa-760072bb554c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1400.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5b8df1bd-06a8-4749-9688-6c4483739667",
+      "text": "https://www.irs.gov/individuals/international-taxpayers/partnership-withholding",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1401.390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "5b8df1bd-06a8-4749-9688-6c4483739667",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1430.390625,
+        "width": 682,
+        "height": 0
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=28",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=28",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=28",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=28",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "https://www.irs.gov/forms-pubs/about-form-8832",
+    "https://wyobiz.wyo.gov/Business/FilingDetails.aspx?eFNum=113135218088077066120140028126090155224217211221",
+    "https://www.irs.gov/businesses/partnerships",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc",
+    "https://www.irs.gov/instructions/i1065",
+    "https://www.irs.gov/forms-pubs/about-form-1065",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/llc-filing-as-a-corporation-or-partnership",
+    "https://www.irs.gov/individuals/international-taxpayers/partnership-withholding"
+  ]
+}

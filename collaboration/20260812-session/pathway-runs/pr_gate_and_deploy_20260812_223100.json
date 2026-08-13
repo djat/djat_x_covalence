@@ -1,0 +1,33 @@
+{
+  "schema": "pathway-run/1.0",
+  "pathway_run_id": "pr_gate_and_deploy_20260812_223100",
+  "pathway_id": "Covalence.Portal.GateAndDeploy@v1",
+  "status": "completed",
+  "parent_run": "pr_session_20260812_210400",
+  "started_at": "2026-08-13T04:31:00Z",
+  "completed_at": "2026-08-13T04:44:00Z",
+  "inputs": {
+    "asks": [
+      "password landing page and deploy to Cloudflare free tier",
+      "authenticate browser session to Cloudflare for wrangler",
+      "open external browser not IDE browser",
+      "deploy to Cloudflare"
+    ],
+    "project_name": "covalence-ecosystem-portal",
+    "pass_sha256": "220f32adc2f0c9366c79e5393a3c759b46f3d0112789a0fdcdcf8f0f66a032bb"
+  },
+  "outputs": {
+    "pages_url": "https://covalence-ecosystem-portal.pages.dev/",
+    "preview_url": "https://60d91062.covalence-ecosystem-portal.pages.dev",
+    "artifacts": [
+      "tools/portal/cf-pages/index.html",
+      "tools/portal/cf-pages/functions/_middleware.js",
+      "tools/portal/cf-pages/wrangler.toml",
+      "tools/portal/pack_cf_pages.py"
+    ]
+  },
+  "honesty": [
+    "Password plaintext is not stored in this run. Hash only, in middleware.",
+    "Wrangler OAuth is on the operator machine, not in this repository."
+  ]
+}

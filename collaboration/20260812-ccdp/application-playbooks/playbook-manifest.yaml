@@ -1,0 +1,122 @@
+manifest_version: "1.0"
+playbook_id: Covalence.Valuation.CCDP@v1
+channel: djat-ccdp-20260812
+display_name: "Collaborative Contribution Distribution Protocol"
+conformance_target: S
+
+authors:
+  credit: equal
+  order:
+    - Linc Gasking
+    - David Thomson
+    - Natalia Velez
+    - Orpheus Lummis
+
+thesis: >
+  Transfer-pricing-inspired valuation for collaborative projects: role baselines,
+  KL surprise quantification, Bayesian qualitative adjustment, iterative benchmark
+  refinement. Composes with Covalence CoTable waterfall and allocation strategies.
+
+source_document:
+  path: reference/CCDP.pdf
+  sha256: "4bd48bd16fae2e0be264bc067b6c53e99e64b71a9aa7147561eb3d3472a56123"
+  pages: 15
+
+notion_page_id: "88e141464be94c0f82d7514f50590eda"
+
+chapters:
+  - id: ccdp.01-introduction
+    title: "Chapter 1 · Introduction"
+    mode: NARRATIVE
+    conformance_level: M
+    prerequisites: []
+    pathway_refs: []
+    note: "Transfer pricing + information theory motivation"
+
+  - id: ccdp.02-baseline
+    title: "Chapter 2 · Baseline contributions"
+    mode: NORMATIVE
+    conformance_level: S
+    prerequisites: [ccdp.01-introduction]
+    pathway_refs: [Covalence.Valuation.CCDP.Baseline@v1]
+    note: "Industry benchmarks as probability distributions per role"
+
+  - id: ccdp.03-kl-surprise
+    title: "Chapter 3 · KL surprise quantification"
+    mode: NORMATIVE
+    conformance_level: S
+    prerequisites: [ccdp.02-baseline]
+    pathway_refs: [Covalence.Valuation.CCDP.KLSurprise@v1]
+    note: "Divergence from baseline measures contribution novelty"
+
+  - id: ccdp.04-bayesian
+    title: "Chapter 4 · Bayesian qualitative adjustment"
+    mode: NORMATIVE
+    conformance_level: S
+    prerequisites: [ccdp.03-kl-surprise]
+    pathway_refs: [Covalence.Valuation.CCDP.BayesianAdjust@v1]
+    note: "Peer review, expert opinion, audience signals"
+
+  - id: ccdp.05-implementation
+    title: "Chapter 5 · Implementation pipeline"
+    mode: NORMATIVE
+    conformance_level: S
+    prerequisites: [ccdp.04-bayesian]
+    pathway_refs: [Covalence.Valuation.CCDP@v1]
+    note: "Compose baseline + KL + Bayesian → allocation weights"
+
+  - id: ccdp.06-benchmark-transition
+    title: "Chapter 6 · Benchmark transition"
+    mode: NORMATIVE
+    conformance_level: S
+    prerequisites: [ccdp.05-implementation]
+    pathway_refs: [Covalence.Valuation.CCDP.BenchmarkTransition@v1]
+    note: "Industry → project-specific baselines over time"
+
+  - id: ccdp.07-case-studies
+    title: "Chapter 7 · Case studies (general)"
+    mode: NARRATIVE
+    conformance_level: M
+    prerequisites: [ccdp.05-implementation]
+    pathway_refs: []
+
+  - id: ccdp.08-case-study-genai
+    title: "Chapter 8 · Case study: GenAI / ML"
+    mode: EXAMPLE
+    conformance_level: M
+    prerequisites: [ccdp.07-case-studies]
+    pathway_refs: []
+
+  - id: ccdp.09-challenges
+    title: "Chapter 9 · Challenges and limitations"
+    mode: NARRATIVE
+    conformance_level: M
+    prerequisites: [ccdp.05-implementation]
+    pathway_refs: []
+
+  - id: ccdp.10-future
+    title: "Chapter 10 · Future directions"
+    mode: NARRATIVE
+    conformance_level: M
+    prerequisites: [ccdp.09-challenges]
+    pathway_refs: []
+
+  - id: ccdp.11-conclusion
+    title: "Chapter 11 · Conclusion"
+    mode: NARRATIVE
+    conformance_level: M
+    prerequisites: [ccdp.10-future]
+    pathway_refs: []
+
+  - id: ccdp.12-appendix
+    title: "Appendix · Python architecture"
+    mode: NORMATIVE
+    conformance_level: M
+    prerequisites: [ccdp.05-implementation]
+    pathway_refs: []
+    note: "Reference PDF appendix only: not vendored as live code"
+
+genesis_crosswalk:
+  bundle: collaboration/20260812-120000
+  channel: djat-covalence-20260812
+  sdg_nodes: [ccdp_protocol, collaborative_ownership, fhe_valuation, allocation_strategies]

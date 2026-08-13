@@ -1,0 +1,6 @@
+fixture_id: NT-7
+book_id: COVALENCE_DAO_CONTRIBUTION_ISSUE@v1
+asserts: Primary domain pathway failure case
+expect: failure case
+inherits: applications/_shared/fixtures/NT-7.yaml
+pathway: DAO.Worklog.Submit@v1

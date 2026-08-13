@@ -1,0 +1,366 @@
+{
+  "blocks": [
+    {
+      "block_id": "089f0c59-d76d-4664-8642-cbd9226b7f37",
+      "text": "AI for institutions",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7086a95d-29ed-4f7a-bb98-7f2eab7f9773",
+      "text": "mercury software stack study",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0e41ec8c-fc82-4061-85d5-aca93d98664c",
+      "text": "High Level Design Goals and System Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "31693eb6-a92e-4d45-ad99-23e7617e424b",
+      "text": "Clerkly Handbooks",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "40db2a1c-9d1b-4671-bc36-2a13868d5d0c",
+      "text": "Events tracker",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "089f0c59-d76d-4664-8642-cbd9226b7f37",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "089f0c59-d76d-4664-8642-cbd9226b7f37",
+      "text": "AI for institutions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "364d56cf-110e-45c7-9d64-bb74e6cded46",
+      "text": "https://www.ai4institutions.com/",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "06fcb2ac-03f9-4cee-a884-aebad01030a6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "36ae4508-d8c4-4d62-ad0e-0628c9b0395a",
+      "text": "https://www.ai4institutions.com/project-cards/blog-post-title-one-atyj7-p9zde-e4sa5-4lz4j-amdck-ta336",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 300,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "075789b3-3042-431c-9dfa-5f57633197af",
+      "text": "https://www.ai4institutions.com/project-cards/blog-post-title-one-atyj7-p9zde-e4sa5-4lz4j-amdck-eyhcf",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 359,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "cd6be3dd-54aa-4bd1-a7be-e37b4ea730d4",
+      "text": "https://www.ai4institutions.com/project-cards/blog-post-title-one-atyj7-p9zde-e4sa5-4lz4j-amdck-4jrzp",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 413,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "5d47978e-58ca-4109-afba-d8bb569d10af",
+      "text": "https://www.ai4institutions.com/project-cards/blog-post-title-one-atyj7-p9zde-e4sa5-4lz4j-amdck-p75bk",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 467,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "4c6a993a-4311-4e54-b4ed-d3fd3aee9650",
+      "text": "https://www.ai4institutions.com/project-cards/blog-post-title-one-atyj7-p9zde-e4sa5-4lz4j-amdck-6rzy6",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 521,
+        "width": 720,
+        "height": 59
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/AI-for-institutions-089f0c59d76d46648642cbd9226b7f37?pvs=28",
+    "/p/covalenceteam/mercury-software-stack-study-7086a95d29ed4f7abb987f2eab7f9773?pvs=28",
+    "/p/covalenceteam/High-Level-Design-Goals-and-System-Overview-0e41ec8cfc82406185d5aca93d98664c?pvs=28",
+    "/p/covalenceteam/Clerkly-Handbooks-31693eb6a92e4d45ad9923e7617e424b?pvs=28",
+    "/p/covalenceteam/Events-tracker-40db2a1c9d1b4671bc362a13868d5d0c?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "https://www.ai4institutions.com/",
+    "https://www.ai4institutions.com/project-cards/blog-post-title-one-atyj7-p9zde-e4sa5-4lz4j-amdck-ta336",
+    "https://www.ai4institutions.com/project-cards/blog-post-title-one-atyj7-p9zde-e4sa5-4lz4j-amdck-eyhcf",
+    "https://www.ai4institutions.com/project-cards/blog-post-title-one-atyj7-p9zde-e4sa5-4lz4j-amdck-4jrzp",
+    "https://www.ai4institutions.com/project-cards/blog-post-title-one-atyj7-p9zde-e4sa5-4lz4j-amdck-p75bk",
+    "https://www.ai4institutions.com/project-cards/blog-post-title-one-atyj7-p9zde-e4sa5-4lz4j-amdck-6rzy6"
+  ]
+}

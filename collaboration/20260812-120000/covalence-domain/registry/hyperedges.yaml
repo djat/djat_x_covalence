@@ -1,0 +1,61 @@
+# Covalence SDG: intra-SDG hyperedges
+
+registry_version: "1.0"
+sdg_domain: covalence
+
+hyperedges:
+  - id: he_ownership_privacy_prize
+    label: "Ownership × Privacy × Prize stack"
+    nodes: [collaborative_ownership, fhe_valuation, prize_mechanisms]
+    desc: >
+      The Covalence thesis: collaborative ownership table, FHE private valuation,
+      and prize allocation contracts form one inseparable stack. Attribution only.
+
+  - id: he_stakeholder_corpus
+    label: "Stakeholder × Corpus fabric"
+    nodes: [stakeholder_roster, prior_art_corpus, public_website, notion_knowledge_base]
+    desc: >
+      Collaborators, prior-art URL index, public website, and Notion archive
+      index: four surfaces of the same attribution fabric. No IP encoded here.
+
+  - id: he_institutional_bridge
+    label: "Institutional × Emergence bridge"
+    nodes: [institutional_topology, sealed_emergence_bridge, collaborative_ownership]
+    desc: >
+      JDA→SPV topology (Wainstein diagram) meets Sealed Emergence operational
+      proof plane. Value streams remain designed, not proved.
+
+  - id: he_ccdp_valuation
+    label: "CCDP valuation stack"
+    nodes: [ccdp_protocol, collaborative_ownership, fhe_valuation, allocation_strategies]
+    desc: >
+      CCDP protocol composes CoTable ownership, optional FHE private inputs,
+      and allocation strategy selection. Authors: Gasking, Thomson, Velez.
+
+  - id: he_novella_media
+    label: "Novella × Covalence media stack"
+    nodes: [novella_media_bridge, collaborative_ownership, ccdp_protocol, sealed_emergence_bridge]
+    desc: >
+      Editorial spine (OTIO, technique commons, Media Bundle) hash-linked to
+      CoTable/CCDP economic spine and Ember dual-release. No repo merge.
+
+  - id: he_playbook_compose
+    label: "Playbook × Mechanism compose"
+    nodes: [application_playbooks, application_substrate, mechanism_institute, artlery_compose, ccdp_protocol]
+    desc: >
+      Eighteen crystals sit on the application substrate, search/compose 128
+      MI slugs, and evaluate through Artlery DynamicMechanism onto CCDP.
+
+  - id: he_reference_dual_index
+    label: "Wiki × CSV dual index"
+    nodes: [reference_catalog, notion_knowledge_base, prior_art_corpus]
+    desc: >
+      Two unjoined outbound indexes (overlap 0) collapse into one catalog of
+      362 URLs. Structural merge only: no cross-walk of links yet.
+
+  - id: he_product_surface
+    label: "Product × prototype surface"
+    nodes: [covalence_products, public_website, prize_mechanisms, code_prototypes]
+    desc: >
+      Live Covalence hosts and prize contracts sit beside 42 GitHub prototypes
+      extracted from the reference catalog.

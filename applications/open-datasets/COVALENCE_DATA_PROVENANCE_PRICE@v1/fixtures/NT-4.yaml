@@ -1,0 +1,10 @@
+fixture_id: NT-4
+book_id: COVALENCE_DATA_PROVENANCE_PRICE@v1
+asserts: Compose recipe succeeds in applicable_contexts
+expect: compose succeeds
+inherits: applications/_shared/fixtures/NT-4.yaml
+pathway: Covalence.Mechanism.Compose@v1
+compose_recipe: retroactive-dataset-royalty
+applicable_contexts:
+- dataset-publish
+- retroactive-valuation

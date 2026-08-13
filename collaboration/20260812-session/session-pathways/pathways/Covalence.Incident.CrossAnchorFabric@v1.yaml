@@ -1,0 +1,47 @@
+domain: Covalence
+subdomain: Incident
+action: CrossAnchorFabric
+version: 1
+channel: djat-covalence-20260812-session
+display_name: "Cross-anchored incident response fabric"
+autonomy_band: A2
+boundary_class: synthesis
+
+description: >
+  Ship CALM encodings and a two-peer tabletop so incidents can be
+  reported into the context where they emerged, with remediation visible
+  against core anchor collaboration bundles. Ember pathway and sidecar
+  live in sister repos. Covalence pins the fabric on ANCHOR_LEDGER and
+  the portal Fabric tab. Does not mutate sealed Ember 20260807 or
+  hypergraph 20260716.
+
+technique_lineage:
+  - Ember.Analysis.IncidentHonor@v1
+  - Hypergraph.Incident.HonorResponse@v1
+  - Hypergraph.Incident.PrivateReport@v1
+
+honesty:
+  - "Not a live TEE. Not the live CAIM API. Synthetic CAIM-shaped stub only."
+  - "EXP-CALM-2 was run against the tabletop package, not production incident traffic."
+
+steps:
+  - agent_id: ember
+    order: 1
+    skill: add_incident_honor_pathway_and_calm
+  - agent_id: ember
+    order: 2
+    skill: run_two_peer_tabletop
+  - agent_id: hypergraph
+    order: 3
+    skill: assemble_sidecar_without_mutating_seal
+  - agent_id: covalence
+    order: 4
+    skill: pin_anchor_ledger_and_portal
+
+output_contract:
+  ember_sidecar: string
+  hypergraph_sidecar: string
+  anchor_ledger_pins: string
+  exp_calm_2: string
+
+tags: [covalence, incident, fabric, calm, ember]

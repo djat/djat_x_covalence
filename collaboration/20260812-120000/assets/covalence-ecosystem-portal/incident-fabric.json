@@ -1,0 +1,289 @@
+{
+  "title": "Incident response fabric",
+  "subtitle": "Honor a private incident into the collaboration bundle it emerged from. Nobody sees raw logs.",
+  "persona": "Hypergraph.PrivateIncidentFabric@v1 · Ember.Analysis.IncidentHonor@v1 · local tabletop",
+  "catalogued": "2026-08-13",
+  "fit": "Report into the bundle digest the incident emerged from. All parties to that bundle see the same derived honor and remediation. Raw logs and payloads never enter the shared facet. The public observatory stays CAIM-shaped and open_derived; sealed evidence stays consent_required.",
+  "why_lede": "This tab sits next to GSAI because Horizon Omega already runs a public Canadian AI incident observatory (CAIM) and a seminar series that asks for quantitative safety certificates (GSAI). GSAI currently treats the humans, labs, and tools around the model as social infrastructure. This fabric is the missing proof object for that layer: a curated community can honor a near-miss into the collaboration it came from, share the technique, and keep the incident sealed.",
+  "honesty": "Local offline-verifiable tabletop. Not a live CAIM API. Not a live TEE. Not a deployed ANALYSIS_ID. Not a copy of CAIM's 35 incidents. EXP-CALM-2 PASS on the Ember incident-honor ledger.",
+  "context": {
+    "why_here": {
+      "title": "Why this is here",
+      "lede": "Covalence is a collaborative-ownership graph: CoTable, CCDP, Prizes. People already split contribution under a privacy floor. When something goes wrong in that graph (a valuation leak pattern, a silent strategy swap, a near-miss on sealed rates), the response cannot be a mailing list dump and cannot be a single operator's private notes. It has to land in the same cryptographically anchored world the work came from, so every party to that bundle sees the same derived honor, and nobody sees raw logs.",
+      "body": [
+        "GSAI (Guaranteed Safe AI seminars, horizonomega.org/seminars/gsai) asks for a triad: a world model of how an AI affects the outside world, a safety spec, and a verifier. Most of the 17 talks instantiate that triad on models, controllers, or generated code. This portal instantiates a parallel triad on collaboration itself: the world of the run (who submitted what, under which egress), the spec of the procedure (a versioned Pathway), and an offline-checkable verifier (bundle seals, Ember ledger, CALM flow ≡ evidence).",
+        "CAIM (Canadian AI Incident Monitor, caim.horizonomega.org) is already the public half of aviation's pattern: a civil-society observatory that can inform a future statutory reporter without dissolving into it. Aviation did not stop at the Transportation Safety Board. It also built confidential near-miss systems (ASRS-shaped) so operators could report without turning every filing into liability theatre. This fabric is that confidential complement, designed for AI collaborations rather than aircraft."
+      ]
+    },
+    "community": {
+      "title": "Collaboration and curated community",
+      "lede": "An incident response fabric is not a scrape and not a try-all explorer. It is a curated community that already shares a collaboration bundle, plus a ceremony that lets them ask each other for help without opening trees.",
+      "roles": [
+        {
+          "name": "The collaboration",
+          "text": "A sealed Covalence (or Ember, or hypergraph) bundle is the world. Parties already agreed CoTable weights, CCDP baselines, prize strategies, or playbook crystals. An incident that emerges here is reported back here. Attribution split, playbook digest, and containment confirmation become facts in that world. The roster is the community; the digest is the membership test."
+        },
+        {
+          "name": "The ask, not the crawl",
+          "text": "Honor is Plaut-shaped: while you have this incident open, can you confirm this response pattern? It is mentor-query inside the network, not a search over private shards. Curated means the people you may ask are the people already on the bundle, not the open web and not CAIM's 35 public rows used as a training scrape."
+        },
+        {
+          "name": "Technique, not the incident",
+          "text": "Collective defense wants disclosure. The privacy floor forbids raw leakage. The designed resolution is aviation's: share the response pattern and the attribution split; keep logs, payloads, and victim identifiers inside the sealed packet. A curated community metabolizes near-misses as playbooks. It does not become a second observatory that republishes harm."
+        },
+        {
+          "name": "Non-delegable honor",
+          "text": "Two peers co-sign release (A0). Neither reads content before both sign. That is curated judgment, not a model slot and not a forum upvote. Lit-shaped: human gates are physics (key arithmetic, dual CosignRelease), not a policy PDF. Welfare-seminar consciousness claims stay off this tab."
+        }
+      ]
+    },
+    "caim": {
+      "title": "CAIM: what it is, what it could be",
+      "is": [
+        "Horizon Omega's Canadian AI Incident Monitor, in pilot: 35 incidents, 36 hazards, 85 entities, 20 systems. Bilingual. Canada nexus. Public sources. LLM-assisted triage with mandatory human review.",
+        "It separates incidents from hazards, tracks governance responses, and uses verification status Reported / Corroborated / Confirmed. It refuses victim PII. It does not regulate, adjudicate, or assign liability.",
+        "Its own about page cites aviation: a future statutory reporter (TSB-shaped) plus a permanent civil-society layer and confidential near-miss reporting. OECD AIM, AIID, and AIAAIC are the international layer it complements, not a corpus this portal copies."
+      ],
+      "could": [
+        "A public card for every derived honor: hazard class and corroboration only, query_policy open_derived, no victim PII. The private chain keeps sealed_evidence_ref consent_required. Conservative P(harm) (Bengio-shaped) gets structured evidence without a new Bayesian oracle and without a Mila repo pin.",
+        "Insurers who want to underwrite AI rather than exclude it could take Level-3 evidence: attributed playbook digest, containment confirmation, dual CosignRelease. They never receive logs. That pathway is designed, not shipped.",
+        "A working-group script that walks one synthetic incident through both pipes (R&D vector 2). The private pipe now has a local ledger (this tab). The public join remains a script, not a live CAIM API and not a copy of the 35-incident corpus.",
+        "Ω Labs (3813 Saint-Denis) as the physical venue for the next tabletop. AI Safety Montréal (1,600+) as the field-building audience. Neither is claimed as endorsement."
+      ],
+      "not": "Not a live CAIM API from this portal. Not OECD/AIID ingest. Not training on CAIM victim data. Not a claim that HΩ has adopted this fabric."
+    },
+    "gsai": {
+      "title": "GSAI: what it is, what it could be",
+      "is": [
+        "Guaranteed Safe AI seminars under Horizon Omega, accelerating Dalrymple, Barnett, and Barrett's Towards Guaranteed Safe AI agenda (arXiv 2405.06624). Seventeen talks from April 2024 to May 2026. World model, safety spec, verifier.",
+        "On this stack the world model of the run is the categorical domain substrate: Shared Domain Graphs, pathway triples, sealed bundles. An incident is reported into that world by digest. That does not replace a physics world model of how an AI affects the outside world. It is the collaboration-layer world GSAI currently treats as given.",
+        "Safe-learning talks already name the shape: Plaut (ask-for-help under irreversible dynamics), Sefas (synthesized gatekeepers). This fabric is those shapes as an operational ceremony: HonorResponse is the ask; empty-egress plus AssertPublishable is the gate. No CHAI or Sefas code is imported."
+      ],
+      "could": [
+        "Seminar-grade research starting point: certificates that humans and AIs collaborated under a pinned procedure, a privacy floor, and a governed update, and that those certificates survive the next change (DUPL). Not a substitute for guaranteeing the model is safe.",
+        "GSAI speaker labs co-authoring Train.* so the first specialist models are trained on allowlisted class C context that this loop produces (emerged playbook digests, not unpublished notes, not victim data). Invitation lives on the GSAI tab. Not sent until Orpheus sends it.",
+        "A groundable slice of Kaufmann/Gaia: federated technique-sharing with a privacy floor, not a planetary oracle. Cite only until federation is wired.",
+        "Process-side counterpart to Barrett / GasStationManager / Ehrenborg artifact-side proofs: when the model or the tool policy moves, the collaboration certificate must move with it, or the last proof is stale."
+      ],
+      "not": "Not model-level guaranteed-safe AI. Not conversational catastrophe proofs. Not Control Hackathon tracks. Not a physics world model. Formal-verification cluster stays cite-only on this tabletop."
+    }
+  },
+  "loop": [
+    {
+      "id": "seal",
+      "step": "1 Seal",
+      "pathway": "Hypergraph.Incident.PrivateReport@v1 step 1 · Ember.Ceremony.SubmitSealed@v1",
+      "exchanged": "PSEC1 sealed packet digest. Derived incident_class and threat_classification only.",
+      "never": "Raw logs, payloads, victim identifiers.",
+      "gsai": "Sefas-shaped gate: empty-egress compare-only is the intended host. v1 ran the ledger locally."
+    },
+    {
+      "id": "report",
+      "step": "2 Private report",
+      "pathway": "Hypergraph.Incident.PrivateReport@v1",
+      "exchanged": "In-network ask: while you have this incident open, can you confirm this response pattern?",
+      "never": "The incident tree. Corpus rows. CAIM victim PII.",
+      "gsai": "Plaut-shaped ask-for-help. No try-all exploration on private shards."
+    },
+    {
+      "id": "honor",
+      "step": "3 Honor",
+      "pathway": "Hypergraph.Incident.HonorResponse@v1 compose_external Ember.Analysis.IncidentHonor@v1",
+      "exchanged": "Derived honor record. Dual CosignRelease (A0). Ledger root plus report digest committed first.",
+      "never": "Either peer reading content before both co-sign.",
+      "gsai": "Non-delegable human judgment. Same family as Lit compiled gates, not Welfare-seminar consciousness claims."
+    },
+    {
+      "id": "emerge",
+      "step": "4 Emerge",
+      "pathway": "security:attributed_playbook digest on the Reporting Chain",
+      "exchanged": "Playbook digest, containment confirmation digest, attribution split. context_links back to the bundle.",
+      "never": "Merged incident corpora. Playbook builds can later EmergenceCompare without opening trees.",
+      "gsai": "Kaufmann/Gaia slice: federated technique-sharing, not a planetary oracle."
+    }
+  ],
+  "tabletop": {
+    "fixture": "Covalence-channel contribution-valuation near-miss",
+    "incident_class": "contribution-valuation-near-miss",
+    "threat_classification": "valuation-leak-pattern",
+    "verdict": "honored",
+    "analysis_id": "22e86611483fdab4ee4034475e0e39e9d06876890c0ad04fb4c2a000be2d87f5",
+    "report_digest": "4fa6ee954ec3f5480d72dae539a7cfd381cc96fcbb2df74974daa86a7f009feb",
+    "ledger_root": "bb0659ce4be37b7c2b8042b68cb105d3a52bab80885cdb461ec409d4cfef93cb",
+    "anchor_digest": "4f202ed703fe5219d0ea4a9f36aa110352d2faab6373e4bff0e1588d9e8d875c",
+    "exp_calm_2": "PASS",
+    "emerged_in": {
+      "repo": "djat_x_covalence",
+      "channel": "djat-covalence-20260812",
+      "bundle_root_hash": "f2497bfc05ec8c01362a2a38fe99a4c73abf855ff2dd39899e5dbc7fbf4022b4",
+      "book_id": "COVALENCE_APPLICATION_SUBSTRATE@v1",
+      "pathway_triple": "Covalence.Valuation.CCDP@v1",
+      "sdg_node": "ccdp_protocol"
+    },
+    "remediation": {
+      "response_pattern_id": "security:attributed_playbook",
+      "attribution_split": "equal"
+    },
+    "caim_stub": {
+      "stub_id": "caim-stub-synthetic-001",
+      "hazard_class": "data-leakage",
+      "corroboration": "Reported",
+      "query_policy": "open_derived"
+    },
+    "peers": ["peer a", "peer b"],
+    "ledger": [
+      { "n": 1, "pathway": "Ember.Vault.GenerateIdentity@v1", "step": "ledger_genesis" },
+      { "n": 2, "pathway": "Ember.Ceremony.Create@v1", "step": "pin_parties" },
+      { "n": 3, "pathway": "Ember.Ceremony.SubmitSealed@v1", "step": "submit_sealed" },
+      { "n": 4, "pathway": "Ember.Vault.Open@v1", "step": "open_analysis_only" },
+      { "n": 5, "pathway": "Ember.Analysis.IncidentHonor@v1", "step": "assemble_honor" },
+      { "n": 6, "pathway": "Ember.Privacy.RedactReport@v1", "step": "redact" },
+      { "n": 7, "pathway": "Ember.Privacy.AssertPublishable@v1", "step": "audit" },
+      { "n": 8, "pathway": "Ember.Ceremony.Commit@v1", "step": "commit" },
+      { "n": 9, "pathway": "Ember.Ceremony.CosignRelease@v1", "step": "cosign" },
+      { "n": 10, "pathway": "Ember.Ceremony.Serve@v1", "step": "serve" }
+    ],
+    "context_links": [
+      { "relation": "emerged_in_bundle", "query_policy": "consent_required", "digest": "f2497bfc05ec8c01362a2a38fe99a4c73abf855ff2dd39899e5dbc7fbf4022b4" },
+      { "relation": "sealed_evidence_ref", "query_policy": "consent_required", "digest": "57e371d1e43c21a38266658fd3f9f41cb920b1f95aed6d1f8a305d35252b8bc7" },
+      { "relation": "caim_public_stub", "query_policy": "open_derived", "digest": "ec74bf26c4fda9f08ca5a719d3204d7b76e2435cb4f18a3d83d7293444ccb44f" },
+      { "relation": "incident_fabric_technique", "query_policy": "open_derived", "digest": "05d7de3f9aa1c3d71341fc9929b5e2e43834a09893c58b7deeff34a21b0e9067" },
+      { "relation": "cross_bundle_anchor", "query_policy": "open_derived", "digest": "4f202ed703fe5219d0ea4a9f36aa110352d2faab6373e4bff0e1588d9e8d875c" }
+    ]
+  },
+  "pipe": {
+    "public_title": "CAIM-shaped public stub",
+    "public": "Hazard class, Reported / Corroborated / Confirmed, no victim PII. query_policy open_derived. Shape only. Not the live 35-incident corpus and not caim.horizonomega.org as an API.",
+    "private_title": "Private honor chain",
+    "private": "Derived incident_class, sealed_evidence_ref, emerged_in bundle digest, dual CosignRelease. query_policy consent_required on sealed evidence. Privacy audit refuses a log field.",
+    "joint": "Bengio-shaped evidence plumbing: public stub plus private technique accretion. Conservative bounds need structured evidence. This tabletop is that dual-pipe without pretending we have CAIM's API."
+  },
+  "trackbacks": [
+    {
+      "id": "tb-world",
+      "status": "wired",
+      "from": "emerged_in.sdg_node, pathway_triple, bundle_root_hash on the honor record",
+      "to": "GSAI thesis: categorical domain substrate as evolving world model",
+      "href": "#gsai/thesis",
+      "anchor": "gsai-world",
+      "seminar": null,
+      "why": "The incident is reported into a typed, hash-linked collaboration-layer world. GSAI's world-model slot, on this layer, is that substrate. Not a physics model of how an AI affects the outside world."
+    },
+    {
+      "id": "tb-caim",
+      "status": "wired",
+      "from": "Synthetic CAIM-shaped public stub (open_derived)",
+      "to": "GSAI stack mapping: CAIM × private incident fabric",
+      "href": "#gsai/mapping",
+      "anchor": "gsai-caim",
+      "seminar": null,
+      "why": "Public observatory vs private technique-sharing is the designed dual-pipe. This tab is the private pipe. That GSAI section is the HΩ product join."
+    },
+    {
+      "id": "tb-plaut",
+      "status": "wired",
+      "from": "Honor as ask-in-network, not try-all",
+      "to": "GSAI catalog: Benjamin Plaut, Dec 2025, Safe Learning Under Irreversible Dynamics",
+      "href": "#gsai/catalog",
+      "anchor": null,
+      "seminar": { "when": "2025-12", "speaker": "Benjamin Plaut", "org": "CHAI (Berkeley)" },
+      "why": "HonorResponse is mentor-query shaped. The ceremony is that pattern with a privacy floor. No CHAI code imported."
+    },
+    {
+      "id": "tb-sefas",
+      "status": "wired",
+      "from": "Fail-closed privacy audit; empty-egress intended host",
+      "to": "GSAI catalog: Justice Sefas, Apr 2024, Synthesizing Gatekeepers",
+      "href": "#gsai/catalog",
+      "anchor": null,
+      "seminar": { "when": "2024-04", "speaker": "Justice Sefas", "org": "Independent" },
+      "why": "Ember empty-egress plus AssertPublishable is the deployed gatekeeper for this computation. IncidentHonor inherits it."
+    },
+    {
+      "id": "tb-bengio",
+      "status": "wired",
+      "from": "Public stub + private honor as structured evidence",
+      "to": "GSAI catalog: Yoshua Bengio, Nov 2024, Bayesian oracles and safety bounds",
+      "href": "#gsai/catalog",
+      "anchor": null,
+      "seminar": { "when": "2024-11", "speaker": "Yoshua Bengio", "org": "Mila / Université de Montréal" },
+      "why": "Conservative P(harm) needs structured evidence. Dual-pipe is evidence plumbing, not a new Bayesian oracle. Montréal adjacency is social, not a Mila repo pin."
+    },
+    {
+      "id": "tb-gaia",
+      "status": "cite",
+      "from": "Attributed playbook digest; federated technique-sharing slice",
+      "to": "GSAI catalog: Rafael Kaufmann, Jun 2024, Gaia planetary-scale safety",
+      "href": "#gsai/catalog",
+      "anchor": null,
+      "seminar": { "when": "2024-06", "speaker": "Rafael Kaufmann", "org": "Gaia" },
+      "why": "A groundable slice of Gaia. Do not claim planetary coverage. Designed, not wired: Gaia-scale federation."
+    },
+    {
+      "id": "tb-honesty",
+      "status": "wired",
+      "from": "This tab's honesty chips",
+      "to": "GSAI mapping: wired vs designed-not-wired vs not claimed",
+      "href": "#gsai/mapping",
+      "anchor": "gsai-honesty",
+      "seminar": null,
+      "why": "Same three-row table. Fabric UX shows the working object; GSAI briefing shows how to say it in a seminar room."
+    },
+    {
+      "id": "tb-vector",
+      "status": "wired",
+      "from": "Tabletop package (EXP-CALM-2 PASS)",
+      "to": "GSAI R&D vector 2: CAIM × fabric tabletop",
+      "href": "#gsai/rd",
+      "anchor": "gsai-vectors",
+      "seminar": null,
+      "why": "The vector asked for one synthetic incident through both pipes. The private pipe now has a ledger. The public join remains a working-group script."
+    },
+    {
+      "id": "tb-invite",
+      "status": "wired",
+      "from": "Honor package as first class C context",
+      "to": "GSAI invitation: co-author Train.*",
+      "href": "#gsai/invite",
+      "anchor": null,
+      "seminar": null,
+      "why": "Incident fabric produces class C. Train.* consumes only the allowlist. Distinct objects that share a cryptographically anchored world."
+    },
+    {
+      "id": "tb-formal",
+      "status": "cite",
+      "from": "Process certificates when the pin moves (DUPL on IncidentHonor YAML)",
+      "to": "GSAI mapping: formal verification cluster (Singh, Teuber, Barrett, Ehrenborg, …)",
+      "href": "#gsai/mapping",
+      "anchor": "gsai-mapping-table",
+      "seminar": { "when": "2026-05", "speaker": "Gagandeep Singh", "org": "UIUC" },
+      "why": "Cite only. This tabletop does not certify conversational catastrophe, NN controllers, or Lean proofs. Singh's subject stays on the GSAI tab as a boundary."
+    }
+  ],
+  "pins": [
+    {
+      "plane": "Domain technique",
+      "repo": "poc_shared_domain_hypergraph",
+      "channel": "djat-poc-hypergraph-20260716",
+      "id": "Hypergraph.PrivateIncidentFabric@v1",
+      "hash": "05d7de3f9aa1c3d71341fc9929b5e2e43834a09893c58b7deeff34a21b0e9067",
+      "note": "Sealed July bundle. Untouched. Hash-linked only."
+    },
+    {
+      "plane": "Proof plane",
+      "repo": "djat_x_ember",
+      "channel": "djat-ember-incident-honor-20260813",
+      "id": "Ember.Analysis.IncidentHonor@v1",
+      "hash": "4fa6ee954ec3f5480d72dae539a7cfd381cc96fcbb2df74974daa86a7f009feb",
+      "note": "Local ledger. EXP-CALM-2 PASS. Not a live ANALYSIS_ID."
+    },
+    {
+      "plane": "Emerged-in context",
+      "repo": "djat_x_covalence",
+      "channel": "djat-covalence-20260812",
+      "id": "ccdp_protocol / Covalence.Valuation.CCDP@v1",
+      "hash": "f2497bfc05ec8c01362a2a38fe99a4c73abf855ff2dd39899e5dbc7fbf4022b4",
+      "note": "ASSEMBLED genesis manifest digest. The world this incident was reported into."
+    }
+  ]
+}

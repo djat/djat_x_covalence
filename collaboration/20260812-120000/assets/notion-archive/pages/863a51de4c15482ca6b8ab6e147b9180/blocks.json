@@ -1,0 +1,1110 @@
+{
+  "blocks": [
+    {
+      "block_id": "987d1cad-a936-4aa7-bce2-ca3648c4a220",
+      "text": "Market Design Lessons for ‘Safety First’ Institutional Engineering",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "12af1752-69f9-48c9-9d14-e9fd8b482ac3",
+      "text": "Sardex",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15390bd1-bef8-4301-92f4-77045f8d22b6",
+      "text": "Contract theory",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2a93ce37-d6b4-49aa-a6cc-858075f152ad",
+      "text": "IP framework",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a365b81f-7fd0-40a8-9586-acaab76fc3f4",
+      "text": "Algorithmic Game Theory (Roughgarden lectures)",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "863a51de-4c15-482c-a6b8-ab6e147b9180",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "863a51de-4c15-482c-a6b8-ab6e147b9180",
+      "text": "Mutual credit",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "9920485f-745e-4117-96c2-f1f73d7058f1",
+      "text": "https://www.mutualcredit.services/home",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "56a7e6af-440d-4054-8ada-b549f620a5fd",
+      "text": "https://www.mutualcredit.services/mutual-credit",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 255,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "d154cb24-bff1-49c6-a690-1777e53e9107",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 290,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "011e7248-e4a9-4276-b661-09633dcc8018",
+      "text": "Circular Flow of Income: This concept is central to understanding mutual credit systems. By enabling transactions without traditional currency, mutual credit systems stimulate economic activity within a community by ensuring that purchasing power circulates within the system, potentially increasing the velocity of money and thus supporting local economic development.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 330,
+        "width": 720,
+        "height": 131
+      }
+    },
+    {
+      "block_id": "011e7248-e4a9-4276-b661-09633dcc8018",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 460,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6f9e9d70-9a6e-4a8b-9923-ea031c57f8ce",
+      "text": "Endogenous Money Theory: Mutual credit exemplifies the theory that money can be created within the economy, not just injected from outside by central banks. In mutual credit systems, credit is generated through the act of lending and borrowing among participants, demonstrating a form of endogenous money creation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 461,
+        "width": 720,
+        "height": 102
+      }
+    },
+    {
+      "block_id": "6f9e9d70-9a6e-4a8b-9923-ea031c57f8ce",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 562,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "98a37be3-e2f1-469a-a4f2-ffbd207fb418",
+      "text": "Liquidity Preference Theory: In a mutual credit system, liquidity is created through the network's willingness to extend credit to its members, rather than through the availability of traditional money. This reflects a shift in liquidity preference, where trust and community standing may play a larger role than in conventional financial systems.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 563,
+        "width": 720,
+        "height": 102
+      }
+    },
+    {
+      "block_id": "98a37be3-e2f1-469a-a4f2-ffbd207fb418",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 664,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "eda2d83c-90ae-4f77-8b7a-2ee4d2222382",
+      "text": "Social Capital and Trust: Mutual credit systems rely heavily on trust and social capital. They embody the theory that economic transactions are not merely financial but also social acts, where the relationships and trust between participants facilitate exchange and reduce the need for conventional collateral or creditworthiness assessments.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 665,
+        "width": 720,
+        "height": 107
+      }
+    },
+    {
+      "block_id": "eda2d83c-90ae-4f77-8b7a-2ee4d2222382",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 766,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5a27ee28-3116-416e-bc4d-8d77db8df89c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 772,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "549c71e3-af74-425c-b4a9-aa561f81b40f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 812,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "438befcf-0c45-404c-aec3-c288f03201aa",
+      "text": "Critical Considerations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 852,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "f9e8ede2-5a00-4fb2-934b-261c40695b1a",
+      "text": "Scalability: The ability of a mutual credit system to scale without losing its foundational principles of trust and reciprocity is a subject of ongoing debate. Economic theories concerning network effects and diseconomies of scale are relevant here.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 910,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "f9e8ede2-5a00-4fb2-934b-261c40695b1a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 992,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c6a9c56b-41db-46ce-95a1-7e8eebbc443b",
+      "text": "Stability and Risk Management: Theories of financial stability and risk management are critical, as mutual credit systems must devise mechanisms to mitigate credit risk, ensure liquidity, and prevent defaults, without the backing of a central issuing authority or lender of last resort.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 993,
+        "width": 720,
+        "height": 102
+      }
+    },
+    {
+      "block_id": "c6a9c56b-41db-46ce-95a1-7e8eebbc443b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1094,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "656fdc72-25d1-4f06-ad76-9b2a7e083824",
+      "text": "Regulatory Compliance: The intersection of legal and economic theory is crucial for mutual credit systems, especially in navigating regulatory environments designed for conventional financial institutions. Theories related to the informal economy and regulatory arbitrage may offer insights into how these systems can evolve and integrate with the broader economy.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1095,
+        "width": 720,
+        "height": 107
+      }
+    },
+    {
+      "block_id": "656fdc72-25d1-4f06-ad76-9b2a7e083824",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1196,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5c883544-c341-4884-bf79-bc40b10eddd2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1202,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "695f4fd0-9cb2-4b5d-bdfd-0e1a194b77b6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1242,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "da7a2716-1b2c-40c6-8df1-6c316fb0b888",
+      "text": "mutual credit systems that we already observe",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1282,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9b63930d-fe5d-4ae7-a559-7ea25bc7c44f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1322,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bdb1d88f-2e91-432f-8da9-bd1c331a542e",
+      "text": "Strategies for Scalable Systems:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1362,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "be3abba5-ba4e-40fd-89a8-a8bb6540779c",
+      "text": "Decentralized Governance: Implementing decentralized decision-making processes can help manage complexity and adapt to the needs of a growing community, ensuring that the system remains responsive and flexible.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1402,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "be3abba5-ba4e-40fd-89a8-a8bb6540779c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1484,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "998ddbb3-a3d5-4506-9fbd-2745582cc6e2",
+      "text": "Technological Infrastructure: Leveraging blockchain and distributed ledger technologies can provide transparency, security, and efficiency in transaction recording and credit management, essential for scaling.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1485,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "998ddbb3-a3d5-4506-9fbd-2745582cc6e2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1562,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d0d33b17-27a9-4104-8146-8dad81a48ce1",
+      "text": "Interoperability: Designing systems that can interact with other mutual credit networks and conventional financial systems can help scale and integrate mutual credit into the broader economy.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1563,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "d0d33b17-27a9-4104-8146-8dad81a48ce1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1640,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "788fa379-90c4-4b40-8352-7032ef209766",
+      "text": "Educational and Supportive Frameworks: Scaling requires not just technological solutions but also building understanding and trust in the system. Education and support structures can facilitate this, ensuring members are informed and engaged.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1641,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "788fa379-90c4-4b40-8352-7032ef209766",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1718,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0134d64e-9222-4b3f-9307-0107f71deaa2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1724,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "be496d58-3ed3-47b7-a292-5acf4d6c8ffb",
+      "text": "Network Theory: Understanding how network effects impact mutual credit systems, both positively through increased utility with more participants and negatively through potential for increased risk and complexity.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1764,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "be496d58-3ed3-47b7-a292-5acf4d6c8ffb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1846,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0321dd08-0b6d-4fad-8863-208c2c73cd5e",
+      "text": "Institutional Economics: The role of institutions in scaling mutual credit systems, including how rules, norms, and governance structures adapt as the system grows.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1847,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "0321dd08-0b6d-4fad-8863-208c2c73cd5e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1900,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ab35c422-f2e5-4f22-bf59-06641d0ce9c7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1906,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "80158679-6983-416c-b56e-a8be33181c06",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1946,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "af72bd98-11dd-48a9-889f-815bf1860304",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1986,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f6dd82b2-78d0-42c0-a7d5-bc3dfd4cc956",
+      "text": "Research and Development Collaborations (Orpheus)\nMutual credit systems can support collaborative R&D efforts among businesses, academic institutions, and independent researchers. Credits can be used to exchange knowledge, facilities, and resources, fostering innovation without the immediate need for traditional funding.\nMutual credit systems can support collaborative research and development efforts by enabling organizations to share knowledge, research facilities, and technological resources. This can accelerate innovation cycles and reduce the costs associated with R&D activities.\nNonprofits and charitable organizations can use mutual credit systems to exchange services and resources more efficiently. For example, a mutual credit system could facilitate the sharing of facilities, marketing efforts, and administrative services among nonprofits, maximizing the impact of their initiatives.\nArt and Cultural Projects: (Natalia)\nArtists, musicians, and cultural organizations can use mutual credit systems to support the creation and distribution of art and cultural projects. By facilitating exchanges within a community, these systems can help sustain the arts and cultural heritage without reliance on conventional funding models.\nCultural institutions, art collectives, and creative businesses can form mutual credit networks to support the arts. Credits can facilitate the sharing of venues, promotion of events, and collaboration on projects, enhancing the cultural vitality of communities.\nRenewable Energy Projects: (DJ)\nCommunity-based renewable energy projects can use mutual credit systems to finance the development and distribution of renewable energy resources. Members of the community can invest in these projects through credits, which can later be used to pay for energy costs, incentivizing the transition to renewable energy sources.\nOrganizations within a supply chain can form a mutual credit network to streamline transactions and enhance supply chain resilience. Credits can be used to balance trade among suppliers, manufacturers, and distributors, reducing transaction costs and improving the flow of goods and services.\nCollaborative Consumption and Sharing Economies (Anna? Friend)\nMutual credit systems facilitate sharing economies by enabling individuals and organizations to share resources, such as tools, vehicles, and accommodations, without the need for traditional monetary transactions. This not only promotes efficient use of resources but also fosters community bonds and reduces environmental impact.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2026,
+        "width": 720,
+        "height": 1150
+      }
+    },
+    {
+      "block_id": "b28f43e7-dd3e-467e-ab99-961d198df58b",
+      "text": "Mutual credit systems can support collaborative R&D efforts among businesses, academic institutions, and independent researchers. Credits can be used to exchange knowledge, facilities, and resources, fostering innovation without the immediate need for traditional funding.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2060,
+        "width": 684,
+        "height": 107
+      }
+    },
+    {
+      "block_id": "b28f43e7-dd3e-467e-ab99-961d198df58b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 437,
+        "y": 2166,
+        "width": 646,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "28b89105-9003-445f-a2fb-4ca4f43ec6b8",
+      "text": "Mutual credit systems can support collaborative research and development efforts by enabling organizations to share knowledge, research facilities, and technological resources. This can accelerate innovation cycles and reduce the costs associated with R&D activities.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2167,
+        "width": 684,
+        "height": 102
+      }
+    },
+    {
+      "block_id": "28b89105-9003-445f-a2fb-4ca4f43ec6b8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 437,
+        "y": 2268,
+        "width": 646,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "44c14ee3-f660-4b90-8f14-bea7f5f3f323",
+      "text": "Nonprofits and charitable organizations can use mutual credit systems to exchange services and resources more efficiently. For example, a mutual credit system could facilitate the sharing of facilities, marketing efforts, and administrative services among nonprofits, maximizing the impact of their initiatives.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2269,
+        "width": 684,
+        "height": 107
+      }
+    },
+    {
+      "block_id": "44c14ee3-f660-4b90-8f14-bea7f5f3f323",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 437,
+        "y": 2370,
+        "width": 646,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "26d459b9-fd35-48c5-aadc-6bb3f2d4bb81",
+      "text": "Art and Cultural Projects: (Natalia)",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2376,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "337d5951-e9e1-4e49-9056-1132494534a6",
+      "text": "Artists, musicians, and cultural organizations can use mutual credit systems to support the creation and distribution of art and cultural projects. By facilitating exchanges within a community, these systems can help sustain the arts and cultural heritage without reliance on conventional funding models.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2416,
+        "width": 684,
+        "height": 107
+      }
+    },
+    {
+      "block_id": "337d5951-e9e1-4e49-9056-1132494534a6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 437,
+        "y": 2522,
+        "width": 646,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "667c94fc-0784-41df-a7b8-d3a413c3b1a6",
+      "text": "Cultural institutions, art collectives, and creative businesses can form mutual credit networks to support the arts. Credits can facilitate the sharing of venues, promotion of events, and collaboration on projects, enhancing the cultural vitality of communities.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2523,
+        "width": 684,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "667c94fc-0784-41df-a7b8-d3a413c3b1a6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 437,
+        "y": 2600,
+        "width": 646,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "009fad18-c0a3-4631-9571-09bca45504d3",
+      "text": "Renewable Energy Projects: (DJ)\nCommunity-based renewable energy projects can use mutual credit systems to finance the development and distribution of renewable energy resources. Members of the community can invest in these projects through credits, which can later be used to pay for energy costs, incentivizing the transition to renewable energy sources.\nOrganizations within a supply chain can form a mutual credit network to streamline transactions and enhance supply chain resilience. Credits can be used to balance trade among suppliers, manufacturers, and distributors, reducing transaction costs and improving the flow of goods and services.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2606,
+        "width": 684,
+        "height": 308
+      }
+    },
+    {
+      "block_id": "60056a30-66bc-4930-98b7-bf2d71fc65cf",
+      "text": "Community-based renewable energy projects can use mutual credit systems to finance the development and distribution of renewable energy resources. Members of the community can invest in these projects through credits, which can later be used to pay for energy costs, incentivizing the transition to renewable energy sources.",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 2640,
+        "width": 648,
+        "height": 131
+      }
+    },
+    {
+      "block_id": "60056a30-66bc-4930-98b7-bf2d71fc65cf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 467,
+        "y": 2770,
+        "width": 610,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "088a3d00-3323-4d95-928c-bac3bdeb76ff",
+      "text": "Organizations within a supply chain can form a mutual credit network to streamline transactions and enhance supply chain resilience. Credits can be used to balance trade among suppliers, manufacturers, and distributors, reducing transaction costs and improving the flow of goods and services.",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 2771,
+        "width": 648,
+        "height": 102
+      }
+    },
+    {
+      "block_id": "088a3d00-3323-4d95-928c-bac3bdeb76ff",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 467,
+        "y": 2872,
+        "width": 610,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8010a476-63c0-4ee8-a7d0-8a30be1fa239",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 2873,
+        "width": 648,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "8010a476-63c0-4ee8-a7d0-8a30be1fa239",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 467,
+        "y": 2902,
+        "width": 610,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2a55444b-3e6a-46f0-bc15-08cd912d9436",
+      "text": "Collaborative Consumption and Sharing Economies (Anna? Friend)\nMutual credit systems facilitate sharing economies by enabling individuals and organizations to share resources, such as tools, vehicles, and accommodations, without the need for traditional monetary transactions. This not only promotes efficient use of resources but also fosters community bonds and reduces environmental impact.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2914,
+        "width": 684,
+        "height": 176
+      }
+    },
+    {
+      "block_id": "0c6ea5f0-987c-4201-8455-8053319e0456",
+      "text": "Mutual credit systems facilitate sharing economies by enabling individuals and organizations to share resources, such as tools, vehicles, and accommodations, without the need for traditional monetary transactions. This not only promotes efficient use of resources but also fosters community bonds and reduces environmental impact.",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 2948,
+        "width": 648,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "0c6ea5f0-987c-4201-8455-8053319e0456",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 467,
+        "y": 3078,
+        "width": 610,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "cdb387fb-3b95-4496-80b0-e35948124a6a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 3090,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0300c48a-4b24-44dc-bbf0-4a31ac98051b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 3130,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1eb1362d-baf5-4955-8488-d50b6b6289a9",
+      "text": "resilience",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3176,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "f33efc3a-af24-49d0-ac2c-a6cd32c40574",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 3210,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "00bdebd7-9a8b-40d8-a800-fb45c7b519b8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 3250,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c3c89a3e-a739-4829-886c-1bf8267931f4",
+      "text": "Expert Review Panels: Establish panels consisting of experts within the network to assess and review proposed R&D projects. These panels can provide an additional layer of scrutiny to ensure that credits are allocated to viable projects with a high potential for success.\nexperts can be scored and compensated accordingly",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3296,
+        "width": 720,
+        "height": 128
+      }
+    },
+    {
+      "block_id": "29c9cbee-3adc-428b-8051-6570faf080bf",
+      "text": "experts can be scored and compensated accordingly",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 3378,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "29c9cbee-3adc-428b-8051-6570faf080bf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 437,
+        "y": 3412,
+        "width": 646,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1edce61e-20b0-46a1-aa5f-529bf7b5f954",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3424,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "108048bb-5f70-463a-bb14-be1b81ec85d4",
+      "text": "how much credit each party has?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3464,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "50f66a56-5559-4b2c-889a-1b65cdd545b2",
+      "text": "what are the valuation models behind this credit system?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3504,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "464e15a1-0648-4617-8270-be2d334f6ea2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3544,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Market-Design-Lessons-for-Safety-First-Institutional-Engineering-987d1cada9364aa7bce2ca3648c4a220?pvs=28",
+    "/p/covalenceteam/Sardex-12af175269f948c99d14e9fd8b482ac3?pvs=28",
+    "/p/covalenceteam/Contract-theory-15390bd1bef8430192f477045f8d22b6?pvs=28",
+    "/p/covalenceteam/IP-framework-2a93ce37d6b449aaa6cc858075f152ad?pvs=28",
+    "/p/covalenceteam/Algorithmic-Game-Theory-Roughgarden-lectures-a365b81f7fd040a89586acaab76fc3f4?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "https://www.mutualcredit.services/home",
+    "https://www.mutualcredit.services/mutual-credit"
+  ]
+}

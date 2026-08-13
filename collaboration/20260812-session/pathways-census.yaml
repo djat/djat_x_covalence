@@ -1,0 +1,458 @@
+package: pathways-census
+channel: djat-covalence-20260812-session
+generated_by: tools/session/census_pathways.py
+count: 151
+pathways:
+  - id: Covalence.Build.Orchestration.Root@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Build.Orchestration.Root@v1.yaml
+  - id: Covalence.CoTable.Holder.View@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.CoTable.Holder.View@v1.yaml
+  - id: Covalence.CoTable.Roster.Upsert@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.CoTable.Roster.Upsert@v1.yaml
+  - id: Covalence.CoTable.Tranche.Configure@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.CoTable.Tranche.Configure@v1.yaml
+  - id: Covalence.CoTable.Waterfall.Project@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.CoTable.Waterfall.Project@v1.yaml
+  - id: Covalence.Identity.DidBind@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Identity.DidBind@v1.yaml
+  - id: Covalence.Identity.Login@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Identity.Login@v1.yaml
+  - id: Covalence.Identity.Logout@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Identity.Logout@v1.yaml
+  - id: Covalence.Identity.Register@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Identity.Register@v1.yaml
+  - id: Covalence.Interface.Page.Home@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Interface.Page.Home@v1.yaml
+  - id: Covalence.Interface.Page.Mechanisms@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Interface.Page.Mechanisms@v1.yaml
+  - id: Covalence.Interface.Page.Picker@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Interface.Page.Picker@v1.yaml
+  - id: Covalence.Interface.Page.RunViewer@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Interface.Page.RunViewer@v1.yaml
+  - id: Covalence.Interface.Page.Settings@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Interface.Page.Settings@v1.yaml
+  - id: Covalence.Interface.Page.Workbench@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Interface.Page.Workbench@v1.yaml
+  - id: Covalence.Mechanism.BindPlaybook@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Mechanism.BindPlaybook@v1.yaml
+  - id: Covalence.Mechanism.Compose@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Mechanism.Compose@v1.yaml
+  - id: Covalence.Mechanism.Explain@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Mechanism.Explain@v1.yaml
+  - id: Covalence.Mechanism.Search@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Mechanism.Search@v1.yaml
+  - id: Covalence.Test.Backend.Suite@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Test.Backend.Suite@v1.yaml
+  - id: Covalence.Test.Conformance.Suite@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Test.Conformance.Suite@v1.yaml
+  - id: Covalence.Test.Frontend.Suite@v1
+    package: applications/_shared
+    path: applications/_shared/pathways/Covalence.Test.Frontend.Suite@v1.yaml
+  - id: CapTable.Align.Tranches@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.Align.Tranches@v1.yaml
+  - id: CapTable.JV.Create@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.JV.Create@v1.yaml
+  - id: CapTable.Party.Pin@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.Party.Pin@v1.yaml
+  - id: CapTable.Risk.EntityIntersect@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.Risk.EntityIntersect@v1.yaml
+  - id: CapTable.Roster.SealSubmit@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.Roster.SealSubmit@v1.yaml
+  - id: CapTable.FHE.Dilution@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.FHE.Dilution@v1.yaml
+  - id: CapTable.Grant.Import@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.Grant.Import@v1.yaml
+  - id: CapTable.Holder.SealQuery@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.Holder.SealQuery@v1.yaml
+  - id: CapTable.Privacy.AssertDerived@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.Privacy.AssertDerived@v1.yaml
+  - id: CapTable.WhatIf.Round@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.WhatIf.Round@v1.yaml
+  - id: CapTable.CCDP.AdvisorIP@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.CCDP.AdvisorIP@v1.yaml
+  - id: CapTable.Export.CounselPack@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Export.CounselPack@v1.yaml
+  - id: CapTable.Instrument.ConvertSAFE@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Instrument.ConvertSAFE@v1.yaml
+  - id: CapTable.Pool.Refresh@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Pool.Refresh@v1.yaml
+  - id: CapTable.Round.Configure@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Round.Configure@v1.yaml
+  - id: CapTable.Waterfall.PricedRound@v1
+    package: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1
+    path: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Waterfall.PricedRound@v1.yaml
+  - id: DAO.FHE.Aggregate@v1
+    package: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1
+    path: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.FHE.Aggregate@v1.yaml
+  - id: DAO.Issue.Preview@v1
+    package: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1
+    path: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.Issue.Preview@v1.yaml
+  - id: DAO.Role.Baseline@v1
+    package: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1
+    path: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.Role.Baseline@v1.yaml
+  - id: DAO.Token.Claim@v1
+    package: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1
+    path: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.Token.Claim@v1.yaml
+  - id: DAO.Worklog.Submit@v1
+    package: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1
+    path: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.Worklog.Submit@v1.yaml
+  - id: DAO.Execute.Queue@v1
+    package: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+    path: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Execute.Queue@v1.yaml
+  - id: DAO.Intersect.Risk@v1
+    package: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+    path: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Intersect.Risk@v1.yaml
+  - id: DAO.Proposal.Draft@v1
+    package: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+    path: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Proposal.Draft@v1.yaml
+  - id: DAO.Tally.Compose@v1
+    package: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+    path: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Tally.Compose@v1.yaml
+  - id: DAO.Vote.CoTable@v1
+    package: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+    path: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Vote.CoTable@v1.yaml
+  - id: DAO.Vote.Token@v1
+    package: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+    path: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Vote.Token@v1.yaml
+  - id: DAO.Module.Risk@v1
+    package: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1
+    path: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Module.Risk@v1.yaml
+  - id: DAO.Pause.Guardian@v1
+    package: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1
+    path: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Pause.Guardian@v1.yaml
+  - id: DAO.Policy.Issuance@v1
+    package: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1
+    path: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Policy.Issuance@v1.yaml
+  - id: DAO.Report.Transparency@v1
+    package: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1
+    path: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Report.Transparency@v1.yaml
+  - id: DAO.Treasury.Disburse@v1
+    package: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1
+    path: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Treasury.Disburse@v1.yaml
+  - id: DAO.Vest.Schedule@v1
+    package: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1
+    path: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Vest.Schedule@v1.yaml
+  - id: Fund.Carry.Waterfall@v1
+    package: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1
+    path: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.Carry.Waterfall@v1.yaml
+  - id: Fund.Close.Commitments@v1
+    package: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1
+    path: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.Close.Commitments@v1.yaml
+  - id: Fund.Fee.Management@v1
+    package: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1
+    path: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.Fee.Management@v1.yaml
+  - id: Fund.Index.Overlay@v1
+    package: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1
+    path: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.Index.Overlay@v1.yaml
+  - id: Fund.NAV.Compute@v1
+    package: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1
+    path: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.NAV.Compute@v1.yaml
+  - id: Fund.SPV.Stack@v1
+    package: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1
+    path: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.SPV.Stack@v1.yaml
+  - id: Fund.Call.Ack@v1
+    package: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1
+    path: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.Call.Ack@v1.yaml
+  - id: Fund.Fee.Check@v1
+    package: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1
+    path: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.Fee.Check@v1.yaml
+  - id: Fund.LP.SealPosition@v1
+    package: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1
+    path: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.LP.SealPosition@v1.yaml
+  - id: Fund.NAV.Verify@v1
+    package: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1
+    path: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.NAV.Verify@v1.yaml
+  - id: Fund.Statement.Serve@v1
+    package: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1
+    path: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.Statement.Serve@v1.yaml
+  - id: Fund.Convert.OnExit@v1
+    package: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1
+    path: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Convert.OnExit@v1.yaml
+  - id: Fund.Credit.Limit@v1
+    package: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1
+    path: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Credit.Limit@v1.yaml
+  - id: Fund.Credit.Open@v1
+    package: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1
+    path: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Credit.Open@v1.yaml
+  - id: Fund.Index.Join@v1
+    package: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1
+    path: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Index.Join@v1.yaml
+  - id: Fund.Net.Settle@v1
+    package: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1
+    path: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Net.Settle@v1.yaml
+  - id: Fund.Risk.Reflective@v1
+    package: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1
+    path: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Risk.Reflective@v1.yaml
+  - id: AV.Bundle.ExtendMedia@v1
+    package: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+    path: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Bundle.ExtendMedia@v1.yaml
+  - id: AV.Ceremony.CommitTerms@v1
+    package: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+    path: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Ceremony.CommitTerms@v1.yaml
+  - id: AV.FHE.RateAggregate@v1
+    package: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+    path: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.FHE.RateAggregate@v1.yaml
+  - id: AV.Otio.InventoryClosure@v1
+    package: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+    path: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Otio.InventoryClosure@v1.yaml
+  - id: AV.Partner.ArtCraftRoute@v1
+    package: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+    path: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Partner.ArtCraftRoute@v1.yaml
+  - id: AV.Partner.MediabunnyBind@v1
+    package: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+    path: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Partner.MediabunnyBind@v1.yaml
+  - id: AV.RateCard.Seal@v1
+    package: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+    path: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.RateCard.Seal@v1.yaml
+  - id: AV.Territory.Define@v1
+    package: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+    path: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Territory.Define@v1.yaml
+  - id: AV.Lockbox.CommitDigest@v1
+    package: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1
+    path: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Lockbox.CommitDigest@v1.yaml
+  - id: AV.Otio.IngestMarkers@v1
+    package: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1
+    path: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Otio.IngestMarkers@v1.yaml
+  - id: AV.Residual.Guild@v1
+    package: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1
+    path: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Residual.Guild@v1.yaml
+  - id: AV.Role.Baseline@v1
+    package: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1
+    path: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Role.Baseline@v1.yaml
+  - id: AV.Studio.SessionBind@v1
+    package: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1
+    path: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Studio.SessionBind@v1.yaml
+  - id: AV.Waterfall.Project@v1
+    package: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1
+    path: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Waterfall.Project@v1.yaml
+  - id: AV.Audience.Fingerprint@v1
+    package: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1
+    path: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Audience.Fingerprint@v1.yaml
+  - id: AV.CCDP.TechniqueSurprise@v1
+    package: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1
+    path: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.CCDP.TechniqueSurprise@v1.yaml
+  - id: AV.Commons.Promote@v1
+    package: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1
+    path: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Commons.Promote@v1.yaml
+  - id: AV.Consent.ExportTier@v1
+    package: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1
+    path: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Consent.ExportTier@v1.yaml
+  - id: AV.Payout.Project@v1
+    package: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1
+    path: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Payout.Project@v1.yaml
+  - id: AV.Split.Sheet@v1
+    package: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1
+    path: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Split.Sheet@v1.yaml
+  - id: AV.Technique.ComposeMeta@v1
+    package: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1
+    path: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Technique.ComposeMeta@v1.yaml
+  - id: AV.Technique.Register@v1
+    package: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1
+    path: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Technique.Register@v1.yaml
+  - id: Data.Auction.FHE@v1
+    package: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1
+    path: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Auction.FHE@v1.yaml
+  - id: Data.Bid.Seal@v1
+    package: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1
+    path: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Bid.Seal@v1.yaml
+  - id: Data.Eligibility.Prove@v1
+    package: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1
+    path: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Eligibility.Prove@v1.yaml
+  - id: Data.License.Grant@v1
+    package: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1
+    path: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.License.Grant@v1.yaml
+  - id: Data.Lot.List@v1
+    package: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1
+    path: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Lot.List@v1.yaml
+  - id: Data.Use.Attest@v1
+    package: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1
+    path: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Use.Attest@v1.yaml
+  - id: Data.CCDP.Retroactive@v1
+    package: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1
+    path: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.CCDP.Retroactive@v1.yaml
+  - id: Data.Card.Publish@v1
+    package: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1
+    path: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Card.Publish@v1.yaml
+  - id: Data.Consent.Aggregate@v1
+    package: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1
+    path: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Consent.Aggregate@v1.yaml
+  - id: Data.Downstream.Attest@v1
+    package: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1
+    path: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Downstream.Attest@v1.yaml
+  - id: Data.License.Offer@v1
+    package: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1
+    path: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.License.Offer@v1.yaml
+  - id: Data.Provenance.Anchor@v1
+    package: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1
+    path: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Provenance.Anchor@v1.yaml
+  - id: Data.Royalty.Project@v1
+    package: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1
+    path: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Royalty.Project@v1.yaml
+  - id: Data.Cohort.Join@v1
+    package: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1
+    path: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Cohort.Join@v1.yaml
+  - id: Data.Exit.Forget@v1
+    package: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1
+    path: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Exit.Forget@v1.yaml
+  - id: Data.FHE.Royalty@v1
+    package: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1
+    path: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.FHE.Royalty@v1.yaml
+  - id: Data.Privacy.Floor@v1
+    package: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1
+    path: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Privacy.Floor@v1.yaml
+  - id: Data.Statement.Serve@v1
+    package: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1
+    path: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Statement.Serve@v1.yaml
+  - id: Data.Subject.SealContribute@v1
+    package: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1
+    path: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Subject.SealContribute@v1.yaml
+  - id: OSS.Exception.Vendor@v1
+    package: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1
+    path: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Exception.Vendor@v1.yaml
+  - id: OSS.Levy.Allocate@v1
+    package: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1
+    path: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Levy.Allocate@v1.yaml
+  - id: OSS.Payout.Disburse@v1
+    package: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1
+    path: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Payout.Disburse@v1.yaml
+  - id: OSS.Risk.Support@v1
+    package: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1
+    path: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Risk.Support@v1.yaml
+  - id: OSS.SBOM.Ingest@v1
+    package: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1
+    path: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.SBOM.Ingest@v1.yaml
+  - id: OSS.Usage.Derive@v1
+    package: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1
+    path: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Usage.Derive@v1.yaml
+  - id: OSS.Clawback.Trigger@v1
+    package: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1
+    path: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Clawback.Trigger@v1.yaml
+  - id: OSS.Disburse.Tranche@v1
+    package: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1
+    path: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Disburse.Tranche@v1.yaml
+  - id: OSS.Grant.RFP@v1
+    package: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1
+    path: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Grant.RFP@v1.yaml
+  - id: OSS.Milestone.Attest@v1
+    package: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1
+    path: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Milestone.Attest@v1.yaml
+  - id: OSS.Partner.AttestedBoundary@v1
+    package: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1
+    path: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Partner.AttestedBoundary@v1.yaml
+  - id: OSS.Proposal.Seal@v1
+    package: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1
+    path: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Proposal.Seal@v1.yaml
+  - id: OSS.Review.Bayesian@v1
+    package: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1
+    path: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Review.Bayesian@v1.yaml
+  - id: OSS.BusFactor.Score@v1
+    package: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1
+    path: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.BusFactor.Score@v1.yaml
+  - id: OSS.Endowment.Draw@v1
+    package: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1
+    path: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.Endowment.Draw@v1.yaml
+  - id: OSS.Patch.KLSurprise@v1
+    package: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1
+    path: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.Patch.KLSurprise@v1.yaml
+  - id: OSS.Repo.Ingest@v1
+    package: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1
+    path: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.Repo.Ingest@v1.yaml
+  - id: OSS.SupportRisk.Model@v1
+    package: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1
+    path: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.SupportRisk.Model@v1.yaml
+  - id: OSS.Waterfall.Maintainers@v1
+    package: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1
+    path: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.Waterfall.Maintainers@v1.yaml
+  - id: Covalence.Code.InventoryWebsite.v1
+    package: collaboration/20260812-120000/covalence-pathways
+    path: collaboration/20260812-120000/covalence-pathways/pathways/Covalence.Code.InventoryWebsite.v1.yaml
+  - id: Covalence.Valuation.CCDP.Baseline@v1
+    package: collaboration/20260812-ccdp/ccdp-pathways
+    path: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP.Baseline@v1.yaml
+  - id: Covalence.Valuation.CCDP.BayesianAdjust@v1
+    package: collaboration/20260812-ccdp/ccdp-pathways
+    path: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP.BayesianAdjust@v1.yaml
+  - id: Covalence.Valuation.CCDP.BenchmarkTransition@v1
+    package: collaboration/20260812-ccdp/ccdp-pathways
+    path: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP.BenchmarkTransition@v1.yaml
+  - id: Covalence.Valuation.CCDP.KLSurprise@v1
+    package: collaboration/20260812-ccdp/ccdp-pathways
+    path: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP.KLSurprise@v1.yaml
+  - id: Covalence.Valuation.CCDP@v1
+    package: collaboration/20260812-ccdp/ccdp-pathways
+    path: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP@v1.yaml
+  - id: Covalence.Attestation.AquafySession@v1
+    package: collaboration/20260812-session/session-pathways
+    path: collaboration/20260812-session/session-pathways/pathways/Covalence.Attestation.AquafySession@v1.yaml
+  - id: Covalence.Catalog.CensusPathways@v1
+    package: collaboration/20260812-session/session-pathways
+    path: collaboration/20260812-session/session-pathways/pathways/Covalence.Catalog.CensusPathways@v1.yaml
+  - id: Covalence.GSAI.InviteCooperativeTraining@v1
+    package: collaboration/20260812-session/session-pathways
+    path: collaboration/20260812-session/session-pathways/pathways/Covalence.GSAI.InviteCooperativeTraining@v1.yaml
+  - id: Covalence.Incident.CrossAnchorFabric@v1
+    package: collaboration/20260812-session/session-pathways
+    path: collaboration/20260812-session/session-pathways/pathways/Covalence.Incident.CrossAnchorFabric@v1.yaml
+  - id: Covalence.Portal.BriefAndCopy@v1
+    package: collaboration/20260812-session/session-pathways
+    path: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.BriefAndCopy@v1.yaml
+  - id: Covalence.Portal.ConsolidateNav@v1
+    package: collaboration/20260812-session/session-pathways
+    path: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.ConsolidateNav@v1.yaml
+  - id: Covalence.Portal.CreditAuthors@v1
+    package: collaboration/20260812-session/session-pathways
+    path: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.CreditAuthors@v1.yaml
+  - id: Covalence.Portal.FabricContext@v1
+    package: collaboration/20260812-session/session-pathways
+    path: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.FabricContext@v1.yaml
+  - id: Covalence.Portal.FramePathways@v1
+    package: collaboration/20260812-session/session-pathways
+    path: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.FramePathways@v1.yaml
+  - id: Covalence.Portal.GateAndDeploy@v1
+    package: collaboration/20260812-session/session-pathways
+    path: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.GateAndDeploy@v1.yaml
+  - id: Covalence.Portal.PrizesFlow@v1
+    package: collaboration/20260812-session/session-pathways
+    path: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.PrizesFlow@v1.yaml
+  - id: Covalence.Release.PushPrivateOrg@v1
+    package: collaboration/20260812-session/session-pathways
+    path: collaboration/20260812-session/session-pathways/pathways/Covalence.Release.PushPrivateOrg@v1.yaml
+  - id: Covalence.Session.DevelopPortal@v1
+    package: collaboration/20260812-session/session-pathways
+    path: collaboration/20260812-session/session-pathways/pathways/Covalence.Session.DevelopPortal@v1.yaml

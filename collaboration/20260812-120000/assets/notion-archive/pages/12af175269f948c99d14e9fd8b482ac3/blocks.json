@@ -1,0 +1,1553 @@
+{
+  "blocks": [
+    {
+      "block_id": "12af1752-69f9-48c9-9d14-e9fd8b482ac3",
+      "text": "Sardex",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15390bd1-bef8-4301-92f4-77045f8d22b6",
+      "text": "Contract theory",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2a93ce37-d6b4-49aa-a6cc-858075f152ad",
+      "text": "IP framework",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0f9cd129-18af-4ef0-b94c-c4bec7bbcb18",
+      "text": "TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "12af1752-69f9-48c9-9d14-e9fd8b482ac3",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "12af1752-69f9-48c9-9d14-e9fd8b482ac3",
+      "text": "Sardex",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "18165f0b-16ae-468a-bc30-c0cf8851151d",
+      "text": "Notes\nDescribing the Sardex system",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 76.390625
+      }
+    },
+    {
+      "block_id": "966abd2c-d1cb-4d23-a88a-054bfb235d8f",
+      "text": "https://www.researchgate.net/publication/316872886_Self-Funded_Social_Impact_Investment_An_Interdisciplinary_Analysis_of_the_Sardex_Mutual_Credit_System",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 296.390625,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "7129b030-ac68-454e-8b9f-27acaf764482",
+      "text": "https://www.researchgate.net/publication/341275027_When_Money_Changes_Society_The_case_of_Sardex_money_as_community",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 379.390625,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "ac04eea1-8c41-42bc-b44f-79712dd4e619",
+      "text": "Notes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 438.390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "fb07f8c1-a8b9-4566-87a4-e123ca6707cb",
+      "text": "https://link.springer.com/book/10.1007/978-3-658-28533-3",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 505.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "aa1187fa-afed-4920-86fd-852b05e862ee",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 545.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c76d3c81-c404-4f0c-9c05-1b924434e660",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 585.5859375,
+        "width": 720,
+        "height": 492.859375
+      }
+    },
+    {
+      "block_id": "0e5f4504-903c-4c85-a011-4cd9cd8b7fee",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1078.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "18e06b2f-6e9d-4176-b1f4-d4101a136760",
+      "text": "Sardinia is a big island.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1118.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4ddc49b4-ac7b-4438-87a4-813b5c24f610",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1158.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "466035fe-dd9e-4ff2-b5fd-02074f15900d",
+      "text": "When a business joins Sardex it obtains a credit line based on the committed capacity of resources it brings into the system",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1198.4453125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "466035fe-dd9e-4ff2-b5fd-02074f15900d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 400,
+        "y": 1254.4453125,
+        "width": 673,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "68051d94-06de-4515-a7ff-ff2f07f80bcb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1262.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e0ab2a22-4daa-41ac-9366-5f4835d6ed47",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1302.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f81f3113-6036-41cd-a908-1c23091e22fe",
+      "text": "Brokerage and Consultancy Services",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1342.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7e232296-4cf7-469c-bdac-e2880569006d",
+      "text": "The brokerage team has a call centre service for members and it supervises trading\nbetween members; credit management is entrusted to broker management.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1382.4453125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "02d9f728-a33e-484d-811c-1d4ae3ede43d",
+      "text": "The main functions performed by the call centre are:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1446.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "affd134a-b9cf-4f80-b5fb-2b7ab9c612ca",
+      "text": "providing free advice to members to help them identify suppliers for the goods or ser-\nvices they require; obtaining quotes for members;",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1486.4453125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "affd134a-b9cf-4f80-b5fb-2b7ab9c612ca",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1544.4453125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2ada7913-230f-4133-9d3d-5da1b7bd8274",
+      "text": "directly seeking out customers within the network who may wish to buy the products\nof member companies;",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1545.4453125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "2ada7913-230f-4133-9d3d-5da1b7bd8274",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1598.4453125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "631c3df9-aa80-4654-8351-95e80c458a5c",
+      "text": "calling members to alert them to the presence of new members in the network who\nmight be useful clients;",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1599.4453125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "631c3df9-aa80-4654-8351-95e80c458a5c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1652.4453125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2bfb523e-28ad-4e35-a53e-5552d84e4af7",
+      "text": "collecting reports of problems or difficulties encountered by members and trying to\nresolve them.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1653.4453125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "2bfb523e-28ad-4e35-a53e-5552d84e4af7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1706.4453125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "097c2eb7-71ec-477a-82b2-8c5ef9324cae",
+      "text": "Brokerage management responsibilities:\n- evaluating whether it is in the best interest of the companies nominated by the advi-\nsors to join the Sardex network and assessing the appropriate line of credit to\ndisburse;",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1712.4453125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "5f1d3b00-df5a-4acf-8cdd-f5cb777c7395",
+      "text": "evaluating proposals for special lines of credit for businesses with development\nprojects;",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1824.4453125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "eb0fc7e5-eea5-45a7-9edf-841fc820a741",
+      "text": "monitoring the accounts of members with fewer transactions in Sardex and suggesting\nmember businesses with whom they could trade.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1888.4453125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "ef3bcb28-fefe-4a97-ae46-fdc7963b8deb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1952.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2101856b-c8cd-4f46-b6cd-4386f2852bc4",
+      "text": "Network Expansion Strategies",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1992.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0e34a127-cd48-4afb-bd3b-5450cc8dde1a",
+      "text": "asdf",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2032.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5d54b245-4f38-402f-a25b-24edad06839e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2072.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5bb8a2d0-1beb-4681-85f8-8b134915d1be",
+      "text": "1. Sardex.net (Sardinian Exchange Network): the network of companies, sole proprietor-\nships and employees that makes commercial transactions between members possible\nwithout using euros.\n\n2. Sardex.net is the network website. It is also the virtual space where commercial\ntransactions between members take place and where long-distance relationships are\nmaintained.\n\n3. Sardex (SRD) is a unit of credit created by the founders of Sardex Ltd and used by\nnetwork members for commercial transactions. The Sardex cannot be exchanged\nfor other currencies and can only be spent within the Sardex network. There are no\nSardex notes or coins; the Sardex is only exchanged on the Sardex.net on-line plat-\nform and it does not generate active or passive interest.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2112.4453125,
+        "width": 720,
+        "height": 328
+      }
+    },
+    {
+      "block_id": "30735ac6-fc15-48c9-8984-c2892c2d64c8",
+      "text": "4. Sardex Ltd is the company which set up and manages the network. It develops and maintains the online platform, promotes opportunities for its members, seeks out new members as well as developing and implementing network operations. The company is financed by the network members who all pay an annual fee which varies according to the size and type of their business.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2440.4453125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "3b9f8eeb-4299-48f6-a296-821524eb3283",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2552.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2124db50-d3cc-4dc5-819f-55501ce995c4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2592.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "06fc2da3-b0bc-4400-962d-37cef4176d53",
+      "text": "…",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2632.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bf98865b-c1c3-49af-898c-f5160901dfc8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2672.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "88871e09-8d52-43e0-b4a0-2d7bc1bb1507",
+      "text": "Trust and solidarity are treated as the effects of a pool of mechanisms. Trust is the effect of selection, signalling, reciprocity, monitoring and sanctioning mechanisms; Solidarity is the effect of mechanisms of opportunities, desires, beliefs and collective action. Cooperation is treated as a single mechanism even though it originates from different processes.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2712.4453125,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "88871e09-8d52-43e0-b4a0-2d7bc1bb1507",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 400,
+        "y": 2840.4453125,
+        "width": 673,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5021a4da-9326-46ee-a915-55d1928ce813",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2848.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "780e072f-bfcf-4c06-afde-c92c3d25be8e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2888.4453125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6272544f-4156-4901-a379-241bd49b6faf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2928.4453125,
+        "width": 720,
+        "height": 189.8515625
+      }
+    },
+    {
+      "block_id": "859868b0-9101-42c4-a729-f499c592643d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3118.296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c5a5af66-0178-49f9-93b5-5c4195654958",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3158.296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4f5a73f5-db69-499f-94b1-7fc46dbdf8b2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3198.296875,
+        "width": 720,
+        "height": 418.28125
+      }
+    },
+    {
+      "block_id": "d0084022-e69b-432b-a1ba-1f6cefb14820",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3616.578125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5104c7e0-4fa0-4c73-919f-30ec047aae43",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3656.578125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3a7035d2-3db7-45e7-91a7-b2d909b9551b",
+      "text": "Describing the Sardex system",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3696.578125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "8759abd9-18db-4ef4-8414-4ffd217bb4d2",
+      "text": "Currency",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3763.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "06fc78dd-b6cb-44a3-a62b-45dc9e3d6b30",
+      "text": "FB direction interaction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3803.7734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "06fc78dd-b6cb-44a3-a62b-45dc9e3d6b30",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3837.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "947b7db9-2373-4d77-9075-611e8e023ceb",
+      "text": "Immediate tracked payments",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3838.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "947b7db9-2373-4d77-9075-611e8e023ceb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3867.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d49a2ada-e031-4487-92ba-fdaa6ac4445b",
+      "text": "Broker supervision",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3868.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d49a2ada-e031-4487-92ba-fdaa6ac4445b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3897.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "012206fb-6712-47cf-8bc2-95c3521d7891",
+      "text": "Interest free (low)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3898.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "012206fb-6712-47cf-8bc2-95c3521d7891",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3927.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7e1e8e6c-f3ce-41b6-be1b-af04fed19f33",
+      "text": "Limited circulation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3928.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7e1e8e6c-f3ce-41b6-be1b-af04fed19f33",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3957.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "49b05455-3b7b-4813-ab25-a268a9ea10de",
+      "text": "Mutual credit",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3958.7734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "49b05455-3b7b-4813-ab25-a268a9ea10de",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3987.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "161720b1-7435-41db-9f74-f02728d5eb83",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3993.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d8858aab-89e5-4f29-8588-224186352a7c",
+      "text": "Stewarding org",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4033.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "867ff46e-9c4a-4b79-95ea-7fdcdf6a6d90",
+      "text": "Entry selection",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4073.7734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "867ff46e-9c4a-4b79-95ea-7fdcdf6a6d90",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4107.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ac9dfe16-297f-4623-a1c4-3b241220e2eb",
+      "text": "Hierarchical monitoring and sanctioning",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4108.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ac9dfe16-297f-4623-a1c4-3b241220e2eb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4137.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "dc4d78dc-0a45-4be4-9646-c2b7e7253ece",
+      "text": "Fairs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4138.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "dc4d78dc-0a45-4be4-9646-c2b7e7253ece",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4167.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7bd83ef1-6067-49cf-bdde-9d5823b00347",
+      "text": "Socializing dinners",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4168.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7bd83ef1-6067-49cf-bdde-9d5823b00347",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4197.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "dfc9a893-e6d4-4b11-bc83-2461ca9d8983",
+      "text": "Brokerage",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4198.7734375,
+        "width": 720,
+        "height": 75
+      }
+    },
+    {
+      "block_id": "14a3a052-064e-4d6b-887f-88e0f2a5e802",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4227.7734375,
+        "width": 682,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fe0191e6-aff2-4bbf-9daf-73f0f3b5957f",
+      "text": "Social effects",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4273.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4a27abbc-a49d-4739-8757-e737f23918c8",
+      "text": "Reputational sanctioning",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4313.7734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "4a27abbc-a49d-4739-8757-e737f23918c8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4347.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "95703b71-bc28-4eed-977b-35af4beefb94",
+      "text": "Club effect: signalling and repeated interaction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4348.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "95703b71-bc28-4eed-977b-35af4beefb94",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4377.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "20094b03-4046-4169-887c-c3b21e9fd51a",
+      "text": "Ethical code: reciprocity, sanctioning",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4378.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "20094b03-4046-4169-887c-c3b21e9fd51a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4407.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a8ef6a28-21d3-4ff7-a305-b0be4a7a414d",
+      "text": "Low transaction costs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4408.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a8ef6a28-21d3-4ff7-a305-b0be4a7a414d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4437.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "64c8c611-9b81-4f41-9755-651334962065",
+      "text": "High levels of exchange",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4438.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "64c8c611-9b81-4f41-9755-651334962065",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4467.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "03a7eea5-6e6f-435a-88c8-6b08a17be823",
+      "text": "Desires shift: opportunities",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4468.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "03a7eea5-6e6f-435a-88c8-6b08a17be823",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4497.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c59969d7-db06-46a8-b0ed-1621231adb47",
+      "text": "Beliefs shift: Economic action is an effect of social interaction and coordination",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4498.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c59969d7-db06-46a8-b0ed-1621231adb47",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4527.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e11b96a0-0df3-4c76-8178-2adc9b00be83",
+      "text": "Collective aims for business activity and mutual support",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4528.7734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "e11b96a0-0df3-4c76-8178-2adc9b00be83",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4557.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "aefe5ed4-c645-4f0d-9bdb-fa31cb85ae7b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4563.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fd15c21d-5565-4293-9e9e-005f505f8140",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4603.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3a9c46de-7264-48a0-9e8f-28840e9862b5",
+      "text": "initial credit line: we can trust this new member, liquidity,",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4643.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "24295e38-f3dc-409f-95d1-169b8e8c0b34",
+      "text": "criteria to be a member",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4683.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5a8aa379-ceb4-456f-882a-1d5455ba101c",
+      "text": "brokerage services",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4723.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2dd7db01-352b-4f63-9f6e-24b968175e07",
+      "text": "monitoring and sanctioning",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4763.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7b077aee-1343-4796-bd78-6128b370e1e0",
+      "text": "community engagement events",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4803.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "54fee5ba-a079-4298-acbb-0962c603ac08",
+      "text": "social contract: integrity, reciprocity and mutual support, participation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4843.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7d699f20-13b0-43fb-a0e7-8896fcedcf18",
+      "text": "collective goals",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4883.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "18ba3379-0ec2-4af8-9c4c-82975b712a8c",
+      "text": "remedial actions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4923.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a4703e9b-d411-441f-b54f-c7e1139591be",
+      "text": "to exit, zero balance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4963.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1a5fb657-a8f3-4620-9f14-d4fea0c5042b",
+      "text": "coin expiry",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5003.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "74d1922b-9fe9-4587-b0c1-1ea2d0becb90",
+      "text": "determination of",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5043.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "10497a9e-0a42-46c5-90fa-ea46d8c4d8d1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5083.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d2fb06ca-c6ee-4929-b979-2f5a7d699678",
+      "text": "ideas",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5123.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b515ab3d-dbcf-40a7-a264-107ec343a341",
+      "text": "initial credit line based on value",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5163.7734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "b515ab3d-dbcf-40a7-a264-107ec343a341",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5197.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "cca3b9f0-11b8-4e03-ad4a-87c92b78b77c",
+      "text": "orientation sessions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5198.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "cca3b9f0-11b8-4e03-ad4a-87c92b78b77c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5227.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "82f44381-8846-4803-8cef-d7fda01bad06",
+      "text": "trust cabal",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5228.7734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "82f44381-8846-4803-8cef-d7fda01bad06",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5257.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "63a46ccf-a085-426c-954a-1357461ecb66",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5263.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "195957ab-f589-4190-af50-ee2e56c064df",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5303.7734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "38b1e640-cce7-465e-8ed0-593d05e26119",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5343.7734375,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Sardex-12af175269f948c99d14e9fd8b482ac3?pvs=28",
+    "/p/covalenceteam/Contract-theory-15390bd1bef8430192f477045f8d22b6?pvs=28",
+    "/p/covalenceteam/IP-framework-2a93ce37d6b449aaa6cc858075f152ad?pvs=28",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=28",
+    "/p/covalenceteam/TBD-0f9cd12918af4ef0b94cc4bec7bbcb18?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "/p/covalenceteam/Sardex-12af175269f948c99d14e9fd8b482ac3?pvs=25#ac04eea18c4142bcb44f79712dd4e619",
+    "/p/covalenceteam/Sardex-12af175269f948c99d14e9fd8b482ac3?pvs=25#3a7035d23db745e791a7b2d909b9551b",
+    "https://www.researchgate.net/publication/316872886_Self-Funded_Social_Impact_Investment_An_Interdisciplinary_Analysis_of_the_Sardex_Mutual_Credit_System",
+    "https://www.researchgate.net/publication/341275027_When_Money_Changes_Society_The_case_of_Sardex_money_as_community",
+    "https://link.springer.com/book/10.1007/978-3-658-28533-3"
+  ]
+}

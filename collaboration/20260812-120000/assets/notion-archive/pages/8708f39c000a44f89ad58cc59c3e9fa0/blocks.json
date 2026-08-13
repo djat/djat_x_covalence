@@ -1,0 +1,470 @@
+{
+  "blocks": [
+    {
+      "block_id": "2ec10423-8d0d-434e-b653-398074211280",
+      "text": "Work journal",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e93a49c2-331a-4025-a83f-b152095e20bd",
+      "text": "ndao",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "435788b6-74c6-4041-bf8e-3ce42b5fb6ce",
+      "text": "Measuring decentralization in DAOs: Lessons from nation-states",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "77685fd5-8678-4430-816d-9d700ca7729d",
+      "text": "Open Agency Architecture",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "88e14146-4be9-4c0f-82d7-514f50590eda",
+      "text": "Collaborative Contribution Distribution Protocol (CCDP)",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8708f39c-000a-44f8-9ad5-8cc59c3e9fa0",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8708f39c-000a-44f8-9ad5-8cc59c3e9fa0",
+      "text": "demo sep 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "9fabe4b4-6de0-4f83-a525-53a6577dc71a",
+      "text": "that’s compatible with DJ MetaJAX, 100 Builders",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1ef21a12-16cd-4b0a-b81f-0004ca7eafa8",
+      "text": "React or Vue.js - React it’s used in this other project I’m doing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9b721af3-f163-45a1-93ab-e89f2696bec9",
+      "text": "walletconnect",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 300,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "efa73ca2-b78d-4e2a-a9ae-322f8700eaa0",
+      "text": "ethers.js",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 340,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1cda44f2-3f87-4bb1-b15d-69dde1333d6b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 380,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "c20298d6-445c-4d34-b052-924b7f8f4e7e",
+      "text": "MVP demo, for current stakeholders to try it out and have feedback cycles",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 393,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b1e72010-933b-4fa2-9352-cb68c79c0f5f",
+      "text": "web app with smart contracts deployed on one server",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 433,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3a768bd8-dc5a-4afc-b720-aed9586afd4d",
+      "text": "admin can choose valuation methodology and members to constitute the group",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 473,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6d5568a8-dbb5-48ee-9fbc-5e0e9017354c",
+      "text": "group performs intersubjective valuation over multiple rounds",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 513,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "27293c71-f666-40eb-b3ef-fe4e69eb49a7",
+      "text": "result is an allocation/distribution",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 553,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "acf2f636-f5cc-4e16-9c6a-6f230151f1d6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 593,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "e2749a05-733a-4945-b886-15167f1a70fa",
+      "text": "starting super simply with a typescript backend on a server",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 606,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "04a0359b-35ad-4540-a0e1-ebe392f70e45",
+      "text": "exact mechanics for",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 646,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1e616f39-457c-4251-ba0e-5a1508240ec5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 686,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "717f020e-2cdb-42b6-8058-c886afba5d1f",
+      "text": "Invitation (msg to signal group)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 699,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "01bdfc0a-6ef2-400d-98df-0eddc6a6a238",
+      "text": "This is the system, how it works",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 766.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b6b478c1-b0c5-409c-bcd8-77cb20785252",
+      "text": "You are invited to participate",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 806.1953125,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Work-journal-2ec104238d0d434eb653398074211280?pvs=28",
+    "/p/covalenceteam/ndao-e93a49c2331a4025a83fb152095e20bd?pvs=28",
+    "/p/covalenceteam/Measuring-decentralization-in-DAOs-Lessons-from-nation-states-435788b674c64041bf8e3ce42b5fb6ce?pvs=28",
+    "/p/covalenceteam/Open-Agency-Architecture-77685fd586784430816d9d700ca7729d?pvs=28",
+    "/p/covalenceteam/Collaborative-Contribution-Distribution-Protocol-CCDP-88e141464be94c0f82d7514f50590eda?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=18"
+  ]
+}

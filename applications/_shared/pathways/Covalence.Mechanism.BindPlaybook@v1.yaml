@@ -1,0 +1,25 @@
+# pathway: Covalence.Mechanism.BindPlaybook@v1
+# bound_agents: [mechanism_palette, attestation]
+# requires_appendix_F: [mechanism_palette, attestation]
+# narrative_anchor: chapter:3
+
+domain: Covalence
+subdomain: Mechanism
+action: BindPlaybook
+version: 1
+display_name: "Bind mechanisms to a playbook"
+description: |
+  Record this book's bound slugs and compose recipe in the build manifest.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+  mechanism_slugs: list
+  recipe_id: string
+output_contract:
+  binding_digest: string
+steps:
+  - agent_id: mechanism_palette
+    order: 1
+    skill: bind_playbook
+tags: ["covalence", "playbook"]

@@ -1,0 +1,751 @@
+{
+  "blocks": [
+    {
+      "block_id": "beb36e97-33af-4ad0-837a-44a840c132cf",
+      "text": "Pulley",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b33af09a-0156-4990-9184-9cfad25e69b9",
+      "text": "Carbon black",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0229a39f-221a-4ca8-8b7b-3d116784e985",
+      "text": "🔀\nService dependencies",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1c42478f-3099-4bc5-959a-c005a05f340c",
+      "text": "LEGALBENCH: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "76743f2c-be46-42d7-a085-3149c216cd45",
+      "text": "IAP: Decentralized Society, Cooperation, and Plurality",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "beb36e97-33af-4ad0-837a-44a840c132cf",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "beb36e97-33af-4ad0-837a-44a840c132cf",
+      "text": "Pulley",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "420c015f-5e12-41f3-af94-425e9044f8d2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "abb0b0fe-000a-4691-9bf6-5636f140d390",
+      "text": "Scale with Pulley: Quickly generate a cap table, secure 409A valuations, and access essential tools for hiring and fundraising, including fundraising modeling.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "abb0b0fe-000a-4691-9bf6-5636f140d390",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 400,
+        "y": 316,
+        "width": 673,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e91b7b21-0d32-4a8f-99c8-5c3c2ab28bfa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 324,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "42223053-d51e-47cb-9d7b-cfe3ea3314fb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 364,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a512736d-9e70-4235-9c9d-2aa310ab4b5c",
+      "text": "cap table management tool",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 404,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "43ce9c89-6d8d-423f-9617-918fb50adb59",
+      "text": "https://pulley.com/products/cap-table-management",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 471.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "cbab6781-1a1f-4bc5-ab91-4d645b02ffb0",
+      "text": "https://pulley.com/blog-posts/best-cap-table-management-software",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 506.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "45544cc4-f70d-425d-b09f-3b829069611f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 541.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a81c8063-6496-4c4c-89d3-e4388987ab9d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 581.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "45389c34-d09f-4ad1-b993-51c231494848",
+      "text": "Token tables",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 621.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "5c977a4e-5e2d-4984-ae73-b1f711376f79",
+      "text": "https://pulley.com/blog-posts/introducing-token-tables-pulley-for-web3",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 688.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "218bcc61-ebda-4a70-bf9d-aca5636d3868",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 728.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "39a7a185-94cb-4671-bfae-bdb17540b6b6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 768.390625,
+        "width": 720,
+        "height": 462.6171875
+      }
+    },
+    {
+      "block_id": "c1831b56-425a-4a67-9ca3-b8460008878a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1231.0078125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1f17ce56-74ca-49eb-ac35-cd21910767d0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1271.0078125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4baa550e-804b-461e-953c-d7cd320c5ba4",
+      "text": "Compliance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1311.0078125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "9e91d1db-207e-4341-867f-39fb171af5d7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1378.203125,
+        "width": 720,
+        "height": 464.28125
+      }
+    },
+    {
+      "block_id": "e8bcd40d-d809-417c-9642-4a3da5621d84",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1842.484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d2d2263c-6b9c-4929-a562-0b20ffe3e915",
+      "text": "Corporate Transparency Act (CTA) as of 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1882.484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "de53107d-9fc6-4ea0-8dbd-bb1e6c4761ba",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1922.484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0ad5b845-56f7-4cab-b12d-32300ad2a712",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1962.484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "45c3a195-b9f4-4b7d-bf42-02f7aa798feb",
+      "text": "fundraising modelling",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2002.484375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "f2048dee-efb0-4120-84ec-f4676781a445",
+      "text": "https://pulley.com/products/fundraising-modeling",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2069.6796875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f34774c5-7127-4854-88cc-877acefebf68",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2109.6796875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c67f0d9e-336f-44b4-a8ef-787e7d1de600",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2149.6796875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "29171c7c-6624-4c96-b419-fc5ee4829b5a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2189.6796875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "40bfc77f-a5da-401c-99d4-5769e3da781d",
+      "text": "SAFE workflows",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2229.6796875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "b30c927d-c5fe-4459-b8fc-b33678982c4d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2296.875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3b241320-79ee-4531-837f-29a90b9c32d3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2336.875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "54349ac5-4a18-4c9c-a85a-ea342cf6eedd",
+      "text": "crypto",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2376.875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "605c5e84-6cf0-4553-873e-d0862d6ed462",
+      "text": "https://pulley.com/products/crypto",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2444.0703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a6e7d385-4a42-4fa3-a00b-c39f9c9a7a0b",
+      "text": "self-custody",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2484.0703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0ce07061-dbff-49a7-92fc-37fbba625b41",
+      "text": "compliant tax withdholdings",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2524.0703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ca72a654-f0bb-4c79-9f1a-c9b69ce7c21d",
+      "text": "accurante token valuations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2564.0703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cc51d2f4-3fb4-4d97-b8bf-e9526d902df6",
+      "text": "anyone with a token has access to a personal Pulley portal. There, they can track vesting, tax and distribution information in real-time without having to go through an intermediary.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2604.0703125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "668730a7-fa1a-4a20-94fd-f22bcecb4c1e",
+      "text": "token offer letters",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2668.0703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3fd5cd71-7de3-440d-9467-e0a922b6fa92",
+      "text": "purchase support",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2708.0703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e8b65754-ed6a-4181-860b-e56ee8442045",
+      "text": "multi-chain transactions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2748.0703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "74398ddc-5f15-4d48-82a3-c26e545df4f0",
+      "text": "lock up tracking",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2788.0703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c9e1efc3-930e-4ee2-9300-f9685846445b",
+      "text": "custodian integrations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2828.0703125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6e6abc7b-0a04-4c75-bb02-67f15ff3be9b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2868.0703125,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Pulley-beb36e9733af4ad0837a44a840c132cf?pvs=28",
+    "/p/covalenceteam/Carbon-black-b33af09a0156499091849cfad25e69b9?pvs=28",
+    "/p/covalenceteam/Service-dependencies-0229a39f221a4ca88b7b3d116784e985?pvs=28",
+    "/p/covalenceteam/LEGALBENCH-A-Collaboratively-Built-Benchmark-for-Measuring-Legal-Reasoning-in-Large-Language-Models-1c42478f30994bc5959ac005a05f340c?pvs=28",
+    "/p/covalenceteam/IAP-Decentralized-Society-Cooperation-and-Plurality-76743f2cbe4642d7a0853149c216cd45?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "https://pulley.com/products/fundraising-modeling",
+    "https://pulley.com/products/cap-table-management",
+    "https://pulley.com/blog-posts/best-cap-table-management-software",
+    "https://pulley.com/blog-posts/introducing-token-tables-pulley-for-web3",
+    "https://pulley.com/guides/corporate-transparency-act",
+    "https://pulley.com/products/crypto"
+  ]
+}

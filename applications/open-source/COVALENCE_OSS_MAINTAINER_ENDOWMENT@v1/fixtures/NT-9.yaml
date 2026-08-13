@@ -1,0 +1,6 @@
+fixture_id: NT-9
+book_id: COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1
+asserts: 'Privacy floor: no private rates in export'
+expect: pass
+inherits: applications/_shared/fixtures/NT-9.yaml
+pathway: Covalence.CoTable.Holder.View@v1

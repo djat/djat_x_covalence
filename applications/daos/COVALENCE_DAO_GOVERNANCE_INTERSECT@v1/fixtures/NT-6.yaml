@@ -1,0 +1,6 @@
+fixture_id: NT-6
+book_id: COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+asserts: Primary domain pathway happy path
+expect: happy path
+inherits: applications/_shared/fixtures/NT-6.yaml
+pathway: DAO.Proposal.Draft@v1

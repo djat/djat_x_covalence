@@ -1,0 +1,12 @@
+fixture_id: NT-3
+book_id: COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+asserts: Mechanisms search returns bound slugs
+expect: every bound slug is a hit
+inherits: applications/_shared/fixtures/NT-3.yaml
+pathway: Covalence.Mechanism.Search@v1
+bound_slugs:
+- splitter
+- multi-chamber-governance
+- quorum
+- web-of-trust
+- hashed-data

@@ -1,0 +1,1846 @@
+{
+  "blocks": [
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 96
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80fa-a198-f24b2ff659e6",
+      "text": "Applicant Information",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 268,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8022-8c0c-fb7ad46d107b",
+      "text": "Full Name",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 335.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8064-9361-c4efefdacd33",
+      "text": "Orpheus Lummis",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 375.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8062-9b8f-e2382e423b1b",
+      "text": "Team Members",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 415.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-805e-8ab1-f68e07a21e6f",
+      "text": "2",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 455.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80f8-99cc-c56016c1f78b",
+      "text": "Member 1",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 495.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8029-8da9-e00e90ee8a1d",
+      "text": "Orpheus Lummis is a software developer and entrepreneur with experience in AI safety, machine learning, blockchain, and privacy technologies. He has led or contributed to multiple open-source initiatives and co-founded organizations focused on effective altruism and community engagement.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 535.1953125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808d-ab87-d32d143421d7",
+      "text": "Member 2",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 647.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8016-877c-d5ecd50089b8",
+      "text": "David Thomson has a 25+ year tech career leading cutting-edge developments and ecosystem formations. He was an early MuleSoft employee, co-founded Artlery (artist rights blockchain), architected Disney’s QC supply chain, and co-authored the IEEE HSTP Hyperspace Transaction Protocol.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 687.1953125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-807d-851d-ceffeddf17d2",
+      "text": "Project Links",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 799.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80eb-8374-e8b5a28435e4",
+      "text": "https://github.com/orpheuslummis/MediaStakeholdr",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 866.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80e9-946d-c2079d8a4f0f",
+      "text": "Contact Information",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 906.390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80a1-8c24-f137319ecf2a",
+      "text": "Point of Contact: Orpheus Lummis",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 973.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80c3-991a-ce7b99fc2540",
+      "text": "Email: o@orpheuslummis.info",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1013.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8039-a6a5-fd49ff619535",
+      "text": "Telegram: orpheuslummis",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1053.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8078-87e9-c8abb4435ed2",
+      "text": "Twitter: orpheuslummis",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1093.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8015-b16e-fd399ee1aa30",
+      "text": "Discord: orpheuslummis",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1133.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8039-91fe-e3c72615014e",
+      "text": "KYC/KYB Acknowledgment (please fill “Yes” or “N/A”)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1173.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-809a-bd9c-fe7d6dea3196",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1213.5859375,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808e-9bc5-cfeabdf03e00",
+      "text": "Track",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1226.5859375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80f7-adf9-d9ead4d7ac77",
+      "text": "Open Application",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1293.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-801a-b4c8-c4ea7b4f2a14",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1333.78125,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80eb-88c2-cd8d413986f8",
+      "text": "Grant Program Details",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1346.78125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80f3-a867-f8954af698e5",
+      "text": "N/A if not applicable.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1413.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80a6-a2de-fc11f67a8eb9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1453.9765625,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8004-9020-f61b7e43c593",
+      "text": "Grant Information",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1466.9765625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8020-9cc0-c92695301290",
+      "text": "Title (up to 80 chars)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1534.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-805d-b2fc-f5590d98d1e9",
+      "text": "Media Stakeholdr (MVP)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1574.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8060-b12e-ff98f7650258",
+      "text": "tl;dr (up to 120 chars)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1614.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8091-ba00-ce4da11a5f2f",
+      "text": "Rust-based on-chain media ownership & dynamic collaboratively defined revenue splits on Arbitrum, powered by Stylus.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1654.171875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80e7-a421-ec2cc4ad6996",
+      "text": "Requested Grant Size",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1718.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80f5-835c-da6cc3630e82",
+      "text": "8000",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1758.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80b2-91e1-e61f4dbcc50f",
+      "text": "Details",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1798.171875,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80ab-b69a-ef9cd1b7ce6f",
+      "text": "Media Stakeholdr (MVP) is a Rust-based Stylus contract on Arbitrum that addresses adaptive media ownership and automated royalties. Traditional media deals are notoriously slow and opaque—our solution enables real-time collaborator onboarding, advanced tiered/time-based splits, and trustless revenue distribution (ETH, ARB, or ERC-20). By leveraging Stylus, we exploit Rust’s performance and memory safety for potentially complex math and off-chain cryptographic checks (e.g., signature verification for proposal approvals). This MVP will be fully open-sourced, offering a modular Rust library that any Stylus dev can integrate to manage dynamic stakeholder splits in their own project. We aim to showcase not just a single dApp, but a building block for new on-chain media solutions in the Arbitrum ecosystem.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1856.171875,
+        "width": 720,
+        "height": 232
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808e-bd38-e862a4156743",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2088.171875,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8026-9cd9-fb7ad39ab342",
+      "text": "Innovation & Novelty",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2101.171875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8049-a091-c5779c2eb9af",
+      "text": "Advanced allocation logic that goes beyond static percentages, including the option to implement tiered, vesting, or weighted splits.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2168.3671875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8027-97dd-c68204806226",
+      "text": "Rust-based design that helps attract non-Solidity developers, expanding the ecosystem of WASM smart contracts on Arbitrum.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2232.3671875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-806c-b12f-fe4955f1b46d",
+      "text": "A modular architecture that will be open-sourced to allow other developers to adopt and adapt the revenue-sharing logic for their own use cases.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2296.3671875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8072-8f72-e1a587a5de74",
+      "text": "Potential for significant performance improvements and reduced risk of common bugs due to Rust’s strict compiler checks and memory safety features.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2360.3671875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8060-9ef4-f728e9a54566",
+      "text": "Possible migration to an Arbitrum Orbit chain if usage or transaction volume grows, ensuring scalability.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2424.3671875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-807d-9579-eafe488e0145",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2488.3671875,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80cb-b865-ec53a06ed0d5",
+      "text": "What users and pain points does this project solve for? Who is your intended target audience?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2501.3671875,
+        "width": 720,
+        "height": 98.390625
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8042-ae96-eae7eceb4a7d",
+      "text": "The project addresses the lack of transparency and agility in allocating ownership and distributing royalties in media collaborations. Filmmakers, musicians, and similar creators often rely on time-consuming legal processes to onboard new stakeholders or alter contractual terms. In addition, revenue flows can become delayed due to multiple intermediaries. By moving these functions on-chain, ownership changes and royalty payments can be updated in real time, with an immutable record of all actions. The primary audience includes small to medium production companies, independent creators, and collaborative teams seeking simpler and faster ways to manage shared projects.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2599.7578125,
+        "width": 720,
+        "height": 208
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8000-87c7-d0a3b198eb61",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2807.7578125,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808c-9fe1-ea21035df012",
+      "text": "Funding Breakdown & Spending Plan",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2820.7578125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808c-b6e8-f25a3de437b5",
+      "text": "Development (5000 ARB)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2887.953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8037-9427-c53cec42d4d9",
+      "text": "One Rust developer working 20 to 30 hours per week for four weeks",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2927.953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8037-9427-c53cec42d4d9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2961.953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-809e-8a48-f3fffdb764aa",
+      "text": "Implementing the core project creation, ownership logic, advanced splitting mechanisms, and cryptographic proposal checks",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2962.953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-809e-8a48-f3fffdb764aa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3015.953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-802c-bb0d-eb1d882cb3ed",
+      "text": "Integration and unit testing, with basic documentation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3016.953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-802c-bb0d-eb1d882cb3ed",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3045.953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80e1-84b4-df73d87a5c45",
+      "text": "Pilot Partnerships and Incentives (2000 ARB)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3051.953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80dc-83b3-c78ffbc380a0",
+      "text": "Small ARB-based rewards for pilot testers, including indie film producers and smaller music labels",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3091.953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80dc-83b3-c78ffbc380a0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3149.953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-803a-8575-c5c4f36f71eb",
+      "text": "Collecting and analyzing feedback from real-world usage",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3150.953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-803a-8575-c5c4f36f71eb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3179.953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80e3-b19a-c0042ca1cbd8",
+      "text": "Ops and Hosting (1000 ARB)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3185.953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-800a-ae0d-d3e8ba178211",
+      "text": "Coverage for minor infrastructure costs, including domain, continuous integration (CI) and deployment pipelines, and test environments",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3225.953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-800a-ae0d-d3e8ba178211",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3283.953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8065-9e95-e49f08b7ffa3",
+      "text": "Preparation and hosting of a front-end interface or command-line scripts for initial pilots",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3284.953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8065-9e95-e49f08b7ffa3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3313.953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-809d-930c-c800b49251a7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3319.953125,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80e4-9c75-f25d5fb450bc",
+      "text": "Funding Address",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3332.953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8050-8e08-faa403ff380f",
+      "text": "orpheuslummis.eth",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3400.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80f5-9353-c11452f67be4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3440.1484375,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80a1-8463-efb33def7c30",
+      "text": "Team & Product Information",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3453.1484375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80ee-8dc4-c29babaae63d",
+      "text": "Team Experience (up to 1000 chars)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3520.34375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80b5-94c5-e72c40db6e2d",
+      "text": "The team includes Orpheus Lummis, a software developer and entrepreneur experienced in AI safety, machine learning, blockchain, and privacy, who has led open-source initiatives and co-founded organizations focused on effective altruism. David has a 25+ year tech career leading cutting-edge developments and ecosystem formations, was an early MuleSoft employee, co-founded the artist rights blockchain venture Artlery, architected Disney’s QC supply chain, and co-authored the IEEE HSTP Hyperspace Transaction Protocol. Together, they bring expertise in Rust, WASM, decentralized systems, cryptography, and media applications to build a robust MVP for on-chain ownership and revenue sharing.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3560.34375,
+        "width": 720,
+        "height": 208
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-805b-b12c-d522c1ff16bd",
+      "text": "Has the current team already onboarded the key personnel required to complete the tasks or project for which they are applying for the grant?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3768.34375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8055-819c-d54e552158dd",
+      "text": "Yes, we have the necessary team members in place.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3832.34375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80f9-bb5a-fdee17cbec73",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3872.34375,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8022-8ce7-c21cb8838edc",
+      "text": "Project Stage",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3885.34375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-802b-a532-e31adce84c82",
+      "text": "We are at the MVP and design stage. The project will be deployed on Arbitrum testnet in week one or two, with a public demonstration by the end of the four-week period.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3952.5390625,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-807d-8c76-d73877e684ee",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4016.5390625,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8034-897d-c7b73e742559",
+      "text": "(If applicable) Deployment Date",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4029.5390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80de-aced-c2e53cacb4e3",
+      "text": "No deployment has occurred yet. We plan to deploy on the Arbitrum testnet during the first or second week of development.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4096.734375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-807c-a983-d975fb5baa53",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4160.734375,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8008-a19f-fb2d0542447e",
+      "text": "(If applicable) Previous Performance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4173.734375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8052-9e11-cb5a19ea40fc",
+      "text": "N/A, this is a new project with no prior metrics.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4240.9296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-804e-8fd8-c7f955b4c0ea",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4280.9296875,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80e7-a7f7-dc52736fe8d3",
+      "text": "Have you previously received a grant from the Arbitrum DAO, Foundation, any Arbitrum ecosystem related program, or another blockchain ecosystem?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4293.9296875,
+        "width": 720,
+        "height": 129.5859375
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8006-82e8-e36c969045c2",
+      "text": "No",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4423.515625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80d7-a015-c3683fe061d1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4463.515625,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-809e-ad51-e68139013c40",
+      "text": "Comparable Projects",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4476.515625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80cf-8d18-ec119d33a6c4",
+      "text": "Some EVM-based revenue-sharing tools exist, but none leverage Rust and WASM specifically for dynamic media ownership on Arbitrum. Our goal is to fill this gap by offering more complex allocation logic and an open-source library.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4543.7109375,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-809f-95b0-c60a59c89e8b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4631.7109375,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-802f-af14-f08734c48350",
+      "text": "Ecosystem Growth Potential",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4644.7109375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8048-aaac-f749cc2d7c11",
+      "text": "By open-sourcing a Rust-based stake management library, we lower the barrier for non-Solidity developers and demonstrate the flexibility of Stylus for computationally advanced use cases. We expect real media creators to benefit from efficient on-chain revenue management, potentially attracting new projects and driving user adoption on Arbitrum. In a scenario of high volume, we may migrate to an Arbitrum Orbit chain to handle increased throughput.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4711.90625,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-807a-ad1e-ca8e4f5d1c97",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4847.90625,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8019-93ff-feb4f1c6925c",
+      "text": "How do you plan on implementing your project & have you done some due diligence on the feasibility of your idea with respect to the tools/frameworks currently available?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4860.90625,
+        "width": 720,
+        "height": 129.5859375
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8004-83e9-cbc5b77f3343",
+      "text": "Implementation will rely on the Arbitrum Stylus environment for Rust/WASM deployment. We plan to use relevant Rust crates for cryptographic signature checks (for example, ring or ed25519) and standard libraries for secure arithmetic operations. Testing and integration will occur via GitHub Actions or a similar CI environment. We have reviewed current Stylus documentation to confirm that the outlined approach is feasible within the given timeline.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4990.4921875,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8013-bdc7-d1f3961abd9f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5126.4921875,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80be-aece-ef4d0ea31a45",
+      "text": "Milestones",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5139.4921875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-802b-b7c5-d2337dfff05c",
+      "text": "01",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5206.6875,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80d2-9272-d5f66aef00af",
+      "text": "Deploy a minimal Rust contract on the Arbitrum testnet for media projects and ownership registry.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5264.6875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8080-9b04-ef2dfa0b81dc",
+      "text": "Contract compiles and is verified on testnet, basic create/read/update operations work.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5328.6875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8080-9b04-ef2dfa0b81dc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5362.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8032-84d6-d747f3b1747c",
+      "text": "Deadline: yyyy-mm-dd",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5363.6875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8032-84d6-d747f3b1747c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5392.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80c8-b17f-dec5316c7364",
+      "text": "Funding: 2000 ARB",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5393.6875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80c8-b17f-dec5316c7364",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5422.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-805f-b634-ed33a883b34a",
+      "text": "02",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5428.6875,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80f4-8797-eb79161e515b",
+      "text": "Implement the proposal workflow (off-chain or on-chain signatures) for modifying ownership, add integration tests.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5486.6875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808e-9cdc-d6c0f2188435",
+      "text": "At least two successful proposals from pilot testers, pass all integration tests.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5550.6875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808e-9cdc-d6c0f2188435",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5584.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-809c-9c35-dc66bbc3795f",
+      "text": "Deadline: yyyy-mm-dd",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5585.6875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-809c-9c35-dc66bbc3795f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5614.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80a6-84dd-e8ca667d1e65",
+      "text": "Funding: 2000 ARB",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5615.6875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80a6-84dd-e8ca667d1e65",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5644.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80cd-bc03-c7602bb40e0c",
+      "text": "03",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5650.6875,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80ef-9bec-d3d8f1b40b00",
+      "text": "Add advanced revenue distribution (tiered or time-based splits, multiple token types). Conduct pilot usage with media creators.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5708.6875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8046-ab53-f5b9023379e0",
+      "text": "At least three pilot usage scenarios with documented feedback. Successful splits for ETH, ARB, and one ERC20.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5772.6875,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8046-ab53-f5b9023379e0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5830.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-806d-b94c-f747b67f53aa",
+      "text": "Deadline: yyyy-mm-dd",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5831.6875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-806d-b94c-f747b67f53aa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5860.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-800b-9664-e1a914f23a29",
+      "text": "Funding: 2000 ARB",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5861.6875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-800b-9664-e1a914f23a29",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5890.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80fa-829c-ebaeee593490",
+      "text": "04",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5896.6875,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-804e-8ab0-e52cf76c328d",
+      "text": "Finalize and publish the Rust library along with documentation. Host a public demo, and distribute incentives to pilot testers.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5954.6875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8063-bcec-d24de0a04954",
+      "text": "Library code published on GitHub, short guide for integration, pilot testers confirm receipt of incentives.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6018.6875,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8063-bcec-d24de0a04954",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6076.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-809c-b9d2-febba25361b2",
+      "text": "Deadline: yyyy-mm-dd",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6077.6875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-809c-b9d2-febba25361b2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6106.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-802c-9202-dc94b9f237b1",
+      "text": "Funding: 2000 ARB",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6107.6875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-802c-9202-dc94b9f237b1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6136.6875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8072-838c-dcc7f1a84216",
+      "text": "Funding Asked: 8,000 ARB",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6142.6875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8095-b3e2-fda14a2f7e99",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6182.6875,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-807a-981a-e0956214962e",
+      "text": "How will you ensure the long-term sustainability of your project after the end of the program?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6195.6875,
+        "width": 720,
+        "height": 98.390625
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8021-b23b-c9a71015886b",
+      "text": "We will maintain and enhance the open-source Rust library, allowing developers to adapt and extend the functionality. After the MVP stage, we plan to integrate more advanced governance features such as multi-signature proposals or on-chain voting. We are also considering NFT-based rights management for certain media segments. If adoption and transaction volume grow significantly, we may transition to an Arbitrum Orbit chain to ensure scalability. To support ongoing development, we will potentially include a modest fee mechanism for higher-volume or enterprise-level usage, which would help fund future audits and additional enhancements. Finally, we plan to remain engaged with the pilot partners to gather continuous feedback and adjust the project to fit new media industry needs.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6294.078125,
+        "width": 720,
+        "height": 232
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8090-8c21-eaa678fa31f8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6526.078125,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80df-86cc-fccbe476b672",
+      "text": "Do you acknowledge that, from the moment in which the grant is approved, you have up to 1 year to KYC/KYB and complete the deliverable specified in this grant?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6539.078125,
+        "width": 720,
+        "height": 129.5859375
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8041-ac23-d9c0c752462e",
+      "text": "Yes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6668.6640625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8040-9bb5-ca28aa0eba42",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6708.6640625,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-807f-99d9-c8798147c08d",
+      "text": "How did you find out about this program?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6721.6640625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80ab-a735-f4cc7a2d527f",
+      "text": "Other - Arbitrum forum",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6788.859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8059-b591-ff401fdb6e38",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6828.859375,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8096-9a92-e05276923b90",
+      "text": "Stay Updated",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6841.859375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-80fe-9f39-e1bbbf564fe5",
+      "text": "Yes, please send updates to our provided email address.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6909.0546875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-803f-bde2-d83fe2317bc8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6949.0546875,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-8014-ad83-f25dd3cf8fd7",
+      "text": "Please review these details for accuracy and completeness before final submission.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6962.0546875,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=28",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=28",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=28",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=28",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "https://github.com/orpheuslummis/MediaStakeholdr",
+    "mailto:o@orpheuslummis.info"
+  ]
+}

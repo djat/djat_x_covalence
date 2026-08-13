@@ -1,0 +1,18 @@
+package: COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- AV.Bundle.ExtendMedia@v1
+- AV.Otio.InventoryClosure@v1
+- AV.Territory.Define@v1
+- AV.RateCard.Seal@v1
+- AV.FHE.RateAggregate@v1
+- AV.Partner.MediabunnyBind@v1
+- AV.Partner.ArtCraftRoute@v1
+- AV.Ceremony.CommitTerms@v1
+compose_external:
+- Ecosystem.Media.Bundle.ExtendCollaboration@v1
+- Ecosystem.Media.Timeline.AnchorAllPathways@v1
+- Ecosystem.Media.SegmentUrlContract@v1
+- Partnership.Mediabunny.AttestedBoundary@v1
+- Ecosystem.Generation.ModelRoutingContract@v1
+- Ecosystem.Peering.CrossBundleLink@v1

@@ -1,0 +1,23 @@
+domain: Covalence
+subdomain: Valuation
+action: CCDP.BayesianAdjust
+version: 1
+channel: djat-ccdp-20260812
+display_name: "CCDP: Bayesian qualitative adjustment"
+playbook: application-playbooks/CCDP_APPLICATION_PLAYBOOK.md
+
+authors: [Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis]
+
+description: >
+  Update KL-based quantitative scores using qualitative evidence: peer review,
+  expert opinion, audience response: via Bayesian belief updating.
+
+steps:
+  - agent_id: ccdp_valuation
+    order: 1
+    skill: bayesian_update
+    config:
+      prior: kl_surprise_scores
+      evidence: [peer_review, expert_opinion, audience_response]
+
+tags: [covalence, ccdp, bayesian, qualitative]

@@ -1,0 +1,394 @@
+{
+  "blocks": [
+    {
+      "block_id": "2c38fb75-2341-43e2-b076-96ae9396cb8c",
+      "text": "❓\nPotential projects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "cc721df0-c361-4aa9-a203-e669832c5d79",
+      "text": "Project charter Covalence 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "09cb1fcb-268b-4a18-8b0d-c56a4a9fa8b2",
+      "text": "on ETH Online 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3a2fba42-7c65-4622-8a17-23c09cd72930",
+      "text": "Covalence Dec 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "576734de-be0c-443c-911b-14bd104cb193",
+      "text": "🔄\nWeekly cycles 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ad35fd59-07f2-454c-a05c-bb0259aa3941",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ad35fd59-07f2-454c-a05c-bb0259aa3941",
+      "text": "DoraHacks Nov 2023 application",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "9d7dcbd3-6598-400b-933b-69bc89355e7e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "aa67592e-8b6b-478e-ba86-b666eaeb28e1",
+      "text": "Collaborative equity valuation and distribution framework",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "663fd2fb-1fcf-4678-87d8-1df3344825ae",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 300,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "41ca0eff-2429-4de5-903e-6161bc07d9cd",
+      "text": "Covalence brings a new paradigm of collaboration through redefining valuation and distribution of equity. It augments projects and organizations big and small, by aligning values and empowering contributors.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 340,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "3e51de2b-7ac2-49a1-a685-5079b5d60c80",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 428,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "778725fe-aa4a-48b9-a9fc-b0ea23e25e2e",
+      "text": "Covalence is tooling to extend DAOs - a flexible framework for evaluating and distributing individual and collective contributions. It operates transparently or with privacy via homomorphic encryption. It is Ethereum-compatible.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "14cf319a-6c69-4d18-b130-bd7c8cf4e437",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 556,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "007f5bbb-aa71-443f-b786-9e20bfe6800d",
+      "text": "In late 2023, Covalence is being for valuation and distribution of a film production at the Film3 Summit https://filmsquad.io/summit23/. We are looking forward to the coming year to empower many partnerships and applications.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 596,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "0096a558-bd82-4643-aab1-93fcd1d06dfc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 684,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c9210b61-7d15-4fa1-9b32-b6033d43b26a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 724,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Potential-projects-2c38fb75234143e2b07696ae9396cb8c?pvs=28",
+    "/p/covalenceteam/Project-charter-Covalence-2023-cc721df0c3614aa9a203e669832c5d79?pvs=28",
+    "/p/covalenceteam/on-ETH-Online-2023-09cb1fcb268b4a188b0dc56a4a9fa8b2?pvs=28",
+    "/p/covalenceteam/Covalence-Dec-2023-3a2fba427c6546228a1723c09cd72930?pvs=28",
+    "/p/covalenceteam/Weekly-cycles-2023-576734debe0c443c911b14bd104cb193?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=18",
+    "https://filmsquad.io/summit23/"
+  ]
+}

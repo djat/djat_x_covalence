@@ -1,0 +1,37 @@
+pointer_version: "1.0"
+merge_policy: hash_linked_cross_reference_only
+
+source:
+  repo: covalence.info
+  path: /Users/djathomson/Projects/Covalence/covalence.info
+  remote: https://github.com/CovalenceNetwork/covalence.info
+  git_head: "f82e125fa8828a1189ae000fbb496efe5b3225ec"
+
+role: |
+  Public-facing website of Covalence. Astro 4 site with routes for about,
+  services, contact, careers, privacy, terms. Source hash-inventoried;
+  site content NOT encoded into hypergraph nodes in this bundle.
+
+inventory: assets/code-inventory/covalence-info.yaml
+corpus_root_hash: "d3aa5f8d58a155c1877f7d5edb403c53e1fdd6f6873e4cab19ff75f631253781"
+source_file_count: 115
+
+sdg_node: covalence:public_website
+anchor: tm:covalence-info
+
+deploy_targets:
+  - vercel
+  - netlify
+
+public_routes:
+  - /
+  - /about
+  - /services
+  - /contact
+  - /careers
+  - /privacy
+  - /terms
+
+mirror:
+  repo: djat_x_artlery
+  path: /Users/djathomson/Projects/djat_x_artlery/Covalence/covalence.info

@@ -1,0 +1,1714 @@
+{
+  "schema": "site-corpus/1.0",
+  "base_url": "https://app.notion.com/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1",
+  "workspace": "covalenceteam",
+  "crawled_at": "2026-08-12T18:31:00Z",
+  "crawl_started_at": "2026-08-12T17:55:09Z",
+  "pathway_template": "Web.Corpus.CrawlRenderedSite@v1",
+  "adapted_for": "notion-workspace",
+  "summary": {
+    "page_count": 212,
+    "error_count": 0,
+    "corpus_root_hash": "cfe8c3e8ec5c446e823169aebda2df992ec1a68f78079ace3df6071b9a1dc584"
+  },
+  "pages": [
+    {
+      "page_id": "78c4ed85afab4813aa8819e04610a5e3",
+      "url": "https://app.notion.com/p/covalenceteam/open-mutual-credit-system-78c4ed85afab4813aa8819e04610a5e3",
+      "title": "(9+) open mutual credit system",
+      "block_count": 168,
+      "content_sha256": "ae1508438c2d7442d5ee9a4ea3053204acff5ec60dcf1cd21be8f3cb6da3f565",
+      "screenshot": "pages/78c4ed85afab4813aa8819e04610a5e3/screenshot.png"
+    },
+    {
+      "page_id": "839fd0575971478e990988f360020dc9",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-Soroban-Grant-839fd0575971478e990988f360020dc9",
+      "title": "(9+) Covalence Soroban Grant",
+      "block_count": 96,
+      "content_sha256": "91e670335f1ba03657755c2dd3fefc628f5d0370c843364cd5b52e92ac2b42cd",
+      "screenshot": "pages/839fd0575971478e990988f360020dc9/screenshot.png"
+    },
+    {
+      "page_id": "e64f3af8f08f4ac9b650a2c65a91a811",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-Prizes-blog-post-DRAFT-e64f3af8f08f4ac9b650a2c65a91a811",
+      "title": "(9+) Covalence Prizes blog post (DRAFT)",
+      "block_count": 190,
+      "content_sha256": "46f1aa5ec3f345e82536f412867f1a9e6152892acd8960a3febfb22bae18402f",
+      "screenshot": "pages/e64f3af8f08f4ac9b650a2c65a91a811/screenshot.png"
+    },
+    {
+      "page_id": "afe3d09058504bf483b9f5000ded3f8a",
+      "url": "https://app.notion.com/p/covalenceteam/Generalized-Dynamical-Systems-blockscience-series-afe3d09058504bf483b9f5000ded3f8a",
+      "title": "(9+) Generalized Dynamical Systems blockscience series",
+      "block_count": 24,
+      "content_sha256": "cd946f1db8282d8f9e293c923cafc2f1cf741c65fdf38fecca64e82538647bb0",
+      "screenshot": "pages/afe3d09058504bf483b9f5000ded3f8a/screenshot.png"
+    },
+    {
+      "page_id": "7d852683a0b8476591aa1784ecae2dbd",
+      "url": "https://app.notion.com/p/covalenceteam/The-Collective-Intelligence-Project-7d852683a0b8476591aa1784ecae2dbd",
+      "title": "(9+) The Collective Intelligence Project",
+      "block_count": 25,
+      "content_sha256": "1e4c8e235087975d95d929f7b0238c70a07466f2c3805a962323a5016b1fb6ac",
+      "screenshot": "pages/7d852683a0b8476591aa1784ecae2dbd/screenshot.png"
+    },
+    {
+      "page_id": "0229a39f221a4ca88b7b3d116784e985",
+      "url": "https://app.notion.com/p/covalenceteam/Service-dependencies-0229a39f221a4ca88b7b3d116784e985",
+      "title": "(9+) Service dependencies",
+      "block_count": 55,
+      "content_sha256": "7141abeac93a6cdfa6bef0476d9e8a678abade2e558aa4236dbd7500c0347b9e",
+      "screenshot": "pages/0229a39f221a4ca88b7b3d116784e985/screenshot.png"
+    },
+    {
+      "page_id": "93490b48058c4525833d1da1186fb7ff",
+      "url": "https://app.notion.com/p/covalenceteam/WeFunder-93490b48058c4525833d1da1186fb7ff",
+      "title": "(9+) WeFunder",
+      "block_count": 25,
+      "content_sha256": "efdc35e7b05889e72af21baf5817b2abdf3c62962bf073dcd0d7a945efe116c1",
+      "screenshot": "pages/93490b48058c4525833d1da1186fb7ff/screenshot.png"
+    },
+    {
+      "page_id": "ff392f79381e4004b32e8289f52750b9",
+      "url": "https://app.notion.com/p/covalenceteam/Exactera-ff392f79381e4004b32e8289f52750b9",
+      "title": "(9+) Exactera",
+      "block_count": 24,
+      "content_sha256": "76cd8260a5af4b4dec4442343335ff0eada37fc697a823477ba27f9f9685bfe2",
+      "screenshot": "pages/ff392f79381e4004b32e8289f52750b9/screenshot.png"
+    },
+    {
+      "page_id": "76743f2cbe4642d7a0853149c216cd45",
+      "url": "https://app.notion.com/p/covalenceteam/IAP-Decentralized-Society-Cooperation-and-Plurality-76743f2cbe4642d7a0853149c216cd45",
+      "title": "(9+) IAP: Decentralized Society, Cooperation, and Plurality",
+      "block_count": 27,
+      "content_sha256": "884e9c0e5a5b3fe204fee137d45951c28dc342b919b5f1672ea50a0e83a82945",
+      "screenshot": "pages/76743f2cbe4642d7a0853149c216cd45/screenshot.png"
+    },
+    {
+      "page_id": "1c42478f30994bc5959ac005a05f340c",
+      "url": "https://app.notion.com/p/covalenceteam/LEGALBENCH-A-Collaboratively-Built-Benchmark-for-Measuring-Legal-Reasoning-in-Large-Language-Models-1c42478f30994bc5959ac005a05f340c",
+      "title": "(9+) LEGALBENCH: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models",
+      "block_count": 26,
+      "content_sha256": "fd4c41efc66714a7cfe76eaae3a98382df75e5b26951116c65a2cb490d8d20cc",
+      "screenshot": "pages/1c42478f30994bc5959ac005a05f340c/screenshot.png"
+    },
+    {
+      "page_id": "b33af09a0156499091849cfad25e69b9",
+      "url": "https://app.notion.com/p/covalenceteam/Carbon-black-b33af09a0156499091849cfad25e69b9",
+      "title": "(9+) Carbon black",
+      "block_count": 28,
+      "content_sha256": "546e669c5fd0db2735383124d8deb8baebfe817b126c758cf360efd60c6a63ce",
+      "screenshot": "pages/b33af09a0156499091849cfad25e69b9/screenshot.png"
+    },
+    {
+      "page_id": "beb36e9733af4ad0837a44a840c132cf",
+      "url": "https://app.notion.com/p/covalenceteam/Pulley-beb36e9733af4ad0837a44a840c132cf",
+      "title": "(9+) Pulley",
+      "block_count": 65,
+      "content_sha256": "6d924af0d33aad26c3fb97a8daef6dd4f9f9fc2c56ddb83bb2e0a57f652d7a47",
+      "screenshot": "pages/beb36e9733af4ad0837a44a840c132cf/screenshot.png"
+    },
+    {
+      "page_id": "c1b8cf97229644478f797c068dfbba28",
+      "url": "https://app.notion.com/p/covalenceteam/Cooperative-game-theory-c1b8cf97229644478f797c068dfbba28",
+      "title": "(9+) Cooperative game theory",
+      "block_count": 58,
+      "content_sha256": "4897749f0241f6357bde608864f6f9496e3f266e2a52b0f270dea6ee3cd467ab",
+      "screenshot": "pages/c1b8cf97229644478f797c068dfbba28/screenshot.png"
+    },
+    {
+      "page_id": "a2c15694dafc4bc995e8814efbc8446d",
+      "url": "https://app.notion.com/p/covalenceteam/a2c15694dafc4bc995e8814efbc8446d",
+      "title": "(9+) New page",
+      "block_count": 24,
+      "content_sha256": "5f8d6e76aecb88c2021e3f2a812ace5b73802d31060676c5641d988f2d6739f9",
+      "screenshot": "pages/a2c15694dafc4bc995e8814efbc8446d/screenshot.png"
+    },
+    {
+      "page_id": "e417ff46128343bc99ff69d4b3ef1054",
+      "url": "https://app.notion.com/p/covalenceteam/DAO-DAO-e417ff46128343bc99ff69d4b3ef1054",
+      "title": "(9+) DAO DAO",
+      "block_count": 24,
+      "content_sha256": "694c1a500968815c8f5aae3fb6724fc22501fb8e4ea44c00a82d36ffdf3c189e",
+      "screenshot": "pages/e417ff46128343bc99ff69d4b3ef1054/screenshot.png"
+    },
+    {
+      "page_id": "25d726544f724c14875c5b1cea4f618d",
+      "url": "https://app.notion.com/p/covalenceteam/FHE-25d726544f724c14875c5b1cea4f618d",
+      "title": "(9+) FHE",
+      "block_count": 36,
+      "content_sha256": "e78c204a2bf1750acf6d77fa6b7bfc4e4b6e69dc9ec2759adf7ec93002c07125",
+      "screenshot": "pages/25d726544f724c14875c5b1cea4f618d/screenshot.png"
+    },
+    {
+      "page_id": "16db3c8d1d8e41c4a77e2eac9ea98f47",
+      "url": "https://app.notion.com/p/covalenceteam/Methodology-16db3c8d1d8e41c4a77e2eac9ea98f47",
+      "title": "Methodology",
+      "block_count": 24,
+      "content_sha256": "29a752d0105f211f11f3d54ae9d8b3dd7f2791055ab3d4f259699915d374023c",
+      "screenshot": "pages/16db3c8d1d8e41c4a77e2eac9ea98f47/screenshot.png"
+    },
+    {
+      "page_id": "996c86da30b24510aeeb377b16088448",
+      "url": "https://app.notion.com/p/covalenceteam/collaboration-network-properties-996c86da30b24510aeeb377b16088448",
+      "title": "(9+) collaboration network properties",
+      "block_count": 43,
+      "content_sha256": "c8f47e8668cd876126dd434d9148786ae417354d4508ceded23349f01e83b01b",
+      "screenshot": "pages/996c86da30b24510aeeb377b16088448/screenshot.png"
+    },
+    {
+      "page_id": "ebc13c8bef9549e293790d3bcaca6764",
+      "url": "https://app.notion.com/p/covalenceteam/Global-institutions-ebc13c8bef9549e293790d3bcaca6764",
+      "title": "(9+) Global institutions",
+      "block_count": 51,
+      "content_sha256": "ce85e88a02a36fa8aca7dda003229406a0ad5c5f9eac3dd45a1c156ea1c1eb7c",
+      "screenshot": "pages/ebc13c8bef9549e293790d3bcaca6764/screenshot.png"
+    },
+    {
+      "page_id": "b040999d2f924a6cb9d71b14af6547a9",
+      "url": "https://app.notion.com/p/covalenceteam/Protocol-studies-b040999d2f924a6cb9d71b14af6547a9",
+      "title": "(9+) Protocol studies",
+      "block_count": 26,
+      "content_sha256": "18d4e21b1c349f5658c3862c3b9ffbb24bf29bdea0e159420ecdc772e9eda44b",
+      "screenshot": "pages/b040999d2f924a6cb9d71b14af6547a9/screenshot.png"
+    },
+    {
+      "page_id": "65abdeb33af844aab59c72c5c0ce5fd8",
+      "url": "https://app.notion.com/p/covalenceteam/FHE-org-Toronto-2024-Conference-65abdeb33af844aab59c72c5c0ce5fd8",
+      "title": "(9+) FHE.org Toronto 2024 Conference",
+      "block_count": 24,
+      "content_sha256": "56f71f39a7a4cd21f57cca3ad7908126c92dcc20a051608334e6498d4f481a92",
+      "screenshot": "pages/65abdeb33af844aab59c72c5c0ce5fd8/screenshot.png"
+    },
+    {
+      "page_id": "f065e9bf177c404295f077a78ba65674",
+      "url": "https://app.notion.com/p/covalenceteam/Model-Based-Institutional-Design-f065e9bf177c404295f077a78ba65674",
+      "title": "(9+) Model-Based Institutional Design",
+      "block_count": 24,
+      "content_sha256": "fc7a9b1d1953c41b56483155f0e2198bcfc8555fdf7a6f9808b3291f3eb23e6f",
+      "screenshot": "pages/f065e9bf177c404295f077a78ba65674/screenshot.png"
+    },
+    {
+      "page_id": "42d52db934464f698dc19ed449465ba6",
+      "url": "https://app.notion.com/p/covalenceteam/RWC-2024-and-FHE-conf-42d52db934464f698dc19ed449465ba6",
+      "title": "(9+) RWC 2024 and FHE conf",
+      "block_count": 25,
+      "content_sha256": "bca440e343b8713a5c7ce88e8f533c8d51ff5ae6751b3f245dcff48615297b19",
+      "screenshot": "pages/42d52db934464f698dc19ed449465ba6/screenshot.png"
+    },
+    {
+      "page_id": "8fe5ecbdaaa343afb9d4730bbd7b270f",
+      "url": "https://app.notion.com/p/covalenceteam/Prior-work-8fe5ecbdaaa343afb9d4730bbd7b270f",
+      "title": "(9+) Prior work",
+      "block_count": 43,
+      "content_sha256": "da4187c015898327453bfede3346937498166441a22902041a7363562b654cd0",
+      "screenshot": "pages/8fe5ecbdaaa343afb9d4730bbd7b270f/screenshot.png"
+    },
+    {
+      "page_id": "07ae3a19a54145a5991d921f43cd3f8e",
+      "url": "https://app.notion.com/p/covalenceteam/Reciprocal-Stakeholding-A-New-Economic-Networking-Primitive-07ae3a19a54145a5991d921f43cd3f8e",
+      "title": "(9+) Reciprocal Stakeholding: A New Economic Networking Primitive",
+      "block_count": 27,
+      "content_sha256": "0f9cc5fe54b94cb99cba859cd22b31d3666f793a206db87c9e3a9cc737066a3a",
+      "screenshot": "pages/07ae3a19a54145a5991d921f43cd3f8e/screenshot.png"
+    },
+    {
+      "page_id": "8026589cdf0a470b96f0f0b0e9a28c20",
+      "url": "https://app.notion.com/p/covalenceteam/Metagov-8026589cdf0a470b96f0f0b0e9a28c20",
+      "title": "(9+) Metagov",
+      "block_count": 36,
+      "content_sha256": "160752eb369db8f65e8cf3579f84ee66040b9232553e01a3533fa6684c0e27a3",
+      "screenshot": "pages/8026589cdf0a470b96f0f0b0e9a28c20/screenshot.png"
+    },
+    {
+      "page_id": "a0911f05b4ef49b6b0fefb85b8694a99",
+      "url": "https://app.notion.com/p/covalenceteam/User-stories-a0911f05b4ef49b6b0fefb85b8694a99",
+      "title": "(9+) User stories",
+      "block_count": 173,
+      "content_sha256": "a10534876f1ecc019f9d94d1ee2bd1c6dd8ec940976a97d8eae1f0e9673c19c3",
+      "screenshot": "pages/a0911f05b4ef49b6b0fefb85b8694a99/screenshot.png"
+    },
+    {
+      "page_id": "438c1162b0444835a0ff545c9a4a6334",
+      "url": "https://app.notion.com/p/covalenceteam/various-links-438c1162b0444835a0ff545c9a4a6334",
+      "title": "(9+) various links",
+      "block_count": 24,
+      "content_sha256": "7d30c199fc30c6af61b751a24a45a791b9a269a70d1a6f1cc8d402aca707e6dd",
+      "screenshot": "pages/438c1162b0444835a0ff545c9a4a6334/screenshot.png"
+    },
+    {
+      "page_id": "237efdc9a01a4892a8250ce835c961a1",
+      "url": "https://app.notion.com/p/covalenceteam/FHE-virtual-call-for-call-privacy-237efdc9a01a4892a8250ce835c961a1",
+      "title": "(9+) FHE virtual call for call-privacy",
+      "block_count": 26,
+      "content_sha256": "9ab04e662b20713ce077f558bfae2cc1595999ca40106c7f31f0d6407c459502",
+      "screenshot": "pages/237efdc9a01a4892a8250ce835c961a1/screenshot.png"
+    },
+    {
+      "page_id": "3c8f31ed2d724fdb9873006b5b693de8",
+      "url": "https://app.notion.com/p/covalenceteam/Accessibility-3c8f31ed2d724fdb9873006b5b693de8",
+      "title": "(9+) Accessibility",
+      "block_count": 24,
+      "content_sha256": "c7fc751d4ece7501936aaf10c8d5bb85af40993ebd4975efc401010f0a24dd96",
+      "screenshot": "pages/3c8f31ed2d724fdb9873006b5b693de8/screenshot.png"
+    },
+    {
+      "page_id": "4c1303b684234a98b927e5ad22fb0d89",
+      "url": "https://app.notion.com/p/covalenceteam/UI-toolkits-4c1303b684234a98b927e5ad22fb0d89",
+      "title": "(9+) UI toolkits",
+      "block_count": 24,
+      "content_sha256": "dfa8284d1ecd88a1bed9872b17fdb01ab15ff9df8f0731dbaccaa748c050281d",
+      "screenshot": "pages/4c1303b684234a98b927e5ad22fb0d89/screenshot.png"
+    },
+    {
+      "page_id": "f2f6dedf6710453f9fda6ce9ccee0929",
+      "url": "https://app.notion.com/p/covalenceteam/WIP-related-concepts-f2f6dedf6710453f9fda6ce9ccee0929",
+      "title": "(9+) WIP related concepts",
+      "block_count": 45,
+      "content_sha256": "d323495bcf6d76edd1cf81e252ef6cd8ee45331bc4c111b38e67f476f721b2c7",
+      "screenshot": "pages/f2f6dedf6710453f9fda6ce9ccee0929/screenshot.png"
+    },
+    {
+      "page_id": "5ad57a7bec994487ace4961379e4acd1",
+      "url": "https://app.notion.com/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1#main",
+      "title": "(9+) Notes, Wiki",
+      "block_count": 131,
+      "content_sha256": "8267c23146ca787d8d7fbc00ad40b952b742f166525a2394a1783d7dce04d803",
+      "screenshot": "pages/5ad57a7bec994487ace4961379e4acd1/screenshot.png"
+    },
+    {
+      "page_id": "e0fa6f519f4e4d31884022191e6089a8",
+      "url": "https://app.notion.com/p/covalenceteam/discussion-experiments-e0fa6f519f4e4d31884022191e6089a8",
+      "title": "(9+) discussion experiments",
+      "block_count": 31,
+      "content_sha256": "178cae155d5d96f194c4a407735bf60aceeb1fbecbd55766fbd154d4733323b6",
+      "screenshot": "pages/e0fa6f519f4e4d31884022191e6089a8/screenshot.png"
+    },
+    {
+      "page_id": "1c2bae5a527e4e49b04ef0750b89cfb7",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-as-data-generator-for-ML-1c2bae5a527e4e49b04ef0750b89cfb7",
+      "title": "(9+) Covalence as data generator for ML",
+      "block_count": 24,
+      "content_sha256": "d5bc313262d511b0b1bc0f9bbde83d83e12c10a308cc3bd696eaf1e1aeea78c5",
+      "screenshot": "pages/1c2bae5a527e4e49b04ef0750b89cfb7/screenshot.png"
+    },
+    {
+      "page_id": "7f9b40979fd7494a8c04df4cb1a826a5",
+      "url": "https://app.notion.com/p/covalenceteam/original-position-veil-of-ignorance-7f9b40979fd7494a8c04df4cb1a826a5",
+      "title": "(9+) original position / veil of ignorance",
+      "block_count": 25,
+      "content_sha256": "f66b964b7125116790336a172cb62556e3911c126734c276ac89de5c0de0c050",
+      "screenshot": "pages/7f9b40979fd7494a8c04df4cb1a826a5/screenshot.png"
+    },
+    {
+      "page_id": "c73fffb556874198bbfc7e5db494e7c4",
+      "url": "https://app.notion.com/p/covalenceteam/AMMs-c73fffb556874198bbfc7e5db494e7c4",
+      "title": "(9+) AMMs",
+      "block_count": 36,
+      "content_sha256": "0d06a4ae0208f6b02d1b1ba51c987f2e72f315193e5d8d797445f0b5eaecc50f",
+      "screenshot": "pages/c73fffb556874198bbfc7e5db494e7c4/screenshot.png"
+    },
+    {
+      "page_id": "6bff415625be497a847c51dc12438368",
+      "url": "https://app.notion.com/p/covalenceteam/AI-governance-6bff415625be497a847c51dc12438368",
+      "title": "(9+) AI governance",
+      "block_count": 32,
+      "content_sha256": "9a4201a9d048bc266128e27c1378aa7f3c0151c2e118b07601336c6e68c55290",
+      "screenshot": "pages/6bff415625be497a847c51dc12438368/screenshot.png"
+    },
+    {
+      "page_id": "9a0818a22dfa457fb738dbecad322f99",
+      "url": "https://app.notion.com/p/covalenceteam/Cooperative-AI-9a0818a22dfa457fb738dbecad322f99",
+      "title": "(9+) Cooperative AI",
+      "block_count": 25,
+      "content_sha256": "e347178d9890c1fa3ebd52104ea4f213a943ab61a6a22318f26c91a572e8b59e",
+      "screenshot": "pages/9a0818a22dfa457fb738dbecad322f99/screenshot.png"
+    },
+    {
+      "page_id": "ecead1f00dee493792e92e8430f34dd0",
+      "url": "https://app.notion.com/p/covalenceteam/VCG-auction-ecead1f00dee493792e92e8430f34dd0",
+      "title": "(9+) VCG auction",
+      "block_count": 92,
+      "content_sha256": "bb72bf4360af87154cb959d9751d4af3caf73e316ef2e01ca50913d7986b328d",
+      "screenshot": "pages/ecead1f00dee493792e92e8430f34dd0/screenshot.png"
+    },
+    {
+      "page_id": "d51fe3645e224b029bbf008ca88265f8",
+      "url": "https://app.notion.com/p/covalenceteam/Rust-smart-contract-d51fe3645e224b029bbf008ca88265f8",
+      "title": "(9+) Rust smart contract",
+      "block_count": 24,
+      "content_sha256": "87448c49e2ac609cc2fdacdb26871284c64ff30f5ec9f0fcaf4b54410bd1b2af",
+      "screenshot": "pages/d51fe3645e224b029bbf008ca88265f8/screenshot.png"
+    },
+    {
+      "page_id": "bc48d8eba0204bbf8dfe549e253f5d89",
+      "url": "https://app.notion.com/p/covalenceteam/Aztec-bc48d8eba0204bbf8dfe549e253f5d89",
+      "title": "(9+) Aztec",
+      "block_count": 49,
+      "content_sha256": "41b754b79c96c864a9670d7169b239274bdcf252d3e8336d2d493d9ef42421db",
+      "screenshot": "pages/bc48d8eba0204bbf8dfe549e253f5d89/screenshot.png"
+    },
+    {
+      "page_id": "48443c1e941941c9b662a68c372a1dac",
+      "url": "https://app.notion.com/p/covalenceteam/fhevm-48443c1e941941c9b662a68c372a1dac",
+      "title": "(9+) fhevm",
+      "block_count": 48,
+      "content_sha256": "b984218eda609bb94d3d0b00934e34b539219bf067e03d61951940081dd51ff3",
+      "screenshot": "pages/48443c1e941941c9b662a68c372a1dac/screenshot.png"
+    },
+    {
+      "page_id": "171d7410915d49c3a241b3a2f2c955d5",
+      "url": "https://app.notion.com/p/covalenceteam/Leading-and-following-171d7410915d49c3a241b3a2f2c955d5",
+      "title": "(9+) Leading and following",
+      "block_count": 24,
+      "content_sha256": "0a1b209802cf97269c4fa746c2b0ebab79934257f63be32b07a55a3a69ce8368",
+      "screenshot": "pages/171d7410915d49c3a241b3a2f2c955d5/screenshot.png"
+    },
+    {
+      "page_id": "3a1be4cea1fc4e83bdf4e47216c8ba4e",
+      "url": "https://app.notion.com/p/covalenceteam/Importance-Neglectedness-and-Tractability-3a1be4cea1fc4e83bdf4e47216c8ba4e",
+      "title": "(9+) Importance, Neglectedness, and Tractability",
+      "block_count": 25,
+      "content_sha256": "6d824089fe54e2171db4b31b1cd57950da8300ee784d670e34a5c898e0487b67",
+      "screenshot": "pages/3a1be4cea1fc4e83bdf4e47216c8ba4e/screenshot.png"
+    },
+    {
+      "page_id": "9efeff39368840d9af14d816280cf781",
+      "url": "https://app.notion.com/p/covalenceteam/Plural-tech-9efeff39368840d9af14d816280cf781",
+      "title": "(9+) Plural tech",
+      "block_count": 28,
+      "content_sha256": "1a81badbf8da22f34dc36d6bd8827351978e9ac9f957231c4f4420ce2e1c9883",
+      "screenshot": "pages/9efeff39368840d9af14d816280cf781/screenshot.png"
+    },
+    {
+      "page_id": "db2e54b7d3634b57aaae7998b07a07b3",
+      "url": "https://app.notion.com/p/covalenceteam/Search-for-a-Nash-bargaining-solution-with-respect-to-the-random-dictator-policy-db2e54b7d3634b57aaae7998b07a07b3",
+      "title": "(9+) Search for a Nash bargaining solution with respect to the random dictator policy",
+      "block_count": 36,
+      "content_sha256": "0789c3f0fafa87d48db7092f8426cb997d8f62021d82417805a09b600ed86710",
+      "screenshot": "pages/db2e54b7d3634b57aaae7998b07a07b3/screenshot.png"
+    },
+    {
+      "page_id": "d574e1a1d4174d3f8ba7d0cba0bb7bf8",
+      "url": "https://app.notion.com/p/covalenceteam/Methodologies-d574e1a1d4174d3f8ba7d0cba0bb7bf8",
+      "title": "(9+) Methodologies",
+      "block_count": 33,
+      "content_sha256": "012644eba392e0f926d21b79303fe4f22fada3b1dd104742069d9a8cb8e60257",
+      "screenshot": "pages/d574e1a1d4174d3f8ba7d0cba0bb7bf8/screenshot.png"
+    },
+    {
+      "page_id": "b2128532147343dd8226a02f664cb812",
+      "url": "https://app.notion.com/p/covalenceteam/Markets-and-the-Future-of-the-Circular-Economy-b2128532147343dd8226a02f664cb812",
+      "title": "(9+) Markets and the Future of the Circular Economy",
+      "block_count": 24,
+      "content_sha256": "fa39d0243800bff1e4d3207f81e852d0f93a6d2c728a627d70a61c107790cc95",
+      "screenshot": "pages/b2128532147343dd8226a02f664cb812/screenshot.png"
+    },
+    {
+      "page_id": "a250eff9ceb94c94b5f6955b0a463259",
+      "url": "https://app.notion.com/p/covalenceteam/zk-actions-over-treasury-a250eff9ceb94c94b5f6955b0a463259",
+      "title": "(9+) zk actions over treasury",
+      "block_count": 24,
+      "content_sha256": "bacbb238adc1221fd50f71cc8bc4558dd731b1eee9659da3b320f6f3b8c2bf3d",
+      "screenshot": "pages/a250eff9ceb94c94b5f6955b0a463259/screenshot.png"
+    },
+    {
+      "page_id": "648dfeeaf0204f2b9957b82457647f69",
+      "url": "https://app.notion.com/p/covalenceteam/Systems-of-private-equity-648dfeeaf0204f2b9957b82457647f69",
+      "title": "(9+) Systems of private equity",
+      "block_count": 24,
+      "content_sha256": "ab30ea5c5c1a1297680fd7ed1523d912037cfc310b17573044f7321cba6b9fdc",
+      "screenshot": "pages/648dfeeaf0204f2b9957b82457647f69/screenshot.png"
+    },
+    {
+      "page_id": "723f1af4acba4ba2b94232635b303fb4",
+      "url": "https://app.notion.com/p/covalenceteam/723f1af4acba4ba2b94232635b303fb4",
+      "title": "(9+) Selection of smart contracts toolkit",
+      "block_count": 32,
+      "content_sha256": "dd7924817d9c52631896e83da2e6ac08e6c417b38dc57b3172179f83b041f12f",
+      "screenshot": "pages/723f1af4acba4ba2b94232635b303fb4/screenshot.png"
+    },
+    {
+      "page_id": "4a9fafb63d89437e99573a48df08b39e",
+      "url": "https://app.notion.com/p/covalenceteam/Web3-Grants-initiative-4a9fafb63d89437e99573a48df08b39e",
+      "title": "(9+) Web3 Grants initiative",
+      "block_count": 27,
+      "content_sha256": "24d556472003228a56e76b5b34564904113b8aae8556ee9d98e2e99305f0d38b",
+      "screenshot": "pages/4a9fafb63d89437e99573a48df08b39e/screenshot.png"
+    },
+    {
+      "page_id": "4b36fc1c81bf4e18b50025786f19db56",
+      "url": "https://app.notion.com/p/covalenceteam/FHE-Summit-2024-4b36fc1c81bf4e18b50025786f19db56",
+      "title": "(9+) FHE Summit 2024",
+      "block_count": 81,
+      "content_sha256": "5c0d489809102961d8408bd37ac4b1a23f9cf3de9f56be131e6fee4e1a9725ff",
+      "screenshot": "pages/4b36fc1c81bf4e18b50025786f19db56/screenshot.png"
+    },
+    {
+      "page_id": "f960d81695df4651b8f313d0d20884f1",
+      "url": "https://app.notion.com/p/covalenceteam/Greathan-Toolbox-f960d81695df4651b8f313d0d20884f1",
+      "title": "(9+) Greathan Toolbox",
+      "block_count": 24,
+      "content_sha256": "1fdf373f7bc9d8741805c616cadb86c07303a39e405aa8324b096082c0b8aa8b",
+      "screenshot": "pages/f960d81695df4651b8f313d0d20884f1/screenshot.png"
+    },
+    {
+      "page_id": "f4c2ca0ef2a246af866cb24464345b9a",
+      "url": "https://app.notion.com/p/covalenceteam/DAO-science-f4c2ca0ef2a246af866cb24464345b9a",
+      "title": "(9+) DAO science",
+      "block_count": 24,
+      "content_sha256": "c5f88a92c2b29f7b7f18c0abb1f910fad417880921ce470e462b124a6b1e8170",
+      "screenshot": "pages/f4c2ca0ef2a246af866cb24464345b9a/screenshot.png"
+    },
+    {
+      "page_id": "9787fd2ea69d46c6b784f93baeaf9801",
+      "url": "https://app.notion.com/p/covalenceteam/Liked-websites-9787fd2ea69d46c6b784f93baeaf9801",
+      "title": "(9+) Liked websites",
+      "block_count": 25,
+      "content_sha256": "ca01e5d7ef6f0760639a0aff7de3d9ac5aa7f45996c6ebf8cdf3ded2518f9c58",
+      "screenshot": "pages/9787fd2ea69d46c6b784f93baeaf9801/screenshot.png"
+    },
+    {
+      "page_id": "0e41ec8cfc82406185d5aca93d98664c",
+      "url": "https://app.notion.com/p/covalenceteam/High-Level-Design-Goals-and-System-Overview-0e41ec8cfc82406185d5aca93d98664c",
+      "title": "(9+) High Level Design Goals and System Overview",
+      "block_count": 56,
+      "content_sha256": "3f7476d5e707fa2333bb70b7870b26d064179f503b79068acdd8bc347077387c",
+      "screenshot": "pages/0e41ec8cfc82406185d5aca93d98664c/screenshot.png"
+    },
+    {
+      "page_id": "40db2a1c9d1b4671bc362a13868d5d0c",
+      "url": "https://app.notion.com/p/covalenceteam/Events-tracker-40db2a1c9d1b4671bc362a13868d5d0c",
+      "title": "(9+) Events tracker",
+      "block_count": 46,
+      "content_sha256": "e2f6e8e42e8929277377b80bb45dda232dc6a14035960cffcb813800e71aa43f",
+      "screenshot": "pages/40db2a1c9d1b4671bc362a13868d5d0c/screenshot.png"
+    },
+    {
+      "page_id": "b8ea0a4da94a412bb86d1153426169cf",
+      "url": "https://app.notion.com/p/covalenceteam/Magna-b8ea0a4da94a412bb86d1153426169cf",
+      "title": "(9+) Magna",
+      "block_count": 31,
+      "content_sha256": "09c8c1d5859f55cbfca568e767b76b33143e9b1313e040a02568684265586508",
+      "screenshot": "pages/b8ea0a4da94a412bb86d1153426169cf/screenshot.png"
+    },
+    {
+      "page_id": "31693eb6a92e4d45ad9923e7617e424b",
+      "url": "https://app.notion.com/p/covalenceteam/Clerkly-Handbooks-31693eb6a92e4d45ad9923e7617e424b",
+      "title": "(9+) Clerkly Handbooks",
+      "block_count": 43,
+      "content_sha256": "5e9185c76c05af627970497e0ad62e60146b6b4f16568a3fc15f47e7811ee9f2",
+      "screenshot": "pages/31693eb6a92e4d45ad9923e7617e424b/screenshot.png"
+    },
+    {
+      "page_id": "7086a95d29ed4f7abb987f2eab7f9773",
+      "url": "https://app.notion.com/p/covalenceteam/mercury-software-stack-study-7086a95d29ed4f7abb987f2eab7f9773",
+      "title": "(9+) mercury software stack study",
+      "block_count": 42,
+      "content_sha256": "866bdf08c876a639143a5116e246fee6ee916c2ceebd596f0ec46cdc354d7e7d",
+      "screenshot": "pages/7086a95d29ed4f7abb987f2eab7f9773/screenshot.png"
+    },
+    {
+      "page_id": "089f0c59d76d46648642cbd9226b7f37",
+      "url": "https://app.notion.com/p/covalenceteam/AI-for-institutions-089f0c59d76d46648642cbd9226b7f37",
+      "title": "(9+) AI for institutions",
+      "block_count": 30,
+      "content_sha256": "46f83e1d59f24f502c60dab6a9de9c53970fec3bb686117e1bd4691f8e8c13f5",
+      "screenshot": "pages/089f0c59d76d46648642cbd9226b7f37/screenshot.png"
+    },
+    {
+      "page_id": "540b259c72654b61bb325b953b03d06e",
+      "url": "https://app.notion.com/p/covalenceteam/Complex-Systems-Modeling-of-Community-Inclusion-Currencies-540b259c72654b61bb325b953b03d06e",
+      "title": "(9+) Complex Systems Modeling of Community Inclusion Currencies",
+      "block_count": 24,
+      "content_sha256": "505e465824d0f78ea49fdfb77e01ab2969f555b41851627b91662cb4b556bb05",
+      "screenshot": "pages/540b259c72654b61bb325b953b03d06e/screenshot.png"
+    },
+    {
+      "page_id": "7f53f92561714925b79daf83f8bbfc5b",
+      "url": "https://app.notion.com/p/covalenceteam/Questioning-assumptions-and-choices-7f53f92561714925b79daf83f8bbfc5b",
+      "title": "(9+) Questioning assumptions and choices",
+      "block_count": 173,
+      "content_sha256": "fc102ecbc599f6ef660b08691d6f4d97f44439092aa5f4fd4e987c3a01b337fd",
+      "screenshot": "pages/7f53f92561714925b79daf83f8bbfc5b/screenshot.png"
+    },
+    {
+      "page_id": "21ce1843c26149c891539848ea380b9a",
+      "url": "https://app.notion.com/p/covalenceteam/Brainstorming-meeting-DJ-Natalia-Orpheus-Feb-2024-21ce1843c26149c891539848ea380b9a",
+      "title": "(9+) Brainstorming meeting DJ Natalia Orpheus Feb 2024",
+      "block_count": 29,
+      "content_sha256": "91c096cb46e8573866b7ef0de6ee7e30d8dbf8503d7dc4c171b0279fc4e30772",
+      "screenshot": "pages/21ce1843c26149c891539848ea380b9a/screenshot.png"
+    },
+    {
+      "page_id": "721d74b4d0be4ecba27ccde6e0d59677",
+      "url": "https://app.notion.com/p/covalenceteam/Elliptic-curves-721d74b4d0be4ecba27ccde6e0d59677",
+      "title": "(9+) Elliptic curves",
+      "block_count": 44,
+      "content_sha256": "0f8d7e764444c3b2b9d967ac8395c90827c1b0aaf9e9cdaeaa6a432649955d21",
+      "screenshot": "pages/721d74b4d0be4ecba27ccde6e0d59677/screenshot.png"
+    },
+    {
+      "page_id": "0f9cd12918af4ef0b94cc4bec7bbcb18",
+      "url": "https://app.notion.com/p/covalenceteam/TBD-0f9cd12918af4ef0b94cc4bec7bbcb18",
+      "title": "(9+) TBD",
+      "block_count": 33,
+      "content_sha256": "bd9b5de427fc8991b9b9116791995d5de9a0ce37471a64fe08791cbb0e9f86d6",
+      "screenshot": "pages/0f9cd12918af4ef0b94cc4bec7bbcb18/screenshot.png"
+    },
+    {
+      "page_id": "15390bd1bef8430192f477045f8d22b6",
+      "url": "https://app.notion.com/p/covalenceteam/Contract-theory-15390bd1bef8430192f477045f8d22b6",
+      "title": "(9+) Contract theory",
+      "block_count": 98,
+      "content_sha256": "b2bc69decd75c380005af9ed027cdc65b4412d3e0530c9d47d5a8b93f7a402ef",
+      "screenshot": "pages/15390bd1bef8430192f477045f8d22b6/screenshot.png"
+    },
+    {
+      "page_id": "2a93ce37d6b449aaa6cc858075f152ad",
+      "url": "https://app.notion.com/p/covalenceteam/IP-framework-2a93ce37d6b449aaa6cc858075f152ad",
+      "title": "(9+) IP framework",
+      "block_count": 36,
+      "content_sha256": "6eaafba3c1dcdca4893a8c79d4edfe19e69168cafd4a84ffcbea67c7583e2b61",
+      "screenshot": "pages/2a93ce37d6b449aaa6cc858075f152ad/screenshot.png"
+    },
+    {
+      "page_id": "fe3ab68df3404254a7882ecd16b0b335",
+      "url": "https://app.notion.com/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335",
+      "title": "(9+) New page",
+      "block_count": 24,
+      "content_sha256": "69b079dd3e7dfcfecdab7c5dd9adbf50ac09e88bcadebcb8a1830eb0934dcbd8",
+      "screenshot": "pages/fe3ab68df3404254a7882ecd16b0b335/screenshot.png"
+    },
+    {
+      "page_id": "12af175269f948c99d14e9fd8b482ac3",
+      "url": "https://app.notion.com/p/covalenceteam/Sardex-12af175269f948c99d14e9fd8b482ac3",
+      "title": "(9+) Sardex",
+      "block_count": 138,
+      "content_sha256": "eacc095039941be52b7c5b99e8092ff3658b5f87c06e11cc62febba0cd3e9325",
+      "screenshot": "pages/12af175269f948c99d14e9fd8b482ac3/screenshot.png"
+    },
+    {
+      "page_id": "a365b81f7fd040a89586acaab76fc3f4",
+      "url": "https://app.notion.com/p/covalenceteam/Algorithmic-Game-Theory-Roughgarden-lectures-a365b81f7fd040a89586acaab76fc3f4",
+      "title": "(9+) Algorithmic Game Theory (Roughgarden lectures)",
+      "block_count": 26,
+      "content_sha256": "58a1bb4c56ff92b54d22d9a0e88f9e73788761ea2ace99fd918d778a169f9a82",
+      "screenshot": "pages/a365b81f7fd040a89586acaab76fc3f4/screenshot.png"
+    },
+    {
+      "page_id": "987d1cada9364aa7bce2ca3648c4a220",
+      "url": "https://app.notion.com/p/covalenceteam/Market-Design-Lessons-for-Safety-First-Institutional-Engineering-987d1cada9364aa7bce2ca3648c4a220",
+      "title": "(9+) Market Design Lessons for ‘Safety First’ Institutional Engineering",
+      "block_count": 24,
+      "content_sha256": "8c8da581f808f552aa9f77fa2f9338c7aeeb6844dcb7d37b146338114c2fe36a",
+      "screenshot": "pages/987d1cada9364aa7bce2ca3648c4a220/screenshot.png"
+    },
+    {
+      "page_id": "863a51de4c15482ca6b8ab6e147b9180",
+      "url": "https://app.notion.com/p/covalenceteam/Mutual-credit-863a51de4c15482ca6b8ab6e147b9180",
+      "title": "(9+) Mutual credit",
+      "block_count": 98,
+      "content_sha256": "fa48f41c498a039624059527e0a3a0690a04a6543cd8e358847aeb6cb2f450f2",
+      "screenshot": "pages/863a51de4c15482ca6b8ab6e147b9180/screenshot.png"
+    },
+    {
+      "page_id": "b7513bd735b64567b40dbaa0398b20b1",
+      "url": "https://app.notion.com/p/covalenceteam/Valence-b7513bd735b64567b40dbaa0398b20b1",
+      "title": "(9+) Valence",
+      "block_count": 51,
+      "content_sha256": "5a5cf93f847c7f504e216afbf983cc6be3e035ff25990555fbf63900804c1ef4",
+      "screenshot": "pages/b7513bd735b64567b40dbaa0398b20b1/screenshot.png"
+    },
+    {
+      "page_id": "fa130a1d6a334823a50e07f7c8740fcb",
+      "url": "https://app.notion.com/p/covalenceteam/Collaborative-finance-fa130a1d6a334823a50e07f7c8740fcb",
+      "title": "(9+) Collaborative finance",
+      "block_count": 36,
+      "content_sha256": "47e4e5d20e26acc7c296e3659b527a4957541adce3ddfc0ebfa85b05db981737",
+      "screenshot": "pages/fa130a1d6a334823a50e07f7c8740fcb/screenshot.png"
+    },
+    {
+      "page_id": "7269b407767f46848722a71cd5169113",
+      "url": "https://app.notion.com/p/covalenceteam/a-game-of-Nash-bargaining-for-creative-collaboration-7269b407767f46848722a71cd5169113",
+      "title": "(9+) a game of Nash bargaining for creative collaboration",
+      "block_count": 182,
+      "content_sha256": "bb7fc6baffa2ea61ea67523f2da51e4e91b683184588fb44772f7d8fcd790668",
+      "screenshot": "pages/7269b407767f46848722a71cd5169113/screenshot.png"
+    },
+    {
+      "page_id": "8735b95db8cb4fa085869a66e41f528d",
+      "url": "https://app.notion.com/p/covalenceteam/8735b95db8cb4fa085869a66e41f528d",
+      "title": "(9+) Related projects",
+      "block_count": 47,
+      "content_sha256": "98d21b04a7a2b0a8aa8203dee38f5053e99ad7ba4c190ea52fb564a9045aaf83",
+      "screenshot": "pages/8735b95db8cb4fa085869a66e41f528d/screenshot.png"
+    },
+    {
+      "page_id": "fad827f0773e49a1b29d4fbb7bf37f6b",
+      "url": "https://app.notion.com/p/covalenceteam/Readings-fad827f0773e49a1b29d4fbb7bf37f6b",
+      "title": "(9+) Readings",
+      "block_count": 33,
+      "content_sha256": "6322b969c423d3a770e38030523105309138afe3e7feeb3bdce854fc27a93146",
+      "screenshot": "pages/fad827f0773e49a1b29d4fbb7bf37f6b/screenshot.png"
+    },
+    {
+      "page_id": "7e5e0e46a21744d991224f361c43b08b",
+      "url": "https://app.notion.com/p/covalenceteam/Theory-of-change-7e5e0e46a21744d991224f361c43b08b",
+      "title": "(9+) Theory of change",
+      "block_count": 36,
+      "content_sha256": "ab916ba7e9128bfb522f0a682b0a27b73c9a037fab49b2efc0d7bc9305feda5b",
+      "screenshot": "pages/7e5e0e46a21744d991224f361c43b08b/screenshot.png"
+    },
+    {
+      "page_id": "b6fd21d80d744b78a97edb81f86b7d7b",
+      "url": "https://app.notion.com/p/covalenceteam/Onboarding-b6fd21d80d744b78a97edb81f86b7d7b",
+      "title": "(9+) Onboarding",
+      "block_count": 35,
+      "content_sha256": "889e98ab88571d7afa4f1c637bf6dcf6bc55de2aaeec5b1b29b4be30639c9e33",
+      "screenshot": "pages/b6fd21d80d744b78a97edb81f86b7d7b/screenshot.png"
+    },
+    {
+      "page_id": "3d6e0ffbab3a4c9cab3754605e093f86",
+      "url": "https://app.notion.com/p/covalenceteam/Reflexive-Mutual-Series-LLC-3d6e0ffbab3a4c9cab3754605e093f86",
+      "title": "(9+) Reflexive Mutual Series-LLC",
+      "block_count": 27,
+      "content_sha256": "473e15cb43560f376b462676424eb382f5dff43da0f0963eecc518ff3c6ed516",
+      "screenshot": "pages/3d6e0ffbab3a4c9cab3754605e093f86/screenshot.png"
+    },
+    {
+      "page_id": "19b31d2af24e4efcab4475331de95085",
+      "url": "https://app.notion.com/p/covalenceteam/smart-contract-formal-verification-19b31d2af24e4efcab4475331de95085",
+      "title": "(9+) smart contract formal verification",
+      "block_count": 27,
+      "content_sha256": "9f8452c7f7a901a5487fcd645e3c78b9a54a09f0203790f3df36a503e1c48a5e",
+      "screenshot": "pages/19b31d2af24e4efcab4475331de95085/screenshot.png"
+    },
+    {
+      "page_id": "1a453ba8e54e469c901b2f3acbe3b448",
+      "url": "https://app.notion.com/p/covalenceteam/Filecoin-EVM-1a453ba8e54e469c901b2f3acbe3b448",
+      "title": "(9+) Filecoin EVM",
+      "block_count": 24,
+      "content_sha256": "fb4b7e6d24a987a692b8890207e8517e82bac8db37efe933102547d216088266",
+      "screenshot": "pages/1a453ba8e54e469c901b2f3acbe3b448/screenshot.png"
+    },
+    {
+      "page_id": "5c8e62152b094cd7a9997500b5c858a8",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-product-mini-draft-5c8e62152b094cd7a9997500b5c858a8",
+      "title": "(9+) Covalence product mini-draft",
+      "block_count": 117,
+      "content_sha256": "f8a089feea74d92b69397827f6c188addc010ffe8a545a331f3f445d0739c31e",
+      "screenshot": "pages/5c8e62152b094cd7a9997500b5c858a8/screenshot.png"
+    },
+    {
+      "page_id": "a05a85e1168d4a2fa9b644a6cda32694",
+      "url": "https://app.notion.com/p/covalenceteam/Gaia-a05a85e1168d4a2fa9b644a6cda32694",
+      "title": "(9+) Gaia",
+      "block_count": 26,
+      "content_sha256": "adf3e7f7153bf276fbecfbbfff0a5df6ebdc8bab435466f3e0a7af0488d07da6",
+      "screenshot": "pages/a05a85e1168d4a2fa9b644a6cda32694/screenshot.png"
+    },
+    {
+      "page_id": "a525bf0d7fda47559f3ac9273cd90a73",
+      "url": "https://app.notion.com/p/covalenceteam/Potential-use-cases-a525bf0d7fda47559f3ac9273cd90a73",
+      "title": "(9+) Potential use cases",
+      "block_count": 45,
+      "content_sha256": "ef8f8f7c418d777d3e6ffc35fba11c7a31061ab3dbe44b0a8987c3bad30dd564",
+      "screenshot": "pages/a525bf0d7fda47559f3ac9273cd90a73/screenshot.png"
+    },
+    {
+      "page_id": "7c8e8cf433c441fbb7ed19cfea31c7ab",
+      "url": "https://app.notion.com/p/covalenceteam/fhevm-Confidential-EVM-Smart-Contracts-using-Fully-Homomorphic-Encryption-7c8e8cf433c441fbb7ed19cfea31c7ab",
+      "title": "(9+) fhevm - Confidential EVM Smart Contracts using Fully Homomorphic Encryption",
+      "block_count": 69,
+      "content_sha256": "3390a35df6fc0df9d5ce711308a19d6644138bfb2dbefe842c2ff25f3dd465d0",
+      "screenshot": "pages/7c8e8cf433c441fbb7ed19cfea31c7ab/screenshot.png"
+    },
+    {
+      "page_id": "9695d5ee6d944a63a3adeef0cd880e2b",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-papers-9695d5ee6d944a63a3adeef0cd880e2b",
+      "title": "(9+) Covalence papers",
+      "block_count": 24,
+      "content_sha256": "e849b455a5a2446083e00e5fafbdae7300af439ed0528258b8f7a3caeedc38b1",
+      "screenshot": "pages/9695d5ee6d944a63a3adeef0cd880e2b/screenshot.png"
+    },
+    {
+      "page_id": "f6dd17ab709d4b37886da88c2e4c3487",
+      "url": "https://app.notion.com/p/covalenceteam/Privacy-Preserving-Smart-Contract-Based-Customer-Feedback-System-f6dd17ab709d4b37886da88c2e4c3487",
+      "title": "(9+) Privacy-Preserving Smart Contract-Based Customer Feedback System",
+      "block_count": 476,
+      "content_sha256": "e6230ba836169e1ac9136e0dabd26d7a4fafd93a1e8dc42aa48699343699c5f0",
+      "screenshot": "pages/f6dd17ab709d4b37886da88c2e4c3487/screenshot.png"
+    },
+    {
+      "page_id": "5996b67389504aee99d141ac9a8ed6d6",
+      "url": "https://app.notion.com/p/covalenceteam/Adjacent-projects-5996b67389504aee99d141ac9a8ed6d6",
+      "title": "(9+) Adjacent projects",
+      "block_count": 28,
+      "content_sha256": "e263a96fada3027822f103cff6406d8b71a2f2aae2411f0381cb1973c8f44531",
+      "screenshot": "pages/5996b67389504aee99d141ac9a8ed6d6/screenshot.png"
+    },
+    {
+      "page_id": "1bbdf8c1affd4b9ea72d3805ea61f327",
+      "url": "https://app.notion.com/p/covalenceteam/Request-for-proposals-1bbdf8c1affd4b9ea72d3805ea61f327",
+      "title": "(9+) Request for proposals",
+      "block_count": 79,
+      "content_sha256": "00d87406b3fe11caedecdb8b364b4496eebea5e88e51799dbb96a798c9421df1",
+      "screenshot": "pages/1bbdf8c1affd4b9ea72d3805ea61f327/screenshot.png"
+    },
+    {
+      "page_id": "32cf30f69bfe4311b87fd4a4a6b75307",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-Prizes-fhenix-grant-application-32cf30f69bfe4311b87fd4a4a6b75307",
+      "title": "(9+) Covalence Prizes – fhenix grant application",
+      "block_count": 137,
+      "content_sha256": "d2d32023e0f17455328ff4986aa8e3665cdba90760b6a8ee3dc68286f0fbd97d",
+      "screenshot": "pages/32cf30f69bfe4311b87fd4a4a6b75307/screenshot.png"
+    },
+    {
+      "page_id": "f0a867075806424c8bffd9fddd244d9f",
+      "url": "https://app.notion.com/p/covalenceteam/Foundations-of-Cooperative-AI-f0a867075806424c8bffd9fddd244d9f",
+      "title": "(9+) Foundations of Cooperative AI",
+      "block_count": 59,
+      "content_sha256": "bb5d323423f39eb4ea9c1b8374a98120032bde0206a622bb92b398518a51451e",
+      "screenshot": "pages/f0a867075806424c8bffd9fddd244d9f/screenshot.png"
+    },
+    {
+      "page_id": "44becf3f97e4431a83f5f7b2d6a6dea4",
+      "url": "https://app.notion.com/p/covalenceteam/UX-we-love-44becf3f97e4431a83f5f7b2d6a6dea4",
+      "title": "(9+) UX we love",
+      "block_count": 25,
+      "content_sha256": "696c04bea15f5ba9e70fd5d431d0d633ff99fca3b4aedccbc34d62c98a185c4f",
+      "screenshot": "pages/44becf3f97e4431a83f5f7b2d6a6dea4/screenshot.png"
+    },
+    {
+      "page_id": "4cfda8f288064a1c9abdbf76b61634c0",
+      "url": "https://app.notion.com/p/covalenceteam/UX-patterns-4cfda8f288064a1c9abdbf76b61634c0",
+      "title": "(9+) UX patterns",
+      "block_count": 27,
+      "content_sha256": "6b83b6943f65ff55194c7d379274d030b604aaf7927473008c222b849ef24728",
+      "screenshot": "pages/4cfda8f288064a1c9abdbf76b61634c0/screenshot.png"
+    },
+    {
+      "page_id": "fc95da59028643bd9cafdd6b3eb34e5a",
+      "url": "https://app.notion.com/p/covalenceteam/Foundations-of-blockchains-lectures-fc95da59028643bd9cafdd6b3eb34e5a",
+      "title": "(9+) Foundations of blockchains lectures",
+      "block_count": 24,
+      "content_sha256": "3c194a908352dd5ff98e70a210d455b999994909eb51fb794af192001df65404",
+      "screenshot": "pages/fc95da59028643bd9cafdd6b3eb34e5a/screenshot.png"
+    },
+    {
+      "page_id": "7b813a6789f746028d9f76637c7d0d3b",
+      "url": "https://app.notion.com/p/covalenceteam/S-process-7b813a6789f746028d9f76637c7d0d3b",
+      "title": "(9+) S-process",
+      "block_count": 26,
+      "content_sha256": "4459d33f8e29b394b0fbf0c130bc1dd3392f62079e656d64929c5ae383da5d4f",
+      "screenshot": "pages/7b813a6789f746028d9f76637c7d0d3b/screenshot.png"
+    },
+    {
+      "page_id": "1946b8dd67e541499a644bcd696c7ee9",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-Product-Scientific-Hypotheses-1946b8dd67e541499a644bcd696c7ee9",
+      "title": "(9+) Covalence Product Scientific Hypotheses",
+      "block_count": 38,
+      "content_sha256": "8d260f14e5b52aafed79c0cfe967863af42564ed54e31c0263ec9032ff7231cd",
+      "screenshot": "pages/1946b8dd67e541499a644bcd696c7ee9/screenshot.png"
+    },
+    {
+      "page_id": "355c98f451e04c04a7310db1f080e440",
+      "url": "https://app.notion.com/p/covalenceteam/gov4git-355c98f451e04c04a7310db1f080e440",
+      "title": "(9+) gov4git",
+      "block_count": 27,
+      "content_sha256": "7006b21ce4d70699081345a883df0fb48810532a22882d96fde495b69cc09931",
+      "screenshot": "pages/355c98f451e04c04a7310db1f080e440/screenshot.png"
+    },
+    {
+      "page_id": "6013220dfd934eb5af6dfdbb33ce662e",
+      "url": "https://app.notion.com/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e",
+      "title": "(9+) Archive",
+      "block_count": 43,
+      "content_sha256": "0281ac3ae2030d94ad86f47f254f6190876120d473f02146f0a4dbc126498342",
+      "screenshot": "pages/6013220dfd934eb5af6dfdbb33ce662e/screenshot.png"
+    },
+    {
+      "page_id": "11560dc098c180af9630ed853b7f5d56",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56",
+      "title": "(9+) Covalence Prizes",
+      "block_count": 106,
+      "content_sha256": "2ffeffdf1e709b36b83374d54dd5ce77f0da2c511e205a75bc44a43576a85198",
+      "screenshot": "pages/11560dc098c180af9630ed853b7f5d56/screenshot.png"
+    },
+    {
+      "page_id": "37ebab86973346f5b8291713ff56be47",
+      "url": "https://app.notion.com/p/covalenceteam/37ebab86973346f5b8291713ff56be47",
+      "title": "(9+) Projects",
+      "block_count": 48,
+      "content_sha256": "38a48f2f193a5e5acf5b71b650195a60aa456ef88506325cc4f82af2fa3c2934",
+      "screenshot": "pages/37ebab86973346f5b8291713ff56be47/screenshot.png"
+    },
+    {
+      "page_id": "16260dc098c18098a400d382a9ac6947",
+      "url": "https://app.notion.com/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947",
+      "title": "(9+) covalence.info",
+      "block_count": 24,
+      "content_sha256": "a4dfb5daef6d60efe6f848573446a9c7a5bd6390bf3e21df46ce91d8d7b75c54",
+      "screenshot": "pages/16260dc098c18098a400d382a9ac6947/screenshot.png"
+    },
+    {
+      "page_id": "15b60dc098c18096bd83c20c072dd579",
+      "url": "https://app.notion.com/p/covalenceteam/15b60dc098c18096bd83c20c072dd579",
+      "title": "(9+) @December 13, 2024",
+      "block_count": 24,
+      "content_sha256": "2132f870634a9057bd416a6867bd1de927efa66964d63885720394b702b3339e",
+      "screenshot": "pages/15b60dc098c18096bd83c20c072dd579/screenshot.png"
+    },
+    {
+      "page_id": "13460dc098c180ac9e61e61a5d3b28fc",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc",
+      "title": "(9+) Covalence Lens",
+      "block_count": 51,
+      "content_sha256": "4bfa3fef29bcf9755f089575e1830d2ac118620e4965a62fda67668112913042",
+      "screenshot": "pages/13460dc098c180ac9e61e61a5d3b28fc/screenshot.png"
+    },
+    {
+      "page_id": "11b60dc098c180acb8f9f9931a0a9ab9",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9",
+      "title": "(9+) Covalence Claims prototype",
+      "block_count": 152,
+      "content_sha256": "b5bc8187f4489f31db799f31c209486fbd87560961e73d9e032848a383f99f5a",
+      "screenshot": "pages/11b60dc098c180acb8f9f9931a0a9ab9/screenshot.png"
+    },
+    {
+      "page_id": "17560dc098c1808f955efcc5b54184e2",
+      "url": "https://app.notion.com/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2",
+      "title": "(9+) MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "block_count": 165,
+      "content_sha256": "fff7d71850c6dd7de1ffe624ada2c17c146220037099d0c9fa0eb0a1c75c07c5",
+      "screenshot": "pages/17560dc098c1808f955efcc5b54184e2/screenshot.png"
+    },
+    {
+      "page_id": "d933d118e20447468eb2acd9b78791a9",
+      "url": "https://app.notion.com/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9",
+      "title": "(9+) CRM",
+      "block_count": 40,
+      "content_sha256": "f8ee7d86e375ba60773ba06bf8c7801b15065f99deb4fa506ea0e8cb36a9f1a4",
+      "screenshot": "pages/d933d118e20447468eb2acd9b78791a9/screenshot.png"
+    },
+    {
+      "page_id": "c68dadea8f7b4bdc9baa63e67c4778f8",
+      "url": "https://app.notion.com/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8",
+      "title": "(9+) Org admin",
+      "block_count": 55,
+      "content_sha256": "f1b383a96d86d7c78a32a7604e89f1c2f5f754840e8b18b4571c8a94d4c8a08c",
+      "screenshot": "pages/c68dadea8f7b4bdc9baa63e67c4778f8/screenshot.png"
+    },
+    {
+      "page_id": "34268773c1114e3c857991515c8224cb",
+      "url": "https://app.notion.com/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb",
+      "title": "(9+) Blog",
+      "block_count": 26,
+      "content_sha256": "1de7f0c06f7d931987289fc3d90fbf889f90f3e57166da601434bd38d16f031e",
+      "screenshot": "pages/34268773c1114e3c857991515c8224cb/screenshot.png"
+    },
+    {
+      "page_id": "465cd2aaeb18461988ffacb5ecd5cf2d",
+      "url": "https://app.notion.com/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d",
+      "title": "(9+) Meetings",
+      "block_count": 44,
+      "content_sha256": "5b812bdd2c07cb6c27ace9a3c963a9bbb502bf2384373851e5c40a44822ee200",
+      "screenshot": "pages/465cd2aaeb18461988ffacb5ecd5cf2d/screenshot.png"
+    },
+    {
+      "page_id": "84fa71df7fae4ecc8907624aef88977d",
+      "url": "https://app.notion.com/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d",
+      "title": "Public",
+      "block_count": 24,
+      "content_sha256": "b770c1db9d37677cf25711c6ee1c1e9845a16696eb895b91368c8cb398b22aa9",
+      "screenshot": "pages/84fa71df7fae4ecc8907624aef88977d/screenshot.png"
+    },
+    {
+      "page_id": "3fad8fc32f264d90888769670433b407",
+      "url": "https://app.notion.com/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407",
+      "title": "(9+) Standby",
+      "block_count": 28,
+      "content_sha256": "ea4abab150cbe50ed7c374f93506344f90ac94ab9ef9bc0261db96bc4cd79d31",
+      "screenshot": "pages/3fad8fc32f264d90888769670433b407/screenshot.png"
+    },
+    {
+      "page_id": "6520da4f8fbd404fba517e6f984c7fb3",
+      "url": "https://app.notion.com/p/covalenceteam/6520da4f8fbd404fba517e6f984c7fb3",
+      "title": "(9+) Service dependencies",
+      "block_count": 46,
+      "content_sha256": "46f46b08b1d9460b8e32d025edf6022ac6e94d04b9b32d2d0606f119fc97d91a",
+      "screenshot": "pages/6520da4f8fbd404fba517e6f984c7fb3/screenshot.png"
+    },
+    {
+      "page_id": "9b6a72e43ae240db8f455d020407ca51",
+      "url": "https://app.notion.com/p/covalenceteam/Shapley-value-9b6a72e43ae240db8f455d020407ca51",
+      "title": "(9+) Shapley value",
+      "block_count": 68,
+      "content_sha256": "952c1fb0f617ee7357b646aaf5d9a00f3536790065648ae6448c37e30d55b1fe",
+      "screenshot": "pages/9b6a72e43ae240db8f455d020407ca51/screenshot.png"
+    },
+    {
+      "page_id": "84c97f4a3b9747b099c8d0a5d199e476",
+      "url": "https://app.notion.com/p/covalenceteam/Harsanyi-dividend-84c97f4a3b9747b099c8d0a5d199e476",
+      "title": "(9+) Harsanyi dividend",
+      "block_count": 47,
+      "content_sha256": "26882a254c9d7971777a7b7979077f0dd2989826f01fd3ae0f20e02081f2880a",
+      "screenshot": "pages/84c97f4a3b9747b099c8d0a5d199e476/screenshot.png"
+    },
+    {
+      "page_id": "d062c9890a424b31bf8d632622add44f",
+      "url": "https://app.notion.com/p/covalenceteam/Weekly-project-sync-methodology-d062c9890a424b31bf8d632622add44f",
+      "title": "(9+) Weekly project sync methodology",
+      "block_count": 67,
+      "content_sha256": "297810d51f3014cca33af995a3c0647fcf86af1a7d77b9799f483b4c4244b0da",
+      "screenshot": "pages/d062c9890a424b31bf8d632622add44f/screenshot.png"
+    },
+    {
+      "page_id": "03861114f54540089adbfa9e99b52042",
+      "url": "https://app.notion.com/p/covalenceteam/03861114f54540089adbfa9e99b52042",
+      "title": "(9+) Links",
+      "block_count": 29,
+      "content_sha256": "ce0d101b07180dfdec264af8c210d6bbbc02ca1c683605db1d1c452730b0c672",
+      "screenshot": "pages/03861114f54540089adbfa9e99b52042/screenshot.png"
+    },
+    {
+      "page_id": "3e893df2a248496bb30720fc1518c3c6",
+      "url": "https://app.notion.com/p/covalenceteam/https-zuzalu-notion-site-3e893df2a248496bb30720fc1518c3c6-v-b0bc5b586a574272928d9a1fe0ded088-bfb5532300c54e5f9990d6c70ba75443",
+      "title": "(9+) https://zuzalu.notion.site/3e893df2a248496bb30720fc1518c3c6?v=b0bc5b586a574272928d9a1fe0ded088",
+      "block_count": 27,
+      "content_sha256": "c2a40d755f0301ab6df8d0ff995fb13b7ff4ece20644fc5ef61107ff53973c40",
+      "screenshot": "pages/3e893df2a248496bb30720fc1518c3c6/screenshot.png"
+    },
+    {
+      "page_id": "96a68cbcf82943809929e3b8e02e3d28",
+      "url": "https://app.notion.com/p/covalenceteam/Page-2-96a68cbcf82943809929e3b8e02e3d28",
+      "title": "(9+) Page 2",
+      "block_count": 27,
+      "content_sha256": "bb4af2229d0e33e2d422d830b5bada5e9f40faedffb8fd7b33f0ae07400ae734",
+      "screenshot": "pages/96a68cbcf82943809929e3b8e02e3d28/screenshot.png"
+    },
+    {
+      "page_id": "8f5aa6da4bdb4b1b9f8fe38d6266ed54",
+      "url": "https://app.notion.com/p/covalenceteam/Page-3-8f5aa6da4bdb4b1b9f8fe38d6266ed54",
+      "title": "(9+) Page 3",
+      "block_count": 27,
+      "content_sha256": "fbf1cfe338a7a95c801a05f75b5e0bb4b9ffddc4ceabd27a3b33933ce8c54097",
+      "screenshot": "pages/8f5aa6da4bdb4b1b9f8fe38d6266ed54/screenshot.png"
+    },
+    {
+      "page_id": "1490971257b648f7ae8a24806a7f651f",
+      "url": "https://app.notion.com/p/covalenceteam/1-1s-engineering-1490971257b648f7ae8a24806a7f651f",
+      "title": "(9+) 1:1s engineering",
+      "block_count": 25,
+      "content_sha256": "66325081add4965871f30ba27bec055b796ae20498ebf33fbba151d58786973a",
+      "screenshot": "pages/1490971257b648f7ae8a24806a7f651f/screenshot.png"
+    },
+    {
+      "page_id": "ae6b73fe6e8b49cd97c6893a655b6980",
+      "url": "https://app.notion.com/p/covalenceteam/Onboarding-ae6b73fe6e8b49cd97c6893a655b6980",
+      "title": "(9+) Onboarding",
+      "block_count": 27,
+      "content_sha256": "a54057c822a0b1d9d512f49a4e6ff456799bd1e866e93c62ab760940e9bfaecc",
+      "screenshot": "pages/ae6b73fe6e8b49cd97c6893a655b6980/screenshot.png"
+    },
+    {
+      "page_id": "660ca55924e547398e0900e9cbfe27eb",
+      "url": "https://app.notion.com/p/covalenceteam/Forum-660ca55924e547398e0900e9cbfe27eb",
+      "title": "(9+) Forum",
+      "block_count": 39,
+      "content_sha256": "54ca0a92771160c4a81591536c0c40e1d66874bdad664c4e17985916b225f8a9",
+      "screenshot": "pages/660ca55924e547398e0900e9cbfe27eb/screenshot.png"
+    },
+    {
+      "page_id": "351c014e2fb9424f93a9e8d7d4abb4f2",
+      "url": "https://app.notion.com/p/covalenceteam/Pulley-351c014e2fb9424f93a9e8d7d4abb4f2",
+      "title": "(9+) Pulley",
+      "block_count": 39,
+      "content_sha256": "5ae79553accaeccb3bd8853e4681e09b315fb27db3c0b8b53f374f4a16871c85",
+      "screenshot": "pages/351c014e2fb9424f93a9e8d7d4abb4f2/screenshot.png"
+    },
+    {
+      "page_id": "7ec0c0b68c26444ea3aa3ccd8b61b1bf",
+      "url": "https://app.notion.com/p/covalenceteam/Leaderless-auctions-7ec0c0b68c26444ea3aa3ccd8b61b1bf",
+      "title": "(9+) Leaderless auctions",
+      "block_count": 26,
+      "content_sha256": "4b0837c95655a9d2513c98fe52414df461cf9c7ee3dcb95b231eb6e01ea4e56e",
+      "screenshot": "pages/7ec0c0b68c26444ea3aa3ccd8b61b1bf/screenshot.png"
+    },
+    {
+      "page_id": "7ed47611d1cb42c2bc322514035a9314",
+      "url": "https://app.notion.com/p/covalenceteam/Open-Problems-in-DAOs-7ed47611d1cb42c2bc322514035a9314",
+      "title": "(9+) Open Problems in DAOs",
+      "block_count": 92,
+      "content_sha256": "9bb8ce946147f2bd939f2ca7643adab9a648a878844172aecd38d9b745ddb4e5",
+      "screenshot": "pages/7ed47611d1cb42c2bc322514035a9314/screenshot.png"
+    },
+    {
+      "page_id": "a072beff844f4b21aac9c02d54bbc578",
+      "url": "https://app.notion.com/p/covalenceteam/Verifiable-Fully-Homomorphic-Encryption-a072beff844f4b21aac9c02d54bbc578",
+      "title": "(9+) Verifiable Fully Homomorphic Encryption",
+      "block_count": 56,
+      "content_sha256": "6b53f14b096ac4bf9c7ef5abbd2839d5e72eed33238a9de82649f6d7ace75796",
+      "screenshot": "pages/a072beff844f4b21aac9c02d54bbc578/screenshot.png"
+    },
+    {
+      "page_id": "a8b34f3c1f48416791623dee43441431",
+      "url": "https://app.notion.com/p/covalenceteam/The-Fairshare-Model-a8b34f3c1f48416791623dee43441431",
+      "title": "(9+) The Fairshare Model",
+      "block_count": 24,
+      "content_sha256": "0fb510c158bb38bc1028791063bfa7d6c052c1b54e7e9d7abce28af00b535ff8",
+      "screenshot": "pages/a8b34f3c1f48416791623dee43441431/screenshot.png"
+    },
+    {
+      "page_id": "c9707f97bfe84852b40b35ddfd03592c",
+      "url": "https://app.notion.com/p/covalenceteam/Governable-Spaces-Democratic-Design-for-Online-Life-c9707f97bfe84852b40b35ddfd03592c",
+      "title": "(9+) Governable Spaces: Democratic Design for Online Life",
+      "block_count": 24,
+      "content_sha256": "3936a09d22708d7d010a9539bd83930d3f76e18acc2c2102942fcdca55923aa4",
+      "screenshot": "pages/c9707f97bfe84852b40b35ddfd03592c/screenshot.png"
+    },
+    {
+      "page_id": "a78229505d9340c6b21c0f6d6e8049ee",
+      "url": "https://app.notion.com/p/covalenceteam/Beyond-DAOs-Design-Decisions-for-Internet-Organizations-a78229505d9340c6b21c0f6d6e8049ee",
+      "title": "(9+) Beyond DAOs: Design Decisions for Internet Organizations",
+      "block_count": 24,
+      "content_sha256": "44e3d18be3d520ac891270ad2497008e23f3a5f1d8297aec890303f98dce0797",
+      "screenshot": "pages/a78229505d9340c6b21c0f6d6e8049ee/screenshot.png"
+    },
+    {
+      "page_id": "d1bc4bb4bafa49f89018c14c659bc219",
+      "url": "https://app.notion.com/p/covalenceteam/To-What-Degree-Can-We-Design-Society-d1bc4bb4bafa49f89018c14c659bc219",
+      "title": "(9+) To What Degree Can We Design Society?",
+      "block_count": 24,
+      "content_sha256": "03b6585d3094ad4f174ef6a1ad0aafb7f4aabf89c85650d90d48cbed5078a7e8",
+      "screenshot": "pages/d1bc4bb4bafa49f89018c14c659bc219/screenshot.png"
+    },
+    {
+      "page_id": "435788b674c64041bf8e3ce42b5fb6ce",
+      "url": "https://app.notion.com/p/covalenceteam/Measuring-decentralization-in-DAOs-Lessons-from-nation-states-435788b674c64041bf8e3ce42b5fb6ce",
+      "title": "(9+) Measuring decentralization in DAOs: Lessons from nation-states",
+      "block_count": 24,
+      "content_sha256": "b08fdb0bcf28996400bb7ddadbbc0eacb0214574f8ccd2dbbee53d211c4700de",
+      "screenshot": "pages/435788b674c64041bf8e3ce42b5fb6ce/screenshot.png"
+    },
+    {
+      "page_id": "88e141464be94c0f82d7514f50590eda",
+      "url": "https://app.notion.com/p/covalenceteam/Collaborative-Contribution-Distribution-Protocol-CCDP-88e141464be94c0f82d7514f50590eda",
+      "title": "(9+) Collaborative Contribution Distribution Protocol (CCDP)",
+      "block_count": 43,
+      "content_sha256": "2f36fd95bf293ef3400f471c02daad87d02f7e08a4f57c8ea8d2de8d3eb658dd",
+      "screenshot": "pages/88e141464be94c0f82d7514f50590eda/screenshot.png"
+    },
+    {
+      "page_id": "77685fd586784430816d9d700ca7729d",
+      "url": "https://app.notion.com/p/covalenceteam/Open-Agency-Architecture-77685fd586784430816d9d700ca7729d",
+      "title": "(9+) Open Agency Architecture",
+      "block_count": 24,
+      "content_sha256": "62fb75b275bea3e68f95bc95eea405fa523232c7492f056cd8d547c3cbbf6ff0",
+      "screenshot": "pages/77685fd586784430816d9d700ca7729d/screenshot.png"
+    },
+    {
+      "page_id": "f182aedd42314cf5bf518fe3484ca14d",
+      "url": "https://app.notion.com/p/covalenceteam/comments-by-Orpheus-f182aedd42314cf5bf518fe3484ca14d",
+      "title": "(9+) comments by Orpheus",
+      "block_count": 64,
+      "content_sha256": "20474f1e6b02fb6867d8045148ea175bf53a4e03df057ca334a030dfdb3db755",
+      "screenshot": "pages/f182aedd42314cf5bf518fe3484ca14d/screenshot.png"
+    },
+    {
+      "page_id": "e63318f1de6a43ee8dcc5578e4e0b8f0",
+      "url": "https://app.notion.com/p/covalenceteam/Horizon-Omega-e63318f1de6a43ee8dcc5578e4e0b8f0",
+      "title": "(9+) Horizon Omega",
+      "block_count": 24,
+      "content_sha256": "f0fda2a03c2fd0737b96e28bdb7bbca71fef7097a61c11e028030b49afccb201",
+      "screenshot": "pages/e63318f1de6a43ee8dcc5578e4e0b8f0/screenshot.png"
+    },
+    {
+      "page_id": "e93a49c2331a4025a83fb152095e20bd",
+      "url": "https://app.notion.com/p/covalenceteam/ndao-e93a49c2331a4025a83fb152095e20bd",
+      "title": "(9+) ndao",
+      "block_count": 52,
+      "content_sha256": "75759dd24763e763b0a12dd7de69fa2ace54b1927ff4fac36837f0724d98804e",
+      "screenshot": "pages/e93a49c2331a4025a83fb152095e20bd/screenshot.png"
+    },
+    {
+      "page_id": "2ec104238d0d434eb653398074211280",
+      "url": "https://app.notion.com/p/covalenceteam/Work-journal-2ec104238d0d434eb653398074211280",
+      "title": "(9+) Work journal",
+      "block_count": 27,
+      "content_sha256": "c2b29c1f44b754f2b940d0b2b7677aac6d95037218943b0696d33e5b52161cc4",
+      "screenshot": "pages/2ec104238d0d434eb653398074211280/screenshot.png"
+    },
+    {
+      "page_id": "8708f39c000a44f89ad58cc59c3e9fa0",
+      "url": "https://app.notion.com/p/covalenceteam/demo-sep-2023-8708f39c000a44f89ad58cc59c3e9fa0",
+      "title": "(9+) demo sep 2023",
+      "block_count": 40,
+      "content_sha256": "891c453b6e916dc6d5ada3945011a7b7a7f1e856f6d6c3aae71ccaeae05f8f17",
+      "screenshot": "pages/8708f39c000a44f89ad58cc59c3e9fa0/screenshot.png"
+    },
+    {
+      "page_id": "222325b20d0a48bcaac333d3679b3d9a",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-OpenDataHack-222325b20d0a48bcaac333d3679b3d9a",
+      "title": "(9+) Covalence OpenDataHack",
+      "block_count": 37,
+      "content_sha256": "5fc0f52f55789cd1fc1baa26c6f838a46870f883b6511d4d176bfe2b2af09cc1",
+      "screenshot": "pages/222325b20d0a48bcaac333d3679b3d9a/screenshot.png"
+    },
+    {
+      "page_id": "1f6c84a9d758485d888b0d2de8c5f024",
+      "url": "https://app.notion.com/p/covalenceteam/with-100-Builders-1f6c84a9d758485d888b0d2de8c5f024",
+      "title": "(9+) with 100 Builders",
+      "block_count": 46,
+      "content_sha256": "892ab95a74bf65bebf34720b86f38a453035ba8ce617a728cb5f5443ddef1af5",
+      "screenshot": "pages/1f6c84a9d758485d888b0d2de8c5f024/screenshot.png"
+    },
+    {
+      "page_id": "5956bff44ebf4c93aeb1dba897b2d042",
+      "url": "https://app.notion.com/p/covalenceteam/demo-video-script-sep-2023-5956bff44ebf4c93aeb1dba897b2d042",
+      "title": "(9+) demo video script sep 2023",
+      "block_count": 67,
+      "content_sha256": "757484871a2f617e7a6797811d60bc7927e066f9486f833ca4385b91f3d431b2",
+      "screenshot": "pages/5956bff44ebf4c93aeb1dba897b2d042/screenshot.png"
+    },
+    {
+      "page_id": "edeeda3f34d5452c8ac9bb419b699e34",
+      "url": "https://app.notion.com/p/covalenceteam/on-Artizen-edeeda3f34d5452c8ac9bb419b699e34",
+      "title": "(9+) on Artizen",
+      "block_count": 30,
+      "content_sha256": "d38cf05bd6895c99760d43dc67165122fc0e2468ade06c961ccd985cd694b8dc",
+      "screenshot": "pages/edeeda3f34d5452c8ac9bb419b699e34/screenshot.png"
+    },
+    {
+      "page_id": "a659b03592214440a072f2c322db92bf",
+      "url": "https://app.notion.com/p/covalenceteam/Code-snippets-a659b03592214440a072f2c322db92bf",
+      "title": "(9+) Code snippets",
+      "block_count": 28,
+      "content_sha256": "3fdc813c9f7bf70baf96df3e5a16f7e8ae052f83b3ce0a7ac30c43e709dd07ae",
+      "screenshot": "pages/a659b03592214440a072f2c322db92bf/screenshot.png"
+    },
+    {
+      "page_id": "09cb1fcb268b4a188b0dc56a4a9fa8b2",
+      "url": "https://app.notion.com/p/covalenceteam/on-ETH-Online-2023-09cb1fcb268b4a188b0dc56a4a9fa8b2",
+      "title": "(9+) on ETH Online 2023",
+      "block_count": 38,
+      "content_sha256": "0ef9c4543ee6dd195c88052d878ac15582b457cb038def8324429607448bad3a",
+      "screenshot": "pages/09cb1fcb268b4a188b0dc56a4a9fa8b2/screenshot.png"
+    },
+    {
+      "page_id": "576734debe0c443c911b14bd104cb193",
+      "url": "https://app.notion.com/p/covalenceteam/Weekly-cycles-2023-576734debe0c443c911b14bd104cb193",
+      "title": "(9+) Weekly cycles 2023",
+      "block_count": 100,
+      "content_sha256": "121d9707107e6486ff2f7f7c8aebd7a5401ed6d525d489927d370cd855bd6fbe",
+      "screenshot": "pages/576734debe0c443c911b14bd104cb193/screenshot.png"
+    },
+    {
+      "page_id": "7b31ade808dd41288ec04fa86d28945f",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-on-Covalence-7b31ade808dd41288ec04fa86d28945f",
+      "title": "(9+) Covalence on Covalence",
+      "block_count": 48,
+      "content_sha256": "61c34a2bb18803e97b1016dd59a9a0a86ae4401e55098b78263ebc9d740ade0d",
+      "screenshot": "pages/7b31ade808dd41288ec04fa86d28945f/screenshot.png"
+    },
+    {
+      "page_id": "3a2fba427c6546228a1723c09cd72930",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-Dec-2023-3a2fba427c6546228a1723c09cd72930",
+      "title": "(9+) Covalence Dec 2023",
+      "block_count": 67,
+      "content_sha256": "b2950cbfee67ea39292cb7401aaea4880cb6138d89a5b7c5ef9ea7cf8d8f2bac",
+      "screenshot": "pages/3a2fba427c6546228a1723c09cd72930/screenshot.png"
+    },
+    {
+      "page_id": "cc721df0c3614aa9a203e669832c5d79",
+      "url": "https://app.notion.com/p/covalenceteam/Project-charter-Covalence-2023-cc721df0c3614aa9a203e669832c5d79",
+      "title": "(9+) Project charter Covalence 2023",
+      "block_count": 57,
+      "content_sha256": "2e2282cc6c73ca383c87a1a9ca4ae604d30f9d6c41fb2b23a62ad37c84ebfa0a",
+      "screenshot": "pages/cc721df0c3614aa9a203e669832c5d79/screenshot.png"
+    },
+    {
+      "page_id": "2c38fb75234143e2b07696ae9396cb8c",
+      "url": "https://app.notion.com/p/covalenceteam/Potential-projects-2c38fb75234143e2b07696ae9396cb8c",
+      "title": "(9+) Potential projects",
+      "block_count": 30,
+      "content_sha256": "755bd9553f7e3b19acca55f6d769af049147c8ee572e5baffc43a4f38b7280b9",
+      "screenshot": "pages/2c38fb75234143e2b07696ae9396cb8c/screenshot.png"
+    },
+    {
+      "page_id": "ad35fd5907f2454ca05cbb0259aa3941",
+      "url": "https://app.notion.com/p/covalenceteam/DoraHacks-Nov-2023-application-ad35fd5907f2454ca05cbb0259aa3941",
+      "title": "(9+) DoraHacks Nov 2023 application",
+      "block_count": 33,
+      "content_sha256": "d2ddc7cd1032ae3f9cd4a3a9e7a24ccd4308800d4f87b9dfcd5fab73667be01f",
+      "screenshot": "pages/ad35fd5907f2454ca05cbb0259aa3941/screenshot.png"
+    },
+    {
+      "page_id": "ca90a1b782d5427c8abed815d834e0c1",
+      "url": "https://app.notion.com/p/covalenceteam/varia-ca90a1b782d5427c8abed815d834e0c1",
+      "title": "(9+) varia",
+      "block_count": 24,
+      "content_sha256": "d5bc31838e2f0f4ef4a1bf37c2d9ee3cd38b825019fd1d913c1f4f34dd85a707",
+      "screenshot": "pages/ca90a1b782d5427c8abed815d834e0c1/screenshot.png"
+    },
+    {
+      "page_id": "6cf2b3ea6cd24c6a962cc2b1b43ac74d",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-previous-6cf2b3ea6cd24c6a962cc2b1b43ac74d",
+      "title": "(9+) Covalence (previous)",
+      "block_count": 32,
+      "content_sha256": "571964e4e71c098d2d3388d1bfb168154c26522f0e20755d39fdfef32bfab63a",
+      "screenshot": "pages/6cf2b3ea6cd24c6a962cc2b1b43ac74d/screenshot.png"
+    },
+    {
+      "page_id": "b9ad62fbcaeb44a4b399487e1b762218",
+      "url": "https://app.notion.com/p/covalenceteam/Hiring-2024Q1-b9ad62fbcaeb44a4b399487e1b762218",
+      "title": "(9+) Hiring 2024Q1",
+      "block_count": 42,
+      "content_sha256": "e76bf0c9a0d07db9c00097a1af36213f5f41797997e3828c116a24d648ce8c5e",
+      "screenshot": "pages/b9ad62fbcaeb44a4b399487e1b762218/screenshot.png"
+    },
+    {
+      "page_id": "4e0ddeff0615485ab0526e2226f452af",
+      "url": "https://app.notion.com/p/covalenceteam/ETH-Denver-2024-4e0ddeff0615485ab0526e2226f452af",
+      "title": "(9+) ETH Denver 2024",
+      "block_count": 30,
+      "content_sha256": "88eb4d71ce1b1ff255d5368bacdec2ff9646d8b419e26807a2d978e3a732e6b1",
+      "screenshot": "pages/4e0ddeff0615485ab0526e2226f452af/screenshot.png"
+    },
+    {
+      "page_id": "13060dc098c18093a26bf5b3c800306d",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-Prism-13060dc098c18093a26bf5b3c800306d",
+      "title": "(9+) Covalence Prism",
+      "block_count": 158,
+      "content_sha256": "bf1be89a1c6f88ddc6cd4fb1df96adbbac1a6f0fcb0bf3bf7311c0669208dcc1",
+      "screenshot": "pages/13060dc098c18093a26bf5b3c800306d/screenshot.png"
+    },
+    {
+      "page_id": "13660dc098c18094bbe7d578c8ca5133",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-Lens-Data-Pipeline-Specification-13660dc098c18094bbe7d578c8ca5133",
+      "title": "(9+) Covalence Lens Data Pipeline Specification",
+      "block_count": 359,
+      "content_sha256": "8d58ee4f2ec383fc7dd0da51d2bb34d48261e966983cfa084e81bae300cc1fd4",
+      "screenshot": "pages/13660dc098c18094bbe7d578c8ca5133/screenshot.png"
+    },
+    {
+      "page_id": "13460dc098c18016b522d749a2d27dae",
+      "url": "https://app.notion.com/p/covalenceteam/13460dc098c18016b522d749a2d27dae",
+      "title": "(9+) specific proposals",
+      "block_count": 29,
+      "content_sha256": "d39d434100f23c766cf89eb60d9ca94476546f16a7129f33e4e4d932cec558ee",
+      "screenshot": "pages/13460dc098c18016b522d749a2d27dae/screenshot.png"
+    },
+    {
+      "page_id": "fca9d3d997a0405e920377047fd9e0ad",
+      "url": "https://app.notion.com/p/covalenceteam/fca9d3d997a0405e920377047fd9e0ad",
+      "title": "(9+) Investor Database",
+      "block_count": 47,
+      "content_sha256": "b3e59ddf5e066ec4e4fca82c9dea23edc6b95e4f61d5401ed4503ddaf04ac584",
+      "screenshot": "pages/fca9d3d997a0405e920377047fd9e0ad/screenshot.png"
+    },
+    {
+      "page_id": "e7e6f7c54cbe4db4af42aef05646aab8",
+      "url": "https://app.notion.com/p/covalenceteam/e7e6f7c54cbe4db4af42aef05646aab8",
+      "title": "(9+) Ecosystem tracker",
+      "block_count": 46,
+      "content_sha256": "4bf487985ee4366280bc001c09aa3992c5cf29b5c161527950e350d8c27f71ec",
+      "screenshot": "pages/e7e6f7c54cbe4db4af42aef05646aab8/screenshot.png"
+    },
+    {
+      "page_id": "33405bd545f4495b8e20e3494ee35b74",
+      "url": "https://app.notion.com/p/covalenceteam/33405bd545f4495b8e20e3494ee35b74",
+      "title": "(9+) User CRM",
+      "block_count": 29,
+      "content_sha256": "51c1f208faaa00eefc28f6310fb3cfd3d387f663f680ad9413cb0dd533e6cf23",
+      "screenshot": "pages/33405bd545f4495b8e20e3494ee35b74/screenshot.png"
+    },
+    {
+      "page_id": "13d218a9dad5401486f810b5b04124e5",
+      "url": "https://app.notion.com/p/covalenceteam/Ragtag-Ecosystem-13d218a9dad5401486f810b5b04124e5",
+      "title": "(9+) Ragtag Ecosystem",
+      "block_count": 27,
+      "content_sha256": "b48a0499747a4af43afcd0403f2e10f44a01cdfe7d9f34c1786f4f8cbbb9e3f3",
+      "screenshot": "pages/13d218a9dad5401486f810b5b04124e5/screenshot.png"
+    },
+    {
+      "page_id": "d559fadbc41f44188a4f5e9a8e476786",
+      "url": "https://app.notion.com/p/covalenceteam/with-Octant-d559fadbc41f44188a4f5e9a8e476786",
+      "title": "(9+) with Octant",
+      "block_count": 30,
+      "content_sha256": "ada136964e32248ed22d51b89376bc1a0ecd80ce3e8c1e9ad558fbdc5b2ac3fc",
+      "screenshot": "pages/d559fadbc41f44188a4f5e9a8e476786/screenshot.png"
+    },
+    {
+      "page_id": "11ffae221b674a0d86c84cc9c0957c25",
+      "url": "https://app.notion.com/p/covalenceteam/Related-users-11ffae221b674a0d86c84cc9c0957c25",
+      "title": "(9+) Related users",
+      "block_count": 292,
+      "content_sha256": "d5e5581831188cebafe24db277949fd3272e4aa4735c120c1f702b16b1b43878",
+      "screenshot": "pages/11ffae221b674a0d86c84cc9c0957c25/screenshot.png"
+    },
+    {
+      "page_id": "6fdf12bf3dbe412396a597a0913f14e5",
+      "url": "https://app.notion.com/p/covalenceteam/Decentralized-social-infrastructure-in-AISU-2025-6fdf12bf3dbe412396a597a0913f14e5",
+      "title": "(9+) Decentralized social infrastructure in AISU 2025",
+      "block_count": 73,
+      "content_sha256": "64bf8b0dd83a0a2b106e8d9c28ac71e7534eea579955944dc04bc13f56959e17",
+      "screenshot": "pages/6fdf12bf3dbe412396a597a0913f14e5/screenshot.png"
+    },
+    {
+      "page_id": "d0fb8013f10f444f805fba702db45211",
+      "url": "https://app.notion.com/p/covalenceteam/Ideas-on-the-practice-of-homomorphic-smart-contracts-d0fb8013f10f444f805fba702db45211",
+      "title": "(9+) Ideas on the practice of homomorphic smart contracts",
+      "block_count": 24,
+      "content_sha256": "dbe020670ea056d5be69be09f18d08d8013061936b0ef6abccca2bf1dd6a80a1",
+      "screenshot": "pages/d0fb8013f10f444f805fba702db45211/screenshot.png"
+    },
+    {
+      "page_id": "b34cdff598f4449291d5f5271a1ab4ee",
+      "url": "https://app.notion.com/p/covalenceteam/2024W29-sync-b34cdff598f4449291d5f5271a1ab4ee",
+      "title": "(9+) 2024W29 sync",
+      "block_count": 30,
+      "content_sha256": "750600e47d6bf18d7f7120b7be95eab27d566364010f7107b13c8e8859e738f5",
+      "screenshot": "pages/b34cdff598f4449291d5f5271a1ab4ee/screenshot.png"
+    },
+    {
+      "page_id": "ce96e7f7211b4740bd18b8a2b6fadd10",
+      "url": "https://app.notion.com/p/covalenceteam/2024W27-sync-ce96e7f7211b4740bd18b8a2b6fadd10",
+      "title": "(9+) 2024W27 sync",
+      "block_count": 131,
+      "content_sha256": "014bd87fa217efcc568a9047cca1b79043e181f0ebcea0430f1163bc56cd2fca",
+      "screenshot": "pages/ce96e7f7211b4740bd18b8a2b6fadd10/screenshot.png"
+    },
+    {
+      "page_id": "7c180c1734414ee3b18d9950f12eb8b3",
+      "url": "https://app.notion.com/p/covalenceteam/2024W24-dev-sync-7c180c1734414ee3b18d9950f12eb8b3",
+      "title": "(9+) 2024W24 dev sync",
+      "block_count": 74,
+      "content_sha256": "1313301a340f4d3eb4c348dc2dafe9c34377c3e7cec31bbb1d2c6d85a6b3938d",
+      "screenshot": "pages/7c180c1734414ee3b18d9950f12eb8b3/screenshot.png"
+    },
+    {
+      "page_id": "36af9f366e164257bb16e637d6eb57a7",
+      "url": "https://app.notion.com/p/covalenceteam/2024W13-ragtag-36af9f366e164257bb16e637d6eb57a7",
+      "title": "(9+) 2024W13 ragtag",
+      "block_count": 129,
+      "content_sha256": "f1316e27be0ea8e412aa0667afa494fa41146d0a40e8a4c7be7931d9de0f0b9d",
+      "screenshot": "pages/36af9f366e164257bb16e637d6eb57a7/screenshot.png"
+    },
+    {
+      "page_id": "93ace70b329f40a896e7722eeec69211",
+      "url": "https://app.notion.com/p/covalenceteam/2024W13-Project-sync-93ace70b329f40a896e7722eeec69211",
+      "title": "(9+) 2024W13 Project sync",
+      "block_count": 68,
+      "content_sha256": "68f0452dde88601c6e758251e26a95eec112b550946c33a2cb269c23de8052c1",
+      "screenshot": "pages/93ace70b329f40a896e7722eeec69211/screenshot.png"
+    },
+    {
+      "page_id": "ab52344b7a2c4a2e8dfde6eb187c0124",
+      "url": "https://app.notion.com/p/covalenceteam/2024W11-Project-sync-ab52344b7a2c4a2e8dfde6eb187c0124",
+      "title": "(9+) 2024W11 Project sync",
+      "block_count": 100,
+      "content_sha256": "30eb3073d5e4b35f78229dbd37e768db02a1ff317a06674f3088b9e21de2ff16",
+      "screenshot": "pages/ab52344b7a2c4a2e8dfde6eb187c0124/screenshot.png"
+    },
+    {
+      "page_id": "c39cd6189a974fadb760ceba363a57be",
+      "url": "https://app.notion.com/p/covalenceteam/2024W10-Project-sync-c39cd6189a974fadb760ceba363a57be",
+      "title": "(9+) 2024W10 Project sync",
+      "block_count": 44,
+      "content_sha256": "2baca5bf4c070b714882e966b90640b8203309c76e535de26b2c3469b37a3451",
+      "screenshot": "pages/c39cd6189a974fadb760ceba363a57be/screenshot.png"
+    },
+    {
+      "page_id": "1381eb71157643fcbf0fcd7406e5e1cc",
+      "url": "https://app.notion.com/p/covalenceteam/2024W08-R-D-sync-1381eb71157643fcbf0fcd7406e5e1cc",
+      "title": "(9+) 2024W08 R&D sync",
+      "block_count": 64,
+      "content_sha256": "70ebff9309f7a64ca28d1a89b734501136d12876f0cb30534ce98f67112879ad",
+      "screenshot": "pages/1381eb71157643fcbf0fcd7406e5e1cc/screenshot.png"
+    },
+    {
+      "page_id": "0e7da305000b486d8953f027fa1d24bb",
+      "url": "https://app.notion.com/p/covalenceteam/2024W07-R-D-sync-0e7da305000b486d8953f027fa1d24bb",
+      "title": "(9+) 2024W07 R&D sync",
+      "block_count": 63,
+      "content_sha256": "9ff1ebfbef008336b5d88b0cb7b32e668bddcea7843ea6a20e52d2225b7632e7",
+      "screenshot": "pages/0e7da305000b486d8953f027fa1d24bb/screenshot.png"
+    },
+    {
+      "page_id": "f917c920429342b0a74d7d78db4fdd37",
+      "url": "https://app.notion.com/p/covalenceteam/2024W07-Project-sync-f917c920429342b0a74d7d78db4fdd37",
+      "title": "(9+) 2024W07 Project sync",
+      "block_count": 43,
+      "content_sha256": "ab8d78bd91c5aeac26235f186dd115ee3a6a62e4c82ab2b716a5b03a8271b245",
+      "screenshot": "pages/f917c920429342b0a74d7d78db4fdd37/screenshot.png"
+    },
+    {
+      "page_id": "e86e5732a7704c99b687b84a4d8c3ec0",
+      "url": "https://app.notion.com/p/covalenceteam/2024W06-R-D-sync-e86e5732a7704c99b687b84a4d8c3ec0",
+      "title": "(9+) 2024W06 R&D sync",
+      "block_count": 73,
+      "content_sha256": "20656e489bc6b578bc6293049d708d627354f33ff46f81619a4abc6033993803",
+      "screenshot": "pages/e86e5732a7704c99b687b84a4d8c3ec0/screenshot.png"
+    },
+    {
+      "page_id": "f193d3308fa1416db860f4aedd107698",
+      "url": "https://app.notion.com/p/covalenceteam/2024W06-Project-sync-f193d3308fa1416db860f4aedd107698",
+      "title": "(9+) 2024W06 Project sync",
+      "block_count": 44,
+      "content_sha256": "6bc4ae532b89355bd43a2b74d6524c76a3fb1b579b34ffcde05408d6ce0089c4",
+      "screenshot": "pages/f193d3308fa1416db860f4aedd107698/screenshot.png"
+    },
+    {
+      "page_id": "a75baf9d887c42779e14202738401e36",
+      "url": "https://app.notion.com/p/covalenceteam/2024W05-R-D-sync-a75baf9d887c42779e14202738401e36",
+      "title": "(9+) 2024W05 R&D sync",
+      "block_count": 172,
+      "content_sha256": "6061ba81ef490c48ed280227eda3e387594524445ec7227f05123a4463810da1",
+      "screenshot": "pages/a75baf9d887c42779e14202738401e36/screenshot.png"
+    },
+    {
+      "page_id": "ae6ed53795914991ac7b6e2fc47dd697",
+      "url": "https://app.notion.com/p/covalenceteam/2024W05-Project-sync-ae6ed53795914991ac7b6e2fc47dd697",
+      "title": "(9+) 2024W05 Project sync",
+      "block_count": 59,
+      "content_sha256": "33faa7fc9adf6c77d69c89364491d182a3a3f9293ce696511464cc68bb27a2a3",
+      "screenshot": "pages/ae6ed53795914991ac7b6e2fc47dd697/screenshot.png"
+    },
+    {
+      "page_id": "63e7af9b9fae41b7a37e8fc2bc9695a0",
+      "url": "https://app.notion.com/p/covalenceteam/2024W04-R-D-sync-63e7af9b9fae41b7a37e8fc2bc9695a0",
+      "title": "(9+) 2024W04 R&D sync",
+      "block_count": 147,
+      "content_sha256": "aad9d13d8e5e00c93a70d6470b63912d690267c7bb0c1bae12d9e78cb5c936ae",
+      "screenshot": "pages/63e7af9b9fae41b7a37e8fc2bc9695a0/screenshot.png"
+    },
+    {
+      "page_id": "a9e6d9e194dc4287943c61ea21135e3b",
+      "url": "https://app.notion.com/p/covalenceteam/2024W04-Project-sync-a9e6d9e194dc4287943c61ea21135e3b",
+      "title": "(9+) 2024W04 Project sync",
+      "block_count": 120,
+      "content_sha256": "6d685b026c2c45097246a5374ee03241a9d2d3fe4faf9a3d13b391a296d29cdd",
+      "screenshot": "pages/a9e6d9e194dc4287943c61ea21135e3b/screenshot.png"
+    },
+    {
+      "page_id": "7e9d312ede564f16a95d86552eb0e778",
+      "url": "https://app.notion.com/p/covalenceteam/2024W03-Project-sync-7e9d312ede564f16a95d86552eb0e778",
+      "title": "(9+) 2024W03 Project sync",
+      "block_count": 124,
+      "content_sha256": "d8535ad7ff68da5f55467db5ce5e9422f3bf6f6c5adcef435b4e0e55ed76790b",
+      "screenshot": "pages/7e9d312ede564f16a95d86552eb0e778/screenshot.png"
+    },
+    {
+      "page_id": "ac58349c33534eafb8309602ab2f86a3",
+      "url": "https://app.notion.com/p/covalenceteam/2024W02-R-D-sync-ac58349c33534eafb8309602ab2f86a3",
+      "title": "(9+) 2024W02 R&D sync",
+      "block_count": 166,
+      "content_sha256": "647d99b2607291b6270ef26f6a83eaf8e4b2404a5157f28f9c12f29cad8b4684",
+      "screenshot": "pages/ac58349c33534eafb8309602ab2f86a3/screenshot.png"
+    },
+    {
+      "page_id": "836fe71937914918b8713bd166087592",
+      "url": "https://app.notion.com/p/covalenceteam/Marketing-836fe71937914918b8713bd166087592",
+      "title": "(9+) Marketing",
+      "block_count": 24,
+      "content_sha256": "b43c8ddde5c8e40e9186d93cba1fbfcc44e0f9e0f3f86c7c7c51ee5488a57ce2",
+      "screenshot": "pages/836fe71937914918b8713bd166087592/screenshot.png"
+    },
+    {
+      "page_id": "03b32ac413784211b4bb6ccbe6cb6159",
+      "url": "https://app.notion.com/p/covalenceteam/Events-03b32ac413784211b4bb6ccbe6cb6159",
+      "title": "(9+) Events",
+      "block_count": 25,
+      "content_sha256": "c69765ca63c2418dd2b8751d58b9d789f631f3cd9c08b339ead2b11f6804b3eb",
+      "screenshot": "pages/03b32ac413784211b4bb6ccbe6cb6159/screenshot.png"
+    },
+    {
+      "page_id": "946463e00aec442ea6b42abe7e4acc82",
+      "url": "https://app.notion.com/p/covalenceteam/Offer-system-946463e00aec442ea6b42abe7e4acc82",
+      "title": "(9+) Offer system",
+      "block_count": 67,
+      "content_sha256": "4fb3164f467743909d46cf9cf4a41a3145b26e8a9ac6a8cdeebf3834ef8c3d26",
+      "screenshot": "pages/946463e00aec442ea6b42abe7e4acc82/screenshot.png"
+    },
+    {
+      "page_id": "f97cea519607448fb63cdacbf1113cd0",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-Ragtag-f97cea519607448fb63cdacbf1113cd0",
+      "title": "(9+) Covalence Ragtag",
+      "block_count": 47,
+      "content_sha256": "a53456867b5ebc89c3d7e87257d007e7e7f5397aea86998df2b29fbf637bd3f8",
+      "screenshot": "pages/f97cea519607448fb63cdacbf1113cd0/screenshot.png"
+    },
+    {
+      "page_id": "ddada65148dd48b0a336e4dc46e1771d",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-Hackathon-April-2024-ddada65148dd48b0a336e4dc46e1771d",
+      "title": "(9+) Covalence Hackathon April 2024",
+      "block_count": 90,
+      "content_sha256": "2cdbc7fdea0e78df4b68d16a242db73d4e79734576e5d5f18662373d79b540c7",
+      "screenshot": "pages/ddada65148dd48b0a336e4dc46e1771d/screenshot.png"
+    },
+    {
+      "page_id": "15981d3cea5941f9a0a20816dc824e92",
+      "url": "https://app.notion.com/p/covalenceteam/Prototype-design-15981d3cea5941f9a0a20816dc824e92",
+      "title": "(9+) Prototype design",
+      "block_count": 172,
+      "content_sha256": "33d293539cb6a779b915485432934c9277212aeccb11fe82aa149288e2846f78",
+      "screenshot": "pages/15981d3cea5941f9a0a20816dc824e92/screenshot.png"
+    },
+    {
+      "page_id": "6e772b32a4bc49e6919b79ac6ffb1240",
+      "url": "https://app.notion.com/p/covalenceteam/Notes-6e772b32a4bc49e6919b79ac6ffb1240",
+      "title": "(9+) Notes",
+      "block_count": 74,
+      "content_sha256": "e175b651f809a863a28d072cfd975986ff849f5d94069a74916aefd7adaf8837",
+      "screenshot": "pages/6e772b32a4bc49e6919b79ac6ffb1240/screenshot.png"
+    },
+    {
+      "page_id": "42d10fa4dfa242f286cf1edd0868fe21",
+      "url": "https://app.notion.com/p/covalenceteam/Integration-with-filecoin-42d10fa4dfa242f286cf1edd0868fe21",
+      "title": "(9+) Integration with filecoin",
+      "block_count": 25,
+      "content_sha256": "5a38dca7cb53ec079cc455821a663c05491c4234a3239c8116f8d3df5e8468b1",
+      "screenshot": "pages/42d10fa4dfa242f286cf1edd0868fe21/screenshot.png"
+    },
+    {
+      "page_id": "256fdb3236244decb708154681e76e04",
+      "url": "https://app.notion.com/p/covalenceteam/WIP-256fdb3236244decb708154681e76e04",
+      "title": "(9+) WIP",
+      "block_count": 110,
+      "content_sha256": "828938f24959ac544f3d85a047d9237283a7bb16433a828e09068336c718683b",
+      "screenshot": "pages/256fdb3236244decb708154681e76e04/screenshot.png"
+    },
+    {
+      "page_id": "e55566bfe1334bb19f046ed5b6c4698a",
+      "url": "https://app.notion.com/p/covalenceteam/Demo-video-script-e55566bfe1334bb19f046ed5b6c4698a",
+      "title": "(9+) Demo video script",
+      "block_count": 26,
+      "content_sha256": "9199eff6cace91b4d9125c6fc6b7363f2abf2c5f6556d4f7f68220dd13276627",
+      "screenshot": "pages/e55566bfe1334bb19f046ed5b6c4698a/screenshot.png"
+    },
+    {
+      "page_id": "df83c29c755b450ab3026c33c683b86a",
+      "url": "https://app.notion.com/p/covalenceteam/film3-Covalence-POC-planning-df83c29c755b450ab3026c33c683b86a",
+      "title": "(9+) film3 Covalence POC planning",
+      "block_count": 119,
+      "content_sha256": "9f391d470321901f2967529ae7d805c556a7eb0938f63718de5c9e3a8c5ef141",
+      "screenshot": "pages/df83c29c755b450ab3026c33c683b86a/screenshot.png"
+    },
+    {
+      "page_id": "1239b2ce03644cf19caab5284704836b",
+      "url": "https://app.notion.com/p/covalenceteam/1239b2ce03644cf19caab5284704836b",
+      "title": "(9+) New page",
+      "block_count": 29,
+      "content_sha256": "593c56c0051f768b5f66e9d0d6e6020055a17dbe50bbfba3cdce83cb50801c50",
+      "screenshot": "pages/1239b2ce03644cf19caab5284704836b/screenshot.png"
+    },
+    {
+      "page_id": "d600e0167fc440afbbefa6f0b0764de4",
+      "url": "https://app.notion.com/p/covalenceteam/October-2023-POC-spec-d600e0167fc440afbbefa6f0b0764de4",
+      "title": "(9+) October 2023 POC spec",
+      "block_count": 37,
+      "content_sha256": "93aa5e019a3ea16c805d906b0b1e79150eb4f2ff49020dd9a77e1958228db20f",
+      "screenshot": "pages/d600e0167fc440afbbefa6f0b0764de4/screenshot.png"
+    },
+    {
+      "page_id": "73baf8c0c1fc455eb5e071f7770de969",
+      "url": "https://app.notion.com/p/covalenceteam/Project-overview-73baf8c0c1fc455eb5e071f7770de969",
+      "title": "(9+) Project overview",
+      "block_count": 58,
+      "content_sha256": "6aba687b65fa2d8a2842da435b43fb0e20e92a57cad82d677cc4787829f784e6",
+      "screenshot": "pages/73baf8c0c1fc455eb5e071f7770de969/screenshot.png"
+    },
+    {
+      "page_id": "9bdc4fb90c7e46f5b9a9ae7a6704a8f0",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-Juicecrowd-9bdc4fb90c7e46f5b9a9ae7a6704a8f0",
+      "title": "(9+) Covalence Juicecrowd",
+      "block_count": 39,
+      "content_sha256": "d969749adf9bc8b1e7723c7615e735b357d20647cda52ec66dd355223095b1b3",
+      "screenshot": "pages/9bdc4fb90c7e46f5b9a9ae7a6704a8f0/screenshot.png"
+    },
+    {
+      "page_id": "5db922bc979c4b00856dd47a2ad837ed",
+      "url": "https://app.notion.com/p/covalenceteam/covalence-more-5db922bc979c4b00856dd47a2ad837ed",
+      "title": "(9+) covalence more",
+      "block_count": 76,
+      "content_sha256": "c1d62c374f58ee6070636024b7c093d7660fca05bfbfc22cf578554efb7144b0",
+      "screenshot": "pages/5db922bc979c4b00856dd47a2ad837ed/screenshot.png"
+    },
+    {
+      "page_id": "4c2d6a85251a444d9cf54cf008cbfd81",
+      "url": "https://app.notion.com/p/covalenceteam/Covalence-POC-December-2023-4c2d6a85251a444d9cf54cf008cbfd81",
+      "title": "(9+) Covalence POC December 2023",
+      "block_count": 33,
+      "content_sha256": "480d772219862b3ed19b4d8b3cea501a271ea100b11ad69a913c9b73915eea12",
+      "screenshot": "pages/4c2d6a85251a444d9cf54cf008cbfd81/screenshot.png"
+    },
+    {
+      "page_id": "7491b10874cc4a6181b849340b6048d0",
+      "url": "https://app.notion.com/p/covalenceteam/7491b10874cc4a6181b849340b6048d0",
+      "title": "(9+) Hiring Task board",
+      "block_count": 30,
+      "content_sha256": "0e3df903a019c283993542c06c754f39c6b569373a6977def7b34b1489ec9bdb",
+      "screenshot": "pages/7491b10874cc4a6181b849340b6048d0/screenshot.png"
+    },
+    {
+      "page_id": "2d359a8a94434a3d9287a9c437e45929",
+      "url": "https://app.notion.com/p/covalenceteam/CRM-2d359a8a94434a3d9287a9c437e45929",
+      "title": "(9+) CRM",
+      "block_count": 27,
+      "content_sha256": "faa653bf92b7841196df1647bb5e46748299e8440e130a412c4137126d81f8c1",
+      "screenshot": "pages/2d359a8a94434a3d9287a9c437e45929/screenshot.png"
+    },
+    {
+      "page_id": "ebd3189e953d4e77a5770014211d13b3",
+      "url": "https://app.notion.com/p/covalenceteam/ebd3189e953d4e77a5770014211d13b3",
+      "title": "(9+) New page",
+      "block_count": 27,
+      "content_sha256": "fbd83ca4609e786c425a303b8d74162fcc87b32b0516d917960a4f55b4c2ec0d",
+      "screenshot": "pages/ebd3189e953d4e77a5770014211d13b3/screenshot.png"
+    },
+    {
+      "page_id": "3695350c58fa443396047da2ae87dda7",
+      "url": "https://app.notion.com/p/covalenceteam/DAO-science-event-in-Bangkok-2024-Road-to-Devcon-3695350c58fa443396047da2ae87dda7",
+      "title": "(9+) DAO science event in Bangkok 2024 (Road to Devcon)",
+      "block_count": 50,
+      "content_sha256": "c35b95bb63b7f24729faa5225ea10c4826528bf9232fe7fc57231b8dbf58531c",
+      "screenshot": "pages/3695350c58fa443396047da2ae87dda7/screenshot.png"
+    },
+    {
+      "page_id": "581ca84d523945c18cbe1c059d67d73a",
+      "url": "https://app.notion.com/p/covalenceteam/581ca84d523945c18cbe1c059d67d73a",
+      "title": "(9+) Offer system Task board",
+      "block_count": 30,
+      "content_sha256": "f3845ba7c4043963fd19a313f7cf73fe0335c38e0c2798260877b44102a1682b",
+      "screenshot": "pages/581ca84d523945c18cbe1c059d67d73a/screenshot.png"
+    },
+    {
+      "page_id": "d82afe4535b44f9a8a42d37eaeaa9c15",
+      "url": "https://app.notion.com/p/covalenceteam/Project-document-d82afe4535b44f9a8a42d37eaeaa9c15",
+      "title": "(9+) Project document",
+      "block_count": 27,
+      "content_sha256": "374c7025f40b628cdd4157099ee5d1ea08e37eaa6e01f479c5b965817eceb057",
+      "screenshot": "pages/d82afe4535b44f9a8a42d37eaeaa9c15/screenshot.png"
+    },
+    {
+      "page_id": "ec19d23d558a414cbc10b883b937aede",
+      "url": "https://app.notion.com/p/covalenceteam/Meet-with-David-and-Jennifer-Kenny-to-discuss-next-steps-ec19d23d558a414cbc10b883b937aede",
+      "title": "(9+) Meet with David and Jennifer Kenny to discuss next steps",
+      "block_count": 27,
+      "content_sha256": "ce3498b02fff2439bbee5ae6917f5274c7e328237dab52e730795d1ff42acc0e",
+      "screenshot": "pages/ec19d23d558a414cbc10b883b937aede/screenshot.png"
+    },
+    {
+      "page_id": "c341daa615af408d8e97fd576b977cfb",
+      "url": "https://app.notion.com/p/covalenceteam/WIP-c341daa615af408d8e97fd576b977cfb",
+      "title": "(9+) WIP",
+      "block_count": 50,
+      "content_sha256": "187ba3180d5f5a27f7f8b75aa782a634c33c26035fc3218caf6ea5cfb994de8a",
+      "screenshot": "pages/c341daa615af408d8e97fd576b977cfb/screenshot.png"
+    }
+  ],
+  "errors": [],
+  "corpus_sha256": "6ac7aa5a844140408708df62792ef219e4afe43f0bd9aae37e83ffdaa6837b12"
+}

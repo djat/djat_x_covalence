@@ -1,0 +1,12 @@
+package: COVALENCE_DATA_PROVENANCE_PRICE@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- Data.Card.Publish@v1
+- Data.Provenance.Anchor@v1
+- Data.Downstream.Attest@v1
+- Data.CCDP.Retroactive@v1
+- Data.Royalty.Project@v1
+- Data.License.Offer@v1
+- Data.Consent.Aggregate@v1
+compose_external:
+- Editorial.Dataset.ConsentAggregate@v1

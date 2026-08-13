@@ -1,0 +1,19 @@
+pointer_version: "1.0"
+merge_policy: hash_linked_cross_reference_only
+
+source:
+  repo: djat_x_open_earth
+  channel: djat-open-earth-20260727
+  bundle_id: djat-open-earth-genesis-20260727
+
+role: |
+  Covalence ecosystem JDA→SPV flow as institutional co-innovation topology.
+  Attributed to Dr. Martin Wainstein — not endorsed.
+
+key_artifacts:
+  - reference/covalence-ecosystem-jda-spv-flow.png
+  - application-playbooks/Institutional_Co_Innovation_Playbook.md
+  - application-playbooks/playbook-manifest.yaml
+
+local_copy: assets/reference/covalence-ecosystem-jda-spv-flow.png
+sdg_node: covalence:institutional_topology

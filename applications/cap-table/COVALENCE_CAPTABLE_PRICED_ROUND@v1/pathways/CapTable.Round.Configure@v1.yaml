@@ -1,0 +1,26 @@
+# pathway: CapTable.Round.Configure@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: CapTable
+subdomain: Round
+action: Configure
+version: 1
+display_name: "CapTable Round Configure"
+description: |
+  Domain pathway for COVALENCE_CAPTABLE_PRICED_ROUND@v1: Series A SAFE conversion, option-pool refresh, pro-rata, plus CCDP overlay for advisor IP.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+steps:
+  - agent_id: application
+    order: 1
+    skill: configure
+    config:
+      book_id: COVALENCE_CAPTABLE_PRICED_ROUND@v1
+    expected_output: "CapTable.Round.Configure@v1 completed"
+tags: ["covalence", "playbook"]

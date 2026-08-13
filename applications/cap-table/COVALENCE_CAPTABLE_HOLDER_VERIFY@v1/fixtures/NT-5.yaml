@@ -1,0 +1,8 @@
+fixture_id: NT-5
+book_id: COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+asserts: Compose refuses anti_patterns
+expect: compose refuses
+inherits: applications/_shared/fixtures/NT-5.yaml
+pathway: Covalence.Mechanism.Compose@v1
+anti_patterns:
+- plaintext-cap-table-export

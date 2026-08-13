@@ -1,0 +1,17 @@
+registry_version: "1.0"
+sdg_domain: ccdp
+
+hyperedges:
+  - id: he_ccdp_pipeline
+    label: "CCDP valuation pipeline"
+    nodes: [baseline_contributions, kl_surprise, bayesian_adjustment, ccdp_implementation]
+    desc: >
+      Four-stage CCDP pipeline: baseline, KL surprise, Bayesian adjustment,
+      implementation. Structural encoding only.
+
+  - id: he_ccdp_covalence_bridge
+    label: "CCDP × Covalence ownership bridge"
+    nodes: [ccdp_implementation, ccdp]
+    desc: >
+      CCDP implementation composes with genesis CoTable and allocation strategies
+      via hash-linked anchor (ccdp_protocol node).

@@ -1,0 +1,187 @@
+stakeholder_table_version: "1.0"
+merge_policy: hash_linked_cross_reference_only
+
+source_artifacts:
+  - path: assets/reference/Covalence Ownership Stakeholder CoTable for the Covalence Project.pdf
+    content_sha256: "fb5531cc42631b0b7112366b33cd8621e06321327fc6acb49213abb48cf6de00"
+  - path: assets/reference/Covalence Resources - Sheet1.csv
+    content_sha256: "a81c1edae5e4bb132a1f2bb413dd10a169b5330664f6bed65e590e5eae5a0620"
+  - path: covalence-ownership/ATTRIBUTION_LEDGER.v1.md
+    role: roster_order_and_tranche_weights
+
+tranches:
+  - id: even_social
+    label: "Even / social"
+    weight_pct: 22.24
+    order: 1
+  - id: activity
+    label: "Activity"
+    weight_pct: 33.2
+    order: 2
+  - id: order_based
+    label: "Order-based risk"
+    weight_pct: 5.23
+    order: 3
+  - id: resource_sharing
+    label: "Resource sharing / intros"
+    weight_pct: 10.0
+    order: 4
+  - id: prior_art
+    label: "Prior art"
+    weight_pct: 10.0
+    order: 5
+  - id: lottery
+    label: "Lottery"
+    weight_pct: 10.0
+    order: 6
+  - id: appreciation_gratitude
+    label: "Appreciation / gratitude peer review"
+    weight_pct: 15.82
+    order: 7
+
+collaborators:
+  - { id: orpheus, display_name: Orpheus, roster_order: 1, roles: [prizes_author, fhe_contributor] }
+  - { id: david, display_name: David, roster_order: 2 }
+  - { id: cameron, display_name: Cameron, roster_order: 3 }
+  - { id: linc, display_name: Linc, roster_order: 4 }
+  - { id: alex_strauss, display_name: Alex Strauss, roster_order: 5, note: "Order-weight formula author" }
+  - { id: silvio, display_name: Silvio, roster_order: 6 }
+  - { id: martin_wainstein, display_name: Martin Wainstein, roster_order: 7 }
+  - { id: vii, display_name: Vii, roster_order: 8 }
+  - { id: tim, display_name: Tim, roster_order: 9 }
+  - { id: karl, display_name: Karl, roster_order: 10 }
+  - { id: manny, display_name: Manny, roster_order: 11 }
+  - { id: natalia, display_name: Natalia, roster_order: 12 }
+  - { id: chris, display_name: Chris, roster_order: 13 }
+  - { id: zach, display_name: Zach, roster_order: 14 }
+  - { id: tanya, display_name: Tanya, roster_order: 15 }
+  - { id: johnny, display_name: Johnny, roster_order: 16 }
+  - { id: david_h, display_name: "David H", roster_order: 17 }
+  - { id: jayne, display_name: Jayne, roster_order: 18 }
+  - { id: connor, display_name: Connor, roster_order: 19 }
+  - { id: peter, display_name: Peter, roster_order: 20 }
+  - { id: susan, display_name: Susan, roster_order: 21 }
+  - { id: alfred, display_name: Alfred, roster_order: 22 }
+  - { id: jason_stevens, display_name: Jason Stevens, roster_order: 23 }
+  - { id: jake, display_name: Jake, roster_order: 24 }
+  - { id: tess, display_name: Tess, roster_order: 25 }
+  - { id: adin, display_name: Adin, roster_order: 26 }
+  - { id: heath, display_name: Heath, roster_order: 27 }
+  - { id: hank, display_name: Hank, roster_order: 28 }
+  - { id: tikva, display_name: Tikva, roster_order: 29 }
+  - { id: jennifer_kenny, display_name: Jennifer Kenny, roster_order: 30 }
+  - { id: wendy_starland, display_name: Wendy Starland, roster_order: 31 }
+  - { id: david_johnson, display_name: David Johnson, roster_order: 32 }
+  - { id: giovanni, display_name: Giovanni, roster_order: 33 }
+  - { id: reed_stamler, display_name: Reed Stamler, roster_order: 34 }
+  - { id: tom_fellenz, display_name: Tom Fellenz, roster_order: 35 }
+  - { id: michael_morello, display_name: Michael Morello, roster_order: 36 }
+  - { id: raphael, display_name: Raphael, roster_order: 37, note: "Carta for DAOs" }
+  - { id: ambika, display_name: Ambika, roster_order: 38 }
+  - { id: jordan_volz, display_name: Jordan Volz, roster_order: 39 }
+  - { id: fredric_boyer, display_name: Fredric Boyer, roster_order: 40 }
+  - { id: yev, display_name: Yev, roster_order: 41 }
+  - { id: ajay_dugar, display_name: Ajay Dugar, roster_order: 42 }
+  - { id: ruby_walden, display_name: Ruby Walden, roster_order: 43 }
+  - { id: victor, display_name: Victor, roster_order: 44 }
+  - { id: mariale, display_name: Mariale, roster_order: 45 }
+  - { id: ronnie, display_name: Ronnie, roster_order: 46 }
+  - { id: danielle_gopen, display_name: Danielle Gopen, roster_order: 47 }
+  - { id: arsenije, display_name: Arsenije, roster_order: 48 }
+  - { id: reno, display_name: Reno, roster_order: 49 }
+  - { id: javier, display_name: Javier, roster_order: 50 }
+  - { id: litzi, display_name: Litzi, roster_order: 51 }
+  - { id: jbg, display_name: JBG, roster_order: 52 }
+  - { id: alex_prate, display_name: Alex Prate, roster_order: 53 }
+  - { id: ruben_daniels, display_name: Ruben Daniels, roster_order: 54 }
+  - { id: norbu, display_name: Norbu Snow-Shiva, roster_order: 55 }
+  - { id: alex_lion, display_name: "Alex Lion Yes!", roster_order: 56 }
+  - { id: kevin_triplett, display_name: Kevin Triplett, roster_order: 57 }
+  - { id: aza_mafi, display_name: Aza Mafi, roster_order: 58 }
+  - { id: niko, display_name: Niko, roster_order: 59 }
+  - { id: margeigh, display_name: Margeigh, roster_order: 60 }
+  - { id: drummond, display_name: Drummond, roster_order: 61 }
+  - { id: tree, display_name: Tree, roster_order: 62 }
+  - { id: pamela, display_name: Pamela, roster_order: 63 }
+  - { id: duke, display_name: Duke, roster_order: 64 }
+  - { id: michael_sung, display_name: Michael Sung, roster_order: 65 }
+  - { id: andrew_hasse, display_name: Andrew Hasse, roster_order: 66 }
+  - { id: richard_s, display_name: Richard S, roster_order: 67 }
+
+resources:
+  - url: "https://youtu.be/EPsS10r0xEY?t=152"
+    origin: Orpheus
+  - url: "https://github.com/orpheuslummis/zktables-poc"
+    origin: Orpheus
+  - url: "https://github.com/a16z/cicada"
+    origin: David
+  - url: "https://spark.litprotocol.com/enabling-private-on-chain-txns/"
+    origin: David
+  - url: "https://github.com/risc0/risc0/tree/main/examples/factors"
+    origin: David
+  - url: "https://minaprotocol.com"
+    origin: David
+  - url: "https://spark.litprotocol.com/oamo-privacy-n-permissioning/"
+    origin: David
+  - url: "https://youtu.be/KCSsKV5F4xc"
+    origin: David
+  - url: "https://medium.com/starling-foundries/the-networked-social-organism-c2bd520ceaa5"
+    origin: Cameron
+  - url: "http://pespmc1.vub.ac.be/Papers/StigmergyICognSystems.pdf"
+    origin: Cameron
+  - url: "https://ddkang.github.io/blog/2023/06/13/fighting/"
+    origin: Cameron
+  - url: "https://en.m.wikipedia.org/wiki/Electoral_system"
+    origin: David
+  - url: "https://www.usenix.org/legacy/events/sec08/tech/full_papers/adida/adida.pdf"
+    origin: David
+  - url: "https://www.fastcompany.com/90831386/artists-accuse-adobe-tracking-design-ai"
+    origin: David
+  - url: "https://www.rust-lang.org/tools/install"
+    origin: Orpheus
+  - url: "https://www.zama.ai/post/private-smart-contracts-using-homomorphic-encryption"
+    origin: David
+  - url: "https://a16zcrypto.com/posts/article/building-cicada-private-on-chain-voting-using-time-lock-puzzles/"
+    origin: Cameron
+  - url: "https://www.koii.network/"
+    origin: Karl
+  - url: "https://docs.idriss.xyz/developer-guides/technical-deep-dive"
+    origin: Karl
+  - url: "https://github.com/orpheuslummis/Collaptz/"
+    origin: Orpheus
+  - url: "https://sftaxcounsel.com/platform-contribution-rules/"
+    origin: "Natalia Velez"
+  - url: "https://zksync.io"
+    origin: "Johnny Reinsch"
+  - url: "https://youtu.be/j6IdxBIjt6k"
+    origin: "Natalia Velez"
+  - url: "https://zfavyav4zp2.typeform.com/to/Bbm1Sb8v"
+    origin: "Natalia Velez"
+  - url: "https://jokerace.xyz"
+    origin: "Natalia Velez"
+  - url: "https://docs.google.com/document/d/123iQhuk6Hxj-PxbHThIGlkGMu4n8V0eye79QE-uUWrk/edit"
+    origin: "Linc Gasking"
+  - url: "https://en.wikipedia.org/wiki/Distributism"
+    origin: Karl
+  - url: "https://coda.io/@connor/steal"
+    origin: Connor
+  - url: "https://reserve.org/"
+    origin: Orpheus
+  - url: "https://reflexer.finance/"
+    origin: Orpheus
+  - url: "https://fhe.org/resources/"
+    origin: Orpheus
+  - url: "https://thedapplist.com"
+    origin: Orpheus
+  - url: "https://villages.io"
+    origin: Cameron
+
+privacy_floor:
+  never_exchanged:
+    - individual_compensation_rates
+    - survey_inputs
+    - private_keys
+  exchanged:
+    - fhe_aggregated_blended_rates
+    - tranche_weights
+    - computed_percentages

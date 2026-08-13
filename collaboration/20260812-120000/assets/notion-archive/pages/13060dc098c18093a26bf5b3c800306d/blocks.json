@@ -1,0 +1,1768 @@
+{
+  "blocks": [
+    {
+      "block_id": "13060dc0-98c1-8093-a26b-f5b3c800306d",
+      "text": "Covalence Prism",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4e0ddeff-0615-485a-b052-6e2226f452af",
+      "text": "ETH Denver 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b9ad62fb-caeb-44a4-b399-487e1b762218",
+      "text": "Hiring 2024Q1",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "09cb1fcb-268b-4a18-8b0d-c56a4a9fa8b2",
+      "text": "on ETH Online 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3a2fba42-7c65-4622-8a17-23c09cd72930",
+      "text": "Covalence Dec 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8093-a26b-f5b3c800306d",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8093-a26b-f5b3c800306d",
+      "text": "Covalence Prism",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 258,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8071-8d70-db985d8f29b9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 322,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8080-9657-c45f008ab167",
+      "text": "overview",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 362,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80a2-aa14-da1ebe4f181b",
+      "text": "A system where multi-agent discourse generates and examines claims, while systematically assessing their impacts across multiple domains (e.g., technical, social, economic, environmental) and timescales (immediate, medium-term, long-term). These claims, when supported by evidence, expert analysis, and comprehensive impact assessments, form collective beliefs with quantified confidence levels and understood implications. When beliefs reach specific thresholds—considering confidence, evidence, expert consensus, and impact evaluations—they can trigger concrete actions like resource allocation. The system includes safeguards through validation layers and feedback loops, while its impact-aware framework ensures decisions consider full consequence landscapes.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 429.1953125,
+        "width": 720,
+        "height": 232
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-801b-95a1-d7d6cb3ab854",
+      "text": "The key components are:\n1. Collective deliberation (structured discourse surfacing claims and impacts)\n2. Impact assessment (systematic evaluation across domains and timescales)\n3. Belief formation (evidence-based validation with impact understanding)\n4. Action triggering (threshold-based decisions considering full impact landscape)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 661.1953125,
+        "width": 720,
+        "height": 160
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8000-b5ab-c08233c67a49",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 821.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80c7-8644-f6ee75d27740",
+      "text": "diagram",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 861.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80a4-8bb1-e01dcec2a7e2",
+      "text": "graph TB\n    subgraph Deliberation[\"Collective Intelligence\"]\n        Claims[\"Claim Formation\n        - Problem identification\n        - Solution proposals\n        - Resource needs\n        - Action paths\"]\n\n        Impact[\"Impact Analysis\n        - Technical impact\n        - Social impact\n        - Economic impact\n        - Environmental impact\"]\n\n        Time[\"Time Horizons\n        - Immediate effects\n        - Medium-term changes\n        - Long-term implications\n        - System dynamics\"]\n    end\n    subgraph Validation[\"Belief System\"]\n        Evidence[\"Evidence Processing\n        - Source validation\n        - Impact verification\n        - Historical patterns\n        - Case studies\"]\n\n        Confidence[\"Confidence Formation\n        - Expert consensus\n        - Impact certainty\n        - Risk quantification\n        - Uncertainty bounds\"]\n    end\n    subgraph Action[\"Resource Allocation\"]\n        Thresholds[\"Decision Triggers\n        - Belief strength\n        - Impact assessment\n        - Resource availability\n        - Risk tolerance\"]\n\n        Resources[\"Resource Control\n        - Fund allocation\n        - Access management\n        - Impact monitoring\n        - Adjustment paths\"]\n    end\n    %% Main Flow\n    Claims --> Impact\n    Impact --> Time\n    Time --> Evidence\n    Evidence --> Confidence\n    Confidence --> Thresholds\n    Thresholds --> Resources\n    %% Feedback\n    Resources -->|\"Results\"| Evidence\n    Resources -->|\"Learning\"| Impact\n    classDef deliberation fill:#e3f2fd,stroke:#1976d2,stroke-width:2px,color:#000\n    classDef validation fill:#fff3e0,stroke:#f57c00,stroke-width:2px,color:#000\n    classDef action fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#000\n\n    class Claims,Impact,Time deliberation\n    class Evidence,Confidence validation\n    class Thresholds,Resources action\n\n\nResource Allocation\n\nBelief System\n\nCollective Intelligence\n\nDecision Triggers\n- Belief strength\n- Impact assessment\n- Resource availability\n- Risk tolerance\n\nResource Control\n- Fund allocation\n- Access management\n- Impact monitoring\n- Adjustment paths\n\nEvidence Processing\n- Source validation\n- Impact verification\n- Historical patterns\n- Case studies\n\nConfidence Formation\n- Expert consensus\n- Impact certainty\n- Risk quantification\n- Uncertainty bounds\n\nClaim Formation\n- Problem identification\n- Solution proposals\n- Resource needs\n- Action paths\n\nImpact Analysis\n- Technical impact\n- Social impact\n- Economic impact\n- Environmental impact\n\nTime Horizons\n- Immediate effects\n- Medium-term changes\n- Long-term implications\n- System dynamics\n\nResults\n\nLearning\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 928.390625,
+        "width": 720,
+        "height": 2941.3046875
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8019-a1f6-e26d7a24b52c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3869.6953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80b6-b095-e6fbc30d3eb1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3909.6953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-805c-a49f-ff9fc367d40a",
+      "text": "Core Goals",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3949.6953125,
+        "width": 720,
+        "height": 79
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80a2-8449-cf20f7d92163",
+      "text": "AI X-Risk Reduction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4028.6953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80a2-8449-cf20f7d92163",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4062.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-805d-8530-d2dd3a2be708",
+      "text": "Enable collective intelligence to better understand and address AI risks",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4063.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-805d-8530-d2dd3a2be708",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4092.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-800d-aaf4-dc71c3b6e699",
+      "text": "Surface hidden dependencies and potential failure modes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4093.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-800d-aaf4-dc71c3b6e699",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4122.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8037-86e1-e3198928708c",
+      "text": "Support better decision-making under uncertainty",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4123.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8037-86e1-e3198928708c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4152.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8083-80c6-f2fff3c1976a",
+      "text": "Create early warning systems for emerging risks",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4153.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8083-80c6-f2fff3c1976a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4182.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80d2-8715-dc61f4075131",
+      "text": "Collective Action",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4183.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80d2-8715-dc61f4075131",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4212.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8027-bc2c-d2470a6a9994",
+      "text": "Transform collective knowledge into concrete actions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4213.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8027-bc2c-d2470a6a9994",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4242.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8059-9099-fc23ebd3efe4",
+      "text": "Enable resource allocation based on collective beliefs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4243.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8059-9099-fc23ebd3efe4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4272.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-801d-9e21-c419c48cda11",
+      "text": "Ensure actions consider full impact landscape",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4273.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-801d-9e21-c419c48cda11",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4302.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8061-8199-da611216d328",
+      "text": "Maintain safety through validation layers",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4303.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8061-8199-da611216d328",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4332.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80c1-a736-c4bcae13ebc5",
+      "text": "Knowledge Integration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4333.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80c1-a736-c4bcae13ebc5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4362.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8053-b47b-ef565898ffa8",
+      "text": "Combine insights across domains and perspectives",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4363.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8053-b47b-ef565898ffa8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4392.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8086-ae37-d35490240f3e",
+      "text": "Make implicit knowledge explicit",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4393.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8086-ae37-d35490240f3e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4422.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8070-a398-ed1b6756fa3e",
+      "text": "Build shared understanding",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4423.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8070-a398-ed1b6756fa3e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4452.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8020-a133-e5900584f243",
+      "text": "Track evolving beliefs and evidence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4453.6953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8020-a133-e5900584f243",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4482.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80af-9e02-f2968085ca8c",
+      "text": "Key Constraints",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4488.6953125,
+        "width": 720,
+        "height": 79
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-807d-9d62-d0cf308b2d1b",
+      "text": "Safety Requirements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4567.6953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-807d-9d62-d0cf308b2d1b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4601.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80e0-ac33-d74c0dc299b0",
+      "text": "Must have robust validation mechanisms",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4602.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80e0-ac33-d74c0dc299b0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4631.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8035-81a3-e57e695c9ace",
+      "text": "Need clear thresholds for action",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4632.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8035-81a3-e57e695c9ace",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4661.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80fc-b8cb-dc6b8ada76f0",
+      "text": "Require rollback capabilities",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4662.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80fc-b8cb-dc6b8ada76f0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4691.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8098-8f52-fb10f0458f57",
+      "text": "Maintain audit trails",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4692.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8098-8f52-fb10f0458f57",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4721.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8099-bfb3-df2c2810a7c2",
+      "text": "System Integrity",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4722.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8099-bfb3-df2c2810a7c2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4751.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80a2-9dc6-c0f33b9ef3d2",
+      "text": "Prevent gaming or manipulation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4752.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80a2-9dc6-c0f33b9ef3d2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4781.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80a3-a571-cee1fef3d62c",
+      "text": "Protect minority views",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4782.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80a3-a571-cee1fef3d62c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4811.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80ee-8da6-c5525d78a810",
+      "text": "Ensure expertise validation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4812.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80ee-8da6-c5525d78a810",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4841.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8093-84dd-f9b2525e3071",
+      "text": "Maintain transparency",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4842.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8093-84dd-f9b2525e3071",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4871.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8006-99ad-d90c2f06728e",
+      "text": "Practical Limitations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4872.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8006-99ad-d90c2f06728e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4901.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80db-b059-cb864d55ffcc",
+      "text": "Need manageable complexity",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4902.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80db-b059-cb864d55ffcc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4931.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-807f-8b16-c323eb2de06a",
+      "text": "Must be implementable",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4932.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-807f-8b16-c323eb2de06a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4961.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8005-b984-e02c24da08c3",
+      "text": "Require clear interfaces",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4962.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8005-b984-e02c24da08c3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4991.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80b6-8e49-e2422938dc90",
+      "text": "Support real-world use cases",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4992.6953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80b6-8e49-e2422938dc90",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5021.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-801f-94bb-df7339614a86",
+      "text": "Critical Features",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5027.6953125,
+        "width": 720,
+        "height": 79
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80ae-a059-e91e79ddccec",
+      "text": "Impact Assessment",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5106.6953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80ae-a059-e91e79ddccec",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5140.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-803d-a1fe-f867390f9f49",
+      "text": "Cross-domain impact analysis",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5141.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-803d-a1fe-f867390f9f49",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5170.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80fe-840c-f12ff4e0cad0",
+      "text": "Multiple time horizons",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5171.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80fe-840c-f12ff4e0cad0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5200.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8080-b627-e20a2d763d47",
+      "text": "Uncertainty tracking",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5201.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8080-b627-e20a2d763d47",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5230.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80a0-85e8-c19caefbc6e1",
+      "text": "Risk quantification",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5231.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80a0-85e8-c19caefbc6e1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5260.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8070-a7c3-d8b457b733e4",
+      "text": "Belief Formation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5261.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8070-a7c3-d8b457b733e4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5290.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80ff-8f43-cfeba65ef43a",
+      "text": "Evidence-based validation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5291.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80ff-8f43-cfeba65ef43a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5320.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8069-b263-d79430862f90",
+      "text": "Expert consensus tracking",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5321.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8069-b263-d79430862f90",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5350.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8088-b3a3-c01b77e0a8d4",
+      "text": "Confidence measurement",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5351.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8088-b3a3-c01b77e0a8d4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5380.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8043-bdd1-dd37b8d5d60d",
+      "text": "Uncertainty bounds",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5381.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8043-bdd1-dd37b8d5d60d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5410.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-809b-86a0-eb69cce159c6",
+      "text": "Action Mechanisms",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5411.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-809b-86a0-eb69cce159c6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5440.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-806b-8786-e0d8ba19c9bd",
+      "text": "Clear triggering conditions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5441.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-806b-8786-e0d8ba19c9bd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5470.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80b2-a230-ec23961bd2a9",
+      "text": "Resource control systems",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5471.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80b2-a230-ec23961bd2a9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5500.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8017-874f-f91038844ef2",
+      "text": "Impact monitoring",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5501.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8017-874f-f91038844ef2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5530.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8001-a2a4-f2f326f9084d",
+      "text": "Feedback loops",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5531.6953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8001-a2a4-f2f326f9084d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5560.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-803a-b2e9-cd817ab41fe8",
+      "text": "Success Metrics",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5566.6953125,
+        "width": 720,
+        "height": 79
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80f9-8ea9-eb940e15e07d",
+      "text": "Decision Quality",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5645.6953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80f9-8ea9-eb940e15e07d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5679.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8099-a3cf-d27810e08b7d",
+      "text": "Evidence integration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5680.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8099-a3cf-d27810e08b7d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5709.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8061-8213-d39bded6f35c",
+      "text": "Impact understanding",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5710.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8061-8213-d39bded6f35c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5739.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80dc-a664-d3682e8e724c",
+      "text": "Risk assessment",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5740.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80dc-a664-d3682e8e724c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5769.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8035-997d-ed190d4ca48f",
+      "text": "Outcome tracking",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5770.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8035-997d-ed190d4ca48f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5799.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80da-97da-d13ff133509b",
+      "text": "System Performance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5800.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80da-97da-d13ff133509b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5829.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80a6-ac8d-f385f38d89a2",
+      "text": "Knowledge capture",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5830.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80a6-ac8d-f385f38d89a2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5859.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8057-bfb5-c5ef4e17542a",
+      "text": "Belief formation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5860.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8057-bfb5-c5ef4e17542a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5889.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80d7-92c5-dc4f5bf66c39",
+      "text": "Action effectiveness",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5890.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80d7-92c5-dc4f5bf66c39",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5919.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8005-b056-fa9146790afe",
+      "text": "Learning capability",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5920.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8005-b056-fa9146790afe",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5949.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8067-b29e-fa092b96afb6",
+      "text": "Risk Reduction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5950.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8067-b29e-fa092b96afb6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5979.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8030-a24d-f4e6f45ebeb7",
+      "text": "Early warning effectiveness",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5980.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8030-a24d-f4e6f45ebeb7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6009.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80d5-b6e7-e6db6e8e1be3",
+      "text": "Risk understanding",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6010.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-80d5-b6e7-e6db6e8e1be3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6039.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8032-9a98-fb0829f7629c",
+      "text": "Intervention capability",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6040.6953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8032-9a98-fb0829f7629c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6069.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8041-8bc0-c0ab1a561a92",
+      "text": "Recovery mechanisms",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6070.6953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8041-8bc0-c0ab1a561a92",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6099.6953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-800a-947d-d7db79d44307",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6105.6953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8002-a9b4-ed3752a8f122",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6145.6953125,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Covalence-Prism-13060dc098c18093a26bf5b3c800306d?pvs=28",
+    "/p/covalenceteam/ETH-Denver-2024-4e0ddeff0615485ab0526e2226f452af?pvs=28",
+    "/p/covalenceteam/Hiring-2024Q1-b9ad62fbcaeb44a4b399487e1b762218?pvs=28",
+    "/p/covalenceteam/on-ETH-Online-2023-09cb1fcb268b4a188b0dc56a4a9fa8b2?pvs=28",
+    "/p/covalenceteam/Covalence-Dec-2023-3a2fba427c6546228a1723c09cd72930?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=18"
+  ]
+}

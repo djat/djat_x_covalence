@@ -1,0 +1,5269 @@
+{
+  "blocks": [
+    {
+      "block_id": "f6dd17ab-709d-4b37-886d-a88c2e4c3487",
+      "text": "Privacy-Preserving Smart Contract-Based Customer Feedback System",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9695d5ee-6d94-4a63-a3ad-eef0cd880e2b",
+      "text": "Covalence papers",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1a453ba8-e54e-469c-901b-2f3acbe3b448",
+      "text": "Filecoin EVM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5c8e6215-2b09-4cd7-a999-7500b5c858a8",
+      "text": "Covalence product mini-draft",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7c8e8cf4-33c4-41fb-b7ed-19cfea31c7ab",
+      "text": "fhevm - Confidential EVM Smart Contracts using Fully Homomorphic Encryption",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f6dd17ab-709d-4b37-886d-a88c2e4c3487",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f6dd17ab-709d-4b37-886d-a88c2e4c3487",
+      "text": "Privacy-Preserving Smart Contract-Based Customer Feedback System",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 308.8984375,
+        "width": 720,
+        "height": 96
+      }
+    },
+    {
+      "block_id": "17515fc2-4539-4eb0-8d8e-cbc5225f57bc",
+      "text": "1. Concept Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 420.8984375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "eaaa9fb5-a3c9-497d-9c2c-e640c804bcb4",
+      "text": "We propose a privacy-preserving customer feedback system that leverages smart contracts with homomorphic encryption (HE) capabilities, inspired by the collaborative and analytical features of Pol.is. This system aims to provide businesses with valuable insights while maintaining customer privacy and preventing data manipulation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 488.09375,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "12e24d2c-db36-4dda-bb00-5b82e2edf3f5",
+      "text": "2. Key Features",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 600.09375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "7150703f-d165-45f4-afea-ac931b1bf4c5",
+      "text": "2.1 Anonymous Participation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 667.2890625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "80f2a351-4ea8-46c3-a842-96d0e60cd239",
+      "text": "Customers can provide feedback without revealing their identity.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 725.2890625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "80f2a351-4ea8-46c3-a842-96d0e60cd239",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 759.2890625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2546269e-37d4-44f1-908a-5c4d8645bb5a",
+      "text": "Smart contracts manage cryptographic keys to ensure anonymity while preventing duplicate submissions.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 760.2890625,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "2546269e-37d4-44f1-908a-5c4d8645bb5a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 813.2890625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8a831776-806a-419f-a460-28d9f8e9b63a",
+      "text": "2.2 Encrypted Feedback Submission",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 819.2890625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "2a06bd48-740d-4a26-9723-3cd5db324ae0",
+      "text": "Customer responses are encrypted using homomorphic encryption before being submitted to the blockchain.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 877.2890625,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "2a06bd48-740d-4a26-9723-3cd5db324ae0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 935.2890625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "89385a68-76c5-4646-ab7d-69eeb0657c72",
+      "text": "This allows for computations on the data without decrypting individual responses.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 936.2890625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "89385a68-76c5-4646-ab7d-69eeb0657c72",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 965.2890625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6a34952b-c603-4f84-aa5e-911305d73cba",
+      "text": "2.3 Dynamic Question Generation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 971.2890625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "3e803607-d64a-4fde-93c9-032e6ccc6095",
+      "text": "Similar to Pol.is, the system can generate new questions or statements based on previous responses.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1029.2890625,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "3e803607-d64a-4fde-93c9-032e6ccc6095",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1087.2890625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c18ba12b-f038-42f4-a782-bd01bcde44cd",
+      "text": "Smart contracts can manage this process, ensuring that question generation rules are transparent and immutable.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1088.2890625,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "c18ba12b-f038-42f4-a782-bd01bcde44cd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1141.2890625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "56508ced-5087-48c7-955c-58d702992915",
+      "text": "2.4 Consensus Mapping",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1147.2890625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "cc56c5ec-9696-46dd-a573-fca7ed39b480",
+      "text": "Implement a privacy-preserving version of Pol.is's consensus mapping.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1205.2890625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "cc56c5ec-9696-46dd-a573-fca7ed39b480",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1239.2890625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "229ebb04-b36b-468a-acc1-b613c9898733",
+      "text": "Use HE to perform clustering and opinion analysis on encrypted data.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1240.2890625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "229ebb04-b36b-468a-acc1-b613c9898733",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1269.2890625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c2c41d3b-2189-490e-97b1-658c3b595c49",
+      "text": "2.5 Sentiment Analysis",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1275.2890625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "72e9081b-d8f6-4777-a6d8-ba44984751af",
+      "text": "Conduct sentiment analysis on encrypted feedback using HE-compatible natural language processing techniques.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1333.2890625,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "72e9081b-d8f6-4777-a6d8-ba44984751af",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1391.2890625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "191b2055-c71e-4a9e-baa5-d07399e09f33",
+      "text": "2.6 Aggregated Insights",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1397.2890625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "ae903ccb-810e-437c-a919-c19ab64c45b3",
+      "text": "Provide businesses with aggregated insights derived from encrypted data.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1455.2890625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ae903ccb-810e-437c-a919-c19ab64c45b3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1489.2890625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "89f376c9-25b7-4a4b-86a5-ca4511bbe1a7",
+      "text": "Ensure that individual responses cannot be decrypted or traced back to customers.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1490.2890625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "89f376c9-25b7-4a4b-86a5-ca4511bbe1a7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1519.2890625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a50c6653-220d-4fd1-9d9f-f5b72ae29787",
+      "text": "3. Technical Implementation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1525.2890625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "92b10e21-f6ef-4e66-b163-21f42ff3429a",
+      "text": "3.1 Smart Contract Architecture",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1592.484375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "b2312dab-c708-45b0-966d-86febc885248",
+      "text": "FeedbackManager: Manages the overall feedback process and data storage.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1650.484375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "b2312dab-c708-45b0-966d-86febc885248",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1684.484375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "994f5ca1-a6d8-4e75-ae01-abc68f99d2b5",
+      "text": "QuestionGenerator: Handles dynamic question creation based on encrypted responses.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1685.484375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "994f5ca1-a6d8-4e75-ae01-abc68f99d2b5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1714.484375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e5456cba-03e0-4969-95d3-b113179eb1af",
+      "text": "AnalysisContract: Performs HE-based computations for clustering and sentiment analysis.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1715.484375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "e5456cba-03e0-4969-95d3-b113179eb1af",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1744.484375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c89a6558-5e6c-4ba1-bd28-32c502ef055a",
+      "text": "3.2 Homomorphic Encryption Integration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1750.484375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "40fa9409-c05b-49c8-b396-e8d8e1156341",
+      "text": "Utilize fully homomorphic encryption (FHE) or somewhat homomorphic encryption (SHE) schemes compatible with the chosen blockchain platform.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1808.484375,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "40fa9409-c05b-49c8-b396-e8d8e1156341",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1866.484375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "bc9d9514-52e9-4e32-9a34-4989e8be33f1",
+      "text": "Implement basic operations (addition, multiplication) on encrypted data to enable complex analyses.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1867.484375,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "bc9d9514-52e9-4e32-9a34-4989e8be33f1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1920.484375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "54db627d-d311-4e53-8440-4054c97fe0e5",
+      "text": "3.3 Zero-Knowledge Proofs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1926.484375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "cc8f157f-da8d-4b16-95f1-e1fe15dfd14f",
+      "text": "Incorporate zero-knowledge proofs to verify the validity of submissions without revealing content.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1984.484375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "cc8f157f-da8d-4b16-95f1-e1fe15dfd14f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2042.484375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "84244e67-0e84-4fb9-83e4-5308fde6c275",
+      "text": "3.4 Decentralized Storage",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2048.484375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "2978a9ac-50c4-404d-89ae-2c75afb7ba56",
+      "text": "Store encrypted feedback data on a decentralized storage system (e.g., IPFS) with references maintained in the blockchain.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2106.484375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "2978a9ac-50c4-404d-89ae-2c75afb7ba56",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2164.484375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "eef70da4-c875-498d-be23-ff70437df29b",
+      "text": "4. User Flow",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2170.484375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "897d83f0-6728-4333-8ad2-c00f27b25583",
+      "text": "Business creates a feedback campaign using the smart contract system.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2237.6796875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "897d83f0-6728-4333-8ad2-c00f27b25583",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2271.6796875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c03f8e1c-9e73-4873-9fb2-7e5e0dff10d8",
+      "text": "Customers receive unique, anonymous identifiers to participate.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2272.6796875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c03f8e1c-9e73-4873-9fb2-7e5e0dff10d8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2301.6796875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8298aa84-bdff-4a2d-8204-7a5306958d9c",
+      "text": "Customers submit encrypted responses to questions/statements.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2302.6796875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8298aa84-bdff-4a2d-8204-7a5306958d9c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2331.6796875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "14f3451b-18bb-4707-8a7e-5e8b8fb6a433",
+      "text": "Smart contracts process submissions, updating question pools and performing ongoing analysis.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2332.6796875,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "14f3451b-18bb-4707-8a7e-5e8b8fb6a433",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2385.6796875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d114a6a2-a833-4cd1-a5ff-591a823451ff",
+      "text": "Businesses receive aggregated, anonymized insights through a decentralized application (DApp) interface.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2386.6796875,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "d114a6a2-a833-4cd1-a5ff-591a823451ff",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2439.6796875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "93fd7a38-d271-4811-b8e7-862b85e739b1",
+      "text": "5. Advantages",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2445.6796875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "50150234-b190-411d-b64d-0511f0ac13e1",
+      "text": "Enhanced Privacy: Customer feedback remains encrypted throughout the process.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2512.875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "50150234-b190-411d-b64d-0511f0ac13e1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2546.875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "75447cf2-ff35-4898-9ad1-777d85c33f6b",
+      "text": "Tamper-Resistant: Blockchain ensures the integrity of the feedback and analysis process.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2547.875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "75447cf2-ff35-4898-9ad1-777d85c33f6b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2576.875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1c28c55b-28e2-40c1-be94-94451dedfb69",
+      "text": "Dynamic and Adaptive: System can evolve questions based on received feedback.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2577.875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1c28c55b-28e2-40c1-be94-94451dedfb69",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2606.875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5b636bc3-1a9f-4ef2-9b51-ca659e6f3721",
+      "text": "Transparent Analysis: Analysis methods are codified in smart contracts, ensuring transparency.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2607.875,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "5b636bc3-1a9f-4ef2-9b51-ca659e6f3721",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2660.875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "87cb4326-7ada-4f9a-ae59-1868724b8447",
+      "text": "Reduced Bias: Anonymity and encryption can help reduce various forms of bias in feedback collection and analysis.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2661.875,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "87cb4326-7ada-4f9a-ae59-1868724b8447",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2714.875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4a5fa101-73aa-4f62-92f5-d085b2fdd2fa",
+      "text": "6. Challenges and Considerations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2720.875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "7b504f70-674b-4b23-83e4-7ffe47c83ea6",
+      "text": "Computational Overhead: HE operations are computationally intensive, potentially limiting real-time analysis capabilities.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2788.0703125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "7b504f70-674b-4b23-83e4-7ffe47c83ea6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2846.0703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "72f4e3ce-70e0-479b-9e93-a82704455448",
+      "text": "Complexity: The system's complexity might make it difficult for some businesses to implement and understand.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2847.0703125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "72f4e3ce-70e0-479b-9e93-a82704455448",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2900.0703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e3e860c2-2741-4f89-bfc1-075330aaa982",
+      "text": "Limited Operations: Current HE schemes limit the types of operations that can be performed on encrypted data.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2901.0703125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "e3e860c2-2741-4f89-bfc1-075330aaa982",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2954.0703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e1b8d16b-2e2a-4749-83f8-f4a959ffd765",
+      "text": "Scalability: Blockchain scalability issues could affect the system's ability to handle large volumes of feedback.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2955.0703125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "e1b8d16b-2e2a-4749-83f8-f4a959ffd765",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3008.0703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "29877735-d32f-4a3e-bdc4-93c21ddc0208",
+      "text": "User Experience: Ensuring a smooth, user-friendly experience while maintaining strong privacy guarantees could be challenging.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3009.0703125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "29877735-d32f-4a3e-bdc4-93c21ddc0208",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3062.0703125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "46368285-0938-41e4-b3ce-42702da1747a",
+      "text": "7. Future Enhancements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3068.0703125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "9b4c2779-7548-489e-b44f-5be33408d1e5",
+      "text": "Integrate machine learning models that can operate on encrypted data for more advanced analysis.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3135.265625,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "9b4c2779-7548-489e-b44f-5be33408d1e5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3193.265625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "88012b26-2651-4d30-8fa4-1ff7fdc3693c",
+      "text": "Develop industry-specific templates and question sets to facilitate easier adoption.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3194.265625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "88012b26-2651-4d30-8fa4-1ff7fdc3693c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3223.265625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "79c30134-1ae9-4114-b242-5fdd39dec30e",
+      "text": "Implement a reputation system for high-quality feedback contributors while maintaining anonymity.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3224.265625,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "79c30134-1ae9-4114-b242-5fdd39dec30e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3277.265625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "bee49fba-3b14-40d3-b634-6a1153bd1525",
+      "text": "Create a decentralized marketplace for sharing anonymized, aggregated insights across industries.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3278.265625,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "bee49fba-3b14-40d3-b634-6a1153bd1525",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3331.265625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "93c5acce-4455-4b35-bded-a919f91df1d9",
+      "text": "8. Conclusion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3337.265625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "dd2a691c-6437-4ec8-8bca-572309e7bf83",
+      "text": "This privacy-preserving smart contract-based customer feedback system represents a novel approach to gathering and analyzing customer insights. By combining the collaborative aspects of Pol.is with the security of blockchain and homomorphic encryption, it offers a powerful tool for businesses to understand their customers while respecting privacy and ensuring data integrity. While challenges exist, particularly in terms of computational requirements and complexity, this system has the potential to set new standards for ethical, secure, and insightful customer feedback processes.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3404.4609375,
+        "width": 720,
+        "height": 184
+      }
+    },
+    {
+      "block_id": "6e90c7e5-88d6-40ab-afa7-e006ee08cfc1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3588.4609375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "232e99b0-a5f6-4eb2-9f85-5f097705ca8b",
+      "text": "UX Design: Privacy-Preserving Customer Feedback System",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3628.4609375,
+        "width": 720,
+        "height": 118
+      }
+    },
+    {
+      "block_id": "7c52837f-d3c0-4a8d-bb14-bb4af551e544",
+      "text": "1. User Types",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3746.4609375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "100b8a1c-51fa-4c34-9a2d-ececd76703c7",
+      "text": "Business Administrators",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3813.65625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "100b8a1c-51fa-4c34-9a2d-ececd76703c7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3847.65625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ac393eac-86b6-4397-8978-01ef2e6d8d49",
+      "text": "Customers",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3848.65625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ac393eac-86b6-4397-8978-01ef2e6d8d49",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3877.65625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f9895722-ace9-427b-972d-9a1d0b309512",
+      "text": "System Administrators",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3878.65625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "f9895722-ace9-427b-972d-9a1d0b309512",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3907.65625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8aae0e13-8493-424a-a57d-39c88b7cea4d",
+      "text": "2. High-Level User Journeys",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3913.65625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "0f786260-e3b0-4bca-b370-9f60edad8fe3",
+      "text": "2.1 Business Administrator Journey",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3980.8515625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "5e2c665c-210a-4007-a2e5-a608daef0a6b",
+      "text": "Account Creation and Setup\nSign up for the platform\nVerify business credentials\nSet up blockchain wallet for smart contract interactions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4038.8515625,
+        "width": 720,
+        "height": 125
+      }
+    },
+    {
+      "block_id": "1621c52f-a985-4c7d-b78d-f28ac588f7d5",
+      "text": "Sign up for the platform",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4072.8515625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "1621c52f-a985-4c7d-b78d-f28ac588f7d5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4102.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6dd5e9b7-0836-48e4-8cf0-b1a56be46e56",
+      "text": "Verify business credentials",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4103.8515625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6dd5e9b7-0836-48e4-8cf0-b1a56be46e56",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4132.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "db55567b-1a68-459d-b451-7168bad81302",
+      "text": "Set up blockchain wallet for smart contract interactions",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4133.8515625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "db55567b-1a68-459d-b451-7168bad81302",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4162.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "de72c1d5-ff5f-4fc1-a5a7-3be17c4da996",
+      "text": "Campaign Creation\nAccess dashboard\nCreate new feedback campaign\nDefine initial questions/statements\nSet campaign parameters (duration, target audience, etc.)\nDeploy campaign smart contract",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4163.8515625,
+        "width": 720,
+        "height": 180
+      }
+    },
+    {
+      "block_id": "9032afb5-3239-40ee-8f83-982672d0c64d",
+      "text": "Access dashboard",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4192.8515625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "9032afb5-3239-40ee-8f83-982672d0c64d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4222.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f3781a34-1909-47aa-b3c7-79bc7dc97999",
+      "text": "Create new feedback campaign",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4223.8515625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f3781a34-1909-47aa-b3c7-79bc7dc97999",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4252.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "64af1587-a9c5-4c32-b18f-ad96489d70e3",
+      "text": "Define initial questions/statements",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4253.8515625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "64af1587-a9c5-4c32-b18f-ad96489d70e3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4282.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2e3c01ec-28a6-4d38-a1df-6f0ba97c905a",
+      "text": "Set campaign parameters (duration, target audience, etc.)",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4283.8515625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2e3c01ec-28a6-4d38-a1df-6f0ba97c905a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4312.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5fcbd860-4e91-4687-9f03-98bc27ba9b19",
+      "text": "Deploy campaign smart contract",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4313.8515625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "5fcbd860-4e91-4687-9f03-98bc27ba9b19",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4342.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "815ce376-8011-40af-a288-4f929c9b2232",
+      "text": "Monitoring and Analysis\nView real-time aggregated results\nExplore consensus maps and sentiment analysis\nApprove or modify dynamically generated questions\nExport anonymized, aggregated reports",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4343.8515625,
+        "width": 720,
+        "height": 150
+      }
+    },
+    {
+      "block_id": "e9b1dcc0-dcdb-4213-9077-ba74d5f96d5d",
+      "text": "View real-time aggregated results",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4372.8515625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "e9b1dcc0-dcdb-4213-9077-ba74d5f96d5d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4402.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8f995cd9-2f0c-4041-b19d-f2f8fe6f6582",
+      "text": "Explore consensus maps and sentiment analysis",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4403.8515625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8f995cd9-2f0c-4041-b19d-f2f8fe6f6582",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4432.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "fbd3dd74-6685-45cd-8781-99b0fa9b9f85",
+      "text": "Approve or modify dynamically generated questions",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4433.8515625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fbd3dd74-6685-45cd-8781-99b0fa9b9f85",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4462.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "79b02bdc-e68c-4e8e-9fc2-d682cbdb84e4",
+      "text": "Export anonymized, aggregated reports",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4463.8515625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "79b02bdc-e68c-4e8e-9fc2-d682cbdb84e4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4492.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "62f44e87-7111-49a8-ba94-7bc7a30fee6a",
+      "text": "Campaign Closure\nEnd campaign\nReview final insights\nTake action based on feedback",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4493.8515625,
+        "width": 720,
+        "height": 125
+      }
+    },
+    {
+      "block_id": "edcec48d-622f-41ad-a478-e8b555230930",
+      "text": "End campaign",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4522.8515625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "edcec48d-622f-41ad-a478-e8b555230930",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4552.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d0412f48-eeb7-4822-bf22-96a4172bce5d",
+      "text": "Review final insights",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4553.8515625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d0412f48-eeb7-4822-bf22-96a4172bce5d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4582.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c7127009-ce3d-497a-910d-1228be8328f9",
+      "text": "Take action based on feedback",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4583.8515625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "c7127009-ce3d-497a-910d-1228be8328f9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4612.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f5fdea45-e158-4155-b6ec-69e718ed0ac1",
+      "text": "2.2 Customer Journey",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4618.8515625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "ebec18ce-dfff-4c31-b95a-b12a9df4fea0",
+      "text": "Invitation and Access\nReceive invitation (email, QR code, or link)\nAccess feedback platform\nOptional: Create anonymous account",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4676.8515625,
+        "width": 720,
+        "height": 125
+      }
+    },
+    {
+      "block_id": "c668e16c-eb40-4ac4-9f67-0d8cedda8e21",
+      "text": "Receive invitation (email, QR code, or link)",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4710.8515625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "c668e16c-eb40-4ac4-9f67-0d8cedda8e21",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4740.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "10189606-78c1-427a-9f93-f63e8a0865d2",
+      "text": "Access feedback platform",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4741.8515625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "10189606-78c1-427a-9f93-f63e8a0865d2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4770.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5b7ac26d-2d0a-4d90-a313-f881c41ed493",
+      "text": "Optional: Create anonymous account",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4771.8515625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "5b7ac26d-2d0a-4d90-a313-f881c41ed493",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4800.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "61b62d19-80a1-40a9-8f91-bc3ade43ec16",
+      "text": "Providing Feedback\nView and accept privacy policy\nRead and respond to questions/statements\nSubmit encrypted responses\nOptionally view anonymized, aggregated results",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4801.8515625,
+        "width": 720,
+        "height": 150
+      }
+    },
+    {
+      "block_id": "01ab8489-0551-4f06-a3dc-1fd72e8e3d07",
+      "text": "View and accept privacy policy",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4830.8515625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "01ab8489-0551-4f06-a3dc-1fd72e8e3d07",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4860.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "428820e5-00b9-42a0-9aec-6e5d7489f801",
+      "text": "Read and respond to questions/statements",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4861.8515625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "428820e5-00b9-42a0-9aec-6e5d7489f801",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4890.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1614a364-f114-4b4f-8635-452c2080c035",
+      "text": "Submit encrypted responses",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4891.8515625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1614a364-f114-4b4f-8635-452c2080c035",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4920.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f035f3f6-a511-4939-a456-c65fa94dc743",
+      "text": "Optionally view anonymized, aggregated results",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4921.8515625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "f035f3f6-a511-4939-a456-c65fa94dc743",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4950.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "df3dd1c9-eab9-47b4-bf02-cf371c3d276e",
+      "text": "Ongoing Engagement\nReceive notifications for new questions (if opted in)\nParticipate in follow-up feedback sessions\nView how their feedback has influenced consensus",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4951.8515625,
+        "width": 720,
+        "height": 125
+      }
+    },
+    {
+      "block_id": "95928825-a9eb-488b-b3fb-239d326987da",
+      "text": "Receive notifications for new questions (if opted in)",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4980.8515625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "95928825-a9eb-488b-b3fb-239d326987da",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5010.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8164559e-4f43-4a07-8450-d894f508e96e",
+      "text": "Participate in follow-up feedback sessions",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5011.8515625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8164559e-4f43-4a07-8450-d894f508e96e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5040.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3f642032-3ef1-4d5a-b63c-c01ae391e71f",
+      "text": "View how their feedback has influenced consensus",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5041.8515625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "3f642032-3ef1-4d5a-b63c-c01ae391e71f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5070.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "549f46d6-4b39-43c3-88de-1bf9047edec6",
+      "text": "2.3 System Administrator Journey",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5076.8515625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "3cb2ba40-6876-4755-8a21-9f96cc16d1b5",
+      "text": "System Monitoring\nMonitor smart contract performance\nEnsure data integrity and encryption\nManage system updates",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5134.8515625,
+        "width": 720,
+        "height": 125
+      }
+    },
+    {
+      "block_id": "89ab6388-9ac7-4469-8803-3ae1cfcba214",
+      "text": "Monitor smart contract performance",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5168.8515625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "89ab6388-9ac7-4469-8803-3ae1cfcba214",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5198.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3e4e9c91-fdf0-467a-b021-85c92ab06ab4",
+      "text": "Ensure data integrity and encryption",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5199.8515625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3e4e9c91-fdf0-467a-b021-85c92ab06ab4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5228.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d7535aec-85af-4fd0-bb9a-8bd8a02d6380",
+      "text": "Manage system updates",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5229.8515625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "d7535aec-85af-4fd0-bb9a-8bd8a02d6380",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5258.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "436a63ef-5c8a-44ad-a772-69b6597fc8e0",
+      "text": "Support and Maintenance\nAssist businesses with technical issues\nManage user roles and permissions\nPerform system upgrades",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5259.8515625,
+        "width": 720,
+        "height": 125
+      }
+    },
+    {
+      "block_id": "8805793e-517b-4140-970f-7bf82ae85dc8",
+      "text": "Assist businesses with technical issues",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5288.8515625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "8805793e-517b-4140-970f-7bf82ae85dc8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5318.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ce09a9a3-c1a7-4058-8142-77d855060ea9",
+      "text": "Manage user roles and permissions",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5319.8515625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ce09a9a3-c1a7-4058-8142-77d855060ea9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5348.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1ea543e9-fa9f-412c-9483-35457b9cb807",
+      "text": "Perform system upgrades",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5349.8515625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "1ea543e9-fa9f-412c-9483-35457b9cb807",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5378.8515625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5bd789b9-db45-4eae-b43a-6b99ff22f305",
+      "text": "3. Key UX Components",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5384.8515625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "8db85d81-236b-45c9-affa-cdb0d3a3ebfe",
+      "text": "3.1 Business Dashboard",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5452.046875,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "a10a591c-1ba4-4b29-b0a3-6a7156eb2b15",
+      "text": "Campaign creation wizard",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5510.046875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "a10a591c-1ba4-4b29-b0a3-6a7156eb2b15",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5544.046875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2b02299e-7e6a-4b0f-9d01-66376baac0f8",
+      "text": "Real-time analytics display",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5545.046875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2b02299e-7e6a-4b0f-9d01-66376baac0f8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5574.046875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3b9fb408-e63b-432d-9932-6e359de00c86",
+      "text": "Consensus mapping visualization",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5575.046875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3b9fb408-e63b-432d-9932-6e359de00c86",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5604.046875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2ab099c9-e88c-4f14-ae2b-1fd4d8d132a2",
+      "text": "Question management interface",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5605.046875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "2ab099c9-e88c-4f14-ae2b-1fd4d8d132a2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5634.046875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b15d8f07-36e7-4bbb-b088-5258109a28e5",
+      "text": "3.2 Customer Feedback Interface",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5640.046875,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "dd7db235-9992-4788-9eb1-5c5191172389",
+      "text": "Simple, intuitive question display",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5698.046875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "dd7db235-9992-4788-9eb1-5c5191172389",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5732.046875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b16fe389-c801-4b91-a9c0-a8b9a21ac391",
+      "text": "Easy response submission (e.g., slider, multiple choice, text input)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5733.046875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b16fe389-c801-4b91-a9c0-a8b9a21ac391",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5762.046875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e716313c-9e2e-4e61-b3c0-b0228ddbadcd",
+      "text": "Progress indicator",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5763.046875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e716313c-9e2e-4e61-b3c0-b0228ddbadcd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5792.046875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "15e6e5b5-1e06-4afc-aa1c-0e4787d919a0",
+      "text": "Optional results viewer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5793.046875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "15e6e5b5-1e06-4afc-aa1c-0e4787d919a0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5822.046875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7054d2ec-18f1-4877-bf8d-7641e889cebe",
+      "text": "3.3 Admin Control Panel",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5828.046875,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "414b2320-e162-48d7-9894-5da86ba83867",
+      "text": "System health monitors",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5886.046875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "414b2320-e162-48d7-9894-5da86ba83867",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5920.046875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7fc0ba7a-09d5-4b06-ab6b-06c57b7bcf2e",
+      "text": "User management tools",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5921.046875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7fc0ba7a-09d5-4b06-ab6b-06c57b7bcf2e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5950.046875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "763e5921-b4c6-49e6-b7b9-09a8529a8c44",
+      "text": "Smart contract deployment and upgrade interface",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5951.046875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "763e5921-b4c6-49e6-b7b9-09a8529a8c44",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5980.046875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c9b4db18-45c3-44ab-bcf1-a83360a135a8",
+      "text": "4. UX Design Principles",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5986.046875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "6e8aa360-a8a7-4892-a50b-95dcab41ec58",
+      "text": "Simplicity: Abstract complex blockchain and encryption processes from users",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6053.2421875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "6e8aa360-a8a7-4892-a50b-95dcab41ec58",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6087.2421875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1d9b5f48-61ff-4815-ba1d-dd0ea586d03b",
+      "text": "Transparency: Clearly communicate how privacy is maintained at each step",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6088.2421875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1d9b5f48-61ff-4815-ba1d-dd0ea586d03b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6117.2421875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c422616e-8e29-4b44-b457-d1550efda2a0",
+      "text": "Accessibility: Ensure the system is usable across different devices and for users with varying technical expertise",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6118.2421875,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "c422616e-8e29-4b44-b457-d1550efda2a0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6171.2421875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ba3e86fe-dafd-4fae-a712-7d68a9cb6192",
+      "text": "Informative: Provide clear explanations of features and processes, especially regarding privacy and data handling",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6172.2421875,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "ba3e86fe-dafd-4fae-a712-7d68a9cb6192",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6225.2421875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "15f94926-11f2-47ae-bf30-e17b2f70aff9",
+      "text": "Responsive: Ensure quick feedback and loading times, despite the computational overhead of encryption",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6226.2421875,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "15f94926-11f2-47ae-bf30-e17b2f70aff9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6279.2421875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11165515-c92d-41e6-b4ab-da4e5182e340",
+      "text": "5. Key UX Challenges and Solutions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6285.2421875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "76099a9d-8cce-45ee-8dbb-d770a9980f0c",
+      "text": "Challenge\n\t\nSolution\n\n\nExplaining complex privacy features\n\t\nUse simple infographics and tooltips to explain privacy measures\n\n\nHandling encryption delays\n\t\nImplement loading animations and background processing where possible\n\n\nMaking consensus maps understandable\n\t\nDevelop intuitive visualizations with interactive elements\n\n\nEncouraging continued engagement\n\t\nGamify the feedback process and show impact of user contributions\n\n\nBalancing detail and privacy in results\n\t\nProvide tiered access to results with varying levels of aggregation",
+      "tag": "div",
+      "geometry": {
+        "x": 270,
+        "y": 6352.4375,
+        "width": 930,
+        "height": 399
+      }
+    },
+    {
+      "block_id": "76099a9d-8cce-45ee-8dbb-d770a9980f0c",
+      "text": "Challenge\n\t\nSolution\n\n\nExplaining complex privacy features\n\t\nUse simple infographics and tooltips to explain privacy measures\n\n\nHandling encryption delays\n\t\nImplement loading animations and background processing where possible\n\n\nMaking consensus maps understandable\n\t\nDevelop intuitive visualizations with interactive elements\n\n\nEncouraging continued engagement\n\t\nGamify the feedback process and show impact of user contributions\n\n\nBalancing detail and privacy in results\n\t\nProvide tiered access to results with varying levels of aggregation",
+      "tag": "div",
+      "geometry": {
+        "x": 381,
+        "y": 6360.4375,
+        "width": 708,
+        "height": 383
+      }
+    },
+    {
+      "block_id": "76099a9d-8cce-45ee-8dbb-d770a9980f0c",
+      "text": "Challenge\n\t\nSolution\n\n\nExplaining complex privacy features\n\t\nUse simple infographics and tooltips to explain privacy measures\n\n\nHandling encryption delays\n\t\nImplement loading animations and background processing where possible\n\n\nMaking consensus maps understandable\n\t\nDevelop intuitive visualizations with interactive elements\n\n\nEncouraging continued engagement\n\t\nGamify the feedback process and show impact of user contributions\n\n\nBalancing detail and privacy in results\n\t\nProvide tiered access to results with varying levels of aggregation",
+      "tag": "div",
+      "geometry": {
+        "x": 389,
+        "y": 6368.4375,
+        "width": 481,
+        "height": 351
+      }
+    },
+    {
+      "block_id": "daf0a8f1-6e8c-412b-b9d1-4734d5c0a7b8",
+      "text": "6. User Flow Diagram",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6751.4375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "c5e8635b-cce2-4676-ae99-f687a7c8a522",
+      "text": "graph TD\n    A[Business Admin] --> B(Create Campaign)\n    B --> C{Deploy Smart Contract}\n    C --> D[Generate Access Codes]\n    D --> E[Invite Customers]\n    E --> F[Customer Accesses System]\n    F --> G[Customer Provides Encrypted Feedback]\n    G --> H[Smart Contract Processes Feedback]\n    H --> I[Generate New Questions]\n    I --> J[Update Consensus Map]\n    J --> K[Business Views Aggregated Results]\n    K --> L[Take Action on Insights]\n    L --> M[Close Campaign]\n\n\n\nBusiness Admin\n\nCreate Campaign\n\nDeploy Smart Contract\n\nGenerate Access Codes\n\nInvite Customers\n\nCustomer Accesses System\n\nCustomer Provides Encrypted Feedback\n\nSmart Contract Processes Feedback\n\nGenerate New Questions\n\nUpdate Consensus Map\n\nBusiness Views Aggregated Results\n\nTake Action on Insights\n\nClose Campaign\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6818.6328125,
+        "width": 720,
+        "height": 1773.296875
+      }
+    },
+    {
+      "block_id": "8981c66f-2d2b-48a4-bd8d-695b9fbe7e05",
+      "text": "7. Prototype Screens",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8591.9296875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "254c65c3-2036-4f23-97a1-b97edfba042d",
+      "text": "Business Dashboard",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8659.125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "254c65c3-2036-4f23-97a1-b97edfba042d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8693.125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "182f787e-4c64-4c78-8956-e2d00672c80a",
+      "text": "Campaign Creation Wizard",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8694.125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "182f787e-4c64-4c78-8956-e2d00672c80a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8723.125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "373ae702-ff26-49a0-a5f1-0d883e5fe10b",
+      "text": "Customer Feedback Interface",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8724.125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "373ae702-ff26-49a0-a5f1-0d883e5fe10b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8753.125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c63599b3-1263-457c-b3ed-422540a84996",
+      "text": "Results Visualization",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8754.125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c63599b3-1263-457c-b3ed-422540a84996",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8783.125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f87bb39f-a01d-415d-983d-e148489725af",
+      "text": "Admin Control Panel",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8784.125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "f87bb39f-a01d-415d-983d-e148489725af",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8813.125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "823ca3d2-d2b1-4b2f-b5b1-eace18b1e0e9",
+      "text": "(Note: Actual screen designs would be included here in a full UX document)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8819.125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fc4fd273-3a38-471e-94df-523ee372aae7",
+      "text": "8. Conclusion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8859.125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "b575125d-51e3-43bd-aa20-0afaa9bec964",
+      "text": "This UX design focuses on creating an intuitive and user-friendly experience for both businesses and customers, while maintaining the complex privacy-preserving features of the system. By abstracting the technical details and providing clear, informative interfaces, users can interact with the system effectively without needing to understand the underlying blockchain and encryption technologies.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8926.3203125,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "723efd29-635a-4c84-a42b-93b444c26bec",
+      "text": "Key to the success of this design is the balance between simplicity of use and transparency about the privacy measures in place. Continuous user testing and iteration will be crucial to refine the UX and ensure that it meets the needs of all stakeholders while upholding the highest standards of data privacy and security.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9062.3203125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "4d0423ff-fa2c-41ab-834b-d3f5b2027a98",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9174.3203125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d2f06738-cf26-4c8b-a286-3ae0b0c661e6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9214.3203125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b95b8403-e8ab-4733-ab34-6d69722467eb",
+      "text": "System Design Document: Privacy-Preserving Customer Feedback System",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9254.3203125,
+        "width": 720,
+        "height": 118
+      }
+    },
+    {
+      "block_id": "126e8b98-a4dc-4b7c-a6c6-22fb1fd288cb",
+      "text": "1. System Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9372.3203125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "463ee9f5-d881-42d0-82f7-52d9ece4b1ac",
+      "text": "The Privacy-Preserving Customer Feedback System is a blockchain-based platform that enables businesses to collect and analyze customer feedback while maintaining strong privacy guarantees. The system uses homomorphic encryption and smart contracts to process feedback securely and generate insights without exposing individual responses.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9439.515625,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "b7185f48-32b4-4c9d-a6f9-71b0e8d22252",
+      "text": "2. Architecture Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9551.515625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "9f1d9511-a4d8-42a5-a758-b4dcf1583469",
+      "text": "The system follows a decentralized architecture with the following main components:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9618.7109375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ba486fb1-476e-448c-9050-dc319c06fa2e",
+      "text": "Blockchain Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9658.7109375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ba486fb1-476e-448c-9050-dc319c06fa2e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 9692.7109375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e6098dc7-da4c-43bf-b57c-0c6960c86bdc",
+      "text": "Smart Contract Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9693.7109375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e6098dc7-da4c-43bf-b57c-0c6960c86bdc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 9722.7109375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "557407a1-e013-4ee5-a1ec-26dd9c153c35",
+      "text": "Homomorphic Encryption Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9723.7109375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "557407a1-e013-4ee5-a1ec-26dd9c153c35",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 9752.7109375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1f271b23-c842-4637-bf8a-f5181d0bb4b7",
+      "text": "Off-Chain Storage Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9753.7109375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1f271b23-c842-4637-bf8a-f5181d0bb4b7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 9782.7109375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e55785f6-3c34-4b5f-b2f6-7793536e2e1b",
+      "text": "Application Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9783.7109375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e55785f6-3c34-4b5f-b2f6-7793536e2e1b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 9812.7109375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "bf627fab-794d-42a1-9b22-20756ccaf216",
+      "text": "Client Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9813.7109375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "bf627fab-794d-42a1-9b22-20756ccaf216",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 9842.7109375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1ecde9f4-fe33-40e9-8452-395c367ee813",
+      "text": "2.1 High-Level Architecture Diagram",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9848.7109375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "33ff2084-6ed8-41f9-a60e-88bf0614bb39",
+      "text": "graph TD\n    A[Client Layer] -->|Encrypted Data| B[Application Layer]\n    B -->|Store/Retrieve| C[Off-Chain Storage]\n    B -->|Interact| D[Smart Contract Layer]\n    D -->|Execute| E[Blockchain Layer]\n    D <-->|Encrypt/Decrypt| F[Homomorphic Encryption Layer]\n    B <-->|Encrypt/Decrypt| F\n\n\n\nClient Layer\n\nApplication Layer\n\nOff-Chain Storage\n\nSmart Contract Layer\n\nBlockchain Layer\n\nHomomorphic Encryption Layer\n\nEncrypted Data\n\nStore/Retrieve\n\nInteract\n\nExecute\n\nEncrypt/Decrypt\n\nEncrypt/Decrypt\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9906.7109375,
+        "width": 720,
+        "height": 789.1796875
+      }
+    },
+    {
+      "block_id": "0dda7d29-4bd5-45ef-a2f8-6d1e1f834c24",
+      "text": "3. Component Details",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 10695.890625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "462d7d3b-cf04-4aae-a299-41093d326a05",
+      "text": "3.1 Blockchain Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 10763.0859375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "2a8c493a-d811-401e-aa4f-080abed6bf0f",
+      "text": "Technology: Ethereum or a compatible blockchain with support for smart contracts",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 10821.0859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "2a8c493a-d811-401e-aa4f-080abed6bf0f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 10855.0859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8c71f272-22fc-408d-a99e-d8d99d631fc6",
+      "text": "Purpose: Provides a decentralized, immutable ledger for storing transaction records and smart contract states",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 10856.0859375,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "8c71f272-22fc-408d-a99e-d8d99d631fc6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 10909.0859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0dd2e4ae-040d-4e74-9d2d-4d09c597a747",
+      "text": "Key Features:\nConsensus mechanism (e.g., Proof of Stake)\nBlock creation and validation\nTransaction processing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 10910.0859375,
+        "width": 720,
+        "height": 125
+      }
+    },
+    {
+      "block_id": "30af372b-c336-4203-ae11-f1a780c67427",
+      "text": "Consensus mechanism (e.g., Proof of Stake)",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 10939.0859375,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "30af372b-c336-4203-ae11-f1a780c67427",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 10969.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1746f574-47a0-4aaf-bfbb-13b26c7489f8",
+      "text": "Block creation and validation",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 10970.0859375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1746f574-47a0-4aaf-bfbb-13b26c7489f8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 10999.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e35678c7-6b32-45e5-a9fb-d4d9f853014d",
+      "text": "Transaction processing",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11000.0859375,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "e35678c7-6b32-45e5-a9fb-d4d9f853014d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11029.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c1732fa1-1f2d-426a-b647-4a0b000cadad",
+      "text": "3.2 Smart Contract Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11035.0859375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "0d8876a2-7ca7-4ef9-ac1e-0ce15980a3e2",
+      "text": "Technology: Solidity (for Ethereum) or compatible smart contract language",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11093.0859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "0d8876a2-7ca7-4ef9-ac1e-0ce15980a3e2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11127.0859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d458b170-d6ef-48b8-bdd4-875a7174d1a4",
+      "text": "Components:\nFeedbackManager Contract\nQuestionGenerator Contract\nAnalysisContract",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11128.0859375,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "9ab781ed-a338-4e1f-a4d2-c31a59dd9c5a",
+      "text": "FeedbackManager Contract",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11157.0859375,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "9ab781ed-a338-4e1f-a4d2-c31a59dd9c5a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11187.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8c2a0681-971b-4015-b6b6-62007d82be30",
+      "text": "QuestionGenerator Contract",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11188.0859375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8c2a0681-971b-4015-b6b6-62007d82be30",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11217.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f52aa083-324f-4912-b9a9-5b75d55ebcd7",
+      "text": "AnalysisContract",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11218.0859375,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "f52aa083-324f-4912-b9a9-5b75d55ebcd7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11247.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b4d2dc3f-953a-4360-82d7-b35f85bd34b9",
+      "text": "Key Functions:\nManage feedback campaigns\nStore encrypted feedback data references\nGenerate dynamic questions\nCoordinate homomorphic computations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11248.0859375,
+        "width": 720,
+        "height": 155
+      }
+    },
+    {
+      "block_id": "2c98eac5-3996-473b-bca4-6c19b8f443d1",
+      "text": "Manage feedback campaigns",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11277.0859375,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "2c98eac5-3996-473b-bca4-6c19b8f443d1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11307.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3efffad4-c044-42d7-a185-a503cd44e771",
+      "text": "Store encrypted feedback data references",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11308.0859375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3efffad4-c044-42d7-a185-a503cd44e771",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11337.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "51f3a6b8-ce37-43a1-a80f-a3d099e24653",
+      "text": "Generate dynamic questions",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11338.0859375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "51f3a6b8-ce37-43a1-a80f-a3d099e24653",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11367.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0fab41db-e056-4249-891d-083efe61c120",
+      "text": "Coordinate homomorphic computations",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11368.0859375,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "0fab41db-e056-4249-891d-083efe61c120",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11397.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "38f46adc-2cf6-4919-b961-bc8494d98226",
+      "text": "3.3 Homomorphic Encryption Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11403.0859375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "efc9854c-39a4-4630-9ec5-c5846600646b",
+      "text": "Technology: Fully Homomorphic Encryption (FHE) library (e.g., SEAL, HElib)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11461.0859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "efc9854c-39a4-4630-9ec5-c5846600646b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11495.0859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "33595d25-065a-4617-b104-e910e2ab16fa",
+      "text": "Purpose: Enable computations on encrypted data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11496.0859375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "33595d25-065a-4617-b104-e910e2ab16fa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11525.0859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "efd40d6b-6102-4dd8-bb7d-cfce69944b1e",
+      "text": "Key Operations:\nEncrypt customer responses\nPerform addition and multiplication on encrypted data\nGenerate partial decryptions for aggregated results",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11526.0859375,
+        "width": 720,
+        "height": 125
+      }
+    },
+    {
+      "block_id": "cba3b651-47d0-458d-a687-1fc8807e5246",
+      "text": "Encrypt customer responses",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11555.0859375,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "cba3b651-47d0-458d-a687-1fc8807e5246",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11585.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a208cb0f-8cd6-4e9b-8a48-fb4f0969592c",
+      "text": "Perform addition and multiplication on encrypted data",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11586.0859375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a208cb0f-8cd6-4e9b-8a48-fb4f0969592c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11615.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0c6959e8-eacf-4882-8241-a0f195ee0ddd",
+      "text": "Generate partial decryptions for aggregated results",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11616.0859375,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "0c6959e8-eacf-4882-8241-a0f195ee0ddd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11645.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b85376ce-190f-446b-aa4e-38472db8b402",
+      "text": "3.4 Off-Chain Storage Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11651.0859375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "3dc94730-8ef5-429c-a9fe-35c56be68be9",
+      "text": "Technology: Decentralized storage solution (e.g., IPFS, Filecoin)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11709.0859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "3dc94730-8ef5-429c-a9fe-35c56be68be9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11743.0859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "96747d4e-ea2e-41b9-8ab2-69220222c366",
+      "text": "Purpose: Store encrypted feedback data and large datasets",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11744.0859375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "96747d4e-ea2e-41b9-8ab2-69220222c366",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11773.0859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "75d7c3b5-038b-4e75-9c39-d268a4a488df",
+      "text": "Key Features:\nContent-addressed storage\nData replication\nRetrieval mechanisms",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11774.0859375,
+        "width": 720,
+        "height": 125
+      }
+    },
+    {
+      "block_id": "757d5bd7-3c9d-46d3-8259-a4f2f62b01a2",
+      "text": "Content-addressed storage",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11803.0859375,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "757d5bd7-3c9d-46d3-8259-a4f2f62b01a2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11833.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9a07688a-7895-4883-8ad2-9f710305c09b",
+      "text": "Data replication",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11834.0859375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9a07688a-7895-4883-8ad2-9f710305c09b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11863.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "facf4914-9e1b-43ab-907a-399626ab21bc",
+      "text": "Retrieval mechanisms",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11864.0859375,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "facf4914-9e1b-43ab-907a-399626ab21bc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 11893.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5dc5e27b-95a2-4bc3-a5e6-75118a875ec0",
+      "text": "3.5 Application Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11899.0859375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "f6ce3009-c622-4985-b7d5-a99810f9a3b9",
+      "text": "Technology: Node.js, Python, or similar server-side technology",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11957.0859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "f6ce3009-c622-4985-b7d5-a99810f9a3b9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 11991.0859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3dedbda4-4682-4eb2-beb0-37ce2fdc368b",
+      "text": "Components:\nAPI Server\nBlockchain Interaction Service\nEncryption Service\nAnalytics Engine",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11992.0859375,
+        "width": 720,
+        "height": 150
+      }
+    },
+    {
+      "block_id": "6c10a177-fc9b-4727-a0d9-64a9a006056d",
+      "text": "API Server",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12021.0859375,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "6c10a177-fc9b-4727-a0d9-64a9a006056d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12051.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "06f40ee8-d641-438f-af3c-51922a2f925f",
+      "text": "Blockchain Interaction Service",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12052.0859375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "06f40ee8-d641-438f-af3c-51922a2f925f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12081.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3699fe63-3830-4110-98a1-ea283331c7e7",
+      "text": "Encryption Service",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12082.0859375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3699fe63-3830-4110-98a1-ea283331c7e7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12111.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e76dcfc3-b27a-454b-84f8-3540dd190b72",
+      "text": "Analytics Engine",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12112.0859375,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "e76dcfc3-b27a-454b-84f8-3540dd190b72",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12141.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c4f7d32c-e046-45af-a044-9c9927560ab9",
+      "text": "Key Functions:\nHandle client requests\nInteract with smart contracts\nManage encryption/decryption processes\nPerform advanced analytics on aggregated data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12142.0859375,
+        "width": 720,
+        "height": 155
+      }
+    },
+    {
+      "block_id": "0ba0d4ec-e03d-4b00-951e-12ef0516d948",
+      "text": "Handle client requests",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12171.0859375,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "0ba0d4ec-e03d-4b00-951e-12ef0516d948",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12201.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b5f40749-7d40-423d-8671-3a89e60b72a4",
+      "text": "Interact with smart contracts",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12202.0859375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b5f40749-7d40-423d-8671-3a89e60b72a4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12231.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d8c9d1bf-d217-41dc-8cdf-54fe40235cc7",
+      "text": "Manage encryption/decryption processes",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12232.0859375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d8c9d1bf-d217-41dc-8cdf-54fe40235cc7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12261.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3d79a482-b423-44c1-8ab9-ac229914d38b",
+      "text": "Perform advanced analytics on aggregated data",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12262.0859375,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "3d79a482-b423-44c1-8ab9-ac229914d38b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12291.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c005cd05-2a41-474e-8a6e-d311f36abd38",
+      "text": "3.6 Client Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12297.0859375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "ad740147-11ad-4dfc-b9b6-38a77b2a192b",
+      "text": "Technology: Web (React, Vue.js) and Mobile (React Native, Flutter) applications",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12355.0859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ad740147-11ad-4dfc-b9b6-38a77b2a192b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12389.0859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7ae241c3-298b-4e25-83e4-08374703eea1",
+      "text": "Components:\nBusiness Dashboard\nCustomer Feedback Interface\nAdmin Control Panel",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12390.0859375,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "a50cdb3f-01a0-4e36-b043-6cf7b8ff26e2",
+      "text": "Business Dashboard",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12419.0859375,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "a50cdb3f-01a0-4e36-b043-6cf7b8ff26e2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12449.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b2d68384-66b4-4824-8fad-57ecc6b91a19",
+      "text": "Customer Feedback Interface",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12450.0859375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b2d68384-66b4-4824-8fad-57ecc6b91a19",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12479.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4e21803f-5132-4e5f-8352-3b41c574cd0e",
+      "text": "Admin Control Panel",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12480.0859375,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "4e21803f-5132-4e5f-8352-3b41c574cd0e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12509.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "119feea1-ef5f-4642-9ba0-2b70842d4b96",
+      "text": "Key Features:\nUser authentication\nFeedback submission\nResults visualization\nCampaign management",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12510.0859375,
+        "width": 720,
+        "height": 155
+      }
+    },
+    {
+      "block_id": "a0f6e668-0fbe-4967-9f3e-74a5e0dd865c",
+      "text": "User authentication",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12539.0859375,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "a0f6e668-0fbe-4967-9f3e-74a5e0dd865c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12569.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "485bebdf-cf28-4963-a551-f935bb047dfa",
+      "text": "Feedback submission",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12570.0859375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "485bebdf-cf28-4963-a551-f935bb047dfa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12599.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "adfada1e-310d-4217-bac9-23ba444d3765",
+      "text": "Results visualization",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12600.0859375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "adfada1e-310d-4217-bac9-23ba444d3765",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12629.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ef340555-40cc-4cd9-866a-8ddf74f5db07",
+      "text": "Campaign management",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12630.0859375,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "ef340555-40cc-4cd9-866a-8ddf74f5db07",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 12659.0859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "99dacc37-e08b-4d2e-a3f2-6250dbfd21cb",
+      "text": "4. Data Flow",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12665.0859375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "d232a3c2-6ebd-45b9-8f99-65b9de49361f",
+      "text": "Customer submits feedback through the Client Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12732.28125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "d232a3c2-6ebd-45b9-8f99-65b9de49361f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12766.28125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "eb9fc579-dd43-4c09-8b57-558ed53b8093",
+      "text": "Application Layer encrypts the feedback using the Homomorphic Encryption Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12767.28125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "eb9fc579-dd43-4c09-8b57-558ed53b8093",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12796.28125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1cf69dad-ef47-4423-acb3-76e61a77d506",
+      "text": "Encrypted data is stored in the Off-Chain Storage Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12797.28125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1cf69dad-ef47-4423-acb3-76e61a77d506",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12826.28125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2778524d-0883-4f51-bbce-7461944b031a",
+      "text": "Reference to the stored data is recorded in the Smart Contract Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12827.28125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2778524d-0883-4f51-bbce-7461944b031a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12856.28125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ad690d2c-bdcb-4233-b2e6-e4e9eb2853ed",
+      "text": "Smart contracts trigger analysis processes on encrypted data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12857.28125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ad690d2c-bdcb-4233-b2e6-e4e9eb2853ed",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12886.28125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "edf7aa6a-1c1e-47a4-b694-bca3b690b163",
+      "text": "Results are aggregated and partially decrypted",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12887.28125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "edf7aa6a-1c1e-47a4-b694-bca3b690b163",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12916.28125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3c264336-62e0-4479-b1ff-749025e8bec7",
+      "text": "Aggregated insights are sent back to the Application Layer for processing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12917.28125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3c264336-62e0-4479-b1ff-749025e8bec7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12946.28125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "93db5287-f841-4fd1-bf7a-bd40c27479b4",
+      "text": "Processed results are displayed in the Business Dashboard",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12947.28125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "93db5287-f841-4fd1-bf7a-bd40c27479b4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 12976.28125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3696ad93-b83f-480d-bc29-2c8ccd1b536a",
+      "text": "5. Key Processes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 12982.28125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "b135cc9e-a87e-44b4-bbee-a2d78cd4682d",
+      "text": "5.1 Feedback Submission Process",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13049.4765625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "1f96b55c-63ec-450a-908a-f4a56f59d324",
+      "text": "Customer accesses feedback interface",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13107.4765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "1f96b55c-63ec-450a-908a-f4a56f59d324",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13141.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a7f0f3e8-facd-42b5-864d-51da49308b48",
+      "text": "Client-side encryption of responses",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13142.4765625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a7f0f3e8-facd-42b5-864d-51da49308b48",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13171.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6d18b46c-13f4-4421-bb14-d59e86bc4d25",
+      "text": "Submission to Application Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13172.4765625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6d18b46c-13f4-4421-bb14-d59e86bc4d25",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13201.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b6e8b336-4a2d-430d-9e38-7cfe89ccb657",
+      "text": "Storage of encrypted data off-chain",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13202.4765625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b6e8b336-4a2d-430d-9e38-7cfe89ccb657",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13231.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "fb9f36d6-383b-441e-aa72-802322ccaab4",
+      "text": "Recording of data reference in smart contract",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13232.4765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "fb9f36d6-383b-441e-aa72-802322ccaab4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13261.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7139c028-c7a6-44d9-a6a0-17d8ddfb577a",
+      "text": "5.2 Analysis Process",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13267.4765625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "5f081bed-5c08-4e95-ac9e-9a30d72182b5",
+      "text": "Smart contract triggers analysis based on predefined conditions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13325.4765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "5f081bed-5c08-4e95-ac9e-9a30d72182b5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13359.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "49bc8c8f-a4e5-432e-8d61-39759e16c1e8",
+      "text": "Retrieval of encrypted data from off-chain storage",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13360.4765625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "49bc8c8f-a4e5-432e-8d61-39759e16c1e8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13389.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "194877f4-a0ca-4df6-8df0-80886090894b",
+      "text": "Homomorphic computations performed on encrypted data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13390.4765625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "194877f4-a0ca-4df6-8df0-80886090894b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13419.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f6140d20-1fbb-4381-bb03-2ff34f036062",
+      "text": "Aggregation of results",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13420.4765625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f6140d20-1fbb-4381-bb03-2ff34f036062",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13449.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7689740f-b4f7-40a7-ae50-6c25ec8fc168",
+      "text": "Partial decryption of aggregated results",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13450.4765625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7689740f-b4f7-40a7-ae50-6c25ec8fc168",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13479.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "83e3ce40-d35f-4fdf-96de-c564770eb9ef",
+      "text": "Storage of analysis results in smart contract",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13480.4765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "83e3ce40-d35f-4fdf-96de-c564770eb9ef",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13509.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "af0e107c-9cc2-41f6-947a-5e5a878987ea",
+      "text": "5.3 Dynamic Question Generation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13515.4765625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "ce156e96-8ae1-4dc7-944a-ffac559c781d",
+      "text": "Analysis of current feedback trends",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13573.4765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ce156e96-8ae1-4dc7-944a-ffac559c781d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13607.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f8c75538-9c21-40fb-ab5e-262c4a775d2c",
+      "text": "Generation of new question candidates by QuestionGenerator Contract",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13608.4765625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f8c75538-9c21-40fb-ab5e-262c4a775d2c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13637.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "639ba404-cd85-450a-98ad-87585b470f0e",
+      "text": "Approval process (automated or manual)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13638.4765625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "639ba404-cd85-450a-98ad-87585b470f0e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13667.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "df968863-4c72-41c3-b237-4c0e1bf2eb87",
+      "text": "Addition of new questions to the active question pool",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13668.4765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "df968863-4c72-41c3-b237-4c0e1bf2eb87",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13697.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b3fb5cbd-b198-4359-a681-7a38a19a83e8",
+      "text": "6. Security Considerations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13703.4765625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "729538ce-01f1-4e07-a665-ebf708043a3a",
+      "text": "Encryption: All feedback data is encrypted client-side before transmission",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13770.671875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "729538ce-01f1-4e07-a665-ebf708043a3a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13804.671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c0df3520-6746-4e54-89b2-9d01a09f9f49",
+      "text": "Access Control: Smart contracts manage access rights to different system functions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13805.671875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c0df3520-6746-4e54-89b2-9d01a09f9f49",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13834.671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "31cc97f7-46bb-4c2a-9d30-64d59e6a99bd",
+      "text": "Key Management: Secure management of encryption keys, potentially using a threshold encryption scheme",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13835.671875,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "31cc97f7-46bb-4c2a-9d30-64d59e6a99bd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13888.671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f315d1ac-59a9-49aa-86a5-f33783b34362",
+      "text": "Smart Contract Security: Regular audits and formal verification of smart contracts",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13889.671875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f315d1ac-59a9-49aa-86a5-f33783b34362",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13918.671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6a7b1aab-b8ef-4352-a972-5b843b7ef002",
+      "text": "Privacy Preservation: Use of zero-knowledge proofs for certain verifications without revealing data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13919.671875,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "6a7b1aab-b8ef-4352-a972-5b843b7ef002",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 13972.671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0da4d13b-2d59-4282-a98d-5d0eec5bbf80",
+      "text": "7. Scalability Considerations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13978.671875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "8beedd72-6ffe-4760-ac20-d5a9e1553346",
+      "text": "Sharding: Implement blockchain sharding for improved transaction throughput",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14045.8671875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "8beedd72-6ffe-4760-ac20-d5a9e1553346",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14079.8671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c094a4b6-db55-4e35-873b-e4d44ac66c9a",
+      "text": "Layer 2 Solutions: Consider using Layer 2 solutions (e.g., Optimistic Rollups) for reduced gas costs and increased scalability",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14080.8671875,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "c094a4b6-db55-4e35-873b-e4d44ac66c9a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14133.8671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3b32b759-1206-4c11-aef3-0977c20c3638",
+      "text": "Caching: Implement caching mechanisms in the Application Layer for frequently accessed data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14134.8671875,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "3b32b759-1206-4c11-aef3-0977c20c3638",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14187.8671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2b04d1ac-5762-45ab-a277-3b809e5d1714",
+      "text": "Horizontal Scaling: Design the Application Layer to be horizontally scalable",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14188.8671875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "2b04d1ac-5762-45ab-a277-3b809e5d1714",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14217.8671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7f98da17-7838-4ed2-8293-927e517232b9",
+      "text": "8. Performance Optimizations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14223.8671875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "0e945f3b-392f-48a1-bdef-e7509fb4d5a4",
+      "text": "Batch Processing: Group multiple feedback submissions into single transactions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14291.0625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "0e945f3b-392f-48a1-bdef-e7509fb4d5a4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14325.0625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "76c0dafb-452a-483b-9f44-1f80bf77e131",
+      "text": "Efficient Encryption: Optimize encryption processes for performance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14326.0625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "76c0dafb-452a-483b-9f44-1f80bf77e131",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14355.0625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7e8d14a7-f3e0-4806-a087-637212564708",
+      "text": "Asynchronous Processing: Use event-driven architecture for non-time-critical operations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14356.0625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7e8d14a7-f3e0-4806-a087-637212564708",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14385.0625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e950bc15-4f67-4628-a53f-27d750b71c20",
+      "text": "Indexing: Implement efficient indexing strategies for quick data retrieval",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14386.0625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "e950bc15-4f67-4628-a53f-27d750b71c20",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14415.0625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "095230c7-7a73-42c8-993a-dea9205e3fbc",
+      "text": "9. Monitoring and Maintenance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14421.0625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "cbfbebb1-707f-460c-9844-edfc9a26c5ba",
+      "text": "System Health Monitoring: Implement comprehensive monitoring for all system components",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14488.2578125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "cbfbebb1-707f-460c-9844-edfc9a26c5ba",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14522.2578125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c8c3d4ba-b13e-44e5-8a7d-a9a5eed4b08c",
+      "text": "Smart Contract Upgradability: Design contracts to be upgradable for future improvements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14523.2578125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c8c3d4ba-b13e-44e5-8a7d-a9a5eed4b08c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14552.2578125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7571f377-51a1-47f1-b76b-08c9a3e40ea5",
+      "text": "Performance Metrics: Track key performance indicators (e.g., response times, transaction costs)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14553.2578125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "7571f377-51a1-47f1-b76b-08c9a3e40ea5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14606.2578125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "03829b26-7922-42a1-925b-c85ac90a9473",
+      "text": "Automated Alerts: Set up alerting systems for critical issues",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14607.2578125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "03829b26-7922-42a1-925b-c85ac90a9473",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14636.2578125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b1fff1c1-5ff0-4898-b614-c25712e65594",
+      "text": "10. Future Expansions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14642.2578125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "2d2b2805-8ff3-440a-8928-2f2af31f6b25",
+      "text": "Integration with AI/ML models for advanced analytics on encrypted data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14709.453125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "2d2b2805-8ff3-440a-8928-2f2af31f6b25",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14743.453125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "71cf7edf-c6bf-4716-b9b3-52fb05f02793",
+      "text": "Cross-chain interoperability for broader ecosystem integration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14744.453125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "71cf7edf-c6bf-4716-b9b3-52fb05f02793",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14773.453125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9e557571-6856-4061-bb66-97f4fa3a0de5",
+      "text": "Implementation of a decentralized identity solution for enhanced privacy",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14774.453125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9e557571-6856-4061-bb66-97f4fa3a0de5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14803.453125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e23ef136-1c86-4809-9f05-f95e0553c365",
+      "text": "Development of industry-specific modules and templates",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14804.453125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "e23ef136-1c86-4809-9f05-f95e0553c365",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14833.453125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "814029ce-4dfd-4fa1-a5b8-8f62709a7f1d",
+      "text": "11. Conclusion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14839.453125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "0d0fc670-7623-4899-bfe6-c04e2d7fd0f7",
+      "text": "This system design provides a robust framework for a privacy-preserving customer feedback system. By leveraging blockchain technology, homomorphic encryption, and decentralized storage, the system offers a unique solution that balances the need for insightful customer feedback with stringent privacy requirements. The modular architecture allows for future scalability and feature additions, making it a forward-looking solution for businesses prioritizing both customer insights and data privacy.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14906.6484375,
+        "width": 720,
+        "height": 160
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/Privacy-Preserving-Smart-Contract-Based-Customer-Feedback-System-f6dd17ab709d4b37886da88c2e4c3487?pvs=28",
+    "/p/covalenceteam/Covalence-papers-9695d5ee6d944a63a3adeef0cd880e2b?pvs=28",
+    "/p/covalenceteam/Filecoin-EVM-1a453ba8e54e469c901b2f3acbe3b448?pvs=28",
+    "/p/covalenceteam/Covalence-product-mini-draft-5c8e62152b094cd7a9997500b5c858a8?pvs=28",
+    "/p/covalenceteam/fhevm-Confidential-EVM-Smart-Contracts-using-Fully-Homomorphic-Encryption-7c8e8cf433c441fbb7ed19cfea31c7ab?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "http://pol.is/"
+  ]
+}

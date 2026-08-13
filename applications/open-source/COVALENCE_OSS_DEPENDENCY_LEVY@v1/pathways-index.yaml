@@ -1,0 +1,10 @@
+package: COVALENCE_OSS_DEPENDENCY_LEVY@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- OSS.SBOM.Ingest@v1
+- OSS.Usage.Derive@v1
+- OSS.Levy.Allocate@v1
+- OSS.Risk.Support@v1
+- OSS.Exception.Vendor@v1
+- OSS.Payout.Disburse@v1
+compose_external: []

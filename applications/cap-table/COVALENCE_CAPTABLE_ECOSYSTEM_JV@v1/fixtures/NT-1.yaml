@@ -1,0 +1,6 @@
+fixture_id: NT-1
+book_id: COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+asserts: Login / session
+expect: pass
+inherits: applications/_shared/fixtures/NT-1.yaml
+pathway: Covalence.Identity.Login@v1

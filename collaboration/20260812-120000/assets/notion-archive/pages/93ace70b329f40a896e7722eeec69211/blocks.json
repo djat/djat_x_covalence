@@ -1,0 +1,785 @@
+{
+  "blocks": [
+    {
+      "block_id": "93ace70b-329f-40a8-96e7-722eeec69211",
+      "text": "2024W13 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "36af9f36-6e16-4257-bb16-e637d6eb57a7",
+      "text": "2024W13 ragtag",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7c180c17-3441-4ee3-b18d-9950f12eb8b3",
+      "text": "2024W24 dev sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ce96e7f7-211b-4740-bd18-b8a2b6fadd10",
+      "text": "2024W27 sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11ffae22-1b67-4a0d-86c8-4cc9c0957c25",
+      "text": "Related users",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "93ace70b-329f-40a8-96e7-722eeec69211",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "93ace70b-329f-40a8-96e7-722eeec69211",
+      "text": "2024W13 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "93ace70b-329f-40a8-96e7-722eeec69211",
+      "text": "Orpheus Lummis",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 212,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "93ace70b-329f-40a8-96e7-722eeec69211",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 250,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "93ace70b-329f-40a8-96e7-722eeec69211",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 288,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "93ace70b-329f-40a8-96e7-722eeec69211",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 383,
+        "y": 412,
+        "width": 708,
+        "height": 27
+      }
+    },
+    {
+      "block_id": "0181c432-a983-408f-a495-1927cb5bd176",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "625f2222-e3e2-4fa4-8c70-5e3328f65314",
+      "text": "orpheus",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "721bfdb9-d20f-4174-a4ab-10bbcf26cb59",
+      "text": "tech progress slow in the past week\nmade some progress in terms for getting more familiar with LLMs and building web apps",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 548,
+        "width": 720,
+        "height": 89
+      }
+    },
+    {
+      "block_id": "065c5f15-f960-4a87-bcbb-0c3beaf8d5e1",
+      "text": "made some progress in terms for getting more familiar with LLMs and building web apps",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 582,
+        "width": 682,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "065c5f15-f960-4a87-bcbb-0c3beaf8d5e1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 636,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b3fffce2-b69a-4368-ae60-51db117d3c27",
+      "text": "building out my own use case of the Covalence framework to be in support of the HΩ network",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 637,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "b3fffce2-b69a-4368-ae60-51db117d3c27",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 690,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a314f880-3928-40ac-b21c-a20f47034e2d",
+      "text": "zama fhe grant update",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 691,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a314f880-3928-40ac-b21c-a20f47034e2d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 720,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "64b714b9-95f8-48cc-8204-962f08a8f396",
+      "text": "setup forum \nCovalence Forum",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 721,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "64b714b9-95f8-48cc-8204-962f08a8f396",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 750,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "03c84191-00eb-49e6-bf2b-0341bbcd3522",
+      "text": "monthly community call",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 751,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "03c84191-00eb-49e6-bf2b-0341bbcd3522",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 780,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ef022e0f-0cc8-4239-b360-fe9b1eb27521",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 786,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "87963788-be77-4f7b-a518-1aa197ddeaf7",
+      "text": "kiwitech",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 826,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "99ca5700-87c6-4d66-9ad7-3f3339ccefc1",
+      "text": "internal valuation models → warrants. criteria to decide which company to continue to provide service to\nservice fees as initial valuation. blended rate. transfer-pricing-esque.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 866,
+        "width": 720,
+        "height": 94
+      }
+    },
+    {
+      "block_id": "833c0d5a-75e8-4b81-b766-cde26b829748",
+      "text": "service fees as initial valuation. blended rate. transfer-pricing-esque.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 924,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "833c0d5a-75e8-4b81-b766-cde26b829748",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 954,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c5e4577d-7834-499d-b30d-4041b16cfbdc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 960,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "55b3a344-bc52-40b3-a4f6-cf5b0d635a06",
+      "text": "interesting links",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1000,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4b3945de-b3ee-41f0-a631-29c69dfeb6fb",
+      "text": "https://gettingplurality.org/",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1040,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "4b3945de-b3ee-41f0-a631-29c69dfeb6fb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1074,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9b2b6987-b851-4aee-bec3-8fdb1d3f9cfc",
+      "text": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4688040",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1075,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9b2b6987-b851-4aee-bec3-8fdb1d3f9cfc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1104,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e9286f07-d143-4454-bf42-16df50e20d0d",
+      "text": "https://cip.org/whitepaper",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1105,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e9286f07-d143-4454-bf42-16df50e20d0d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1134,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7fdd8d17-6d5e-49f8-9cae-20a87929a7b8",
+      "text": "https://gitrules.ai/",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1135,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "7fdd8d17-6d5e-49f8-9cae-20a87929a7b8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1164,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "80b56a1e-1d36-42e7-8d9e-78b9716ee5ca",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1170,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bbf70b62-c8dc-46f8-acf5-ab0752b95346",
+      "text": "Mario - wire investment - 50-100K",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1210,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bfcdf14b-ed30-406a-ae8e-b4b399447386",
+      "text": "in Covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1250,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "042421a8-ff1a-4431-81ce-aeb67fc0b649",
+      "text": "ball rolling",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1290,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "15d341cf-28da-408e-a0f6-6b3a3f2ebc56",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1330,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3927edd8-5c4d-475d-baab-6f69e4c10e51",
+      "text": "cyberplatonics",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1370,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "41db89a2-0873-4560-9e7c-a9882d015b41",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1410,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0178d6a5-df27-4910-8b13-5684502e13d0",
+      "text": "https://cooleylawlv.com/ - ragtag covalence, give us subsidized legal services, involve them",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1450,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "da13e376-8fea-496c-b34c-ad3d769f9858",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1490,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "00a46671-4b31-46c5-8767-50a81988f79a",
+      "text": "https://a16zcrypto.com/posts/article/duna-for-daos/",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1530,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "45c91877-d6da-4d95-bd80-5757fd996eee",
+      "text": "thoughts",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1570,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "574e293a-bbd5-48fe-a1d9-c4c3b23b3cac",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1610,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "175afffb-5492-483a-89f7-621eb3fb2c7a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1650,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/2024W13-Project-sync-93ace70b329f40a896e7722eeec69211?pvs=28",
+    "/p/covalenceteam/2024W13-ragtag-36af9f366e164257bb16e637d6eb57a7?pvs=28",
+    "/p/covalenceteam/2024W24-dev-sync-7c180c1734414ee3b18d9950f12eb8b3?pvs=28",
+    "/p/covalenceteam/2024W27-sync-ce96e7f7211b4740bd18b8a2b6fadd10?pvs=28",
+    "/p/covalenceteam/Related-users-11ffae221b674a0d86c84cc9c0957c25?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=18",
+    "/p/Covalence-Forum-ea6270d5d00d416a897d882af223d18b?pvs=24",
+    "https://gettingplurality.org/",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4688040",
+    "https://cip.org/whitepaper",
+    "https://gitrules.ai/",
+    "https://cooleylawlv.com/",
+    "https://a16zcrypto.com/posts/article/duna-for-daos/"
+  ]
+}

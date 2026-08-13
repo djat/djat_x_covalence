@@ -1,0 +1,5 @@
+fixture_id: NT-2
+asserts: Workbench loads domain object
+expect: pass
+inherited_by: all child books
+pathway: Covalence.Interface.Page.Workbench@v1

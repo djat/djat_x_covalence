@@ -1,0 +1,14 @@
+package: COVALENCE_AV_STUDIO_WATERFALL@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- AV.Studio.SessionBind@v1
+- AV.Otio.IngestMarkers@v1
+- AV.Role.Baseline@v1
+- AV.Residual.Guild@v1
+- AV.Waterfall.Project@v1
+- AV.Lockbox.CommitDigest@v1
+compose_external:
+- Editorial.Attestation.RecordEdit@v1
+- Editorial.Timeline.AnchorPathwayRun@v1
+- Experience.Novella.SealEditingSession@v1
+- Covalence.Valuation.CCDP@v1

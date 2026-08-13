@@ -1,0 +1,10 @@
+package: COVALENCE_DAO_TREASURY_ISSUANCE@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- DAO.Policy.Issuance@v1
+- DAO.Vest.Schedule@v1
+- DAO.Module.Risk@v1
+- DAO.Treasury.Disburse@v1
+- DAO.Pause.Guardian@v1
+- DAO.Report.Transparency@v1
+compose_external: []

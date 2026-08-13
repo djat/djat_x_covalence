@@ -1,0 +1,23 @@
+# pathway: Covalence.Test.Backend.Suite@v1
+# bound_agents: [test_runner]
+# requires_appendix_F: [test_runner]
+# narrative_anchor: chapter:8
+
+domain: Covalence
+subdomain: Test.Backend
+action: Suite
+version: 1
+display_name: "Backend test suite"
+description: |
+  Run backend tests; one expected, one edge, one failure per domain pathway.
+autonomy_band: A2
+boundary_class: deterministic
+output_contract:
+  report_path: string
+steps:
+  - agent_id: test_runner
+    order: 1
+    skill: backend
+    config:
+      out: artifacts/backend-test-results.json
+tags: ["covalence", "playbook"]

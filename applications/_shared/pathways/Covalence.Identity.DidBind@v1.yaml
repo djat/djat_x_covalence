@@ -1,0 +1,24 @@
+# pathway: Covalence.Identity.DidBind@v1
+# bound_agents: [attestation, persist]
+# requires_appendix_F: [attestation, persist]
+# narrative_anchor: chapter:5
+
+domain: Covalence
+subdomain: Identity
+action: DidBind
+version: 1
+display_name: "Bind a DID to the local user"
+description: |
+  Attach did:key (or local-stub) to the user for Aqua genesis.
+autonomy_band: A0
+boundary_class: deterministic
+input_contract:
+  user_id: string
+  did: string
+output_contract:
+  did: string
+steps:
+  - agent_id: attestation
+    order: 1
+    skill: bind_did
+tags: ["covalence", "playbook"]

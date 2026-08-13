@@ -1,0 +1,1031 @@
+{
+  "blocks": [
+    {
+      "block_id": "f97cea51-9607-448f-b63c-dacbf1113cd0",
+      "text": "Covalence Ragtag",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "03b32ac4-1378-4211-b4bb-6ccbe6cb6159",
+      "text": "📆\nEvents",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "836fe719-3791-4918-b871-3bd166087592",
+      "text": "👋\nMarketing",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "946463e0-0aec-442e-a6b4-2abe7e4acc82",
+      "text": "Offer system",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ac58349c-3353-4eaf-b830-9602ab2f86a3",
+      "text": "2024W02 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ddada651-48dd-48b0-a336-e4dc46e1771d",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ddada651-48dd-48b0-a336-e4dc46e1771d",
+      "text": "Covalence Hackathon April 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "faa11805-3c3e-49f7-bd17-019e8146d2af",
+      "text": "Overview\nDate and format\nTech\nAudience\nObjectives\nPrizes\nOrganizers\nJudges\nIn partnership with Devfolio",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 287.7578125
+      }
+    },
+    {
+      "block_id": "5bcd2203-a92a-47d0-af0c-722c917265e6",
+      "text": "Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 507.7578125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "b485131f-6f4a-4299-9369-849bc66317e3",
+      "text": "First Covalence hackathon",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 574.953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "825cb027-de8c-4784-a0c7-5a4a3a5d062e",
+      "text": "Closure of Film3 project",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 614.953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11fb5d02-93a0-4ab0-a3fc-b09a5ae27d82",
+      "text": "Involve the community for the first time to play with the open tech",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 654.953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0ec154e5-975d-4b31-a340-45727ed393fe",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 694.953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "57df9ec4-1c63-46fd-abe8-84c7a233cd02",
+      "text": "Date and format",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 734.953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "1c327311-f118-42e6-8230-970b9e14f1f0",
+      "text": "Beginning of April",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 802.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "64d5e6aa-b089-4058-83d0-7940c928cede",
+      "text": "1 day, Hybrid",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 842.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "78ab25dc-0fd6-40e1-b087-0ccfc70c1cc6",
+      "text": "Teams: 1-3 persons",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 882.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "67446e1a-4bb9-49d2-9ce5-9d5cf761c61d",
+      "text": "Prizes: TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 922.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "16fd4cf0-4aa5-4f81-87ec-446ef5f33aad",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 962.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7a23f69e-f392-42ec-859e-8b875d1abb7b",
+      "text": "Schedule",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1002.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5b30e3ee-fd1c-4ef1-a48a-afcdbef8de48",
+      "text": "(TBD for simplicity, based in Los Angeles time)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1042.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "751bb8ac-7690-4fb0-984c-4514d4e15e04",
+      "text": "10:00 - intro",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1082.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b532270f-e732-424a-92ba-e81608fef393",
+      "text": "11:00 - tech workshop",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1122.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9cd865f7-e379-43f8-8c79-8705cee067c8",
+      "text": "15:00 - lighting talks",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1162.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4ee59297-eecd-441c-aba1-afb9ff37aa0c",
+      "text": "21:00 - closure",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1202.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ee14d91a-cee5-48a9-8c14-2d59f3ee7357",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1242.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ecbbdb46-0157-40d0-8ab9-47890dad8ac7",
+      "text": "Online",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1282.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bb401bde-8ee6-4da6-9540-d5a6fcc44a2d",
+      "text": "Online meeting room",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1322.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d6a1031d-d6a0-4161-83df-fe039b848a3d",
+      "text": "In-person",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1362.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f48f3220-04ae-4a03-8a82-c0542fe7c5ac",
+      "text": "In Los Angeles",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1402.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "86527f82-1fc9-418a-a0fd-49367fff2c14",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1442.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "998bcfc4-970f-4a5d-aace-4a4edec671e7",
+      "text": "Tech",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1482.1484375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "2c5de11e-cc0d-46c4-9482-c96644c87c09",
+      "text": "We are building a DAO framework for empowering collaborative projects, leveraging FHE.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1549.34375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8df670e6-475a-4510-8836-aecd851a21be",
+      "text": "For now see more info on https://www.covalence.info/.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1589.34375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3517c150-177f-4155-b3cb-caaf106b2728",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1629.34375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "07a92fef-cfb1-4987-b6b4-bd0291bf040a",
+      "text": "Audience",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1669.34375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "66a71b54-7c89-4b70-90a1-e792debaae47",
+      "text": "Existing community of Covalence ~ less than 10 developers, but hundreds of stakeholders.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1736.5390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "66a71b54-7c89-4b70-90a1-e792debaae47",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1770.5390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2d9e935d-b175-4ac9-8208-92606d38a547",
+      "text": "Open to developers, innovators, and thinkers interested in blockchain, DAOs, and decentralized equity distribution models.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1771.5390625,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "2d9e935d-b175-4ac9-8208-92606d38a547",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1824.5390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d4d69bff-c063-4272-8cb6-2408daa49f94",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1830.5390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "41bb2f2c-ae5a-460a-86aa-86f4033f97ed",
+      "text": "Objectives",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1870.5390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "5eb85659-43af-4fa9-b3f9-3fb68c900711",
+      "text": "Use Covalence within the hackathon",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1937.734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "5eb85659-43af-4fa9-b3f9-3fb68c900711",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1971.734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3882dfa9-2ad9-4f15-92c6-d7bac0c606f5",
+      "text": "Progress on the tech\nmore usage of the core tech\ntrying out ideas with it",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1972.734375,
+        "width": 720,
+        "height": 90
+      }
+    },
+    {
+      "block_id": "06bb8603-c0fd-4f8e-b872-6a9500873f4e",
+      "text": "more usage of the core tech",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2001.734375,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "06bb8603-c0fd-4f8e-b872-6a9500873f4e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2031.734375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2836bf75-5269-4d7e-9d62-39b408c074dc",
+      "text": "trying out ideas with it",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2032.734375,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "2836bf75-5269-4d7e-9d62-39b408c074dc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2061.734375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "bbe2b0e9-7924-45e3-9258-067649b401f0",
+      "text": "Build the community\ncelebrate existing community\ninvolve interested folks\nincrease collaboration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2062.734375,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "06766509-50de-4d51-8994-5a842610617f",
+      "text": "celebrate existing community",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2091.734375,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "06766509-50de-4d51-8994-5a842610617f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2121.734375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3fdaaff2-10b0-4c9a-8265-9737f237aa51",
+      "text": "involve interested folks",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2122.734375,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fdaaff2-10b0-4c9a-8265-9737f237aa51",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2151.734375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f6415978-8e7a-4b8b-bed5-097e8dbf3e39",
+      "text": "increase collaboration",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2152.734375,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "f6415978-8e7a-4b8b-bed5-097e8dbf3e39",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2181.734375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ec58ecc9-4360-47f0-9f64-bf3b678faa81",
+      "text": "Milestone or Closure of the Film3 project",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2182.734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ec58ecc9-4360-47f0-9f64-bf3b678faa81",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2211.734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d80069bc-1eee-4aa7-acd0-68b26242ef54",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2217.734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "642ff8b2-17c5-4681-b3bb-9e1c5d0dd896",
+      "text": "Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2257.734375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "643ee6cc-6677-42cb-983b-66f5d7c1050c",
+      "text": "TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2324.9296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3045bf03-ac07-40b0-ae6d-7e3dc100fe68",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2364.9296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "30297827-6c9e-407f-b16b-1119637c9ca8",
+      "text": "Organizers",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2404.9296875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "1e6ff780-0d64-444e-9a3d-61807673e73d",
+      "text": "Covalence (https://www.covalence.info/) org (tech and community)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2472.125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "1e6ff780-0d64-444e-9a3d-61807673e73d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2506.125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "70ae7159-8bcb-4075-806e-ba369beef073",
+      "text": "Horizon Events (https://www.horizonevents.info/) org (event organizer)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2507.125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "70ae7159-8bcb-4075-806e-ba369beef073",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2536.125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ecffc1e7-a80c-454e-8ee0-fbfeb0645656",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2542.125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3c00c781-88c1-445a-add1-97abc1a591e8",
+      "text": "Judges",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2582.125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "7b008032-1bed-43f6-aa22-f3519584de2a",
+      "text": "Selected panel of Covalence team and community stakeholders",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2649.3203125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9a0f5878-88a0-4341-8a73-f0a01d86efc9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2689.3203125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a51ee0e7-051f-48e7-a37d-14b3599eebe5",
+      "text": "In partnership with Devfolio",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2729.3203125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "ec12e637-8694-4471-8389-14a752bbddbe",
+      "text": "TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2796.515625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "156d4611-37e8-439b-b0f5-94abe5072326",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2836.515625,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Covalence-Ragtag-f97cea519607448fb63cdacbf1113cd0?pvs=28",
+    "/p/covalenceteam/Events-03b32ac413784211b4bb6ccbe6cb6159?pvs=28",
+    "/p/covalenceteam/Marketing-836fe71937914918b8713bd166087592?pvs=28",
+    "/p/covalenceteam/Offer-system-946463e00aec442ea6b42abe7e4acc82?pvs=28",
+    "/p/covalenceteam/2024W02-R-D-sync-ac58349c33534eafb8309602ab2f86a3?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=18",
+    "/p/covalenceteam/Covalence-Hackathon-April-2024-ddada65148dd48b0a336e4dc46e1771d?pvs=25#5bcd2203a92a47d0af0c722c917265e6",
+    "/p/covalenceteam/Covalence-Hackathon-April-2024-ddada65148dd48b0a336e4dc46e1771d?pvs=25#57df9ec41c6346fdabe884c7a233cd02",
+    "/p/covalenceteam/Covalence-Hackathon-April-2024-ddada65148dd48b0a336e4dc46e1771d?pvs=25#998bcfc4970f4a5daace4a4edec671e7",
+    "/p/covalenceteam/Covalence-Hackathon-April-2024-ddada65148dd48b0a336e4dc46e1771d?pvs=25#07a92fefcfb14987b6b4bd0291bf040a",
+    "/p/covalenceteam/Covalence-Hackathon-April-2024-ddada65148dd48b0a336e4dc46e1771d?pvs=25#41bb2f2cae5a460a86aa86f4033f97ed",
+    "/p/covalenceteam/Covalence-Hackathon-April-2024-ddada65148dd48b0a336e4dc46e1771d?pvs=25#642ff8b217c54681b3bb9e1c5d0dd896",
+    "/p/covalenceteam/Covalence-Hackathon-April-2024-ddada65148dd48b0a336e4dc46e1771d?pvs=25#302978276c9e407fb16b1119637c9ca8",
+    "/p/covalenceteam/Covalence-Hackathon-April-2024-ddada65148dd48b0a336e4dc46e1771d?pvs=25#3c00c78188c1445aadd197abc1a591e8",
+    "/p/covalenceteam/Covalence-Hackathon-April-2024-ddada65148dd48b0a336e4dc46e1771d?pvs=25#a51ee0e7051f48e7a37d14b3599eebe5",
+    "https://www.covalence.info/",
+    "https://www.horizonevents.info/"
+  ]
+}

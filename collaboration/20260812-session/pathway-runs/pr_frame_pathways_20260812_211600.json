@@ -1,0 +1,24 @@
+{
+  "schema": "pathway-run/1.0",
+  "pathway_run_id": "pr_frame_pathways_20260812_211600",
+  "pathway_id": "Covalence.Portal.FramePathways@v1",
+  "status": "completed",
+  "parent_run": "pr_session_20260812_210400",
+  "started_at": "2026-08-13T03:16:00Z",
+  "completed_at": "2026-08-13T03:59:00Z",
+  "inputs": {
+    "asks": [
+      "refactor FHE prizes / conversational catastrophe copy",
+      "Collaborative ownership, without an owner",
+      "Pathways tab before Playbooks",
+      "primer of Pathways standard and architecture",
+      "categorical domain substrate as evolving cryptographically anchored world model",
+      "Pathways as cooperative human modeling tool"
+    ]
+  },
+  "outputs": {
+    "artifacts": [
+      "collaboration/20260812-120000/assets/covalence-ecosystem-portal/pathways-briefing.json"
+    ]
+  }
+}

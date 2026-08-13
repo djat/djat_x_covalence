@@ -1,0 +1,50 @@
+manifest_version: '1.0'
+playbook_id: COVALENCE_FUND_LP_SEALED_NAV@v1
+display_name: COVALENCE_FUND_LP_SEALED_NAV@v1
+user_type: Limited partner
+category: fund-accounting
+conformance_target: S
+thesis: LP verifies NAV and fees without seeing other LPs' commitments.
+mechanism_slugs:
+- selective-disclosure
+- hashed-data
+- receipt-token
+- timelock
+compose_recipe: lp-sealed-nav-ack
+sdg_nodes:
+- collaborative_ownership
+- fhe_valuation
+- sealed_emergence_bridge
+stacks:
+- name: ember-sovereign-empty-egress
+  note: Ember Sovereign egress []
+- name: fhevm-private-balances
+  note: fhEVM private balances
+- name: ptp-gp-cotable
+  note: PTP + GP-hosted CoTable
+experimental_stack:
+  name: passkey-capital-call
+  note: Hardware passkey as non_delegable capital-call
+chapters:
+- id: home
+  title: Home
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Home@v1
+- id: workbench
+  title: Workbench
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Workbench@v1
+- id: mechanisms
+  title: Mechanisms
+  mode: NORMATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Mechanisms@v1
+  - Covalence.Mechanism.Search@v1
+  - Covalence.Mechanism.Compose@v1
+- id: runs
+  title: Run viewer
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.RunViewer@v1

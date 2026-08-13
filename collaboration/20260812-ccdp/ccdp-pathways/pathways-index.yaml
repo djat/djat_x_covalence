@@ -1,0 +1,23 @@
+package: ccdp-pathways
+channel: djat-ccdp-20260812
+version: "1.0"
+conforms_to_spec: "1.2.0"
+
+authors:
+  credit: equal
+  order: [Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis]
+
+pathways:
+  - Covalence.Valuation.CCDP@v1
+  - Covalence.Valuation.CCDP.Baseline@v1
+  - Covalence.Valuation.CCDP.KLSurprise@v1
+  - Covalence.Valuation.CCDP.BayesianAdjust@v1
+  - Covalence.Valuation.CCDP.BenchmarkTransition@v1
+
+application_playbooks:
+  - id: Covalence.Valuation.CCDP@v1
+    file: application-playbooks/CCDP_APPLICATION_PLAYBOOK.md
+    manifest: application-playbooks/playbook-manifest.yaml
+    registered_pathway: Covalence.Valuation.CCDP@v1
+    productization: "Covalence valuation methodology builder (conceptual)"
+    authors: [Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis]

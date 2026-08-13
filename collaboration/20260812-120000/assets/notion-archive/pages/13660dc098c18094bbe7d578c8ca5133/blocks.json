@@ -1,0 +1,3979 @@
+{
+  "blocks": [
+    {
+      "block_id": "13660dc0-98c1-8094-bbe7-d578c8ca5133",
+      "text": "Covalence Lens Data Pipeline Specification",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13060dc0-98c1-8093-a26b-f5b3c800306d",
+      "text": "Covalence Prism",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4e0ddeff-0615-485a-b052-6e2226f452af",
+      "text": "ETH Denver 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2c38fb75-2341-43e2-b076-96ae9396cb8c",
+      "text": "❓\nPotential projects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6cf2b3ea-6cd2-4c6a-962c-c2b1b43ac74d",
+      "text": "Covalence (previous)",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8094-bbe7-d578c8ca5133",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8094-bbe7-d578c8ca5133",
+      "text": "Covalence Lens Data Pipeline Specification",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 96
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-802c-be2d-d231f258241e",
+      "text": "Executive Summary",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 268,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a9-8b5d-e37b6dbc8148",
+      "text": "The Covalence Lens Data Pipeline is a system designed to collect, process, and\nmaintain governance data from multiple DAO platforms. The initial implementation\nfocuses on Snapshot and Discourse data sources, with a design that enables\nfuture extensibility.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 335.1953125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8023-b309-f072d115cbd7",
+      "text": "Key Features",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 447.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ae-ae9a-f6d7dac7a87e",
+      "text": "Real-time governance data collection",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 505.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ae-ae9a-f6d7dac7a87e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 539.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-805a-b501-fc5624168990",
+      "text": "Historical data maintenance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 540.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-805a-b501-fc5624168990",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 569.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-801d-a35a-fb5ffd552ce2",
+      "text": "Multi-source data integration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 570.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-801d-a35a-fb5ffd552ce2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 599.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a5-8510-c766f672b3ee",
+      "text": "Extensible architecture",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 600.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a5-8510-c766f672b3ee",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 629.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80f6-a982-eb29be11b8e2",
+      "text": "Data quality assurance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 630.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80f6-a982-eb29be11b8e2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 659.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80e4-9227-e80066a3d8fc",
+      "text": "System Constraints",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 665.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a0-8a6c-ec57aa3e32fd",
+      "text": "Maximum 60 queries/minute for Snapshot API",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 723.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a0-8a6c-ec57aa3e32fd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 757.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8032-b152-f02d5708eb3c",
+      "text": "Maximum 100 concurrent DAOs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 758.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8032-b152-f02d5708eb3c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 787.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8041-a34b-eebfbfcb8d5f",
+      "text": "5-minute maximum data freshness",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 788.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8041-a34b-eebfbfcb8d5f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 817.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-808a-9f31-ed23751149f2",
+      "text": "1TB initial storage capacity",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 818.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-808a-9f31-ed23751149f2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 847.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8040-bae6-edb4bb97f90b",
+      "text": "99.9% uptime target",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 848.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8040-bae6-edb4bb97f90b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 877.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8036-99da-dd1683fb5abc",
+      "text": "System Architecture",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 883.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8058-b580-eea4af135ef4",
+      "text": "graph TD\n    A[Data Sources] --> B[Collectors]\n    B --> C[Validators]\n    C --> D[Transformers]\n    D --> E[Storage]\n    F[State Manager] --> B\n    G[Rate Limiter] --> B\n    H[Error Handler] --> B\n    I[Metrics Collector] --> B\n\n\n\nData Sources\n\nCollectors\n\nValidators\n\nTransformers\n\nStorage\n\nState Manager\n\nRate Limiter\n\nError Handler\n\nMetrics Collector\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 950.390625,
+        "width": 720,
+        "height": 594.7734375
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8040-b7f9-fabe0db7bc87",
+      "text": "Key Components",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1545.1640625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-802a-9cbe-d1d0017f766e",
+      "text": "Collectors: Source-specific data collection modules",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1603.1640625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-802a-9cbe-d1d0017f766e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1637.1640625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80fe-861f-d8d8a40806aa",
+      "text": "Validators: Data validation and quality assurance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1638.1640625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80fe-861f-d8d8a40806aa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1667.1640625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ab-8c13-d372e68a8175",
+      "text": "Transformers: Data normalization and enrichment",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1668.1640625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ab-8c13-d372e68a8175",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1697.1640625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-800a-8d78-f1f25762142a",
+      "text": "Storage: Persistent data storage",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1698.1640625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-800a-8d78-f1f25762142a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1727.1640625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8015-acfd-e89140258a6b",
+      "text": "State Manager: Sync state and progress tracking",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1728.1640625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8015-acfd-e89140258a6b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1757.1640625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8004-a031-ff02c8c212cb",
+      "text": "Rate Limiter: API rate limit enforcement",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1758.1640625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8004-a031-ff02c8c212cb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1787.1640625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8075-ae00-f9179b1dba39",
+      "text": "Error Handler: Error management and recovery",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1788.1640625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8075-ae00-f9179b1dba39",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1817.1640625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8044-a326-e91661746323",
+      "text": "Metrics Collector: System monitoring and metrics",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1818.1640625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8044-a326-e91661746323",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1847.1640625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d5-b2de-c0ac8ddc5a2e",
+      "text": "Data Flow Sequence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1853.1640625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d9-b59b-ed17c83b5967",
+      "text": "sequenceDiagram\n    participant C as Collector\n    participant V as Validator\n    participant S as Storage\n    participant SM as State Manager\n\n    C->>SM: Get sync state\n    SM->>C: Return state\n    C->>C: Apply rate limiting\n    C->>V: Send collected data\n    V->>V: Validate data\n    V->>S: Store valid data\n    C->>SM: Update sync state\n\n\nState Manager\nStorage\nValidator\nCollector\nState Manager\nStorage\nValidator\nCollector\nGet sync state\nReturn state\nApply rate limiting\nSend collected data\nValidate data\nStore valid data\nUpdate sync state\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1911.1640625,
+        "width": 720,
+        "height": 808.2109375
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8053-b0c0-df327316d020",
+      "text": "Core Components",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2719.375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80db-bc3f-cbb813dc454e",
+      "text": "Collector Interface",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2786.5703125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ae-a3db-c1d84ce49040",
+      "text": "class BaseCollector(ABC):\n    \"\"\"Base interface for all data collectors\"\"\"\n\n    @abstractmethod\n    async def collect(\n        self,\n        dao_id: str,\n        pagination: PaginationState\n    ) -> CollectionResult:\n        \"\"\"Collect data from source\"\"\"\n        pass\n\n    @abstractmethod\n    async def validate_config(self, config: Dict) -> List[str]:\n        \"\"\"Validate source-specific configuration\"\"\"\n        pass\n\n    @abstractmethod\n    async def get_rate_limits(self) -> RateLimitConfig:\n        \"\"\"Get source-specific rate limits\"\"\"\n        pass\n\n@dataclass\nclass CollectionResult:\n    \"\"\"Result of a collection operation\"\"\"\n    items: List[Dict]\n    has_more: bool\n    next_pagination: PaginationState\n    errors: List[str] = field(default_factory=list)\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2844.5703125,
+        "width": 720,
+        "height": 699.953125
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8017-8486-d9fe48438519",
+      "text": "Validator Interface",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3544.5234375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d2-af67-c7193ae78a29",
+      "text": "class BaseValidator(ABC):\n    \"\"\"Base interface for all data validators\"\"\"\n\n    @abstractmethod\n    async def validate(self, data: Dict) -> ValidationResult:\n        \"\"\"Validate collected data\"\"\"\n        pass\n\n    @abstractmethod\n    def get_schema(self) -> Dict:\n        \"\"\"Get JSON schema for validation\"\"\"\n        pass\n\n@dataclass\nclass ValidationResult:\n    \"\"\"Result of data validation\"\"\"\n    is_valid: bool\n    errors: List[str] = field(default_factory=list)\n    warnings: List[str] = field(default_factory=list)\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3602.5234375,
+        "width": 720,
+        "height": 495.96875
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-802c-85fa-dc5fa86b608c",
+      "text": "State Management",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4098.4921875,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80f4-b2c1-d99e3ce54557",
+      "text": "@dataclass\nclass SyncState:\n    \"\"\"Sync state for a DAO/source combination\"\"\"\n    dao_id: str\n    source: str\n    last_sync: datetime\n    is_initial_sync_done: bool\n    has_errors: bool\n    error_message: Optional[str]\n    pagination: PaginationState\n    metadata: Dict[str, Any]\n\nclass StateManager:\n    \"\"\"Manages sync state across collectors\"\"\"\n\n    async def get_state(self, dao_id: str, source: str) -> SyncState: ...\n    async def update_state(self, state: SyncState): ...\n    async def mark_error(self, dao_id: str, source: str, error: str): ...\n    async def reset_state(self, dao_id: str, source: str): ...\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4156.4921875,
+        "width": 720,
+        "height": 495.96875
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-809a-ad33-c9a33aae4f72",
+      "text": "Error Handling",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4652.4609375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d8-bc61-c2247778237c",
+      "text": "class ErrorHandler:\n    \"\"\"Centralized error handling\"\"\"\n\n    MAX_RETRIES = 3\n    BACKOFF_BASE = 2  # seconds\n\n    async def handle_error(\n        self,\n        error: Exception,\n        context: Dict\n    ) -> ErrorResolution:\n        \"\"\"Handle an error with retry logic\"\"\"\n        pass\n\n    async def should_retry(self, error: Exception) -> bool:\n        \"\"\"Determine if error is retryable\"\"\"\n        pass\n\n    async def notify_error(\n        self,\n        error: Exception,\n        context: Dict\n    ):\n        \"\"\"Send error notifications\"\"\"\n        pass\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4710.4609375,
+        "width": 720,
+        "height": 618.359375
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80aa-aa67-c81010f27baf",
+      "text": "1. Requirements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5328.8203125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ea-90ee-fc12443cb266",
+      "text": "1.1 Core System Requirements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5396.015625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-801e-bb9b-feb28016d1a6",
+      "text": "High-Level Goals\nBuild a reliable data pipeline for DAO governance data\nSupport multiple data sources (Snapshot, Discourse initially)\nEnable real-time monitoring of governance activities\nMaintain historical data with complete audit trail",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5454.015625,
+        "width": 720,
+        "height": 155
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807a-b26a-c0b3684c3237",
+      "text": "Build a reliable data pipeline for DAO governance data",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5488.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807a-b26a-c0b3684c3237",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5518.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8039-b027-e495c15826a5",
+      "text": "Support multiple data sources (Snapshot, Discourse initially)",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5519.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8039-b027-e495c15826a5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5548.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8056-a367-fcffd2469686",
+      "text": "Enable real-time monitoring of governance activities",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5549.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8056-a367-fcffd2469686",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5578.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80af-9d18-d7b2eaa76935",
+      "text": "Maintain historical data with complete audit trail",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5579.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80af-9d18-d7b2eaa76935",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5608.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-805d-9db7-c9a2826fb894",
+      "text": "System Architecture\nModular design with clear separation of concerns\nEvent-driven architecture for real-time updates\nParallel processing capabilities\nFault-tolerant with automatic recovery\nObservable system with comprehensive logging",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5609.015625,
+        "width": 720,
+        "height": 180
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-804e-8ff2-eeaca9bd1871",
+      "text": "Modular design with clear separation of concerns",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5638.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-804e-8ff2-eeaca9bd1871",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5668.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-805f-a69a-c3b816c7760a",
+      "text": "Event-driven architecture for real-time updates",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5669.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-805f-a69a-c3b816c7760a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5698.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-801f-82a2-f5a9cb0400a1",
+      "text": "Parallel processing capabilities",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5699.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-801f-82a2-f5a9cb0400a1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5728.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80dd-bc52-c2a7eb4c6c96",
+      "text": "Fault-tolerant with automatic recovery",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5729.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80dd-bc52-c2a7eb4c6c96",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5758.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d5-bddc-ef8361f743a5",
+      "text": "Observable system with comprehensive logging",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5759.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d5-bddc-ef8361f743a5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5788.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80b5-9d4e-c641e9f0bb34",
+      "text": "Performance Requirements\nSupport concurrent processing of multiple DAOs\nHandle rate limits gracefully (60 queries/min for Snapshot)\nProcess updates within 5 minutes of occurrence\nSupport at least 100 DAOs without degradation\nMaintain < 1s query response time for processed data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5789.015625,
+        "width": 720,
+        "height": 185
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8064-8ed7-ff54eb20c4bf",
+      "text": "Support concurrent processing of multiple DAOs",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5818.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8064-8ed7-ff54eb20c4bf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5848.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-809f-a216-f981f8491623",
+      "text": "Handle rate limits gracefully (60 queries/min for Snapshot)",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5849.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-809f-a216-f981f8491623",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5878.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8011-8fb1-d380ea857ca5",
+      "text": "Process updates within 5 minutes of occurrence",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5879.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8011-8fb1-d380ea857ca5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5908.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-800d-8b9c-c162f99c1e77",
+      "text": "Support at least 100 DAOs without degradation",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5909.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-800d-8b9c-c162f99c1e77",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5938.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ee-912a-d450573aeea2",
+      "text": "Maintain < 1s query response time for processed data",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5939.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ee-912a-d450573aeea2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 5968.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80dd-9a17-e7da6112febe",
+      "text": "1.2 Data Collection Requirements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5974.015625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ff-9a1a-f10d717ece75",
+      "text": "Snapshot Data\nProposals\nComplete historical proposal collection\nReal-time monitoring of new proposals\nAll proposal metadata (title, body, choices, etc.)\nProposal state tracking (active, closed, pending)\nSupport for multiple voting strategies\nVotes\nComplete vote history for closed proposals\nReal-time vote collection for active proposals\nIndividual vote power calculations\nVote strategy breakdowns\nSupport for different voting mechanisms",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6032.015625,
+        "width": 720,
+        "height": 395
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-809f-89b5-ca86be6fdc9c",
+      "text": "Proposals\nComplete historical proposal collection\nReal-time monitoring of new proposals\nAll proposal metadata (title, body, choices, etc.)\nProposal state tracking (active, closed, pending)\nSupport for multiple voting strategies",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6066.015625,
+        "width": 682,
+        "height": 181
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8095-8f65-cb933d927cd5",
+      "text": "Complete historical proposal collection",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6096.015625,
+        "width": 644,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8095-8f65-cb933d927cd5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6126.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-806f-9e77-cd260f7452fb",
+      "text": "Real-time monitoring of new proposals",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6127.015625,
+        "width": 644,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-806f-9e77-cd260f7452fb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6156.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8040-b1bc-f56096a26274",
+      "text": "All proposal metadata (title, body, choices, etc.)",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6157.015625,
+        "width": 644,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8040-b1bc-f56096a26274",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6186.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8029-a799-f05b9e0a397d",
+      "text": "Proposal state tracking (active, closed, pending)",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6187.015625,
+        "width": 644,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8029-a799-f05b9e0a397d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6216.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8093-9214-ea439c58de3a",
+      "text": "Support for multiple voting strategies",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6217.015625,
+        "width": 644,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8093-9214-ea439c58de3a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6246.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8014-9374-f7453e3f6743",
+      "text": "Votes\nComplete vote history for closed proposals\nReal-time vote collection for active proposals\nIndividual vote power calculations\nVote strategy breakdowns\nSupport for different voting mechanisms",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6247.015625,
+        "width": 682,
+        "height": 179
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d2-b9ee-faec56dd7f2d",
+      "text": "Complete vote history for closed proposals",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6276.015625,
+        "width": 644,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d2-b9ee-faec56dd7f2d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6306.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80f3-a996-c5472f3296a7",
+      "text": "Real-time vote collection for active proposals",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6307.015625,
+        "width": 644,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80f3-a996-c5472f3296a7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6336.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8047-96a3-fad12a79e42c",
+      "text": "Individual vote power calculations",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6337.015625,
+        "width": 644,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8047-96a3-fad12a79e42c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6366.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80bc-a2e9-ed4462bca93b",
+      "text": "Vote strategy breakdowns",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6367.015625,
+        "width": 644,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80bc-a2e9-ed4462bca93b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6396.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8090-b7bb-f5338eec4f53",
+      "text": "Support for different voting mechanisms",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6397.015625,
+        "width": 644,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8090-b7bb-f5338eec4f53",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6426.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8084-914b-e5a424326223",
+      "text": "Discourse Data\nTopics\nFull governance category synchronization\nTopic metadata (title, timestamps, views)\nCategory-specific configurations\nTopic state tracking (open, closed, locked)\nPosts\nComplete thread history\nReal-time post updates\nUser activity tracking\nPost metadata (timestamps, edits)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6427.015625,
+        "width": 720,
+        "height": 335
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807e-ba20-c53cf6fb4ccb",
+      "text": "Topics\nFull governance category synchronization\nTopic metadata (title, timestamps, views)\nCategory-specific configurations\nTopic state tracking (open, closed, locked)",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6456.015625,
+        "width": 682,
+        "height": 151
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80f2-82a6-fd2281d630a6",
+      "text": "Full governance category synchronization",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6486.015625,
+        "width": 644,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80f2-82a6-fd2281d630a6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6516.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807e-80a8-de92b0c08731",
+      "text": "Topic metadata (title, timestamps, views)",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6517.015625,
+        "width": 644,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807e-80a8-de92b0c08731",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6546.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8017-9f72-c2c438fa4508",
+      "text": "Category-specific configurations",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6547.015625,
+        "width": 644,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8017-9f72-c2c438fa4508",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6576.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d4-aea7-e61cb20db5a9",
+      "text": "Topic state tracking (open, closed, locked)",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6577.015625,
+        "width": 644,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d4-aea7-e61cb20db5a9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6606.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8036-8c0c-fad740569caa",
+      "text": "Posts\nComplete thread history\nReal-time post updates\nUser activity tracking\nPost metadata (timestamps, edits)",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6607.015625,
+        "width": 682,
+        "height": 149
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8073-b562-fa634156b6f9",
+      "text": "Complete thread history",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6636.015625,
+        "width": 644,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8073-b562-fa634156b6f9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6666.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8080-b187-cf973aa813ff",
+      "text": "Real-time post updates",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6667.015625,
+        "width": 644,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8080-b187-cf973aa813ff",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6696.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a1-93dd-fde2f3bce151",
+      "text": "User activity tracking",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6697.015625,
+        "width": 644,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a1-93dd-fde2f3bce151",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6726.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8050-8e4c-c4b5b17e1bab",
+      "text": "Post metadata (timestamps, edits)",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6727.015625,
+        "width": 644,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8050-8e4c-c4b5b17e1bab",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 6756.015625,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80b4-bd4b-e2fdf04ad693",
+      "text": "1.3 Data Quality Requirements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6762.015625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8013-913d-c17fb3b0732e",
+      "text": "Validation\nSchema validation for all collected data\nData type and range checks\nReferential integrity verification\nTimestamp consistency checks\nRequired field presence validation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6820.015625,
+        "width": 720,
+        "height": 185
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d5-907c-e8700165119e",
+      "text": "Schema validation for all collected data",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6854.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d5-907c-e8700165119e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6884.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-806b-a058-f606531a712f",
+      "text": "Data type and range checks",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6885.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-806b-a058-f606531a712f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6914.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-804e-83a4-ca8a36ea8e55",
+      "text": "Referential integrity verification",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6915.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-804e-83a4-ca8a36ea8e55",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6944.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80dc-9991-dd82d929aaf1",
+      "text": "Timestamp consistency checks",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6945.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80dc-9991-dd82d929aaf1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 6974.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8001-a3c7-c47633aa69da",
+      "text": "Required field presence validation",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6975.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8001-a3c7-c47633aa69da",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7004.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8041-8772-cd02cdf8cb0c",
+      "text": "Data Completeness\nGap detection in historical data\nMissing data identification\nIncomplete sync detection\nData consistency checks across sources",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7005.015625,
+        "width": 720,
+        "height": 150
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80eb-954f-d4b1bc9971d4",
+      "text": "Gap detection in historical data",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7034.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80eb-954f-d4b1bc9971d4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7064.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80dd-93cd-fe41e195796b",
+      "text": "Missing data identification",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7065.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80dd-93cd-fe41e195796b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7094.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80b9-abec-c629ed5a08a7",
+      "text": "Incomplete sync detection",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7095.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80b9-abec-c629ed5a08a7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7124.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80eb-82c8-ff757a146149",
+      "text": "Data consistency checks across sources",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7125.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80eb-82c8-ff757a146149",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7154.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-802f-b89e-fc1d33089c0d",
+      "text": "Data Freshness\nMaximum 5-minute lag for active proposals\nReal-time vote collection during active periods\nHourly updates for discourse content\nTimestamp tracking for all data points",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7155.015625,
+        "width": 720,
+        "height": 155
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8044-9bf6-e9587d024cdb",
+      "text": "Maximum 5-minute lag for active proposals",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7184.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8044-9bf6-e9587d024cdb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7214.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8022-b0cb-e4049c6b7a4a",
+      "text": "Real-time vote collection during active periods",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7215.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8022-b0cb-e4049c6b7a4a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7244.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a7-9879-d9abd655271b",
+      "text": "Hourly updates for discourse content",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7245.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a7-9879-d9abd655271b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7274.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8091-9f30-c68f9d2a933f",
+      "text": "Timestamp tracking for all data points",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7275.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8091-9f30-c68f9d2a933f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7304.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8043-9b6c-dd2060bb4909",
+      "text": "1.4 Operational Requirements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7310.015625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ce-baf1-d63f0e2fb158",
+      "text": "Monitoring\nReal-time system health metrics\nCollection progress tracking\nError rate monitoring\nRate limit usage tracking\nData freshness metrics",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7368.015625,
+        "width": 720,
+        "height": 185
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80af-a434-d100f3504465",
+      "text": "Real-time system health metrics",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7402.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80af-a434-d100f3504465",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7432.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8024-bd06-ffa26023636f",
+      "text": "Collection progress tracking",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7433.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8024-bd06-ffa26023636f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7462.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80bb-93c8-d372eba80d8d",
+      "text": "Error rate monitoring",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7463.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80bb-93c8-d372eba80d8d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7492.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d1-a249-e9c8dc221bf2",
+      "text": "Rate limit usage tracking",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7493.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d1-a249-e9c8dc221bf2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7522.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d2-9668-c9cb5964ebac",
+      "text": "Data freshness metrics",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7523.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d2-9668-c9cb5964ebac",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7552.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-806f-96cd-f5cf313c9f1a",
+      "text": "Error Handling\nAutomatic retry with exponential backoff\nError categorization (temporary vs. permanent)\nError notification system\nPartial failure handling\nData recovery procedures",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7553.015625,
+        "width": 720,
+        "height": 180
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-804e-953f-cd4c9043d5c1",
+      "text": "Automatic retry with exponential backoff",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7582.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-804e-953f-cd4c9043d5c1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7612.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-809b-941a-d06a0aa93a7b",
+      "text": "Error categorization (temporary vs. permanent)",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7613.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-809b-941a-d06a0aa93a7b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7642.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-806d-80f0-e8fb6193f5cf",
+      "text": "Error notification system",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7643.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-806d-80f0-e8fb6193f5cf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7672.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807c-a697-c2c1e1d5f0ec",
+      "text": "Partial failure handling",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7673.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807c-a697-c2c1e1d5f0ec",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7702.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8013-b786-e6d23d6b98af",
+      "text": "Data recovery procedures",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7703.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8013-b786-e6d23d6b98af",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7732.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8019-ab19-e44beba20cad",
+      "text": "Configuration Management\nDynamic DAO configuration updates\nSource-specific settings\nRate limit configurations\nCredential management\nEnvironment-specific settings",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7733.015625,
+        "width": 720,
+        "height": 185
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80da-90e0-d3f86b3fa4bb",
+      "text": "Dynamic DAO configuration updates",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7762.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80da-90e0-d3f86b3fa4bb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7792.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8010-a54b-edb40bcbd74d",
+      "text": "Source-specific settings",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7793.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8010-a54b-edb40bcbd74d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7822.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-802f-84f6-ed2bce2b0ab4",
+      "text": "Rate limit configurations",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7823.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-802f-84f6-ed2bce2b0ab4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7852.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-809d-b7bb-e4db373a888b",
+      "text": "Credential management",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7853.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-809d-b7bb-e4db373a888b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7882.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ca-b20d-d1a49ce4f1c4",
+      "text": "Environment-specific settings",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 7883.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ca-b20d-d1a49ce4f1c4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 7912.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-801a-8719-e98a4c11db9c",
+      "text": "1.5 Security Requirements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7918.015625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8013-8087-d1e1a1c3939a",
+      "text": "Data Protection\nSecure credential storage\nAPI key rotation support\nRate limit enforcement\nAccess logging\nData encryption at rest",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7976.015625,
+        "width": 720,
+        "height": 185
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8006-8401-dfaa65356052",
+      "text": "Secure credential storage",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8010.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8006-8401-dfaa65356052",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8040.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8042-82ca-ce377aa238b5",
+      "text": "API key rotation support",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8041.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8042-82ca-ce377aa238b5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8070.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8001-82e6-ef7f4ac2f324",
+      "text": "Rate limit enforcement",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8071.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8001-82e6-ef7f4ac2f324",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8100.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8020-b4b3-f17b27c732c3",
+      "text": "Access logging",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8101.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8020-b4b3-f17b27c732c3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8130.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8043-8cd6-dec51222b6b4",
+      "text": "Data encryption at rest",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8131.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8043-8cd6-dec51222b6b4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8160.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80fc-9dc3-db425a79c679",
+      "text": "Access Control\nRole-based access control\nAPI authentication\nAudit logging\nResource isolation\nRate limit per consumer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8161.015625,
+        "width": 720,
+        "height": 185
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8051-be4a-cec367281a5f",
+      "text": "Role-based access control",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8190.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8051-be4a-cec367281a5f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8220.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80df-bba2-ced39ffe1b1f",
+      "text": "API authentication",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8221.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80df-bba2-ced39ffe1b1f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8250.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8069-aab9-fc0c458d83ee",
+      "text": "Audit logging",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8251.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8069-aab9-fc0c458d83ee",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8280.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8023-b9c4-c9b3cf8b6d3a",
+      "text": "Resource isolation",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8281.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8023-b9c4-c9b3cf8b6d3a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8310.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8076-ae24-f130c2083dd9",
+      "text": "Rate limit per consumer",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8311.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8076-ae24-f130c2083dd9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8340.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-808c-a54c-e93071d30277",
+      "text": "1.6 Extensibility Requirements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8346.015625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ff-9bf2-d894dec314d9",
+      "text": "New Data Sources\nStandard collector interface\nPluggable validation rules\nCustom rate limiting\nSource-specific configuration\nIndependent deployment",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8404.015625,
+        "width": 720,
+        "height": 185
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80b7-b9a2-fd8443718edb",
+      "text": "Standard collector interface",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8438.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80b7-b9a2-fd8443718edb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8468.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-806c-91fc-f30dc5567b8b",
+      "text": "Pluggable validation rules",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8469.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-806c-91fc-f30dc5567b8b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8498.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a7-a9bb-dc9c0698fbff",
+      "text": "Custom rate limiting",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8499.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a7-a9bb-dc9c0698fbff",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8528.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d2-8eef-cdade5328989",
+      "text": "Source-specific configuration",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8529.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d2-8eef-cdade5328989",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8558.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8043-a5fd-fce0e0a8fac8",
+      "text": "Independent deployment",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8559.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8043-a5fd-fce0e0a8fac8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8588.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-803e-a32f-d34532599fb5",
+      "text": "Data Model Evolution\nSchema versioning\nMigration support\nBackward compatibility\nData transformation pipelines\nSchema documentation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8589.015625,
+        "width": 720,
+        "height": 185
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80fe-9293-fdd9451b90ff",
+      "text": "Schema versioning",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8618.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80fe-9293-fdd9451b90ff",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8648.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8021-9def-f43d16f90f51",
+      "text": "Migration support",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8649.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8021-9def-f43d16f90f51",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8678.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ce-9d1a-c04188969a69",
+      "text": "Backward compatibility",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8679.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ce-9d1a-c04188969a69",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8708.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8060-bfc0-ee450a83052e",
+      "text": "Data transformation pipelines",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8709.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8060-bfc0-ee450a83052e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8738.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8093-ab87-ca74f852ae0e",
+      "text": "Schema documentation",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8739.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8093-ab87-ca74f852ae0e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8768.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8043-b57d-c14532666eaa",
+      "text": "1.7 Documentation Requirements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8774.015625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80fa-a77c-f2138acabd80",
+      "text": "Technical Documentation\nArchitecture overview\nComponent interactions\nAPI specifications\nData models\nDeployment guides",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8832.015625,
+        "width": 720,
+        "height": 185
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80aa-9c1b-ec99f68b16da",
+      "text": "Architecture overview",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8866.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80aa-9c1b-ec99f68b16da",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8896.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d6-b2f6-fdb2ae3c6546",
+      "text": "Component interactions",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8897.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80d6-b2f6-fdb2ae3c6546",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8926.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-801a-b354-c1d8997ae682",
+      "text": "API specifications",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8927.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-801a-b354-c1d8997ae682",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8956.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80b7-9566-d0183336ed85",
+      "text": "Data models",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8957.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80b7-9566-d0183336ed85",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 8986.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-809c-abd3-c72c8129c431",
+      "text": "Deployment guides",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 8987.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-809c-abd3-c72c8129c431",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 9016.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8041-ad1a-d9a62c6071c5",
+      "text": "Operational Documentation\nMonitoring procedures\nError handling guides\nRecovery procedures\nConfiguration management\nTroubleshooting guides",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9017.015625,
+        "width": 720,
+        "height": 185
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8053-9737-db78662f5c10",
+      "text": "Monitoring procedures",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 9046.015625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8053-9737-db78662f5c10",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 9076.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8096-9086-f420f3957a37",
+      "text": "Error handling guides",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 9077.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8096-9086-f420f3957a37",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 9106.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a6-b2df-f2565166e936",
+      "text": "Recovery procedures",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 9107.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a6-b2df-f2565166e936",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 9136.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8077-bf8e-e9314b0fd866",
+      "text": "Configuration management",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 9137.015625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8077-bf8e-e9314b0fd866",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 9166.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8077-8c7f-de980a2a822f",
+      "text": "Troubleshooting guides",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 9167.015625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8077-8c7f-de980a2a822f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 9196.015625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80c5-885b-cae209ca1650",
+      "text": "2. Data Models",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9202.015625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8027-b4f4-c68e46193c29",
+      "text": "-- Configuration and tracking\nCREATE TABLE tracked_daos (\n    dao_id TEXT PRIMARY KEY,  -- Internal unique identifier\n    name TEXT NOT NULL,       -- Display name\n    snapshot_space TEXT,      -- e.g. \"reserveprotocol.eth\"\n    discourse_url TEXT,       -- e.g. \"<https://forum.reserve.org>\"\n    discourse_category INTEGER -- Governance category ID\n);\n\nCREATE TABLE sync_state (\n    dao_id TEXT NOT NULL,\n    source TEXT NOT NULL,      -- 'snapshot' or 'discourse'\n    last_sync_time TIMESTAMP,  -- Last successful sync\n    is_initial_sync_done BOOLEAN DEFAULT FALSE,\n    has_errors BOOLEAN DEFAULT FALSE,\n    error_message TEXT,\n    sync_metadata JSONB,       -- Source-specific state (pagination etc)\n    PRIMARY KEY (dao_id, source)\n);\n\n-- Snapshot data\nCREATE TABLE snapshot_proposals (\n    id TEXT PRIMARY KEY,\n    dao_id TEXT NOT NULL REFERENCES tracked_daos(dao_id),\n    title TEXT NOT NULL,\n    body TEXT,\n    choices TEXT[] NOT NULL,\n    start_time INTEGER NOT NULL,  -- Unix timestamp from API\n    end_time INTEGER NOT NULL,    -- Unix timestamp from API\n    snapshot_block BIGINT,\n    state TEXT NOT NULL CHECK (state IN ('active', 'closed', 'pending')),\n    author TEXT NOT NULL,         -- Ethereum address\n    scores NUMERIC[] NOT NULL,    -- Array of choice scores\n    scores_by_strategy JSONB,     -- Detailed scoring breakdown\n    scores_total NUMERIC,\n    raw_data JSONB NOT NULL,      -- Complete API response\n    collected_at TIMESTAMP NOT NULL DEFAULT NOW()\n);\n\nCREATE TABLE snapshot_votes (\n    id TEXT PRIMARY KEY,\n    proposal_id TEXT NOT NULL REFERENCES snapshot_proposals(id),\n    dao_id TEXT NOT NULL REFERENCES tracked_daos(dao_id),\n    voter TEXT NOT NULL,          -- Ethereum address\n    choice INTEGER NOT NULL,\n    vp NUMERIC NOT NULL,          -- Voting power\n    vp_by_strategy JSONB,         -- Voting power breakdown\n    created INTEGER NOT NULL,     -- Unix timestamp from API\n    raw_data JSONB NOT NULL,      -- Complete API response\n    collected_at TIMESTAMP NOT NULL DEFAULT NOW()\n);\n\n-- Discourse data\nCREATE TABLE discourse_topics (\n    id INTEGER PRIMARY KEY,\n    dao_id TEXT NOT NULL REFERENCES tracked_daos(dao_id),\n    category_id INTEGER NOT NULL,\n    title TEXT NOT NULL,\n    created_at TIMESTAMP NOT NULL,\n    posts_count INTEGER NOT NULL,\n    views INTEGER NOT NULL,\n    raw_data JSONB NOT NULL,      -- Complete API response\n    collected_at TIMESTAMP NOT NULL DEFAULT NOW()\n);\n\nCREATE TABLE discourse_posts (\n    id INTEGER PRIMARY KEY,\n    dao_id TEXT NOT NULL REFERENCES tracked_daos(dao_id),\n    topic_id INTEGER NOT NULL REFERENCES discourse_topics(id),\n    post_number INTEGER NOT NULL,\n    user_id INTEGER NOT NULL,\n    content TEXT NOT NULL,\n    created_at TIMESTAMP NOT NULL,\n    raw_data JSONB NOT NULL,      -- Complete API response\n    collected_at TIMESTAMP NOT NULL DEFAULT NOW()\n);\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 9269.2109375,
+        "width": 720,
+        "height": 1658.6796875
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80b8-911f-c839bf3d592d",
+      "text": "3. Data Collection Implementation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 10927.890625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8071-ba15-cdf94fc90c86",
+      "text": "3.1 Pagination Management",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 10995.0859375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8070-a425-e8d88aca7994",
+      "text": "@dataclass\nclass PaginationState:\n    \"\"\"Track pagination state for a source sync\"\"\"\n    last_id: Optional[str] = None    # Last processed ID\n    page_number: int = 0             # Current page number\n    items_processed: int = 0         # Count of processed items\n    has_more: bool = True           # Whether more data exists\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11053.0859375,
+        "width": 720,
+        "height": 251.1875
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80a9-a1e9-dbff549d6dc1",
+      "text": "3.2 Snapshot Collection",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11304.2734375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80e1-98a1-ccd42f21f89f",
+      "text": "class SnapshotCollector:\n    \"\"\"Collects data from Snapshot GraphQL API\"\"\"\n\n    PROPOSALS_PER_PAGE = 20\n    VOTES_PER_PAGE = 1000\n\n    async def get_proposals(\n        self,\n        space_id: str,\n        pagination: PaginationState\n    ) -> List[Dict]:\n        \"\"\"Get paginated proposals\"\"\"\n        return await self.query_graphql(\"\"\"\n            query (\n                $space: String!,\n                $first: Int!,\n                $skip: Int!\n            ) {\n                proposals (\n                    first: $first,\n                    skip: $skip,\n                    where: {\n                        space_in: [$space]\n                    },\n                    orderBy: \"created\",\n                    orderDirection: desc\n                ) {\n                    id\n                    title\n                    body\n                    choices\n                    start\n                    end\n                    snapshot\n                    state\n                    author\n                    scores\n                    scores_by_strategy\n                    scores_total\n                }\n            }\n        \"\"\", {\n            \"space\": space_id,\n            \"first\": self.PROPOSALS_PER_PAGE,\n            \"skip\": pagination.page_number * self.PROPOSALS_PER_PAGE\n        })\n\n    async def get_votes(\n        self,\n        proposal_id: str,\n        pagination: PaginationState\n    ) -> List[Dict]:\n        \"\"\"Get paginated votes for a proposal\"\"\"\n        return await self.query_graphql(\"\"\"\n            query (\n                $proposal: String!,\n                $first: Int!,\n                $skip: Int!\n            ) {\n                votes (\n                    first: $first,\n                    skip: $skip,\n                    where: {\n                        proposal: $proposal\n                    },\n                    orderBy: \"created\",\n                    orderDirection: desc\n                ) {\n                    id\n                    voter\n                    vp\n                    vp_by_strategy\n                    vp_state\n                    created\n                    choice\n                }\n            }\n        \"\"\", {\n            \"proposal\": proposal_id,\n            \"first\": self.VOTES_PER_PAGE,\n            \"skip\": pagination.page_number * self.VOTES_PER_PAGE\n        })\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 11362.2734375,
+        "width": 720,
+        "height": 1781.0703125
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80e5-8ef6-ef8c49804690",
+      "text": "3.3 Main Collection Loop",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13143.34375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80c5-af71-f249dcc3c0f8",
+      "text": "async def sync_dao(dao_id: str):\n    \"\"\"Sync all data for a DAO\"\"\"\n    dao = await get_dao_config(dao_id)\n\n    # 1. Sync Snapshot data if configured\n    if dao.snapshot_space:\n        pagination = await get_pagination_state(dao_id, 'snapshot')\n\n        while pagination.has_more:\n            # Get and store proposals\n            proposals = await snapshot.get_proposals(\n                dao.snapshot_space,\n                pagination\n            )\n\n            if not proposals:\n                pagination.has_more = False\n                break\n\n            for proposal in proposals:\n                # Store proposal\n                await store_proposal(dao_id, proposal)\n\n                # For active or recently closed proposals, get votes\n                if (\n                    proposal['state'] == 'active' or\n                    (proposal['state'] == 'closed' and\n                     proposal['end'] > time.time() - 86400)\n                ):\n                    await sync_proposal_votes(dao_id, proposal['id'])\n\n            # Update pagination state\n            pagination.page_number += 1\n            pagination.items_processed += len(proposals)\n            await save_pagination_state(dao_id, 'snapshot', pagination)\n\n    # 2. Sync Discourse data if configured\n    if dao.discourse_url:\n        await sync_discourse_data(dao_id)\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 13201.34375,
+        "width": 720,
+        "height": 903.9375
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8091-928a-d78805d1923a",
+      "text": "4. Error Handling",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14105.28125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80b9-90b6-e925243f7e0c",
+      "text": "Rate Limit Handling",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14172.4765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80b9-90b6-e925243f7e0c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14206.4765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-808e-b41f-d32a7c460839",
+      "text": "class RateLimiter:\n    \"\"\"Enforces API rate limits\"\"\"\n\n    def __init__(self, requests_per_minute: int):\n        self.requests_per_minute = requests_per_minute\n        self.requests = []  # List of timestamp\n\n    async def wait_if_needed(self):\n        now = time.time()\n\n        # Remove timestamps older than 1 minute\n        self.requests = [t for t in self.requests\n                        if now - t < 60]\n\n        if len(self.requests) >= self.requests_per_minute:\n            # Wait until oldest request expires\n            sleep_time = 60 - (now - self.requests[0])\n            if sleep_time > 0:\n                await asyncio.sleep(sleep_time)\n\n        self.requests.append(now)\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14212.4765625,
+        "width": 720,
+        "height": 536.765625
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ee-806b-c5765b609ad8",
+      "text": "Data Validation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14749.2421875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ee-806b-c5765b609ad8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 14783.2421875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8012-8724-c8a899bd3166",
+      "text": "def validate_proposal(proposal: Dict) -> List[str]:\n    \"\"\"Validate Snapshot proposal data\"\"\"\n    errors = []\n\n    # Required fields\n    required = ['id', 'title', 'choices', 'start', 'end', 'state']\n    for field in required:\n        if not proposal.get(field):\n            errors.append(f\"Missing required field: {field}\")\n\n    # Data integrity\n    if proposal.get('scores') and proposal.get('choices'):\n        if len(proposal['scores']) != len(proposal['choices']):\n            errors.append(\n                f\"Score count {len(proposal['scores'])} != \"\n                f\"choices count {len(proposal['choices'])}\"\n            )\n\n    return errors\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 14789.2421875,
+        "width": 720,
+        "height": 495.96875
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8055-8757-d2c01e8fefad",
+      "text": "5. Configuration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 15285.2109375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807a-9d19-f2182a69002a",
+      "text": "Configuration is stored in environment variables:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 15352.40625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8004-b74c-cb2d950a7c8d",
+      "text": "SNAPSHOT_ENDPOINT = \"<https://hub.snapshot.org/graphql>\"\nSNAPSHOT_RATE_LIMIT = 60  # requests per minute\n\n# List of DAOs to track\nTRACKED_DAOS = [\n    {\n        \"id\": \"reserve\",\n        \"name\": \"Reserve Protocol\",\n        \"snapshot_space\": \"reserveprotocol.eth\",\n        \"discourse_url\": \"<https://forum.reserve.org>\",\n        \"discourse_category\": 5\n    },\n    # Add more DAOs here\n]\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 15392.40625,
+        "width": 720,
+        "height": 393.9765625
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80af-bdb7-e835ab9787b5",
+      "text": "6. Adding New Sources",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 15786.3828125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8013-8ca1-de3ee7e4b9bd",
+      "text": "To add a new data source:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 15853.578125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80c0-9036-c21aa291dbd4",
+      "text": "Create source-specific tables following the pattern:\nStore raw API responses\nTrack sync state\nInclude collected_at timestamps",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 15893.578125,
+        "width": 720,
+        "height": 125
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8033-bc20-e7acab89e0aa",
+      "text": "Store raw API responses",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 15927.578125,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8033-bc20-e7acab89e0aa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 15957.578125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807f-8d03-e91b42253a3f",
+      "text": "Track sync state",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 15958.578125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807f-8d03-e91b42253a3f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 15987.578125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80b8-91d1-cc773f2038e1",
+      "text": "Include collected_at timestamps",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 15988.578125,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80b8-91d1-cc773f2038e1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 16017.578125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80e1-a445-e237c09f3542",
+      "text": "Implement a collector class that handles:\nPagination\nRate limiting\nData validation\nError handling",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16018.578125,
+        "width": 720,
+        "height": 150
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-801e-b8a6-dd6f7c6a3dfc",
+      "text": "Pagination",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16047.578125,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-801e-b8a6-dd6f7c6a3dfc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 16077.578125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8010-bc5c-e8dc7ced6e49",
+      "text": "Rate limiting",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16078.578125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8010-bc5c-e8dc7ced6e49",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 16107.578125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ea-a06f-f915f593f53e",
+      "text": "Data validation",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16108.578125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80ea-a06f-f915f593f53e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 16137.578125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8000-97cd-d26796f21ac4",
+      "text": "Error handling",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16138.578125,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8000-97cd-d26796f21ac4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 16167.578125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807f-a774-cdf4117237ad",
+      "text": "Add source configuration to DAO config",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16168.578125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807f-a774-cdf4117237ad",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16197.578125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80f1-ac24-e7eabb40b33d",
+      "text": "Integrate into main sync loop",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16198.578125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80f1-ac24-e7eabb40b33d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16227.578125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8054-96e4-daf764b298a5",
+      "text": "Success Criteria",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16233.578125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80da-8dce-e3ad3928b66c",
+      "text": "Functional Criteria",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16300.7734375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8047-b03c-d769a4a517b1",
+      "text": "Successfully collect and store governance data from all configured sources",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16358.7734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8047-b03c-d769a4a517b1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16392.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8009-bf28-fdb05ed2ac6c",
+      "text": "Maintain data freshness within specified limits",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16393.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8009-bf28-fdb05ed2ac6c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16422.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-806f-bb32-c426d3d33685",
+      "text": "Detect and handle data quality issues",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16423.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-806f-bb32-c426d3d33685",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16452.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-800e-8968-ff9a6e509e7a",
+      "text": "Support concurrent processing of multiple DAOs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16453.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-800e-8968-ff9a6e509e7a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16482.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80f8-8dc9-d1bb17854b0a",
+      "text": "Provide accurate historical data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16483.7734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80f8-8dc9-d1bb17854b0a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16512.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8096-a97b-f792dcbbe1f0",
+      "text": "Performance Criteria",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16518.7734375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80e8-bdf6-ef4874f053a4",
+      "text": "API rate limit compliance: 100%",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16576.7734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80e8-bdf6-ef4874f053a4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16610.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8088-b0de-d9d64ed57e29",
+      "text": "Data freshness: ≤ 5 minutes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16611.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8088-b0de-d9d64ed57e29",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16640.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8074-b2b9-ca1ffbd2eeb3",
+      "text": "Query response time: < 1 second",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16641.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8074-b2b9-ca1ffbd2eeb3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16670.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807d-acbb-c972d6e79a0b",
+      "text": "System uptime: ≥ 99.9%",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16671.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-807d-acbb-c972d6e79a0b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16700.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8050-a707-ce2831eaaded",
+      "text": "Error recovery: < 15 minutes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16701.7734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8050-a707-ce2831eaaded",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16730.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8021-8c14-eda1b807bbf1",
+      "text": "Quality Criteria",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16736.7734375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80f0-93b6-e6278ea1d782",
+      "text": "Data completeness: ≥ 99.9%",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16794.7734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-80f0-93b6-e6278ea1d782",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16828.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8071-b614-f714e678ce51",
+      "text": "Data accuracy: 100%",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16829.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8071-b614-f714e678ce51",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16858.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8093-8827-f57b4e0f64b5",
+      "text": "Schema compliance: 100%",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16859.7734375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8093-8827-f57b4e0f64b5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16888.7734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8053-81d1-f40750e2d058",
+      "text": "Audit trail coverage: 100%",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 16889.7734375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8053-81d1-f40750e2d058",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 16918.7734375,
+        "width": 682,
+        "height": 0
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Covalence-Lens-Data-Pipeline-Specification-13660dc098c18094bbe7d578c8ca5133?pvs=28",
+    "/p/covalenceteam/Covalence-Prism-13060dc098c18093a26bf5b3c800306d?pvs=28",
+    "/p/covalenceteam/ETH-Denver-2024-4e0ddeff0615485ab0526e2226f452af?pvs=28",
+    "/p/covalenceteam/Potential-projects-2c38fb75234143e2b07696ae9396cb8c?pvs=28",
+    "/p/covalenceteam/Covalence-previous-6cf2b3ea6cd24c6a962cc2b1b43ac74d?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=18"
+  ]
+}

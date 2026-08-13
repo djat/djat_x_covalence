@@ -1,0 +1,42 @@
+manifest_version: "1.0"
+
+bundle:
+  name: "Covalence Use-Case Application Playbooks"
+  bundle_id: djat-covalence-usecase-playbooks-20260812
+  prepared_by: "DJ Thomson (Pathways encoding)"
+  prepared_for: "Covalence collaborators and Pathways mesh stewards"
+  date: 2026-08-12
+  channel: djat-covalence-usecase-playbooks-20260812
+  purpose: |
+    Eighteen Ember-deployable unified-form Application Playbooks across the six
+    Covalence.info use cases, with Mechanism Institute search/combinability and
+    Novella Media Bundle collaboration vectors. Structural encoding only.
+  disclosure_boundary: architecture-and-method
+  contains_code: false
+  collaboration_kind: open-invitation
+  reciprocation_required: false
+  focal_points: [playbooks, mechanisms, novella-interop, cotable]
+  north_star: use-case-crystals
+  status: "ASSEMBLED"
+
+conforms_to_spec: "1.2.0"
+merge_policy: hash_linked_cross_reference_only
+
+read_order:
+  - collaboration-spine.md
+  - companion-bundle-index.md
+  - interop/cross-bundle-anchor.yaml
+  - ../../applications/INDEX.yaml
+  - ../../applications/_shared/COVALENCE_APPLICATION_SUBSTRATE@v1.md
+
+files:
+  - path: collaboration-spine.md
+    role: thesis
+  - path: companion-bundle-index.md
+    role: read_order
+  - path: interop/cross-bundle-anchor.yaml
+    role: cross_bundle_anchor
+  - path: ANCHOR_LEDGER.yaml
+    role: hash_linked_peers
+  - path: NOVELLA_RECIPROCATE_INVITATION.md
+    role: h_media_reciprocate_invitation

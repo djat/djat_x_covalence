@@ -1,0 +1,33 @@
+# pathway: AV.Ceremony.CommitTerms@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: AV
+subdomain: Ceremony
+action: CommitTerms
+version: 1
+display_name: "AV Ceremony CommitTerms"
+description: |
+  Domain pathway for COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1: Territory deals over a Media Bundle; Mediabunny and ArtCraft sit on the CoTable via attested boundaries.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+compose:
+  - Ecosystem.Media.Bundle.ExtendCollaboration@v1
+  - Ecosystem.Media.Timeline.AnchorAllPathways@v1
+  - Ecosystem.Media.SegmentUrlContract@v1
+  - Partnership.Mediabunny.AttestedBoundary@v1
+  - Ecosystem.Generation.ModelRoutingContract@v1
+  - Ecosystem.Peering.CrossBundleLink@v1
+steps:
+  - agent_id: application
+    order: 1
+    skill: committerms
+    config:
+      book_id: COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+    expected_output: "AV.Ceremony.CommitTerms@v1 completed"
+tags: ["covalence", "playbook"]

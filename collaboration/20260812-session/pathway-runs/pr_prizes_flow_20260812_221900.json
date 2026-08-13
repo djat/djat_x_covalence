@@ -1,0 +1,20 @@
+{
+  "schema": "pathway-run/1.0",
+  "pathway_run_id": "pr_prizes_flow_20260812_221900",
+  "pathway_id": "Covalence.Portal.PrizesFlow@v1",
+  "status": "completed",
+  "parent_run": "pr_session_20260812_210400",
+  "started_at": "2026-08-13T04:19:00Z",
+  "completed_at": "2026-08-13T04:25:00Z",
+  "inputs": {
+    "asks": ["rebuild just the UX flow of Prizes inside the portal as a tab next to Fabric"]
+  },
+  "outputs": {
+    "tab_id": "prizes",
+    "loop": ["Open", "Seal inputs", "Value", "Plug strategy", "Pay"],
+    "subtabs": ["flow", "contracts", "compose", "inventory"],
+    "artifacts": [
+      "collaboration/20260812-120000/assets/covalence-ecosystem-portal/prizes-briefing.json"
+    ]
+  }
+}

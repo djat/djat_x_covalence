@@ -1,0 +1,24 @@
+pointer_version: "1.0"
+merge_policy: hash_linked_cross_reference_only
+
+source:
+  repo: djat_x_artlery
+  channel: djat-artlery-20260717
+  bundle_id: djat-artlery-genesis-20260717
+  path: collaboration/20260717-164500
+
+role: |
+  Primary prior-art encoding of Covalence FHE CoTable substrate within Artlery
+  bundle. Canonical for ATTRIBUTION_LEDGER cross-reference; Covalence bundle
+  extracts and re-anchors without merging artlery assets.
+
+key_artifacts:
+  - artlery-ownership/ATTRIBUTION_LEDGER.v1.md
+  - artlery-ownership/fhe-substrate/FHE_OWNERSHIP_SUBSTRATE.v1.md
+  - artlery-pathways/pathways/Artlery.Ownership.DynamicMechanism@v1.yaml
+  - artlery-domain/registry/domains.yaml  # covalence_prior_art, covalence_collaborators
+
+cdg_nodes:
+  - covalence_prior_art
+  - covalence_collaborators
+  - dynamic_cap_table

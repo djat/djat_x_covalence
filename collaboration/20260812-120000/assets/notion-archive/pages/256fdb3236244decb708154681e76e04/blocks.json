@@ -1,0 +1,1240 @@
+{
+  "blocks": [
+    {
+      "block_id": "256fdb32-3624-4dec-b708-154681e76e04",
+      "text": "WIP",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "42d10fa4-dfa2-42f2-86cf-1edd0868fe21",
+      "text": "Integration with filecoin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6e772b32-a4bc-49e6-919b-79ac6ffb1240",
+      "text": "Notes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "03b32ac4-1378-4211-b4bb-6ccbe6cb6159",
+      "text": "📆\nEvents",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15981d3c-ea59-41f9-a0a2-0816dc824e92",
+      "text": "Prototype design",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "256fdb32-3624-4dec-b708-154681e76e04",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "256fdb32-3624-4dec-b708-154681e76e04",
+      "text": "WIP",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "0c5537b2-3d93-47b1-afd1-052bd1d137f6",
+      "text": "UX Flow\n8",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "1845d075-8bf8-4706-aefe-baab0be44bea",
+      "text": "Landing / Onboarding",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 278,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "eb9b2384-d2e8-4894-88d3-f6cd115f7ac2",
+      "text": "Intro, Documentation, Guide",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 336,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "eb9b2384-d2e8-4894-88d3-f6cd115f7ac2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 370,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "75d1b841-7b78-4900-be46-8c53f5da6d47",
+      "text": "Single card prompting for wallet connection.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 371,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "75d1b841-7b78-4900-be46-8c53f5da6d47",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 400,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "047b4110-c18d-4283-8594-bfe4fcca2cb9",
+      "text": "If already connected, auto-redirect to 'My Groups'.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 401,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "047b4110-c18d-4283-8594-bfe4fcca2cb9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 430,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "700e7160-ee95-4dc8-a5e1-4c17d54a9810",
+      "text": "My Groups / Dashboard",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 436,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "a3e89532-9eb4-4c49-923c-3dd2f58a5dcc",
+      "text": "A single centered card listing group names as clickable items.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 494,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "56931ddc-743c-4d1d-8950-e9441d03ce0a",
+      "text": "Two buttons: 'Create Group' and 'Join Group' at the bottom.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 534,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "56296507-0b8c-4617-ba59-0f2b8548d7f6",
+      "text": "Create Group: Popup card for entering group details. Click 'Create' → Confirmation Toast.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 574,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "56296507-0b8c-4617-ba59-0f2b8548d7f6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 608,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "acbe62b3-db53-402e-b240-a86a11367037",
+      "text": "Join Group: Popup card for pasting or scanning a Group ID. Click 'Join' → Confirmation Toast.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 609,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "acbe62b3-db53-402e-b240-a86a11367037",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 638,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "229743ae-a4cf-471e-8824-93943b372b3d",
+      "text": "Group View (General User)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 644,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "8f09136e-5035-4004-888d-a117d42ad9fa",
+      "text": "A card displaying the current 'Round Status'.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 702,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "8f09136e-5035-4004-888d-a117d42ad9fa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 736,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5b2e6a7b-8528-419d-96af-bf3188bfcfd4",
+      "text": "Tabs for 'Members', 'Participate/Eval', and 'Past Rounds'.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 737,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "5b2e6a7b-8528-419d-96af-bf3188bfcfd4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 766,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f6da1ec1-ebf9-4207-9ddd-e447ebfc363b",
+      "text": "Group View (Admin)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 772,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "0b00fea6-2727-4034-acae-dad1cd6aac75",
+      "text": "Same as the general user view but with an 'Admin' button.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 830,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "32193e1c-d33e-4464-b9c2-a2c43db74f71",
+      "text": "Clicking 'Admin' replaces the content with admin functionalities: 'Start/End Round', 'Add/Remove Members', 'Edit Group'.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 870,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "2f7be2aa-4ee8-424c-8359-6d202472506b",
+      "text": "Participate/Eval",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 934,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "550d104f-553b-4ae0-8c7d-b1493baa8fa1",
+      "text": "If a round is open, the 'Participate/Eval' button/tab displays the evaluation form as a card. The evaluation depends on the methodology. \nLinear combination methodology: 'spreadsheet of multi-dimensional scores on each member’",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 992,
+        "width": 720,
+        "height": 113
+      }
+    },
+    {
+      "block_id": "4bc1cc77-c4a7-4556-86a7-b48e273e4548",
+      "text": "Linear combination methodology: 'spreadsheet of multi-dimensional scores on each member’",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1050,
+        "width": 682,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "4bc1cc77-c4a7-4556-86a7-b48e273e4548",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1104,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5904cad9-bb38-477f-9e7f-ab434d80064e",
+      "text": "Submit → Confirmation Toast.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1105,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "5904cad9-bb38-477f-9e7f-ab434d80064e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1134,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "de39660b-e968-47f2-8127-386445031118",
+      "text": "Past Rounds & Results",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1140,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "2fe12740-e2ba-49bc-918d-251b45f4c4f9",
+      "text": "A button/tab that, when clicked, replaces the content with a list of past rounds.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1198,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "2fe12740-e2ba-49bc-918d-251b45f4c4f9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1232,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0ee509ee-10bd-462f-b606-56c7e8afd109",
+      "text": "Clicking a round displays a summary and visualization of the results.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1233,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "0ee509ee-10bd-462f-b606-56c7e8afd109",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1262,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ec08d353-291d-452f-8d91-eea7db37309f",
+      "text": "Error Handling & Messages",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1268,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "3425277b-b07d-4386-9860-c23c84515db9",
+      "text": "Toasts for errors and confirmations.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1326,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3425277b-b07d-4386-9860-c23c84515db9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1360,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "932c852d-ddc8-4273-bf4c-604e42c4bfd1",
+      "text": "Settings",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1366,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "3e16b457-7fe5-4aa9-b45d-03dda8ae143a",
+      "text": "Icon at the top right corner.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1424,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "3e16b457-7fe5-4aa9-b45d-03dda8ae143a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1458,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "70f7904c-b77e-4c2e-ae29-6a085d2f690d",
+      "text": "Click to show a popup card for settings like 'Change Wallet', 'Update Info', 'Log Out'.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1459,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "70f7904c-b77e-4c2e-ae29-6a085d2f690d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1488,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6c28670e-4be2-428d-8e05-66db3ba173cc",
+      "text": "Considerations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1494,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "a989e8df-48e5-43d1-94c9-d41338a8138b",
+      "text": "Transitions: Given the minimalism, subtle transitions between cards can make the UX feel fluid.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1552,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "a989e8df-48e5-43d1-94c9-d41338a8138b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1610,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9daa9b8b-de84-4ba1-b9e1-9847a82bd014",
+      "text": "Loading Indicators: These should be unobtrusive. Perhaps a small spinning indicator at the corner of cards when they are loading information or waiting for blockchain confirmation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1611,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "9daa9b8b-de84-4ba1-b9e1-9847a82bd014",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1664,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f7113557-9588-4e2b-ad73-211bc658148a",
+      "text": "Toasts/Notifications: For blockchain transaction statuses and errors, use unobtrusive toasts at the bottom or top corners.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1665,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "f7113557-9588-4e2b-ad73-211bc658148a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1718,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "fae9bc97-f392-475d-984d-d3deed3014e2",
+      "text": "Mobile Responsiveness: Since it’s all card-based, ensure cards are responsive and stack vertically on smaller screens.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1719,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "fae9bc97-f392-475d-984d-d3deed3014e2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1772,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9e48e0f3-b371-445b-a80d-09c4b570271d",
+      "text": "Accessibility: Even with minimal design, ensure readability and usability.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1773,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9e48e0f3-b371-445b-a80d-09c4b570271d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1802,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "66841b14-f975-4333-bd1b-c9355ac47f99",
+      "text": "Global State: Minimal UI doesn't mean minimal backend logic. The need for robust state management remains.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1803,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "66841b14-f975-4333-bd1b-c9355ac47f99",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1856,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a1e2ee25-e6c3-4430-860e-37ca1a8a1c85",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1862,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "10c1e03c-05da-4845-9628-dfdac2cd1273",
+      "text": "Extra",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1902,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "e4d5afb2-b068-464c-95a2-42e1e621ba93",
+      "text": "different methodologies",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1969.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3de6711f-8c3c-460e-bd93-49a5784fb517",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2009.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ab63e68e-93b1-4c91-8d92-0f75a5e99538",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2049.1953125,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "4e2793a4-dc85-4725-b978-eb62f54d14dd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2062.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f72fd932-a873-49d3-bffd-9cbe343aec30",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2102.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1a76271d-732b-426f-8e55-0460aa26656d",
+      "text": "To manifest the outlined UX in code, you would likely want to use a modern React stack with hooks for state management and function-based components. Below is a high-level pseudo-implementation outline for the React components and state management that matches your UX flows.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2142.1953125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "fef187f2-1f18-44b5-9997-46bb56527de7",
+      "text": "Project Structure:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2254.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "f002341b-2404-4a7b-8b02-1945423f305b",
+      "text": "src/\n|-- components/\n|   |-- Card/\n|   |-- Toast/\n|   |-- Spinner/\n|-- views/\n|   |-- LandingPage.js\n|   |-- Dashboard.js\n|   |-- GroupView.js\n|   |-- AdminView.js\n|   |-- EvalForm.js\n|   |-- PastRounds.js\n|-- state/\n|   |-- useBlockchain.js\n|   |-- useGroups.js\n|-- App.js\n|-- index.js\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2312.1953125,
+        "width": 720,
+        "height": 455.171875
+      }
+    },
+    {
+      "block_id": "95c42953-102d-46fe-b972-3d77b29032aa",
+      "text": "App.js",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2767.3671875,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "d714cbbe-9cc8-4ea1-ba30-49f34bcb8445",
+      "text": "Here's how the top-level App.js might look:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2825.3671875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4758969a-1969-40b5-99fc-3d6c4647a5f8",
+      "text": "import React from 'react';\nimport { BrowserRouter as Router, Route, Switch } from 'react-router-dom';\nimport LandingPage from './views/LandingPage';\nimport Dashboard from './views/Dashboard';\nimport GroupView from './views/GroupView';\nimport AdminView from './views/AdminView';\n\nfunction App() {\n  return (\n    <Router>\n      <Switch>\n        <Route path=\"/\" exact component={LandingPage} />\n        <Route path=\"/dashboard\" component={Dashboard} />\n        <Route path=\"/group/:groupId\" component={GroupView} />\n        <Route path=\"/group/:groupId/admin\" component={AdminView} />\n      </Switch>\n    </Router>\n  );\n}\n\nexport default App;\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2865.3671875,
+        "width": 720,
+        "height": 536.765625
+      }
+    },
+    {
+      "block_id": "5662ec38-d126-4a86-b1f9-4048fbe5752f",
+      "text": "State Management Hooks",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3402.1328125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "0f7d135b-c173-4a29-a274-2426f301fbbc",
+      "text": "useBlockchain.js",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3460.1328125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "2a2a8cea-8ad1-4665-9f46-023c1f5ed639",
+      "text": "This hook would manage interactions with the blockchain, including wallet connection and transaction status.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3518.1328125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "e9953fb6-487d-43e1-809e-5446104cbab6",
+      "text": "import { useState, useEffect } from 'react';\n\nexport default function useBlockchain() {\n  // Connection and Transaction State\n  // ...\n  return { connectWallet, isConnected, transactionStatus };\n}\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3582.1328125,
+        "width": 720,
+        "height": 251.1875
+      }
+    },
+    {
+      "block_id": "55860d8b-edea-49c5-81cb-439b80add08e",
+      "text": "useGroups.js",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3833.3203125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "a0340b12-cfe4-4cda-b855-d87702a42bed",
+      "text": "This hook manages the state associated with groups.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3891.3203125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b001e3a7-5f99-46d6-803e-1c6d3e9ab730",
+      "text": "import { useState, useEffect } from 'react';\n\nexport default function useGroups() {\n  // Group Data\n  // ...\n  return { groups, createGroup, joinGroup, getGroupById };\n}\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3931.3203125,
+        "width": 720,
+        "height": 251.1875
+      }
+    },
+    {
+      "block_id": "05781f03-05e7-4dd8-a092-2f4e45904a14",
+      "text": "Views and Components",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4182.5078125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "2f05960c-4066-4dd4-a785-91631962fdcf",
+      "text": "Each of the view components (LandingPage, Dashboard, GroupView, AdminView) would utilize these hooks to manage and display state.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4240.5078125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "d6a2d80e-0902-422b-ad39-212d57423306",
+      "text": "For example, the Dashboard might look something like this:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4304.5078125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f66a3fde-a223-4024-894e-b2831720999f",
+      "text": "import React from 'react';\nimport useGroups from '../state/useGroups';\nimport Card from '../components/Card';\n\nexport default function Dashboard() {\n  const { groups, createGroup, joinGroup } = useGroups();\n\n  return (\n    <div className=\"centered-container\">\n      <Card title=\"My Groups\">\n        {/* List groups */}\n        {/* Create and Join buttons */}\n      </Card>\n    </div>\n  );\n}\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4344.5078125,
+        "width": 720,
+        "height": 434.7734375
+      }
+    },
+    {
+      "block_id": "4fb523bf-b8af-47ac-8077-93db054b56ec",
+      "text": "Considerations:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4779.28125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "8c5b3cc0-7154-4af3-9a0a-493e827c4495",
+      "text": "Context API: For even more complex state that needs to be shared across components, consider using React's Context API.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4837.28125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "8c5b3cc0-7154-4af3-9a0a-493e827c4495",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4895.28125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "fdaa572c-2d00-4784-9f21-1304614e1a95",
+      "text": "Optimistic Updates: Given that blockchain transactions take time to confirm, you may opt for optimistic UI updates.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4896.28125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "fdaa572c-2d00-4784-9f21-1304614e1a95",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4949.28125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "402fc4db-f88d-4111-99e9-44f81cdbd1cd",
+      "text": "Error Boundaries: Implementing Error Boundaries around crucial parts of the app could be beneficial for better error management.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4950.28125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "402fc4db-f88d-4111-99e9-44f81cdbd1cd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5003.28125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "fb09a6ed-7bfd-41f3-8fcd-3558d866a794",
+      "text": "Would you like to focus on any specific area in more depth?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5009.28125,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/WIP-256fdb3236244decb708154681e76e04?pvs=28",
+    "/p/covalenceteam/Integration-with-filecoin-42d10fa4dfa242f286cf1edd0868fe21?pvs=28",
+    "/p/covalenceteam/Notes-6e772b32a4bc49e6919b79ac6ffb1240?pvs=28",
+    "/p/covalenceteam/Events-03b32ac413784211b4bb6ccbe6cb6159?pvs=28",
+    "/p/covalenceteam/Prototype-design-15981d3cea5941f9a0a20816dc824e92?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Covalence-OpenDataHack-222325b20d0a48bcaac333d3679b3d9a?pvs=18"
+  ]
+}

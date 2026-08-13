@@ -1,0 +1,10 @@
+package: COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- OSS.Repo.Ingest@v1
+- OSS.BusFactor.Score@v1
+- OSS.Patch.KLSurprise@v1
+- OSS.SupportRisk.Model@v1
+- OSS.Endowment.Draw@v1
+- OSS.Waterfall.Maintainers@v1
+compose_external: []

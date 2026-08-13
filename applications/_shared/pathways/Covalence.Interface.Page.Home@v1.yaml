@@ -1,0 +1,24 @@
+# pathway: Covalence.Interface.Page.Home@v1
+# bound_agents: [session, application, pathway]
+# requires_appendix_F: [session, application, pathway]
+# narrative_anchor: chapter:1
+
+domain: Covalence
+subdomain: Interface.Page
+action: Home
+version: 1
+display_name: "Home page"
+description: |
+  Dashboard: recent runs, suggested pathways, identity, peering inbox.
+autonomy_band: A2
+boundary_class: deterministic
+steps:
+  - agent_id: session
+    order: 1
+    skill: ensure
+  - agent_id: application
+    order: 2
+    skill: render_page
+    config:
+      route: /
+tags: ["covalence", "playbook"]

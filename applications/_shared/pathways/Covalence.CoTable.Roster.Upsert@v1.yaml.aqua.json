@@ -1,0 +1,61 @@
+{
+  "revisions": {
+    "0xef7277957c52c41b435f0a001033afd4e31ca8eab17b93b02497f78e94bcae16": {
+      "file_hash": "9caaa581a4f3c71bfc2beac6f0badb7f396cf9a580c8a4d1a1fa0ed5e1c8dc49",
+      "file_nonce": "10cec74e45856fb97c8f3448b88567501f401e723b01e6fdf74305972bb699cc",
+      "local_timestamp": "20260813044904",
+      "previous_verification_hash": "",
+      "revision_type": "file",
+      "version": "https://aqua-protocol.org/docs/v3/schema_2 | SHA256 | Method: scalar"
+    },
+    "0x28c586f025b676c8972cc5a0bcf2a8d1d7031b0c776d6f139a5a940b908c9b87": {
+      "leaves": [
+        "2e0cf11bf367db273d662b5ee4dbe052da737824281bdf424ad6559957cffa74",
+        "6b54ee62f4c1ea11179fe2aa31443ec758ff8b7cacc6a6f54f87ba7fc18e4ca4",
+        "0a6a79f09c2e133a9fd5eda3554c6896f1714e933cece32ba462e3ea0b585ab2",
+        "ae9cfc68beba9a258959025dbd09fb3212d15b60d2ea85b6d734f57e85440a96",
+        "a676a8f616dd67aa2060af8b4a400ca8af48c8c4fbd734ca3ce9bb6cd572593b",
+        "13b729d1a00c5d81d6a50e3603478ff5b2e89708f196010f180804fb0158b2e1",
+        "629c593573744a61898c506a2b5c0a96fb7b8dcfab8f7b5dc0419c90b0fd6841",
+        "39ccd407bb105ed3be74df4a546d9b10c4f6c80e48b559102b04fa2b29aa83b4"
+      ],
+      "local_timestamp": "20260813044904",
+      "previous_verification_hash": "0xef7277957c52c41b435f0a001033afd4e31ca8eab17b93b02497f78e94bcae16",
+      "revision_type": "signature",
+      "signature": {
+        "payload": "eyJtZXNzYWdlIjoiSSBzaWduIHRoaXMgcmV2aXNpb246IFsweGVmNzI3Nzk1N2M1MmM0MWI0MzVmMGEwMDEwMzNhZmQ0ZTMxY2E4ZWFiMTdiOTNiMDI0OTdmNzhlOTRiY2FlMTZdIn0",
+        "signatures": [
+          {
+            "protected": "eyJhbGciOiJFZERTQSIsImtpZCI6ImRpZDprZXk6ejZNa2g5VlBob2FWMWZLQkFRUTU5Y3QzeFV0dW1UclVlaU5IVW1IUE1UZ3BpdlJKI3o2TWtoOVZQaG9hVjFmS0JBUVE1OWN0M3hVdHVtVHJVZWlOSFVtSFBNVGdwaXZSSiJ9",
+            "signature": "CZ28syzv8yCCgcL9pQqB9vVq7l0moof-ynHqixMaqFXKK3jqtib49pWdRTZkIAb_QdYcVOl3IE4NQIUqqNXNAQ"
+          }
+        ]
+      },
+      "signature_public_key": "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ",
+      "signature_type": "did_key",
+      "signature_wallet_address": "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ",
+      "version": "https://aqua-protocol.org/docs/v3/schema_2 | SHA256 | Method: tree"
+    }
+  },
+  "file_index": {
+    "0xef7277957c52c41b435f0a001033afd4e31ca8eab17b93b02497f78e94bcae16": "Covalence.CoTable.Roster.Upsert@v1.yaml"
+  },
+  "tree": {
+    "children": [
+      {
+        "hash": "0x28c586f025b676c8972cc5a0bcf2a8d1d7031b0c776d6f139a5a940b908c9b87",
+        "children": []
+      }
+    ],
+    "hash": "0xef7277957c52c41b435f0a001033afd4e31ca8eab17b93b02497f78e94bcae16"
+  },
+  "treeMapping": {
+    "paths": {
+      "0x28c586f025b676c8972cc5a0bcf2a8d1d7031b0c776d6f139a5a940b908c9b87": [
+        "0xef7277957c52c41b435f0a001033afd4e31ca8eab17b93b02497f78e94bcae16",
+        "0x28c586f025b676c8972cc5a0bcf2a8d1d7031b0c776d6f139a5a940b908c9b87"
+      ]
+    },
+    "latestHash": "0x28c586f025b676c8972cc5a0bcf2a8d1d7031b0c776d6f139a5a940b908c9b87"
+  }
+}

@@ -1,0 +1,28 @@
+# pathway: DAO.Token.Claim@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: DAO
+subdomain: Token
+action: Claim
+version: 1
+display_name: "DAO Token Claim"
+description: |
+  Domain pathway for COVALENCE_DAO_CONTRIBUTION_ISSUE@v1: Issuance via CCDP against role baselines; mint after sealed aggregation.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+compose:
+  - Covalence.Valuation.CCDP@v1
+steps:
+  - agent_id: application
+    order: 1
+    skill: claim
+    config:
+      book_id: COVALENCE_DAO_CONTRIBUTION_ISSUE@v1
+    expected_output: "DAO.Token.Claim@v1 completed"
+tags: ["covalence", "playbook"]

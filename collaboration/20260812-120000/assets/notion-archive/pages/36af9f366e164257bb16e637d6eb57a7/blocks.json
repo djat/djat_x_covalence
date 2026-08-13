@@ -1,0 +1,1449 @@
+{
+  "blocks": [
+    {
+      "block_id": "7c180c17-3441-4ee3-b18d-9950f12eb8b3",
+      "text": "2024W24 dev sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ce96e7f7-211b-4740-bd18-b8a2b6fadd10",
+      "text": "2024W27 sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11ffae22-1b67-4a0d-86c8-4cc9c0957c25",
+      "text": "Related users",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13d218a9-dad5-4014-86f8-10b5b04124e5",
+      "text": "Ragtag Ecosystem",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "33405bd5-45f4-495b-8e20-e3494ee35b74",
+      "text": "User CRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "36af9f36-6e16-4257-bb16-e637d6eb57a7",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "36af9f36-6e16-4257-bb16-e637d6eb57a7",
+      "text": "2024W13 ragtag",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "36af9f36-6e16-4257-bb16-e637d6eb57a7",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 212,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "36af9f36-6e16-4257-bb16-e637d6eb57a7",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 250,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "36af9f36-6e16-4257-bb16-e637d6eb57a7",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 288,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "36af9f36-6e16-4257-bb16-e637d6eb57a7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 383,
+        "y": 412,
+        "width": 708,
+        "height": 27
+      }
+    },
+    {
+      "block_id": "9250d7e2-79cd-4a55-9783-6e6e9a60ae54",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5b62662c-2a9f-46fa-94b0-5bf755c23461",
+      "text": "what are the technical bottlenecks of ragtag?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "14e80967-c811-45ec-a803-13a9ae929171",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3f15b05e-a016-4b48-be52-0b7eb85d4fcd",
+      "text": "milestones",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 588,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "934dc888-b03f-4c14-8acb-f062990bb2fe",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 628,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "413594cf-ed30-424b-8b11-4bdc56181bcf",
+      "text": "linux foundation as a model",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 668,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "63a43c55-56b1-40db-8004-e216d6b95d9e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 708,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "df102494-a5cd-4204-9b83-ca829ce77825",
+      "text": "not financially stable as a group",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 748,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "30ce50f0-8d6f-42d5-b7fc-545725b92f77",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 788,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "66b9dd08-b2ab-4ebc-a050-89fcb0162404",
+      "text": "pace at which we need to be moving",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 828,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c5f282d2-ebd6-47bb-8d75-d590e9b01031",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 868,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "25b08066-ecfa-41c3-8466-c09f14d2b68a",
+      "text": "other David",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 908,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ac133632-4a0a-4d37-b3e5-dfb1934fe7aa",
+      "text": "lives reads design around that space",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 948,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2d4a04b0-8b70-496d-afbe-03350dc05f6e",
+      "text": "amount of focus",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 988,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9ee65d04-1470-47d5-87e1-0f724b3bb922",
+      "text": "e.g. storyboard with the avengers would have to be like that",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1028,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11c553cd-0093-4712-8f7f-f5d95cb1eae4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1068,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8fe17c21-56d6-4620-894f-4810b174d2f7",
+      "text": "how to create",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1108,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c8db7748-fbf6-40d5-b143-c8ee6c3ec01f",
+      "text": "characters that become referential objects that people can use to navigate",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1148,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "de254b90-52de-4153-9354-e3e859c2ccda",
+      "text": "team of developers",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1188,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f5ed7e16-78b2-400f-a4e0-fdcab4a1d233",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1228,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f88742c9-2a9b-4d17-9472-ad937be2bbff",
+      "text": "groups to state what they are NOT doing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1268,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "73e339ae-af90-423d-917f-242ba0ffb37d",
+      "text": "power in constraints",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1308,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b341d342-db38-4592-9451-e4545f61bb51",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1348,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "84226a58-cf74-4878-a53e-857914b2f7fd",
+      "text": "we can facilitate other-David’s ente",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1388,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ce59f5f2-4e25-4a99-bfca-53b5210cbd4e",
+      "text": "just be a commercialized implementation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1428,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fa63826d-dd80-4368-a5ff-9b954a78c935",
+      "text": "we can define uniques of capabilities, namespaces, api calls",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "49fa92a8-d287-40dc-8686-01d67eb706a7",
+      "text": "we give you an exclusive for a certain amount of time",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9044e91d-0f99-4f0a-b071-780313059707",
+      "text": "you can be primary go to market partner",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "51a610f2-3b94-4b7d-ac10-b3e2baca298d",
+      "text": "who is user",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1588,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7bbd649c-8360-435b-85d7-75daac8c63c0",
+      "text": "who is workflow",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1628,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "012dbe25-51c8-4b02-898e-b49f5947f764",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1668,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1ebf7125-a2e4-49e3-bf2e-368f14d55b62",
+      "text": "not building out the valuation system",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1708,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "46f2d415-b4f5-4e77-a774-0a6646b57804",
+      "text": "innate nature for humans to compete",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1748,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "939b2ea8-b407-4905-9947-0ea2cb4fbcd9",
+      "text": "open protocol to verify",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1788,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d4b002b5-8a48-4838-9477-cfd312380c66",
+      "text": "treasury to maintain it and update it",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1828,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d8698b76-04c3-421f-a1fb-0801fa073065",
+      "text": "open standard for valuation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1868,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "073e8eed-81e8-49c3-9edb-67a1e97951ab",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1908,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7a0d6f9e-d916-48f5-afa1-dd3d589233b7",
+      "text": "ordering of how to start",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1948,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5522adae-1b02-4a3c-b8fa-e374001e67c4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1988,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0e72b3b2-cbea-4937-9409-01c528f6f734",
+      "text": "iterating with users/artists, to flush out what is needed",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2028,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bff8c77b-1eb7-4fa7-9edd-387407ba89bd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2068,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "029a3b02-9bf8-43d9-a28f-ef2a368bdbbc",
+      "text": "to talk with the adjacent folks",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2108,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c48d06b2-b73d-44e3-80ea-921b53380e9e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2148,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bdf2a288-da62-48e1-9d88-038bbef43ec5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2188,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "08b3b796-6328-4c8e-a9c5-7faa8995c968",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2228,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0e1991bc-8b09-48b9-acfa-21b7f96e2e04",
+      "text": "gasper 350k seed round",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2268,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c87e06ee-7a24-4c1d-b18d-51d67e9534bb",
+      "text": "25 min doc about 2 min of film",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2308,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "94bcc7e3-7e8e-49c4-9c84-e41b76701dda",
+      "text": "mini collaborative project with novella – sample project – ragtag novella covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2348,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ad55a7ac-873f-44bb-b367-3d427332e1e3",
+      "text": "novella default editor on repo. use it to workshop and prototype – for initial data formats",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2388,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a2ee6009-6665-4d43-938a-76a2bb59e73c",
+      "text": "see specification of techniques",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2428,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "55e6ec72-e70b-4ab9-aef5-0a2d20670063",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "70f4dbb6-5579-45db-960b-b3203efd9fcc",
+      "text": "automated tagged",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d06ad0bb-becb-4c28-88de-6740c652ac9c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ac1bdf96-e1ca-4eb6-8a13-88efe62a53d3",
+      "text": "open timeline - disney netflix",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2588,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "78592953-b40b-4c2d-9e20-cd757e56dad2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2628,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3691341f-c1c0-4ab8-9121-9b123a79d790",
+      "text": "opentimelines wiki loops",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2668,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a1056e68-9b0a-43e8-b97b-8abdcde6e92f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2708,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cbd63c6e-b5f3-41f8-925c-50e39c60ec6a",
+      "text": "this new remix has",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2748,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2c8597ca-393c-493f-8e81-87a08829dc04",
+      "text": "ai generated stuff",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2788,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "dd83696c-d2ae-453c-86e2-527a647f8259",
+      "text": "rights",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2828,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fcd6e290-913f-47fb-94c3-449d86a1d53f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2868,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8df582ec-a692-4849-a6ac-1e81645e7768",
+      "text": "ragtag document",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2908,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "02c32b3e-2139-4fec-a4d1-7a65dd5e2a13",
+      "text": "more identity",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2948,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a5f049b7-d76f-4170-8934-5f989e3671bb",
+      "text": "front facing website",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2988,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "81db0e16-2297-48d2-a796-be26b216d066",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3028,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a6897029-9d71-47d4-8185-08e6735981c8",
+      "text": "forum",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3068,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "74e67b42-fa80-4008-981c-1bfc5d05a872",
+      "text": "workgroups",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3108,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ada102c3-d8b1-42b8-80bd-cda59de5f52a",
+      "text": "public identity and website",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3148,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ada102c3-d8b1-42b8-80bd-cda59de5f52a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3182,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "678507ba-075b-481e-9ca6-958cf91ad1fa",
+      "text": "tech development",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3183,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "678507ba-075b-481e-9ca6-958cf91ad1fa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3212,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1c182e64-c3c9-4209-8e93-b3243fa8c5e0",
+      "text": "standards",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3213,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1c182e64-c3c9-4209-8e93-b3243fa8c5e0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3242,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2f8bd51b-6f96-4ab2-9b96-dd9fa3a198cd",
+      "text": "website",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3243,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "2f8bd51b-6f96-4ab2-9b96-dd9fa3a198cd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3272,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "cdb45a16-83e2-41b9-8d95-d8cb331d19e1",
+      "text": "ragtag",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3278,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fc71fa0f-85c0-41a0-a15e-918b50b7e1a5",
+      "text": "invite everyone",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3318,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d3994052-5e4a-41fe-93d3-ceb3f2b0467c",
+      "text": "private by default",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3358,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "493b7f0d-5b2a-448a-9f41-d227f6e3603f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3398,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "334e3288-4413-4acf-9f2a-fd27fc1ee4c0",
+      "text": "Q4 of this year",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3438,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6ef040a8-a754-4374-8535-02c1702de09a",
+      "text": "opentimeline ready",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3478,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e1b87f63-fd8b-484c-bb33-c8addcbea201",
+      "text": "novella",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3518,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c0a797f3-372f-4e6a-90eb-2bad2a1e6153",
+      "text": "blender",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3558,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "53223eef-6af2-46f7-86c8-3c101b272ab8",
+      "text": "pro tools",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3598,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b5addc4c-2d50-48ec-a79f-7f80d4fc7d22",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3638,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4d7df752-5ecd-4349-837f-2894988e3c7a",
+      "text": "working demo",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3678,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f67588cf-838d-45f0-8eee-a8eca4142776",
+      "text": "ragtime for rights",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3718,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "56d55b2c-7f34-4dc9-8cb7-4a958d92e98f",
+      "text": "licensing and valuation with covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3758,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2cd78a45-0ad4-4c06-8ff5-983a49541519",
+      "text": "opentimeline",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3798,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d5315803-4e49-4896-b9f3-6e97a77fff9b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3838,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fce0d197-9aee-4b79-9af4-b611261d169f",
+      "text": "atrium music ceo",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3878,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1395f2de-3def-4dd2-80e0-f410be23ffb6",
+      "text": "pain points",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3918,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0f7a3391-4fd0-4b99-beb0-63609640b433",
+      "text": "duplicate songs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3958,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0f7a3391-4fd0-4b99-beb0-63609640b433",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3992,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "33d82391-3477-4c70-968e-7b5747b71617",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3998,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "df1c2f7d-307a-4cf3-acde-49da3211f901",
+      "text": "alignment into a single unique ID per song",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4038,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cd0ecffc-d565-4ce0-b226-612992773b79",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4078,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "91229a71-cb88-4953-88f6-172f40c53dec",
+      "text": "novella ai\nbeta by july",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4118,
+        "width": 720,
+        "height": 80
+      }
+    },
+    {
+      "block_id": "2305d549-9a06-4dab-a409-560ce24d280a",
+      "text": "beta by july",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 4152,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "acedaf32-8faa-4673-a34c-767f895ffee2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4198,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3a180616-e822-4ee0-ab42-dd390142d710",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4238,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "db4f7644-de1d-4d3c-844a-02e0ac1b4a37",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4278,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/2024W24-dev-sync-7c180c1734414ee3b18d9950f12eb8b3?pvs=28",
+    "/p/covalenceteam/2024W27-sync-ce96e7f7211b4740bd18b8a2b6fadd10?pvs=28",
+    "/p/covalenceteam/Related-users-11ffae221b674a0d86c84cc9c0957c25?pvs=28",
+    "/p/covalenceteam/Ragtag-Ecosystem-13d218a9dad5401486f810b5b04124e5?pvs=28",
+    "/p/covalenceteam/33405bd545f4495b8e20e3494ee35b74?v=72a9935308be4549a8c73dfb785768c8&pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=18"
+  ]
+}

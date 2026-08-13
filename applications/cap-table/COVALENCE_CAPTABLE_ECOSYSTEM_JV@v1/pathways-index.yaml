@@ -1,0 +1,11 @@
+package: COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- CapTable.JV.Create@v1
+- CapTable.Party.Pin@v1
+- CapTable.Roster.SealSubmit@v1
+- CapTable.Align.Tranches@v1
+- CapTable.Risk.EntityIntersect@v1
+compose_external:
+- Ember.Ceremony.Create@v1
+- Ecosystem.Peering.CrossBundleLink@v1

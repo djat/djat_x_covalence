@@ -1,0 +1,14 @@
+package_version: '1.0'
+package_id: covalence_data_license_auction-v1
+book_id: COVALENCE_DATA_LICENSE_AUCTION@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+channel: djat-covalence-usecase-playbooks-20260812
+conformance_target_default: S
+playbook: APPLICATION_PLAYBOOK.md
+pathways_index: pathways-index.yaml
+mechanism_slugs:
+- vickrey-auction
+- blind-auction
+- batch-auction
+- allow-block-list
+compose_recipe: consent-gated-training-lot

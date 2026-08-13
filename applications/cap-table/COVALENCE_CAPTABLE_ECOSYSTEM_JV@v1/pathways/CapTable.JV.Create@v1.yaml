@@ -1,0 +1,29 @@
+# pathway: CapTable.JV.Create@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: CapTable
+subdomain: JV
+action: Create
+version: 1
+display_name: "CapTable JV Create"
+description: |
+  Domain pathway for COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1: Three companies + two labs share one CoTable without merging entities.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+compose:
+  - Ember.Ceremony.Create@v1
+  - Ecosystem.Peering.CrossBundleLink@v1
+steps:
+  - agent_id: application
+    order: 1
+    skill: create
+    config:
+      book_id: COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+    expected_output: "CapTable.JV.Create@v1 completed"
+tags: ["covalence", "playbook"]

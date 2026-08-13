@@ -1,0 +1,846 @@
+{
+  "blocks": [
+    {
+      "block_id": "6e772b32-a4bc-49e6-919b-79ac6ffb1240",
+      "text": "Notes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "03b32ac4-1378-4211-b4bb-6ccbe6cb6159",
+      "text": "📆\nEvents",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15981d3c-ea59-41f9-a0a2-0816dc824e92",
+      "text": "Prototype design",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "836fe719-3791-4918-b871-3bd166087592",
+      "text": "👋\nMarketing",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "946463e0-0aec-442e-a6b4-2abe7e4acc82",
+      "text": "Offer system",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6e772b32-a4bc-49e6-919b-79ac6ffb1240",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6e772b32-a4bc-49e6-919b-79ac6ffb1240",
+      "text": "Notes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "8d321647-64dd-4192-88b3-5b749538da40",
+      "text": "steps of Covalence high-level",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "6eb7a332-8337-4929-a155-d0a1db19e780",
+      "text": "a group selects a \"valuation methodology\"\nparticipants submit their evaluations to it\nit computes\nit yields a distribution",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 278,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "0bc9c315-89a5-4d1c-8cfe-46c5263d4136",
+      "text": "hackathon example\nteam selects a $M$ methodology",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 390,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "ca0ce335-b833-4ca8-bb20-26fde106e315",
+      "text": "value (bounties) $V$\n100",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 454,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "2e08a975-c7f9-419a-a5b8-de261e5d6dbe",
+      "text": "we split it in $D(V)$\n$p_1 = 20\\%$\n$p_2 = 30\\%$\n$p_3 = 50\\%$",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 518,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "eaf60893-46ce-4a12-b5ba-6d04ebee643f",
+      "text": "multiple dimensions of evaluation\neach team member will evaluate all of the others on the dimensions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 630,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "a46e97e8-b516-4228-8da2-873ff1dff1da",
+      "text": "$a$ good energy and vibes and emotions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 694,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "a46e97e8-b516-4228-8da2-873ff1dff1da",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 728,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "16a7bf60-2585-427a-85ed-20e0e6f10133",
+      "text": "$b$ contributions to the project codebase (documention, code, frontend UX, management of issues, ...)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 729,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "16a7bf60-2585-427a-85ed-20e0e6f10133",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 782,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "fb9669b1-5b89-4473-9501-f133fc321804",
+      "text": "$c$ how much time and effort they put",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 783,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "fb9669b1-5b89-4473-9501-f133fc321804",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 812,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ff02f99f-e687-4bdd-970c-7b95136bdafc",
+      "text": "each member would select a $a, b, c$ for each other participant",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 818,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d9d303ca-95e8-44ee-bcfe-b8222c4c8c96",
+      "text": "$M(data) = D(V)$\nv=1000$\nD(1000$) -> 20% to A, 30% to B, 50% to C",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 858,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "ddb29667-6e00-4629-bfe2-f22c0c24d27b",
+      "text": "dimensionality",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 946,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7b17396c-7983-4c4c-be43-0bb944f188b7",
+      "text": "$(n^2-n)*d$ =",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 986,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7b17396c-7983-4c4c-be43-0bb944f188b7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1020,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7b9b20e6-7a93-415f-ab6a-01b7759523e1",
+      "text": "value proposition",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1026,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "36834a6b-295c-48cb-9460-40f606d2b66a",
+      "text": "flexiblity of metholodogies i.e. being a framework with mechanisms of evaluation\nyou could implement coordinape in it, something ...",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1084,
+        "width": 720,
+        "height": 65
+      }
+    },
+    {
+      "block_id": "fbfdef34-2066-4f4e-acfa-e1085b4c2b7d",
+      "text": "you could implement coordinape in it, something ...",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1118,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fbfdef34-2066-4f4e-acfa-e1085b4c2b7d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1148,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c2fb38e0-2347-4bb6-9b74-e6f2d26fc522",
+      "text": "mechanisms of evaluation can be private (leveraging homomoprhic encryption",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1149,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c2fb38e0-2347-4bb6-9b74-e6f2d26fc522",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1178,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "bce05185-cdf7-4f2c-b065-9d62a03fe52f",
+      "text": "TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1179,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "bce05185-cdf7-4f2c-b065-9d62a03fe52f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1208,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "43c4a2dc-112d-459e-8a80-253f0f082060",
+      "text": "minimal POC",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1214,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "e8175b5b-029c-405a-b64e-fa6d8c02d7a9",
+      "text": "that is not private\nthat has a mininal UI\nthat is compatible with some some bounties of the Open Data Hack\n...",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1281.1953125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "670a3ba5-18d6-448a-abf2-e981f06cf392",
+      "text": "problems",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1393.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1f6485cf-bfb4-4893-bbbe-bd7fbfacf9bb",
+      "text": "can we use blockchain?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1433.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "1f6485cf-bfb4-4893-bbbe-bd7fbfacf9bb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1467.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5fc120ec-7c0b-41c0-b587-7997cad82a93",
+      "text": "is it useful to use filecoin?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1468.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "5fc120ec-7c0b-41c0-b587-7997cad82a93",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1497.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "807b0a67-2408-4f17-936f-2898905492e0",
+      "text": "data in filecoin",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1503.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "87c6dfa2-51b1-42ee-a03d-73e953ab6b26",
+      "text": "computation off-chain and only refer to results and hash on-chain\nre-compute everything locally (arbratry complexity)\nor\nto be ZK/SNARK or Verifiable computation - gives a proof of execution -",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1543.1953125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "0b2b353a-43af-4a1f-be9f-e50c6e56f5bd",
+      "text": "proof (hash, ...proof data) - we don't re-compute everything, we verify the proof (linear constant time verification)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1655.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "0b2b353a-43af-4a1f-be9f-e50c6e56f5bd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1713.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f77bbdaf-d61e-43de-8e2d-ed5c8a8e1e02",
+      "text": "we can do that with risc0 potentially maybe",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1719.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3a8673f2-193a-44d7-8d43-716d261ef79f",
+      "text": "can we have 1000 users? can we have 1 million participants",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1759.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "be179683-890a-4c56-892d-cb7eb6c293a4",
+      "text": "challenging use case\nDAO 1 million\ndo contributions\nevery year there is X amount of value to distribute\nuse Covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1799.1953125,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "015cdc22-f365-4ed5-9ba9-2ecc3256b18e",
+      "text": "challenges",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1935.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9b9f8696-d4c1-4c20-8286-b7e2464f5190",
+      "text": "blockchain chain limits (vs scale of data and compute)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1975.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "9b9f8696-d4c1-4c20-8286-b7e2464f5190",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2009.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9e41355b-4ce4-4e53-9dd0-e108c84c74a3",
+      "text": "flexibility of the system",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2010.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "9e41355b-4ce4-4e53-9dd0-e108c84c74a3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2039.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5bd12620-c650-48ca-9df2-66fb5ca8a1c1",
+      "text": "UX",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2045.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "318bcb3a-3a2f-42be-8d45-da5f29c97e56",
+      "text": "choose their own methodology",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2112.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ce0e9d65-b02a-4aff-8ce2-325cf4a1e6f6",
+      "text": "\"they assemble a methodology from basic mechanisms\"\nmulti-dimensional inter-subjective evaluation\nobjective oracles: Github data, Tweets, Zoom attendance bot",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2152.390625,
+        "width": 720,
+        "height": 100
+      }
+    },
+    {
+      "block_id": "a438d0ca-9702-49de-a265-7cf0dc7ffe9f",
+      "text": "multi-dimensional inter-subjective evaluation",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2186.390625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "a438d0ca-9702-49de-a265-7cf0dc7ffe9f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2216.390625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f5b59930-5ccf-411a-a693-1790548264bd",
+      "text": "objective oracles: Github data, Tweets, Zoom attendance bot",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2217.390625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "f5b59930-5ccf-411a-a693-1790548264bd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2246.390625,
+        "width": 644,
+        "height": 0
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/Notes-6e772b32a4bc49e6919b79ac6ffb1240?pvs=28",
+    "/p/covalenceteam/Events-03b32ac413784211b4bb6ccbe6cb6159?pvs=28",
+    "/p/covalenceteam/Prototype-design-15981d3cea5941f9a0a20816dc824e92?pvs=28",
+    "/p/covalenceteam/Marketing-836fe71937914918b8713bd166087592?pvs=28",
+    "/p/covalenceteam/Offer-system-946463e00aec442ea6b42abe7e4acc82?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/Covalence-OpenDataHack-222325b20d0a48bcaac333d3679b3d9a?pvs=18"
+  ]
+}

@@ -1,0 +1,28 @@
+# pathway: Data.FHE.Royalty@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: Data
+subdomain: FHE
+action: Royalty
+version: 1
+display_name: "Data FHE Royalty"
+description: |
+  Domain pathway for COVALENCE_DATA_SUBJECT_ROYALTY@v1: Cohort royalties without revealing who contributed which records.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+compose:
+  - Editorial.Dataset.ConsentAggregate@v1
+steps:
+  - agent_id: application
+    order: 1
+    skill: royalty
+    config:
+      book_id: COVALENCE_DATA_SUBJECT_ROYALTY@v1
+    expected_output: "Data.FHE.Royalty@v1 completed"
+tags: ["covalence", "playbook"]

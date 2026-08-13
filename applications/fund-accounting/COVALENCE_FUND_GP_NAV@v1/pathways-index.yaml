@@ -1,0 +1,10 @@
+package: COVALENCE_FUND_GP_NAV@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- Fund.Close.Commitments@v1
+- Fund.Fee.Management@v1
+- Fund.Carry.Waterfall@v1
+- Fund.SPV.Stack@v1
+- Fund.NAV.Compute@v1
+- Fund.Index.Overlay@v1
+compose_external: []

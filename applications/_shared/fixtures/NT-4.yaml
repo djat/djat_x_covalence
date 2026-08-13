@@ -1,0 +1,5 @@
+fixture_id: NT-4
+asserts: Compose recipe succeeds in applicable_contexts
+expect: pass
+inherited_by: all child books
+pathway: Covalence.Mechanism.Compose@v1

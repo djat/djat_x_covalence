@@ -1,0 +1,789 @@
+{
+  "blocks": [
+    {
+      "block_id": "a525bf0d-7fda-4755-9f3a-c9273cd90a73",
+      "text": "Potential use cases",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1a453ba8-e54e-469c-901b-2f3acbe3b448",
+      "text": "Filecoin EVM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5c8e6215-2b09-4cd7-a999-7500b5c858a8",
+      "text": "Covalence product mini-draft",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a05a85e1-168d-4a2f-a9b6-44a6cda32694",
+      "text": "Gaia",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "19b31d2a-f24e-4efc-ab44-75331de95085",
+      "text": "smart contract formal verification",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7c8e8cf4-33c4-41fb-b7ed-19cfea31c7ab",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7c8e8cf4-33c4-41fb-b7ed-19cfea31c7ab",
+      "text": "fhevm - Confidential EVM Smart Contracts using Fully Homomorphic Encryption",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 144
+      }
+    },
+    {
+      "block_id": "d3c94b96-9ea0-44b5-ae2d-a4a2922bdd7a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 316,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4996e5ea-3d9a-4f31-8b5e-c3db1b634199",
+      "text": "a global FHE key under which all inputs and private state are encrypted",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 356,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "52ddb36c-bb9c-4286-9181-a4b3c6bf7ca0",
+      "text": "The encryption mechanism is asymmetric, with the pub- lic encryption and evaluation keys stored on-chain, and the private decryption key secret shared across the validators.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 396,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "f91e1427-a9a2-45ab-88fd-5144b831658b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 460,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8e125226-51bf-4062-a2f6-f20862e8e981",
+      "text": "encrypted inputs via signature-proof-of-knowledge scheme\na) encrypt to the global key\nb) provide ZKPoK\na and b make a ‘certified cyphertext’",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 500,
+        "width": 720,
+        "height": 240
+      }
+    },
+    {
+      "block_id": "8a01441d-9cce-4ad0-943c-de7118a1e139",
+      "text": "a) encrypt to the global key",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 534,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2bd66c71-2134-4e64-9e03-90a58fc599be",
+      "text": "b) provide ZKPoK",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 574,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "027887a3-49bd-40d5-9f40-e47ffe1c7375",
+      "text": "a and b make a ‘certified cyphertext’",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 614,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "83e20849-1be7-4144-a194-c58eede06af3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 654,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ed7abdac-9213-4d6a-a0d0-5659cb8a8c03",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 694,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fa74b37b-19c2-46e5-a9fb-b512c1921ffe",
+      "text": "Before doing anything with the ciphertext, the receiving smart contract must ask the fhEVM to verify the ciphertext and the corresponding proof. If successful, the fhEVM stores the ciphertext on-chain and returns a handle to it that can be used for further processing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 740,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "a8f2455e-f679-48a7-a37d-8ee584d0e292",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 828,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "08fe26e8-6a6d-4341-8db0-66e9fb0f5d7b",
+      "text": "special storage mechanism for cipertexts for security. ciphertexts are operated on via reference. as smart contracts may be malicious",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 868,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "3123f855-5c15-47f0-82e5-c6539039bbce",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 932,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c339a14e-390f-47d8-9bb6-3302bab6898f",
+      "text": "precompiles of FHE",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 972,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "216d7e68-3858-4435-bf02-51d7330762e7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1012,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "eec9b1be-40cc-405d-8d14-0aaf64c3baaa",
+      "text": "decryption\na threshold protocol is used to return the plaintext to each validator which stores it on- chain.\nor re-encryption can be used instead, which securely transforms a ciphertext encrypted under the global FHE key into another ciphertext encrypted under a user-provided classical public encryption key using a threshold protocol.\nThe user’s public encryption key may be ephemeral and can be signed by the user in order to prevent impersonation attacks.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1052,
+        "width": 720,
+        "height": 296
+      }
+    },
+    {
+      "block_id": "7611cb70-2128-4b19-bcc4-aada220fd7ed",
+      "text": "a threshold protocol is used to return the plaintext to each validator which stores it on- chain.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1086,
+        "width": 684,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "51ea1525-dd12-48ff-b77b-c73856284067",
+      "text": "or re-encryption can be used instead, which securely transforms a ciphertext encrypted under the global FHE key into another ciphertext encrypted under a user-provided classical public encryption key using a threshold protocol.\nThe user’s public encryption key may be ephemeral and can be signed by the user in order to prevent impersonation attacks.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1150,
+        "width": 684,
+        "height": 152
+      }
+    },
+    {
+      "block_id": "6b9f7d6b-ce8a-4e33-96e7-c0bd21fd50cc",
+      "text": "The user’s public encryption key may be ephemeral and can be signed by the user in order to prevent impersonation attacks.",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 1232,
+        "width": 648,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "edab735a-76c0-49b6-a9aa-a81b7663864a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1302,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1acec489-1857-4eae-a44a-d0a87ef14cd9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1348,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fb6527fd-4944-4b81-ace3-db1e6cef1551",
+      "text": "Since re-encryption requests are completed using a thresh- old protocol, view functions cannot be executed by neither any full node nor any single validator. We mitigate this is- sue by introducing a network gateway that distributes view function calls to all validators, who in turn each execute the corresponding smart contract logic to determine whether they should rightfully participate in the threshold protocol.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1388,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "fb6527fd-4944-4b81-ace3-db1e6cef1551",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 400,
+        "y": 1516,
+        "width": 673,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2ebb4a35-98d3-479e-a435-e6e2e7139a70",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1524,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b152b609-252c-4e21-b46c-79c7bfe3aacf",
+      "text": "non-validating full nodes do not participate in the threshold decryption protocol, they do not have instan- taneous access to results of decryptions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1564,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "2b0e0338-9153-432a-a2a6-8dbec03c0f4f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1628,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bb01c248-22ef-4bea-8a9a-530eaa3c0eda",
+      "text": "threshold protocols",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1668,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4ca905c3-663f-4d13-a8bd-59b1bbf41fa8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1708,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "49436331-60f7-47c0-afca-f150b776c009",
+      "text": "TFHE scheme",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1748,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "93697665-4f83-4569-a010-84932505fe9e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1788,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "256fff65-2d41-4e03-b843-e127233c496f",
+      "text": "Ring modulus \n𝑍\n𝑞\nZ\nq\n\t​\n\n — scaling as function of n parties",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1828,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a5d603ef-a729-42c2-8245-8d6af90e2833",
+      "text": "The ring structure provides a controlled environment for computations, where operations like addition and multiplication are performed modulo \n𝑞\nq​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1868,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "a5d603ef-a729-42c2-8245-8d6af90e2833",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 400,
+        "y": 1924,
+        "width": 673,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4b39fa74-2b33-4801-be82-eaced2fc813e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1932,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7b41cdec-6e5d-4dee-bcad-640883ef5177",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1972,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6b8eb722-714f-42de-8636-040ee93c6839",
+      "text": "Solidity library that uses Yul inline assembly to call the fhEVM precompiled contracts",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2012,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3274be59-4a12-4c5c-a8f7-5f91f388aa19",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2052,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0e76cf25-61f8-4014-b104-2bd28e61bfd9",
+      "text": "encrypted data types",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2092,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "daf8a312-e0ec-4b71-a43a-3b669fee421e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2132,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bb9dab48-86d7-454e-be1f-c884e4acad3e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2172,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "58670958-88e7-4b28-aa88-ce0aac73b60d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2212,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a39433d4-1420-46ee-b10b-3801fc2e14a8",
+      "text": "fhe cosmwasm",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2252,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "a3349094-7e91-43cb-a898-790083caeed5",
+      "text": "forking wasmd - fhwasm",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2319.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7039d031-517f-44dd-83a4-46862fb4312d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2359.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "15401844-1df9-4bb2-a156-9a1079087c18",
+      "text": "how does the evm layer work in sovereign sdk?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2399.1953125,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Potential-use-cases-a525bf0d7fda47559f3ac9273cd90a73?pvs=28",
+    "/p/covalenceteam/Filecoin-EVM-1a453ba8e54e469c901b2f3acbe3b448?pvs=28",
+    "/p/covalenceteam/Covalence-product-mini-draft-5c8e62152b094cd7a9997500b5c858a8?pvs=28",
+    "/p/covalenceteam/Gaia-a05a85e1168d4a2fa9b644a6cda32694?pvs=28",
+    "/p/covalenceteam/smart-contract-formal-verification-19b31d2af24e4efcab4475331de95085?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18"
+  ]
+}

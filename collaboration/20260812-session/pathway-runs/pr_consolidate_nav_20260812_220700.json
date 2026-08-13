@@ -1,0 +1,41 @@
+{
+  "schema": "pathway-run/1.0",
+  "pathway_run_id": "pr_consolidate_nav_20260812_220700",
+  "pathway_id": "Covalence.Portal.ConsolidateNav@v1",
+  "status": "completed",
+  "parent_run": "pr_session_20260812_210400",
+  "started_at": "2026-08-13T04:07:00Z",
+  "completed_at": "2026-08-13T04:41:00Z",
+  "inputs": {
+    "asks": [
+      "consolidate into fewer top tabs",
+      "Notion Workspace Archive click goes to Notion tab not a modal",
+      "drop Graph tab; CCDP and Mechanisms first-class; rename Bundle to History Bundle"
+    ]
+  },
+  "outputs": {
+    "top_tabs": [
+      "Overview",
+      "GSAI",
+      "Fabric",
+      "Prizes",
+      "Pathways",
+      "Playbooks",
+      "CCDP",
+      "Mechanisms",
+      "History Bundle"
+    ],
+    "history_bundle_subs": [
+      "Deck",
+      "Assets",
+      "Stakeholders",
+      "Notion",
+      "Code",
+      "References",
+      "Map"
+    ],
+    "artifacts": [
+      "collaboration/20260812-120000/assets/covalence-ecosystem-portal/index.html"
+    ]
+  }
+}

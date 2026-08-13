@@ -1,0 +1,36 @@
+domain: Covalence
+subdomain: Attestation
+action: AquafySession
+version: 1
+channel: djat-covalence-20260812-session
+display_name: "Aquafy session templates, runs, and catalog pathways"
+autonomy_band: A2
+boundary_class: deterministic
+
+description: >
+  Aqua Protocol v3 genesis revision plus did:key signature on each
+  session Pathway YAML, each session PathwayRun JSON, and each catalog
+  Pathway YAML in this repo. Sidecar path is <artifact>.aqua.json.
+  Index at aqua-trees-index.yaml.
+
+honesty:
+  - "Local did:key. No RFC 3161 TSA witness. No on-chain witness."
+  - "Signing key stays in keys/ and is gitignored."
+
+steps:
+  - agent_id: aqua
+    order: 1
+    skill: create_genesis_revision
+  - agent_id: aqua
+    order: 2
+    skill: sign_did_key
+  - agent_id: aqua
+    order: 3
+    skill: write_index
+
+output_contract:
+  aqua_index: string
+  tree_count: integer
+  signer_did: string
+
+tags: [covalence, aqua, attestation]

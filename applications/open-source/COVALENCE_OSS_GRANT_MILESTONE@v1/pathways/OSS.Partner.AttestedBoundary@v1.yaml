@@ -1,0 +1,29 @@
+# pathway: OSS.Partner.AttestedBoundary@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: OSS
+subdomain: Partner
+action: AttestedBoundary
+version: 1
+display_name: "OSS Partner AttestedBoundary"
+description: |
+  Domain pathway for COVALENCE_OSS_GRANT_MILESTONE@v1: Milestone grants with delivery/support risk and attested-boundary funding without relicensing.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+compose:
+  - Partnership.Mediabunny.AttestedBoundary@v1
+  - Experience.Novella.OpenSourceStrategyReview@v1
+steps:
+  - agent_id: application
+    order: 1
+    skill: attestedboundary
+    config:
+      book_id: COVALENCE_OSS_GRANT_MILESTONE@v1
+    expected_output: "OSS.Partner.AttestedBoundary@v1 completed"
+tags: ["covalence", "playbook"]

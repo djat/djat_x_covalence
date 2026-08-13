@@ -1,0 +1,6 @@
+fixture_id: NT-7
+book_id: COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+asserts: Primary domain pathway failure case
+expect: failure case
+inherits: applications/_shared/fixtures/NT-7.yaml
+pathway: CapTable.JV.Create@v1

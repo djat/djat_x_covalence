@@ -1,0 +1,536 @@
+{
+  "blocks": [
+    {
+      "block_id": "0e41ec8c-fc82-4061-85d5-aca93d98664c",
+      "text": "High Level Design Goals and System Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "723f1af4-acba-4ba2-b942-32635b303fb4",
+      "text": "Selection of smart contracts toolkit",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f960d816-95df-4651-b8f3-13d0d20884f1",
+      "text": "Greathan Toolbox",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "648dfeea-f020-4f2b-9957-b82457647f69",
+      "text": "Systems of private equity",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9efeff39-3688-40d9-af14-d816280cf781",
+      "text": "Plural tech",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "40db2a1c-9d1b-4671-bc36-2a13868d5d0c",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "40db2a1c-9d1b-4671-bc36-2a13868d5d0c",
+      "text": "Events tracker",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "9e23569a-3d35-42f1-b3f6-169b090636b7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4f182ebe-5f31-4402-b820-97699dcdda55",
+      "text": "Foresight AI for institution building",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13d7980b-680a-487b-b9a7-fd46bd2b7582",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 300,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "b2ac4504-5f08-4f60-a7dc-7be451378e61",
+      "text": "Boundaries workshop",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 313,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f1c1897f-feeb-4dcf-a041-80a133435184",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 353,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "0e720b5e-581b-45cf-8f7c-089c98478ab1",
+      "text": "RadicalXChange workshop",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 366,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cf6a9ee1-0cba-42c1-8e87-6813f3d6c7bc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 406,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "6972bb9b-9b26-4e21-a6d1-02eae8b07bcf",
+      "text": "ICML - workshop application",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 419,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "04a68d30-83e4-4942-9abf-dfb8d713492f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 459,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "64a4ae95-60a3-43b1-8ef0-425d4f029e88",
+      "text": "open (Jan 31)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 472,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1d4b17ee-cd00-4538-b19e-103146f22e1f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 512,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "b7e21450-e360-4889-b20d-1e550b2d5384",
+      "text": "due (Feb 15)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 525,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4af42afe-be4f-43bd-8b74-85002fc74d39",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 565,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "3569eab6-76f4-4bf9-bedd-29d970d8565c",
+      "text": "ICML - conf",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 578,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4e45fb0a-91aa-49a3-a1cf-94aa0f22132a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 618,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "de5c1e97-5c30-4b88-94f9-453e103673c5",
+      "text": "Mission Control's \"Leaders in Responsible AI Summit\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 631,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fa9c9faa-db39-4ae8-969f-d6eb3485194a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 671,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "02cef332-3edb-4211-bd0c-e112b3dc4796",
+      "text": "AITP",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 684,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f6f89d3a-495e-4909-b933-567fc78ede3a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 724,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "4ca6575b-4ff8-4ba1-8147-5f74d13b258c",
+      "text": "NeurIPS",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 737,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1ca62dd2-9adf-4272-809b-e4823037dc09",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 777,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "0f196906-e49b-45ec-baef-53d33d9ab40f",
+      "text": "MFANS",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 790,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0b05af9a-b7ec-4d69-9ff5-9b912f9e5d57",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 830,
+        "width": 720,
+        "height": 13
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/High-Level-Design-Goals-and-System-Overview-0e41ec8cfc82406185d5aca93d98664c?pvs=28",
+    "/p/covalenceteam/723f1af4acba4ba2b94232635b303fb4?v=dc21eaa394b14e5881f546fb5b368c07&pvs=28",
+    "/p/covalenceteam/Greathan-Toolbox-f960d81695df4651b8f313d0d20884f1?pvs=28",
+    "/p/covalenceteam/Systems-of-private-equity-648dfeeaf0204f2b9957b82457647f69?pvs=28",
+    "/p/covalenceteam/Plural-tech-9efeff39368840d9af14d816280cf781?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18"
+  ]
+}

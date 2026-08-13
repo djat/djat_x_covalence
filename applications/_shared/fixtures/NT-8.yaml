@@ -1,0 +1,5 @@
+fixture_id: NT-8
+asserts: Waterfall or allocation digest is deterministic
+expect: pass
+inherited_by: all child books
+pathway: Covalence.CoTable.Waterfall.Project@v1

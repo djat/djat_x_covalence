@@ -1,0 +1,26 @@
+# pathway: OSS.Endowment.Draw@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: OSS
+subdomain: Endowment
+action: Draw
+version: 1
+display_name: "OSS Endowment Draw"
+description: |
+  Domain pathway for COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1: Critical library endowment weighted by bus-factor, patch KL surprise, and support risk.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+steps:
+  - agent_id: application
+    order: 1
+    skill: draw
+    config:
+      book_id: COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1
+    expected_output: "OSS.Endowment.Draw@v1 completed"
+tags: ["covalence", "playbook"]

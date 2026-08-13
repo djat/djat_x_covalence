@@ -1,0 +1,27 @@
+domain: Covalence
+subdomain: Portal
+action: PrizesFlow
+version: 1
+channel: djat-covalence-20260812-session
+display_name: "Rebuild Prizes UX as a first-class portal tab"
+autonomy_band: A2
+boundary_class: synthesis
+
+description: >
+  Prizes tab after Fabric. Data from prizes-briefing.json. Loop: Open,
+  Seal inputs, Value, Plug strategy, Pay. Subtabs: flow, contracts,
+  compose, inventory. Does not claim a live FHE evaluation.
+
+steps:
+  - agent_id: prizes_ux
+    order: 1
+    skill: write_prizes_briefing
+  - agent_id: prizes_ux
+    order: 2
+    skill: render_prizes_pane
+
+output_contract:
+  prizes_briefing_json: string
+  tab_id: string
+
+tags: [covalence, prizes, portal, fhe]

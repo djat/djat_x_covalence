@@ -1,0 +1,5 @@
+fixture_id: NT-1
+asserts: Login / session
+expect: pass
+inherited_by: all child books
+pathway: Covalence.Identity.Login@v1

@@ -1,0 +1,35 @@
+domain: Covalence
+subdomain: Portal
+action: ConsolidateNav
+version: 1
+channel: djat-covalence-20260812-session
+display_name: "Consolidate portal information architecture"
+autonomy_band: A2
+boundary_class: deterministic
+
+description: >
+  Reduce top-tab sprawl. First pass grouped Graph and Bundle. Second
+  pass dropped Graph: CCDP and Mechanisms as first-class tabs;
+  References and Map moved under History Bundle. Hash aliases preserved.
+
+steps:
+  - agent_id: portal_ia
+    order: 1
+    skill: group_graph_and_bundle
+  - agent_id: portal_ia
+    order: 2
+    skill: split_graph_restore_ccdp_mechanisms
+    config:
+      history_bundle_subs: [deck, assets, stakeholders, notion, code, references, map]
+  - agent_id: portal_ia
+    order: 3
+    skill: route_asset_clicks
+    config:
+      notion_archive_goes_to: notion
+      prizes_title_goes_to: prizes
+
+output_contract:
+  top_tabs: list
+  hash_aliases: object
+
+tags: [covalence, portal, ia]

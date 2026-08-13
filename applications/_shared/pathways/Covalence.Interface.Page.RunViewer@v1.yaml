@@ -1,0 +1,23 @@
+# pathway: Covalence.Interface.Page.RunViewer@v1
+# bound_agents: [session, application]
+# requires_appendix_F: [session, application]
+# narrative_anchor: chapter:4
+
+domain: Covalence
+subdomain: Interface.Page
+action: RunViewer
+version: 1
+display_name: "Pathway run viewer"
+description: |
+  Replay a PathwayRun from the ledger.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  run_id: string
+steps:
+  - agent_id: application
+    order: 1
+    skill: render_page
+    config:
+      route: /runs/:id
+tags: ["covalence", "playbook"]

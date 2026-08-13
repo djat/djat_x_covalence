@@ -1,0 +1,36 @@
+# pathway: Covalence.Build.Orchestration.Root@v1
+# bound_agents: [pathway, test_runner, application]
+# requires_appendix_F: [pathway, test_runner, application]
+# narrative_anchor: chapter:14
+
+domain: Covalence
+subdomain: Build.Orchestration
+action: Root
+version: 1
+display_name: "Build orchestration root"
+description: |
+  Bootstrap → tests → conformance → sign manifest → VARIATIONS.md.
+autonomy_band: A2
+boundary_class: deterministic
+steps:
+  - agent_id: pathway
+    order: 1
+    skill: invoke
+    config:
+      template: Covalence.Test.Backend.Suite@v1
+  - agent_id: pathway
+    order: 2
+    skill: invoke
+    config:
+      template: Covalence.Test.Frontend.Suite@v1
+  - agent_id: pathway
+    order: 3
+    skill: invoke
+    config:
+      template: Covalence.Test.Conformance.Suite@v1
+  - agent_id: application
+    order: 4
+    skill: sign_build_manifest
+    config:
+      manifest_path: artifacts/build-manifest.yaml
+tags: ["covalence", "playbook"]

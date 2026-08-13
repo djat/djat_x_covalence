@@ -1,0 +1,602 @@
+{
+  "blocks": [
+    {
+      "block_id": "b7513bd7-35b6-4567-b40d-baa0398b20b1",
+      "text": "Valence",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "863a51de-4c15-482c-a6b8-ab6e147b9180",
+      "text": "Mutual credit",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "987d1cad-a936-4aa7-bce2-ca3648c4a220",
+      "text": "Market Design Lessons for ‘Safety First’ Institutional Engineering",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "12af1752-69f9-48c9-9d14-e9fd8b482ac3",
+      "text": "Sardex",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15390bd1-bef8-4301-92f4-77045f8d22b6",
+      "text": "Contract theory",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b7513bd7-35b6-4567-b40d-baa0398b20b1",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b7513bd7-35b6-4567-b40d-baa0398b20b1",
+      "text": "Valence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "57c68295-0ab2-443d-9879-0423600eeb91",
+      "text": "Valence enables long-term alignment among internet-native institutions.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3f969046-cdc9-4574-9690-23c2f4643ed3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "67982b7f-362b-4232-b2c9-9cb724e03d45",
+      "text": "https://www.valence.zone/",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 300,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "83f0686a-f740-4f65-b57d-086dac5623b3",
+      "text": "https://x.com/ValenceZone",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 335,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "260a4f6e-14b3-4590-8e87-9efa8e0ca92c",
+      "text": "https://github.com/timewave-computer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 365,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "cccfcc86-8f92-4a89-91fa-5e503b726be5",
+      "text": "https://www.valence.zone/blog",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 395,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "99e6bd79-cb03-4c96-bd12-6d54183494ef",
+      "text": "https://www.valence.zone/covenants",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 425,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "64e72f2b-9d39-4b48-aacc-148b0542da11",
+      "text": "https://www.valence.zone/rebalancer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 455,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2bbc1b99-9eed-4802-be0b-0e725f760d7a",
+      "text": "https://github.com/timewave-computer/covenants",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 485,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a632cfe7-190e-44e4-9f40-cb1b2a9562b8",
+      "text": "https://github.com/timewave-computer/orbital",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 515,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0c150b4f-737a-40a6-9b70-a449c16f45a1",
+      "text": "https://github.com/timewave-computer/auction-arbitrage-bot",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 545,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "f6980cb1-1ead-4694-977f-299c3b4b9265",
+      "text": "Interchain Guild",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 580,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "c3107205-1186-43ec-9165-79967a7523f2",
+      "text": "Free and open source software is the foundation of crypto-native institutions. Valence develops the Interchain Guild to support essential public goods infrastructure.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 647.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "96f7872a-bd5b-4c04-bc91-2d634466ce4c",
+      "text": "Covenants",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 711.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "ba602121-715f-4f1c-bf05-a6f2ec433714",
+      "text": "Covenants enable trust-minimized agreements between crypto-native organizations. Use Covenants to lend protocol-owned assets to other protocols for a fee or create protocol-to-protocol liquidity sharing agreements. Covenants improve execution quality and strengthen economic integration between token communities.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 778.390625,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "800af14d-4bcb-4d5f-a778-ed833d202fbc",
+      "text": "Create a Covenant",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 890.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "adbd2238-6465-41f2-bcc3-24cdeec0c971",
+      "text": "Rebalancer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 930.390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "88d83ce3-fb8c-4cb0-ac80-c3ff7c4128e6",
+      "text": "The Rebalancer enables automated balance sheet and treasury management. Use the Rebalancer to efficiently convert tokens for scheduled payments or manage your digital organization’s asset portfolio. The Rebalancer is custom-built to address the needs of blockchains, protocols, and decentralized autonomous organizations.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 997.5859375,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "9cf585c7-bb6a-43fd-a146-34ffb9775af9",
+      "text": "Introducing Valence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1109.5859375,
+        "width": 720,
+        "height": 79
+      }
+    },
+    {
+      "block_id": "e98bf7d8-f791-4c2d-8d4d-3774399b8cdd",
+      "text": "By Timewave",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1188.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "178e64a9-ba47-4661-9042-54ebabc97a4c",
+      "text": "This image couldn’t be found.\nLearn more\nwww.valence.zone (Error 404)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1228.5859375,
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "block_id": "2b425ff0-a2d7-4a10-95d3-41421b6b2adc",
+      "text": "Crypto is the medium through which society will produce the next generation of digital institutions. Valence's purpose is to maximize long-term, permissionless collaboration by empowering these new institutions.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1948.5859375,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "8ad7fb2b-5ca8-4539-9751-4ebb316c903f",
+      "text": "Digitization, by its nature, is a reduction of fidelity. Reduction is simultaneously a strength and a limitation of digital institutions. Simplicity engenders robustness, while constrained expression also bounds the institutional behavior that protocols can model.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2036.5859375,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "f91cfc66-c4ae-4210-a7ef-e6ebebbfdac4",
+      "text": "For this reason, digital institutions should be specifically designed to account for the context of their constituents in order to represent their local interests. Scale is then a matter of increasing the capacity for protocols to coordinate around shared goals and build institutional power from the bottom up.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2124.5859375,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "6e76ff12-389c-44e0-95a7-2a52725e9e67",
+      "text": "Today, bridges are designed to facilitate the permissionless transport of messages or security among protocols. Valence is a new kind of symbolic bridge, a tool that enables the free flow of economic and political capital toward shared ends. Long-term, permissionless collaboration begins with the will to trust. Credit is unique in its power to build trust over time—and so Valence takes its first step with protocol-to-protocol lending.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2236.5859375,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "3441b2e7-eeab-4e8f-aad2-cd9271ce5073",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2372.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "184a606c-9078-4b30-8982-1d910e07846e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2412.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e236828d-8d34-411d-ae79-58accd715439",
+      "text": "https://x.com/TimewaveLabs/status/1806348896026980823",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2452.5859375,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Valence-b7513bd735b64567b40dbaa0398b20b1?pvs=28",
+    "/p/covalenceteam/Mutual-credit-863a51de4c15482ca6b8ab6e147b9180?pvs=28",
+    "/p/covalenceteam/Market-Design-Lessons-for-Safety-First-Institutional-Engineering-987d1cada9364aa7bce2ca3648c4a220?pvs=28",
+    "/p/covalenceteam/Sardex-12af175269f948c99d14e9fd8b482ac3?pvs=28",
+    "/p/covalenceteam/Contract-theory-15390bd1bef8430192f477045f8d22b6?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "https://www.valence.zone/",
+    "https://x.com/ValenceZone",
+    "https://github.com/timewave-computer",
+    "https://www.valence.zone/blog",
+    "https://www.valence.zone/covenants",
+    "https://www.valence.zone/rebalancer",
+    "https://github.com/timewave-computer/covenants",
+    "https://github.com/timewave-computer/orbital",
+    "https://github.com/timewave-computer/auction-arbitrage-bot",
+    "https://www.notion.com/help/images-files-and-media",
+    "https://x.com/TimewaveLabs/status/1806348896026980823"
+  ]
+}

@@ -1,0 +1,41 @@
+schema: covalence-prizes-inventory/1.0
+generated_at: "2026-08-12T17:29:08Z"
+repos:
+  standalone:
+    path: "/Users/djathomson/Projects/Covalence/covalence-prizes"
+    git_head: "24fe1451bc28cb4855d66ee37cc07255a2b06545"
+    remote: https://github.com/CovalenceNetwork/covalence-prizes
+    canonical: true
+  artlery_vendored:
+    path: "/Users/djathomson/Projects/djat_x_artlery/Covalence/covalence-prizes"
+    git_head: "092d8d79a4425a9afea125f30db235ac165cd6d2"
+any_diverged: false
+contracts:
+  - path: "contracts/strategies/LinearAllocationStrategyFHE.sol"
+    standalone_sha256: "e261e28eb1cc1ad860c31389b689d9a7fae669b277c21fd5c39b7bedfeba3c3c"
+    artlery_sha256: "e261e28eb1cc1ad860c31389b689d9a7fae669b277c21fd5c39b7bedfeba3c3c"
+    diverged: false
+  - path: "contracts/strategies/LinearAllocationStrategy.sol"
+    standalone_sha256: "7e7da0ad653adb9fe46d3fdfebdecb704f16108245d9e6cbb3b38adc7c9f2c6d"
+    artlery_sha256: "7e7da0ad653adb9fe46d3fdfebdecb704f16108245d9e6cbb3b38adc7c9f2c6d"
+    diverged: false
+  - path: "contracts/interfaces/IAllocationStrategyFHE.sol"
+    standalone_sha256: "eb05199ca9a002ec90a48d63230fbd1015e1a2fc73d6b37123ac4cab4cfbbcff"
+    artlery_sha256: "eb05199ca9a002ec90a48d63230fbd1015e1a2fc73d6b37123ac4cab4cfbbcff"
+    diverged: false
+  - path: "contracts/StrategyRegistry.sol"
+    standalone_sha256: "fda433e756fd7f5d0ec2fd722e51fe19d917c7d1f12395c3ee998841bd9f2db0"
+    artlery_sha256: "fda433e756fd7f5d0ec2fd722e51fe19d917c7d1f12395c3ee998841bd9f2db0"
+    diverged: false
+  - path: "contracts/PrizeManager.sol"
+    standalone_sha256: "b8cc60e483c67b5893c9970d839b771d3628e628de8e11ac3f89e91f6a70719b"
+    artlery_sha256: "b8cc60e483c67b5893c9970d839b771d3628e628de8e11ac3f89e91f6a70719b"
+    diverged: false
+  - path: "contracts/PrizeContract.sol"
+    standalone_sha256: "eb00487923f6a4174f2113647b8f79799dd9fcabc2b8e237d6160a1a1b50c9a0"
+    artlery_sha256: "eb00487923f6a4174f2113647b8f79799dd9fcabc2b8e237d6160a1a1b50c9a0"
+    diverged: false
+  - path: "contracts/PrizeContractFHE.sol"
+    standalone_sha256: "401f4e7d1cd51e7bc668fba49c87c89a7063b253ba035a64825535f8ad159b38"
+    artlery_sha256: "401f4e7d1cd51e7bc668fba49c87c89a7063b253ba035a64825535f8ad159b38"
+    diverged: false

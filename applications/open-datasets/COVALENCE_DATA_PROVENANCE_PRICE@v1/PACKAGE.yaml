@@ -1,0 +1,15 @@
+package_version: '1.0'
+package_id: covalence_data_provenance_price-v1
+book_id: COVALENCE_DATA_PROVENANCE_PRICE@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+channel: djat-covalence-usecase-playbooks-20260812
+conformance_target_default: S
+playbook: APPLICATION_PLAYBOOK.md
+pathways_index: pathways-index.yaml
+mechanism_slugs:
+- research-object
+- hashed-data
+- verifiable-credential
+- impact-certificate
+- royalty
+compose_recipe: retroactive-dataset-royalty

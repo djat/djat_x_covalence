@@ -1,0 +1,26 @@
+# pathway: Fund.Close.Commitments@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: Fund
+subdomain: Close
+action: Commitments
+version: 1
+display_name: "Fund Close Commitments"
+description: |
+  Domain pathway for COVALENCE_FUND_GP_NAV@v1: Venture fund commitments, management fee, carry waterfall, SPV stack, ecosystem-index overlay.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+steps:
+  - agent_id: application
+    order: 1
+    skill: commitments
+    config:
+      book_id: COVALENCE_FUND_GP_NAV@v1
+    expected_output: "Fund.Close.Commitments@v1 completed"
+tags: ["covalence", "playbook"]

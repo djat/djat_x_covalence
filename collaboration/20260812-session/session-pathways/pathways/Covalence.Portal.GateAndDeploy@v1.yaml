@@ -1,0 +1,38 @@
+domain: Covalence
+subdomain: Portal
+action: GateAndDeploy
+version: 1
+channel: djat-covalence-20260812-session
+display_name: "Password gate and Cloudflare Pages deploy"
+autonomy_band: A0
+boundary_class: boundary-crossing
+
+description: >
+  Password landing on Cloudflare Pages free tier. Gate cookie cov_gate.
+  SHA-256 of the password lives in Pages Functions middleware only.
+  Pack dist from the collaboration bundle plus applications/. Deploy
+  project covalence-ecosystem-portal.
+
+honesty:
+  - "Free-tier Pages, not a TEE, not an identity provider."
+  - "OAuth for wrangler is stored in the operator machine wrangler config, not in this repo."
+
+input_contract:
+  project_name: string
+output_contract:
+  pages_url: string
+  pass_sha256: string
+
+steps:
+  - agent_id: pages_gate
+    order: 1
+    skill: write_landing_and_middleware
+  - agent_id: pages_gate
+    order: 2
+    skill: pack_dist
+  - agent_id: pages_gate
+    order: 3
+    skill: wrangler_pages_deploy
+    boundary_class: boundary-crossing
+
+tags: [covalence, portal, cloudflare, gate]

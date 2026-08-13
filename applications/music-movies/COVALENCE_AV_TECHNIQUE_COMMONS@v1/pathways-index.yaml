@@ -1,0 +1,17 @@
+package: COVALENCE_AV_TECHNIQUE_COMMONS@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- AV.Technique.Register@v1
+- AV.Technique.ComposeMeta@v1
+- AV.Commons.Promote@v1
+- AV.Audience.Fingerprint@v1
+- AV.Consent.ExportTier@v1
+- AV.CCDP.TechniqueSurprise@v1
+- AV.Split.Sheet@v1
+- AV.Payout.Project@v1
+compose_external:
+- Editorial.Technique.Register@v1
+- Editorial.MetaTechnique.Compose@v1
+- Editorial.Commons.PromoteToCanon@v1
+- Editorial.Dataset.ConsentAggregate@v1
+- Audience.Analytics.FingerprintTechnique@v1

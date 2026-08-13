@@ -1,0 +1,6 @@
+fixture_id: NT-2
+book_id: COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+asserts: Workbench loads domain object
+expect: pass
+inherits: applications/_shared/fixtures/NT-2.yaml
+pathway: Covalence.Interface.Page.Workbench@v1

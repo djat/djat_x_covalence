@@ -1,0 +1,15 @@
+package_version: '1.0'
+package_id: covalence_captable_ecosystem_jv-v1
+book_id: COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+channel: djat-covalence-usecase-playbooks-20260812
+conformance_target_default: S
+playbook: APPLICATION_PLAYBOOK.md
+pathways_index: pathways-index.yaml
+mechanism_slugs:
+- splitter
+- multi-chamber-governance
+- quorum
+- web-of-trust
+- hashed-data
+compose_recipe: multi-entity-table-no-merge

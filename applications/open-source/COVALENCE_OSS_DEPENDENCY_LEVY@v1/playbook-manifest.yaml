@@ -1,0 +1,51 @@
+manifest_version: '1.0'
+playbook_id: COVALENCE_OSS_DEPENDENCY_LEVY@v1
+display_name: COVALENCE_OSS_DEPENDENCY_LEVY@v1
+user_type: Downstream product company
+category: open-source
+conformance_target: S
+thesis: SaaS pays a levy across the transitive graph weighted by usage and support
+  risk.
+mechanism_slugs:
+- usage-based-revenue-share
+- splitter
+- transaction-fee
+- allow-block-list
+compose_recipe: sbom-levy
+sdg_nodes:
+- collaborative_ownership
+- fhe_valuation
+- allocation_strategies
+stacks:
+- name: python-cyclonedx
+  note: Python + CycloneDX SBOM
+- name: node-spdx-cotable
+  note: Node + SPDX + CoTable
+- name: fhe-usage-telemetry
+  note: FHE so usage telemetry stays sealed while levy weights publish
+experimental_stack:
+  name: in-toto-slsa-aqua
+  note: in-toto / SLSA attestations as AquaTree leaves
+chapters:
+- id: home
+  title: Home
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Home@v1
+- id: workbench
+  title: Workbench
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Workbench@v1
+- id: mechanisms
+  title: Mechanisms
+  mode: NORMATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Mechanisms@v1
+  - Covalence.Mechanism.Search@v1
+  - Covalence.Mechanism.Compose@v1
+- id: runs
+  title: Run viewer
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.RunViewer@v1

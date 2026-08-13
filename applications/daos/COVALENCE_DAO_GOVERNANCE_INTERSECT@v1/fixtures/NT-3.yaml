@@ -1,0 +1,12 @@
+fixture_id: NT-3
+book_id: COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+asserts: Mechanisms search returns bound slugs
+expect: every bound slug is a hit
+inherits: applications/_shared/fixtures/NT-3.yaml
+pathway: Covalence.Mechanism.Search@v1
+bound_slugs:
+- one-token-one-vote
+- conviction-voting
+- quadratic-voting
+- multi-chamber-governance
+- veto

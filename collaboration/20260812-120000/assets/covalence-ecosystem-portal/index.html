@@ -1,0 +1,2848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Covalence Ecosystem Portal: SDG & Hypergraph</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<style>
+:root {
+  --primary: rgb(30, 64, 175);
+  --primary-d: rgb(30, 58, 138);
+  --accent: rgb(109, 40, 217);
+  --ink: rgb(16, 16, 16);
+  --ink2: rgba(16, 16, 16, 0.72);
+  --muted: rgba(16, 16, 16, 0.55);
+  --paper: rgb(255, 255, 255);
+  --wash: rgb(248, 250, 252);
+  --panel: rgb(255, 255, 255);
+  --line: rgba(16, 16, 16, 0.1);
+  --gold: #c7923a;
+  --sans: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", monospace;
+  --shadow: 0 12px 40px rgba(30, 64, 175, 0.08);
+  --radius: 12px;
+}
+[data-theme="dark"] {
+  --ink: rgb(229, 236, 246);
+  --ink2: rgba(229, 236, 246, 0.78);
+  --muted: rgba(229, 236, 246, 0.55);
+  --paper: rgb(3, 6, 32);
+  --wash: rgb(8, 12, 40);
+  --panel: rgb(12, 16, 48);
+  --line: rgba(229, 236, 246, 0.12);
+  --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+body { background: linear-gradient(180deg, var(--paper), var(--wash)); }
+#app { display: grid; grid-template-rows: auto auto auto 1fr; height: 100%; min-height: 100vh; min-height: 100dvh; }
+
+/* Header */
+header {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  min-height: 72px; padding: 1rem 1.5rem; border-bottom: 1px solid var(--line);
+  background: var(--panel); flex-shrink: 0;
+}
+.brand {
+  display: flex; align-items: center; gap: 1rem; min-width: 0; flex-shrink: 0;
+}
+.brand-logo {
+  flex-shrink: 0; width: 52px; height: 52px; display: flex; align-items: center; justify-content: center;
+  background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 8px;
+  box-shadow: 0 2px 8px rgba(30, 64, 175, 0.1);
+}
+[data-theme="dark"] .brand-logo { background: rgb(255, 255, 255); }
+.brand-logo img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block; }
+.brand-text {
+  font-family: var(--sans); font-size: 1.25rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em;
+  min-width: 0; color: var(--ink);
+}
+.brand-text small {
+  display: block; font-family: var(--sans); font-size: 0.68rem; font-weight: 500; color: var(--muted);
+  letter-spacing: 0.04em; text-transform: uppercase; margin-top: 0.35rem; line-height: 1.3;
+}
+.header-actions { display: flex; gap: 0.5rem; align-items: center; flex-shrink: 0; }
+.badge { font-size: 0.68rem; letter-spacing: 0.05em; text-transform: uppercase; padding: 0.25rem 0.6rem; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); background: var(--wash); }
+.badge.live { border-color: var(--primary); color: var(--primary); }
+.icon-btn { border: 1px solid var(--line); background: var(--wash); color: var(--ink2); width: 34px; height: 34px; border-radius: 8px; cursor: pointer; font-size: 1rem; }
+
+/* Tab bar */
+#tabs {
+  display: flex; gap: 0.25rem; padding: 0.5rem 1.5rem; overflow-x: auto;
+  border-bottom: 1px solid var(--line); background: var(--panel);
+}
+#tabs button {
+  border: 0; background: transparent; font: inherit; font-size: 0.85rem; font-weight: 500;
+  color: var(--muted); padding: 0.5rem 1rem; cursor: pointer; border-radius: 8px; white-space: nowrap;
+}
+#tabs button:hover { color: var(--ink); background: rgba(30, 64, 175, 0.06); }
+#tabs button.active { color: var(--primary); background: rgba(30, 64, 175, 0.1); }
+#subtabs {
+  display: none; gap: 0.25rem; padding: 0.35rem 1.5rem 0.45rem; overflow-x: auto;
+  border-bottom: 1px solid var(--line); background: var(--wash);
+}
+#subtabs.show { display: flex; }
+#subtabs button {
+  border: 0; background: transparent; font: inherit; font-size: 0.8rem; font-weight: 500;
+  color: var(--muted); padding: 0.35rem 0.85rem; cursor: pointer; border-radius: 8px; white-space: nowrap;
+}
+#subtabs button:hover { color: var(--ink); background: rgba(30, 64, 175, 0.06); }
+#subtabs button.active { color: var(--primary); background: var(--panel); border: 1px solid var(--line); }
+
+/* Main panes */
+main { min-height: 0; overflow: hidden; flex: 1; display: flex; flex-direction: column; }
+.pane { display: none; flex: 1; min-height: 0; overflow: auto; }
+.pane.active { display: block; }
+.pane-inner { max-width: 1400px; margin: 0 auto; padding: 1.5rem; }
+#pane-deck.active { display: flex; flex-direction: column; overflow: hidden; }
+#pane-deck .pane-inner {
+  flex: 1; min-height: 0; max-width: none; width: 100%;
+  padding: 0.55rem 1rem 0.45rem; display: flex; flex-direction: column; gap: 0.4rem;
+}
+
+#load-banner {
+  display: none; margin: 0; padding: 0.75rem 1.5rem; background: #fef3cd; color: #664d03;
+  border-bottom: 1px solid #ffc107; font-size: 0.85rem;
+}
+#load-banner.show { display: block; }
+#load-error {
+  display: none; padding: 2rem; text-align: center; color: var(--muted);
+}
+#load-error.show { display: block; }
+
+/* Overview */
+.hero { display: grid; grid-template-columns: 1fr 280px; gap: 2rem; align-items: start; margin-bottom: 2rem; }
+.hero h1 { font-family: var(--sans); font-size: 2.4rem; font-weight: 700; line-height: 1.15; margin: 0 0 1rem; letter-spacing: -0.02em; }
+.hero .lede, .lede { font-size: 1.05rem; color: var(--ink2); line-height: 1.55; max-width: 68ch; }
+.hero .lede + .lede { margin-top: 0.85rem; }
+.persona { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); }
+.hero-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; box-shadow: var(--shadow); text-align: center; }
+.hero-card .logo-wrap {
+  background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 1rem; margin-bottom: 0.75rem;
+  box-shadow: 0 2px 12px rgba(30, 64, 175, 0.08);
+}
+.hero-card .logo-wrap img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+.stat-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.75rem; margin-bottom: 1.15rem; }
+.stat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.75rem 1rem; }
+.stat strong { display: block; font-family: var(--sans); font-size: 1.55rem; font-weight: 700; color: var(--primary); }
+.stat span { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.feature { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; transition: transform 0.15s, box-shadow 0.15s; }
+.feature:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.feature .icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2.5rem; height: 2.5rem; border-radius: 999px; background: var(--primary); color: #fff;
+  font-size: 1rem; margin-bottom: 0.75rem;
+}
+.feature h3 { margin: 0 0 0.35rem; font-size: 0.95rem; font-weight: 600; }
+.feature p { margin: 0; font-size: 0.85rem; color: var(--ink2); line-height: 1.45; }
+.use-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
+.use-case {
+  display: block; text-decoration: none; color: inherit; cursor: pointer;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem;
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+a.use-case:hover, button.use-case:hover {
+  transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--primary);
+}
+.use-case h3 { margin: 0 0 0.35rem; font-size: 0.95rem; font-weight: 600; color: var(--primary); }
+.use-case p { margin: 0; font-size: 0.85rem; color: var(--ink2); line-height: 1.45; }
+.use-case .open-hint { display: block; margin-top: 0.75rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--primary); }
+.crumb { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; font-size: 0.8rem; color: var(--muted); margin-bottom: 0.45rem; }
+.crumb a { color: var(--primary); text-decoration: none; font-weight: 600; }
+.crumb a:hover { text-decoration: underline; }
+.crumb span.sep { color: var(--line); }
+.book-card {
+  display: block; text-decoration: none; color: inherit; cursor: pointer;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.35rem;
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+.book-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--primary); }
+.book-card .persona { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.35rem; }
+.book-card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; font-weight: 650; letter-spacing: -0.01em; }
+.book-card .thesis { margin: 0 0 0.75rem; font-size: 0.88rem; color: var(--ink2); line-height: 1.5; }
+.book-card .book-id { font-family: var(--mono); font-size: 0.7rem; color: var(--muted); word-break: break-all; }
+.chip-row { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.65rem; }
+.chip {
+  display: inline-block; font-size: 0.72rem; padding: 0.2rem 0.5rem; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--wash); color: var(--ink2); text-decoration: none;
+}
+a.chip:hover { border-color: var(--primary); color: var(--primary); }
+.chip.accent { border-color: rgba(109, 40, 217, 0.35); color: var(--accent); }
+.stack-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin-top: 0.75rem; }
+.stack-card { background: var(--wash); border: 1px solid var(--line); border-radius: 10px; padding: 0.85rem 1rem; }
+.stack-card .k { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.stack-card h4 { margin: 0.2rem 0 0.3rem; font-size: 0.9rem; font-family: var(--mono); font-weight: 500; }
+.stack-card p { margin: 0; font-size: 0.8rem; color: var(--ink2); line-height: 1.4; }
+.stack-card.exp { border-color: var(--gold); }
+.path-list { margin: 0.5rem 0 0; padding: 0; list-style: none; }
+.path-list li { font-family: var(--mono); font-size: 0.78rem; padding: 0.35rem 0; border-bottom: 1px solid var(--line); color: var(--ink2); }
+.pb-split { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1.25rem; margin-top: 1.25rem; }
+.pb-block { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.2rem; }
+.pb-block h3 { margin: 0 0 0.5rem; font-size: 0.95rem; }
+.stat a { color: inherit; text-decoration: none; }
+.stat a:hover strong { text-decoration: underline; }
+.md-body { font-size: 0.92rem; line-height: 1.6; color: var(--ink2); max-width: 74ch; }
+.md-body h1, .md-body h2, .md-body h3, .md-body h4 { color: var(--ink); margin: 1.35rem 0 0.45rem; line-height: 1.3; }
+.md-body h1 { font-size: 1.28rem; font-weight: 650; }
+.md-body h2 { font-size: 1.08rem; font-weight: 650; padding-bottom: 0.25rem; border-bottom: 1px solid var(--line); }
+.md-body h3 { font-size: 0.98rem; font-weight: 600; }
+.md-body h4 { font-size: 0.9rem; font-weight: 600; }
+.md-body h1:first-child { margin-top: 0.35rem; }
+.md-body p { margin: 0 0 0.8rem; }
+.md-body ul, .md-body ol { margin: 0 0 0.9rem; padding-left: 1.3rem; }
+.md-body li { margin: 0.22rem 0; }
+.md-body li::marker { color: var(--muted); }
+.md-body pre {
+  background: var(--wash); border: 1px solid var(--line); border-radius: 8px;
+  padding: 0.85rem 1rem; overflow-x: auto; margin: 0 0 1rem;
+  font-family: var(--mono); font-size: 0.78rem; line-height: 1.5;
+}
+.md-body code {
+  font-family: var(--mono); font-size: 0.84em;
+  background: var(--wash); padding: 0.08em 0.32em; border-radius: 4px;
+}
+.md-body pre code { background: none; padding: 0; font-size: inherit; }
+.md-body blockquote {
+  margin: 0 0 1rem; padding: 0.45rem 0 0.45rem 1rem;
+  border-left: 3px solid var(--primary); color: var(--ink); font-size: 1.02rem;
+}
+.md-body hr { border: 0; border-top: 1px solid var(--line); margin: 1.25rem 0; }
+.md-body table { margin: 0 0 1rem; font-size: 0.85rem; }
+.md-body a { color: var(--primary); }
+.md-body .md-ref { font-family: var(--mono); font-size: 0.84em; color: var(--ink); }
+.md-panel summary { cursor: pointer; font-weight: 650; }
+.md-panel .md-source { margin: 0.65rem 0 1rem; }
+.origin-block {
+  margin-top: 2rem; padding: 1.5rem; border-radius: var(--radius);
+  border: 1px solid var(--line); background: linear-gradient(135deg, rgba(30,64,175,0.06), rgba(109,40,217,0.06));
+}
+.origin-block h3 { margin: 0 0 0.5rem; font-size: 1.1rem; font-weight: 700; color: var(--accent); }
+.origin-block p { margin: 0; font-size: 0.9rem; color: var(--ink2); line-height: 1.55; max-width: 72ch; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; }
+.step { border-left: 3px solid var(--primary); padding-left: 1rem; }
+.step-num { font-size: 0.68rem; color: var(--primary); font-weight: 600; letter-spacing: 0.06em; }
+.step h3 { font-family: var(--sans); font-weight: 600; margin: 0.25rem 0; font-size: 0.95rem; }
+.step p { font-size: 0.85rem; color: var(--ink2); margin: 0; line-height: 1.45; }
+
+/* Hypergraph layout */
+.graph-layout { display: grid; grid-template-columns: 1fr 340px; gap: 0; height: calc(100vh - 120px); min-height: 500px; }
+#app.has-subtabs .graph-layout { height: calc(100vh - 168px); }
+#hypergraph-anchors { border-top: 1px solid var(--line); background: var(--panel); }
+#graph-stage {
+  position: relative; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+  background: var(--wash);
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+[data-theme="dark"] #graph-stage {
+  background-image:
+    linear-gradient(rgba(229, 236, 246, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(229, 236, 246, 0.04) 1px, transparent 1px);
+}
+#graph-svg { width: 100%; height: 100%; display: block; }
+#graph-aside { border-left: 1px solid var(--line); padding: 1.25rem; overflow: auto; background: var(--panel); }
+#graph-aside h2 { font-family: var(--sans); font-weight: 700; font-size: 1.25rem; margin: 0 0 0.5rem; }
+#graph-filters {
+  position: absolute; top: 0.55rem; left: 0.55rem; right: 0.55rem;
+  display: flex; flex-wrap: wrap; gap: 0.28rem; z-index: 2;
+  pointer-events: none;
+}
+#graph-filters button {
+  pointer-events: auto;
+  border: 1px solid var(--line); background: color-mix(in srgb, var(--panel) 88%, transparent);
+  font: inherit; font-size: 0.64rem; padding: 0.16rem 0.42rem;
+  border-radius: 999px; cursor: pointer; color: var(--muted);
+}
+#graph-filters button.on {
+  border-color: var(--line); color: var(--ink2); background: var(--panel);
+}
+.graph-node.selected circle { stroke: var(--ink) !important; stroke-width: 1.75 !important; }
+
+/* Asset grid */
+.toolbar { display: flex; gap: 0.75rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
+.toolbar input, .toolbar select {
+  border: 1px solid var(--line); background: var(--panel); padding: 0.5rem 0.75rem;
+  border-radius: 8px; font: inherit; font-size: 0.88rem; color: var(--ink);
+}
+.toolbar input { flex: 1; min-width: 200px; }
+.asset-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+.asset-card {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1.1rem; cursor: pointer; transition: border-color 0.15s, box-shadow 0.15s;
+}
+.asset-card:hover { border-color: var(--primary); box-shadow: var(--shadow); }
+.asset-card .kind { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); }
+.asset-card h3 { font-family: var(--sans); font-weight: 600; margin: 0.35rem 0; font-size: 1.05rem; }
+.asset-card p { font-size: 0.8rem; color: var(--muted); margin: 0; }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+th, td { text-align: left; padding: 0.5rem 0.65rem; border-bottom: 1px solid var(--line); }
+th { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+tr:hover td { background: rgba(148,104,199,0.04); }
+
+/* Tranche bars */
+.tranche-list { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.5rem; }
+.tranche-row { display: grid; grid-template-columns: 140px 1fr 48px; gap: 0.75rem; align-items: center; font-size: 0.82rem; }
+.tranche-row.wide { grid-template-columns: minmax(140px, 220px) 1fr 48px; }
+.ref-native { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin: 0.75rem 0 1.25rem; }
+.tranche-bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+.tranche-bar fill { display: block; height: 100%; background: linear-gradient(90deg, var(--primary), var(--accent)); border-radius: 4px; }
+
+/* Notion list */
+.notion-split { display: grid; grid-template-columns: 320px 1fr; gap: 0; height: calc(100vh - 120px); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.notion-list { border-right: 1px solid var(--line); overflow: auto; background: var(--panel); }
+.notion-list input { width: calc(100% - 1rem); margin: 0.5rem; padding: 0.45rem 0.65rem; border: 1px solid var(--line); border-radius: 6px; font: inherit; }
+.notion-item { padding: 0.65rem 1rem; border-bottom: 1px solid var(--line); cursor: pointer; font-size: 0.82rem; }
+.notion-item:hover, .notion-item.active { background: rgba(148,104,199,0.08); }
+.notion-item .meta { color: var(--muted); font-size: 0.72rem; margin-top: 0.15rem; }
+.notion-reader { overflow: auto; padding: 1.25rem 1.5rem; background: var(--paper); }
+.notion-block { margin-bottom: 0.65rem; font-size: 0.9rem; line-height: 1.5; white-space: pre-wrap; word-break: break-word; }
+.notion-block.empty { color: var(--muted); font-style: italic; }
+.notion-item.journey { font-weight: 600; background: var(--wash); }
+.nv { max-width: 46rem; color: var(--ink2); font-size: 0.95rem; line-height: 1.65; }
+.nv h2 { font-family: var(--sans); font-size: 1.45rem; font-weight: 650; color: var(--ink); margin: 0 0 0.35rem; letter-spacing: -0.02em; }
+.nv .lede { font-size: 1.02rem; color: var(--ink); line-height: 1.55; margin: 0 0 1.1rem; }
+.nv h3 { font-size: 1.05rem; margin: 1.7rem 0 0.45rem; color: var(--ink); font-weight: 650; }
+.nv p { margin: 0 0 0.85rem; }
+.nv a { color: var(--primary); }
+.nv-kicker { font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 0.35rem; }
+.nv-era { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem; margin: 0.5rem 0 1.4rem; padding: 0.85rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.nv-era div { font-size: 0.78rem; color: var(--muted); line-height: 1.35; }
+.nv-era strong { display: block; color: var(--ink); font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 0.15rem; }
+.nv-toc { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; margin: 0 0 1.25rem; }
+.nv-toc button { border: 0; background: none; padding: 0; color: var(--primary); cursor: pointer; font: inherit; font-size: 0.78rem; }
+.nv-chips { display: flex; flex-wrap: wrap; gap: 0.32rem; margin: 0.35rem 0 1rem; }
+.nv-chip, .nv button.nv-chip {
+  border: 1px solid var(--line); background: var(--wash); color: var(--ink);
+  font: inherit; font-size: 0.72rem; padding: 0.18rem 0.5rem; border-radius: 999px; cursor: pointer;
+}
+.nv-chip:hover { border-color: var(--primary); color: var(--primary); }
+.nv-theme { margin: 1.1rem 0 0.4rem; }
+.nv-theme h4 { margin: 0 0 0.3rem; font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.nv-back { font-size: 0.78rem; margin: 0 0 1rem; }
+.nv-back button { border: 0; background: none; padding: 0; color: var(--primary); cursor: pointer; font: inherit; }
+.nv-note { font-size: 0.8rem; color: var(--muted); margin-top: 1.5rem; }
+@media (max-width: 800px) { .nv-era { grid-template-columns: 1fr 1fr; } }
+
+/* Deck viewer: view-only slides, no print/download */
+.deck-intro h2 { font-size: 1.2rem; margin: 0 0 0.2rem; }
+.deck-intro p { margin: 0; font-size: 0.84rem; color: var(--ink2); line-height: 1.45; max-width: 92ch; }
+.deck-viewer {
+  display: grid; grid-template-rows: auto 1fr auto; gap: 0.4rem;
+  flex: 1; min-height: 0; height: auto;
+}
+.deck-toolbar {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+}
+.deck-nav { display: flex; align-items: center; gap: 0.5rem; }
+.deck-nav button {
+  border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+  font: inherit; font-weight: 600; padding: 0.45rem 0.85rem; border-radius: 8px; cursor: pointer;
+}
+.deck-nav button:disabled { opacity: 0.4; cursor: not-allowed; }
+.deck-counter { font-size: 0.9rem; font-weight: 600; color: var(--primary); min-width: 4.5rem; text-align: center; }
+.deck-stage {
+  display: flex; align-items: center; justify-content: center;
+  background: #0f172a; border: 1px solid var(--line); border-radius: var(--radius);
+  overflow: hidden; padding: 0.5rem;
+}
+.deck-stage img {
+  max-width: 100%; max-height: 100%; object-fit: contain; user-select: none;
+  -webkit-user-drag: none; pointer-events: auto;
+}
+.deck-thumbs {
+  display: flex; gap: 0.4rem; overflow-x: auto; padding: 0.25rem 0;
+}
+.deck-thumb {
+  flex-shrink: 0; width: 72px; height: 42px; border: 2px solid transparent;
+  border-radius: 6px; overflow: hidden; cursor: pointer; opacity: 0.65; background: var(--wash);
+}
+.deck-thumb.active { border-color: var(--primary); opacity: 1; }
+.deck-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media print { .deck-viewer, #pane-deck { display: none !important; } }
+
+/* CCDP playbook */
+.ccdp-pipeline {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin: 1rem 0 1.5rem;
+  font-size: 0.82rem; font-weight: 600;
+}
+.ccdp-pipeline span {
+  padding: 0.35rem 0.65rem; border-radius: 999px;
+  background: rgba(30, 64, 175, 0.1); color: var(--primary);
+}
+.ccdp-pipeline .arrow { background: none; color: var(--muted); padding: 0; }
+.ccdp-chapters { display: grid; gap: 0.65rem; }
+.ccdp-chapter {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+}
+.ccdp-chapter h4 { margin: 0 0 0.25rem; font-size: 0.92rem; }
+.ccdp-chapter .mode {
+  font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.05em;
+  color: var(--accent); font-weight: 600;
+}
+.ccdp-chapter p { margin: 0.35rem 0 0; font-size: 0.82rem; color: var(--ink2); line-height: 1.45; }
+.author-credit { font-size: 0.88rem; color: var(--ink2); margin-bottom: 1rem; }
+
+/* Code cards */
+.code-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.code-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; }
+.code-card h3 { font-family: var(--sans); font-weight: 600; margin: 0 0 0.5rem; }
+.code-card pre { background: var(--wash); padding: 0.75rem; border-radius: 8px; overflow: auto; font-family: var(--mono); font-size: 0.75rem; max-height: 200px; }
+
+/* Modal viewer */
+#modal { display: none; position: fixed; inset: 0; z-index: 100; background: rgba(26,22,37,0.65); backdrop-filter: blur(4px); }
+#modal.open { display: flex; align-items: stretch; justify-content: center; padding: 2rem; }
+.modal-panel {
+  background: var(--panel); border-radius: var(--radius); box-shadow: var(--shadow);
+  width: min(960px, 100%); max-height: 100%; display: grid; grid-template-rows: auto 1fr; overflow: hidden;
+}
+.modal-head { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.25rem; border-bottom: 1px solid var(--line); }
+.modal-head h2 { font-family: var(--sans); font-weight: 700; margin: 0; font-size: 1.25rem; }
+.modal-body { overflow: auto; padding: 1.25rem; }
+.modal-body pre, .modal-body .md-body { font-size: 0.88rem; line-height: 1.55; white-space: pre-wrap; word-break: break-word; font-family: var(--sans); }
+.modal-body pre.raw { font-family: var(--mono); font-size: 0.78rem; background: var(--wash); padding: 1rem; border-radius: 8px; }
+.modal-body iframe { width: 100%; height: 70vh; border: 0; border-radius: 8px; }
+.modal-body img { max-width: 100%; border-radius: 8px; }
+
+.hidden { display: none !important; }
+.section-title { font-family: var(--sans); font-size: 1.75rem; font-weight: 700; margin: 0 0 0.35rem; letter-spacing: -0.02em; }
+.section-sub { color: var(--muted); font-size: 0.9rem; margin: 0 0 0.85rem; max-width: 65ch; line-height: 1.5; }
+.book-id-line { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); margin: 0 0 0.45rem; }
+.book-intro { margin: 0 0 0.65rem; max-width: 72ch; }
+.book-intro p { margin: 0 0 0.45rem; font-size: 0.92rem; color: var(--ink2); line-height: 1.5; }
+.book-intro p:last-child { margin-bottom: 0; }
+.book-intro .k { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); margin-right: 0.4rem; }
+.pb-block p.intro { font-size: 0.85rem; color: var(--ink2); line-height: 1.5; margin: 0 0 0.65rem; max-width: 62ch; }
+
+/* Mechanisms */
+.mech-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.mech-cat-grid { display: grid; gap: 0.75rem; }
+.mech-cat {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+}
+.mech-cat h4 { margin: 0 0 0.35rem; font-size: 0.92rem; font-weight: 600; color: var(--primary); }
+.mech-cat .meta { font-size: 0.78rem; color: var(--muted); margin-bottom: 0.35rem; }
+.mech-cat p { margin: 0; font-size: 0.82rem; color: var(--ink2); line-height: 1.45; }
+.pillar-tag {
+  display: inline-block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.03em;
+  text-transform: uppercase; padding: 0.15rem 0.45rem; border-radius: 999px;
+  background: rgba(30, 64, 175, 0.1); color: var(--primary); margin-right: 0.25rem;
+}
+.sample-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; margin-top: 1rem; }
+.sample-chip {
+  font-size: 0.78rem; padding: 0.45rem 0.6rem; border: 1px solid var(--line);
+  border-radius: 8px; background: var(--wash);
+}
+.sample-chip code { font-family: var(--mono); font-size: 0.72rem; color: var(--accent); }
+.mech-search {
+  width: 100%; font: inherit; font-size: 0.95rem; padding: 0.7rem 0.9rem;
+  border: 1px solid var(--line); border-radius: 10px; background: var(--wash); color: var(--ink);
+  margin-bottom: 0.75rem;
+}
+.mech-filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+.mech-filters button {
+  border: 1px solid var(--line); background: var(--wash); color: var(--ink2);
+  font: inherit; font-size: 0.75rem; padding: 0.3rem 0.65rem; border-radius: 999px; cursor: pointer;
+}
+.mech-filters button.on { border-color: var(--primary); color: var(--primary); background: rgba(30, 64, 175, 0.1); }
+.brief-fit {
+  border: 1px solid var(--line); background: var(--wash); border-radius: var(--radius);
+  padding: 1rem 1.25rem; margin: 0 0 1.25rem; max-width: 78ch; line-height: 1.55;
+}
+.brief-fit strong { display: block; margin-bottom: 0.35rem; color: var(--primary); font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.brief-warn {
+  border-left: 3px solid var(--gold); background: var(--wash); border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 0.85rem 1rem; margin: 1rem 0; max-width: 78ch; line-height: 1.5; font-size: 0.9rem;
+}
+.brief-warn strong { display: block; margin-bottom: 0.3rem; }
+.brief-section { display: none; }
+.brief-section.on { display: block; }
+.brief-bars { display: grid; gap: 0.45rem; max-width: 640px; margin: 0.75rem 0 1.25rem; }
+.brief-bar-row { display: grid; grid-template-columns: 9.5rem 1fr 2rem; gap: 0.6rem; align-items: center; font-size: 0.8rem; }
+.brief-bar-track { height: 8px; background: var(--wash); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.brief-bar-track > div { height: 100%; background: var(--primary); }
+.brief-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0; }
+.brief-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.2rem; }
+.brief-card h4 { margin: 0 0 0.4rem; font-size: 0.92rem; }
+.brief-card p { margin: 0; font-size: 0.85rem; color: var(--ink2); line-height: 1.45; }
+.brief-card ul { margin: 0; padding-left: 1.15rem; }
+.brief-card li { margin: 0 0 0.55rem; font-size: 0.85rem; color: var(--ink2); line-height: 1.45; }
+.brief-card li:last-child { margin-bottom: 0; }
+.brief-open { max-width: 78ch; }
+.fabric-loop {
+  display: flex; flex-wrap: wrap; align-items: stretch; gap: 0.45rem; margin: 0.75rem 0 1rem;
+}
+.fabric-loop button.fab-stage {
+  flex: 1; min-width: 9.5rem; text-align: left; cursor: pointer;
+  border: 1px solid var(--line); background: var(--panel); color: inherit;
+  border-radius: var(--radius); padding: 0.85rem 1rem; font: inherit;
+}
+.fabric-loop button.fab-stage:hover { border-color: var(--primary); }
+.fabric-loop button.fab-stage.on {
+  border-color: var(--primary); background: rgba(30, 64, 175, 0.08);
+}
+.fab-stage .n {
+  display: block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.05em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 0.25rem;
+}
+.fab-stage strong { display: block; font-size: 0.92rem; margin-bottom: 0.2rem; }
+.fab-stage span { font-size: 0.75rem; color: var(--muted); line-height: 1.35; }
+.policy {
+  display: inline-block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.03em;
+  text-transform: uppercase; padding: 0.12rem 0.45rem; border-radius: 999px; margin-right: 0.25rem;
+}
+.policy.consent { background: rgba(109, 40, 217, 0.12); color: var(--accent); }
+.policy.open { background: rgba(30, 64, 175, 0.1); color: var(--primary); }
+.tb-card {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1rem 1.1rem; margin-bottom: 0.65rem;
+}
+.tb-card .tb-meta { font-size: 0.72rem; color: var(--muted); margin: 0 0 0.35rem; }
+.tb-card h4 { margin: 0 0 0.35rem; font-size: 0.92rem; }
+.tb-card p { margin: 0; font-size: 0.85rem; color: var(--ink2); line-height: 1.45; }
+.tb-card a { color: var(--primary); text-decoration: none; font-weight: 600; }
+.tb-card a:hover { text-decoration: underline; }
+.digest { font-family: var(--mono); font-size: 0.72rem; word-break: break-all; color: var(--ink2); }
+@media (max-width: 900px) {
+  .brief-two { grid-template-columns: 1fr; }
+  .brief-bar-row { grid-template-columns: 1fr; }
+}
+.slug-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.5rem; max-height: 420px; overflow: auto; }
+.slug-card {
+  font-size: 0.78rem; padding: 0.55rem 0.7rem; border: 1px solid var(--line);
+  border-radius: 8px; background: var(--panel);
+}
+.slug-card h5 a { color: inherit; text-decoration: none; }
+.slug-card h5 a:hover { color: var(--primary); text-decoration: underline; }
+.slug-card .books { font-size: 0.7rem; color: var(--accent); margin-top: 0.3rem; word-break: break-word; }
+.slug-card .books a { color: var(--accent); text-decoration: none; }
+.slug-card .books a:hover { text-decoration: underline; }
+.recipe-card a { color: var(--primary); text-decoration: none; }
+.recipe-card a:hover { text-decoration: underline; }
+.recipe-card {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 0.9rem 1rem; margin-bottom: 0.6rem;
+}
+.recipe-card h4 { margin: 0 0 0.3rem; font-size: 0.9rem; color: var(--primary); }
+.recipe-card p { margin: 0 0 0.35rem; font-size: 0.8rem; color: var(--ink2); }
+.recipe-card code { font-family: var(--mono); font-size: 0.7rem; }
+.use-case .book-link { display: block; font-size: 0.72rem; color: var(--primary); margin-top: 0.25rem; font-family: var(--mono); }
+
+@media (max-width: 900px) {
+  .hero, .stat-grid, .feature-grid, .use-case-grid, .steps, .graph-layout, .notion-split, .code-grid, .mech-layout, .pb-split, .stack-grid, .ref-native { grid-template-columns: 1fr; }
+  .graph-layout, .notion-split, #app.has-subtabs .graph-layout { height: auto; }
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand">
+      <div class="brand-logo">
+        <img src="media/logo.png" alt="Covalence" />
+      </div>
+      <div class="brand-text">
+        Covalence
+        <small>Ecosystem Portal · SDG &amp; Hypergraph</small>
+      </div>
+    </div>
+    <div class="header-actions">
+      <span class="badge live" id="badge-channel">djat-covalence-20260812</span>
+      <span class="badge" id="badge-status">ASSEMBLED</span>
+      <button class="icon-btn" id="theme-btn" title="Toggle theme">◐</button>
+    </div>
+  </header>
+  <div id="load-banner"></div>
+  <nav id="tabs"></nav>
+  <nav id="subtabs"></nav>
+  <main id="main">
+    <div id="load-error"><p>Could not load portal data. Run:<br><code>.venv/bin/python tools/portal/build_portal_data.py</code></p></div>
+  </main>
+</div>
+<div id="modal">
+  <div class="modal-panel">
+    <div class="modal-head">
+      <h2 id="modal-title">Document</h2>
+      <button class="icon-btn" id="modal-close">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+<script src="data.js"></script>
+<script>
+const CAT_COLORS = {
+  root: "#334155", ownership: "#7c6aad", privacy: "#5b82b3", product: "#3d8a84",
+  applications: "#5c6494", mechanisms: "#4a7a76",
+  community: "#b06a4a", collaboration: "#a8844a", corpus: "#6a9448", composite: "#8a8680",
+};
+const GRAPH_LINK = "rgba(71, 85, 105, 0.28)";
+const GRAPH_LINK_DARK = "rgba(148, 163, 184, 0.28)";
+const HASH_ALIASES = { incident: "fabric", incidents: "fabric", prize: "prizes", history: "bundle" };
+const TABS = [
+  ["overview", "Overview"],
+  ["gsai", "GSAI"],
+  ["fabric", "Fabric"],
+  ["prizes", "Prizes"],
+  ["pathways", "Pathways"],
+  ["playbooks", "Playbooks"],
+  ["ccdp", "CCDP"],
+  ["mechanisms", "Mechanisms"],
+  ["bundle", "History Bundle"],
+];
+const GROUP_SUBS = {
+  bundle: [
+    ["deck", "Deck"],
+    ["assets", "Assets"],
+    ["stakeholders", "Stakeholders"],
+    ["notion", "Notion"],
+    ["code", "Code"],
+    ["references", "References"],
+    ["map", "Map"],
+  ],
+};
+const SUB_PANE = {
+  bundle: {
+    map: "hypergraph",
+    deck: "deck",
+    assets: "assets",
+    stakeholders: "stakeholders",
+    notion: "notion",
+    code: "code",
+    references: "references",
+  },
+};
+const PANE_PARENT = {
+  hypergraph: { parent: "bundle", sub: "map" },
+  references: { parent: "bundle", sub: "references" },
+  deck: { parent: "bundle", sub: "deck" },
+  assets: { parent: "bundle", sub: "assets" },
+  stakeholders: { parent: "bundle", sub: "stakeholders" },
+  notion: { parent: "bundle", sub: "notion" },
+  code: { parent: "bundle", sub: "code" },
+};
+const GRAPH_FOLD = {
+  map: { tab: "bundle", sub: "map", pane: "hypergraph" },
+  ccdp: { tab: "ccdp", sub: "", pane: "ccdp" },
+  mechanisms: { tab: "mechanisms", sub: "", pane: "mechanisms" },
+  references: { tab: "bundle", sub: "references", pane: "references" },
+};
+let pendingMechQuery = "";
+let DATA = null;
+let activeCats = new Set(Object.keys(CAT_COLORS).filter(k => k !== "composite"));
+let sim = null;
+let deckSlide = 0;
+
+async function boot() {
+  try {
+    DATA = window.COVALENCE_PORTAL;
+    if (!DATA) {
+      const r = await fetch("./data.json");
+      if (!r.ok) throw new Error("data.json missing");
+      DATA = await r.json();
+    }
+  } catch (e) {
+    console.error(e);
+    document.getElementById("load-error").classList.add("show");
+    return;
+  }
+
+  if (location.protocol === "file:") {
+    const banner = document.getElementById("load-banner");
+    banner.classList.add("show");
+    banner.innerHTML = "Opened from disk. Overview and Hypergraph work offline. For Notion viewers and asset fetches, run <code>.venv/bin/python tools/portal/serve_portal.py</code> and open the served URL.";
+  }
+
+  document.getElementById("load-error").classList.remove("show");
+  document.getElementById("badge-channel").textContent = DATA.meta.channel;
+  document.getElementById("badge-status").textContent = DATA.meta.status;
+  buildTabs();
+  renderOverview();
+  renderPlaybooksPane();
+  renderPathwaysBriefingPane();
+  renderReferencesPane();
+  renderCCDPPane();
+  renderBriefingPane();
+  renderIncidentFabricPane();
+  renderPrizesPane();
+  renderMechanismsPane();
+  renderHypergraphPane();
+  renderDeckPane();
+  renderAssetsPane();
+  renderStakeholdersPane();
+  renderNotionPane();
+  renderCodePane();
+  route();
+  window.addEventListener("hashchange", route);
+  document.getElementById("theme-btn").onclick = toggleTheme;
+  document.getElementById("modal-close").onclick = closeModal;
+  document.getElementById("modal").onclick = e => { if (e.target.id === "modal") closeModal(); };
+  if (localStorage.getItem("cov-theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");
+}
+
+function toggleTheme() {
+  const dark = document.documentElement.getAttribute("data-theme") === "dark";
+  document.documentElement.setAttribute("data-theme", dark ? "light" : "dark");
+  localStorage.setItem("cov-theme", dark ? "light" : "dark");
+  if (document.getElementById("pane-hypergraph")?.classList.contains("active")) drawGraph();
+}
+
+function buildTabs() {
+  const nav = document.getElementById("tabs");
+  TABS.forEach(([id, label]) => {
+    const b = document.createElement("button");
+    b.textContent = label;
+    b.dataset.tab = id;
+    b.onclick = () => goTab(id);
+    nav.appendChild(b);
+  });
+}
+
+function parseHash() {
+  const raw = decodeURIComponent((location.hash || "#overview").slice(1) || "overview");
+  const parts = raw.split("/").filter(Boolean);
+  let head = parts[0] || "overview";
+  if (head === "anchors") {
+    head = "hypergraph";
+    parts[0] = "hypergraph";
+    if (!parts[1]) parts.push("anchors");
+  } else if (head === "resources") {
+    head = "references";
+    parts[0] = "references";
+    if (!parts[1]) parts.push("sheet");
+  }
+  head = HASH_ALIASES[head] || head;
+  parts[0] = head;
+
+  if (head === "graph") {
+    const fold = GRAPH_FOLD[parts[1]] || GRAPH_FOLD.map;
+    const rest = GRAPH_FOLD[parts[1]] ? parts.slice(2) : parts.slice(1);
+    return { tab: fold.tab, sub: fold.sub, pane: fold.pane, cat: rest[0] || "", book: rest[1] || "" };
+  }
+
+  if (PANE_PARENT[head]) {
+    const { parent, sub } = PANE_PARENT[head];
+    const rest = parts.slice(1);
+    return { tab: parent, sub, pane: SUB_PANE[parent][sub], cat: rest[0] || "", book: rest[1] || "" };
+  }
+  if (GROUP_SUBS[head]) {
+    const subs = GROUP_SUBS[head].map(s => s[0]);
+    let sub = parts[1];
+    let rest;
+    if (subs.includes(sub)) {
+      rest = parts.slice(2);
+    } else {
+      sub = subs[0];
+      rest = parts.slice(1);
+    }
+    return { tab: head, sub, pane: SUB_PANE[head][sub], cat: rest[0] || "", book: rest[1] || "" };
+  }
+  const known = TABS.some(t => t[0] === head) ? head : "overview";
+  return { tab: known, sub: parts[1] || "", pane: known, cat: parts[1] || "", book: parts[2] || "" };
+}
+
+function goTab(id) {
+  const cur = parseHash();
+  if (PANE_PARENT[id]) {
+    location.hash = PANE_PARENT[id].parent + "/" + PANE_PARENT[id].sub;
+    return;
+  }
+  if (cur.tab === id && !cur.cat && !cur.book) {
+    route();
+    return;
+  }
+  location.hash = id;
+}
+
+function syncSubnav(tab, sub) {
+  const nav = document.getElementById("subtabs");
+  const app = document.getElementById("app");
+  const group = GROUP_SUBS[tab];
+  if (!nav || !app) return;
+  if (!group) {
+    nav.classList.remove("show");
+    nav.innerHTML = "";
+    app.classList.remove("has-subtabs");
+    return;
+  }
+  app.classList.add("has-subtabs");
+  nav.classList.add("show");
+  nav.innerHTML = "";
+  group.forEach(([id, label]) => {
+    const b = document.createElement("button");
+    b.textContent = label;
+    b.classList.toggle("active", id === sub);
+    b.onclick = () => { location.hash = tab + "/" + id; };
+    nav.appendChild(b);
+  });
+}
+
+function route() {
+  const { tab, sub, pane, cat, book } = parseHash();
+  const tabId = TABS.some(x => x[0] === tab) ? tab : "overview";
+  const paneId = pane || tabId;
+  document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("active", b.dataset.tab === tabId));
+  document.querySelectorAll(".pane").forEach(p => p.classList.toggle("active", p.id === "pane-" + paneId));
+  syncSubnav(tabId, sub);
+  if (tabId === "playbooks") renderPlaybooksView(cat, book);
+  if (paneId === "hypergraph") {
+    setTimeout(drawGraph, 50);
+    if (cat === "anchors") setTimeout(() => document.getElementById("hypergraph-anchors")?.scrollIntoView({ block: "start" }), 80);
+  }
+  if (paneId === "references" && cat === "sheet") {
+    setTimeout(() => document.getElementById("ref-sheet")?.scrollIntoView({ block: "start" }), 40);
+  }
+  if (paneId === "notion") {
+    if (cat) loadNotionPage(cat);
+    else showNotionJourney();
+  }
+  if (paneId === "mechanisms" && pendingMechQuery) {
+    const qEl = document.getElementById("mech-q");
+    if (qEl) {
+      qEl.value = pendingMechQuery;
+      qEl.dispatchEvent(new Event("input"));
+    }
+    pendingMechQuery = "";
+  }
+  if (tabId === "gsai") {
+    setBriefSection("gsai", "gsai-subtabs", cat || "thesis");
+    if (book) setTimeout(() => document.getElementById(book)?.scrollIntoView({ block: "start" }), 80);
+  }
+  if (tabId === "fabric") {
+    setBriefSection("fabric", "fabric-subtabs", cat || "why");
+  }
+  if (tabId === "prizes") {
+    setBriefSection("prizes", "prizes-subtabs", cat || "flow");
+  }
+}
+
+function pane(id, html) {
+  let el = document.getElementById("pane-" + id);
+  if (!el) {
+    el = document.createElement("section");
+    el.className = "pane";
+    el.id = "pane-" + id;
+    document.getElementById("main").appendChild(el);
+  }
+  el.innerHTML = html;
+}
+
+function setBriefSection(paneId, filterId, sec) {
+  const filter = document.getElementById(filterId);
+  if (!filter || !sec) return;
+  const known = [...filter.querySelectorAll("button[data-sec]")].map(b => b.dataset.sec);
+  const use = known.includes(sec) ? sec : known[0];
+  filter.querySelectorAll("button[data-sec]").forEach(x => x.classList.toggle("on", x.dataset.sec === use));
+  document.querySelectorAll("#pane-" + paneId + " .brief-section").forEach(el => {
+    el.classList.toggle("on", el.dataset.sec === use);
+  });
+}
+
+function renderOverview() {
+  const w = DATA.website;
+  const m = DATA.mechanisms || {};
+  pane("overview", `<div class="pane-inner">
+    <div class="hero">
+      <div>
+        <h1>${esc(w.title)}</h1>
+        <p class="lede"><strong>Covalence</strong> ${esc((w.subtitle || "").replace(/^Covalence is /, "is "))}</p>
+        ${(w.intro || []).map(p => `<p class="lede">${esc(p)}</p>`).join("")}
+        <p class="lede"><a href="#gsai">GSAI briefing</a> · <a href="#fabric">Incident fabric</a> · <a href="#prizes">Prizes</a> · <a href="#pathways">Pathways / PTP / TEE</a> · <a href="#playbooks">Use-case playbooks</a> · <a href="#ccdp">CCDP</a> · <a href="#mechanisms">Mechanisms</a> · <a href="#bundle">History Bundle</a> (deck, assets, people, Notion, code, references, map)</p>
+      </div>
+      <div class="hero-card">
+        <div class="logo-wrap">
+          <img src="media/logo.png" alt="Covalence" />
+        </div>
+        <div style="font-size:0.82rem;color:var(--muted)">Pathways channel · ${esc(DATA.meta.channel)}</div>
+      </div>
+    </div>
+    <div class="stat-grid" style="grid-template-columns:repeat(6,1fr)">
+      <div class="stat"><strong>${DATA.domains.length}</strong><span>SDG domains</span></div>
+      <div class="stat"><strong>${DATA.stakeholders.collaborators.length}</strong><span>Collaborators</span></div>
+      <div class="stat"><strong>${m.mechanism_count || "n/a"}</strong><span>MI mechanisms</span></div>
+      <div class="stat"><a href="#playbooks"><strong>${(DATA.playbooks && DATA.playbooks.books || []).length || 18}</strong><span>Use-case playbooks</span></a></div>
+      <div class="stat"><a href="#references"><strong>${((DATA.references && DATA.references.counts && DATA.references.counts.unique_external) || 0)}</strong><span>Reference URLs</span></a></div>
+      <div class="stat"><strong>${DATA.assets.length}</strong><span>Indexed assets</span></div>
+    </div>
+    <h2 class="section-title">${esc(w.tagline)}</h2>
+    <div class="feature-grid">${w.features.map(f => `
+      <div class="feature"><div class="icon">${f.icon}</div><h3>${esc(f.title)}</h3><p>${esc(f.description)}</p></div>
+    `).join("")}</div>
+    <h2 class="section-title" style="margin-top:2rem">Use cases</h2>
+    <p class="section-sub">The many useful ways of Covalence. Open a category for its three Application Playbooks</p>
+    <div class="use-case-grid">${(w.use_cases || []).map(u => {
+      const cat = playbookCategoryByTitle(u.title);
+      const books = cat ? booksInCategory(cat.id) : [];
+      const href = cat ? `#playbooks/${cat.id}` : "#playbooks";
+      const bookHtml = books.map(b => `<span class="book-link">${esc(b.user_type)} · ${(b.mechanism_slugs||[]).slice(0,3).join(", ")}</span>`).join("");
+      return `<a class="use-case" href="${esc(href)}"><h3>${esc(u.title)}</h3><p>${esc(u.description)}</p>${bookHtml}<span class="open-hint">Open playbooks →</span></a>`;
+    }).join("")}</div>
+    <div class="origin-block">
+      <h3>Mechanism Institute: origin &amp; root</h3>
+      <p>${esc(w.mechanism_origin || m.covalence_lineage || "")}</p>
+    </div>
+    <h2 class="section-title" style="margin-top:2rem">How to use</h2>
+    <div class="steps">${w.steps.map((s,i) => `
+      <div class="step"><div class="step-num">Step ${i+1}</div><h3>${esc(s.title)}</h3><p>${esc(s.description)}</p></div>
+    `).join("")}</div>
+  </div>`);
+}
+
+function playbookIndex() {
+  return DATA.playbooks || {};
+}
+function playbookCategories() {
+  return playbookIndex().categories || [];
+}
+function playbookBooks() {
+  return playbookIndex().books || [];
+}
+function playbookCategoryByTitle(title) {
+  return playbookCategories().find(c => c.use_case === title);
+}
+function playbookCategory(id) {
+  return playbookCategories().find(c => c.id === id);
+}
+function booksInCategory(id) {
+  return playbookBooks().filter(b => b.category === id);
+}
+function playbookBook(id) {
+  return playbookBooks().find(b => b.book_id === id);
+}
+function playbookRecipe(book) {
+  if (!book) return {};
+  const recipes = playbookIndex().compose_recipes || (DATA.mechanisms && DATA.mechanisms.compose_recipes) || [];
+  return recipes.find(r => r.id === book.compose_recipe || r.binds_playbook === book.book_id) || {};
+}
+function bookIntro(book, cat, recipe) {
+  const who = book.user_type || "this operator";
+  const use = (cat && cat.use_case) || book.category || "this use case";
+  const recipeId = (recipe && recipe.id) || book.compose_recipe || "compose";
+  const purpose = (recipe && recipe.purpose) || (cat && cat.compose_purpose) || "";
+  const slugs = (book.mechanism_slugs || []).slice(0, 5);
+  const slugTxt = slugs.length ? slugs.join(", ") : "the bound palette";
+  const ctx = (recipe && recipe.applicable_contexts) || [];
+  const ctxTxt = ctx.length ? ctx.join(" or ") : use.toLowerCase();
+  const stacks = (book.stacks || []).map(s => s.name).filter(Boolean);
+  const stackTxt = stacks.length ? stacks.slice(0, 2).join(" or ") : "a recommended substrate";
+  return {
+    who: `For the ${who}. One of three ${use} crystals: this person, this job, this split.`,
+    how: `Use it in ${ctxTxt}. Pick ${stackTxt}, then compose ${recipeId} so ${slugTxt} write a CoTable/CCDP run instead of a handshake.`,
+    why: `${book.thesis || ""} ${purpose ? "What is compelling: " + purpose + ", as a mechanism you can search, compose, and refuse when it hits an anti-pattern." : "What is compelling: allocation is a composed mechanism, not a round number."}`.trim(),
+  };
+}
+function bookHrefById(id) {
+  const b = playbookBook(id);
+  return b ? bookHref(b) : "#playbooks";
+}
+function websiteUseCase(title) {
+  return ((DATA.website && DATA.website.use_cases) || []).find(u => u.title === title) || {};
+}
+function bookHref(book) {
+  return `#playbooks/${encodeURIComponent(book.category)}/${encodeURIComponent(book.book_id)}`;
+}
+function prettyBookName(id) {
+  const raw = String(id || "").replace(/^COVALENCE_/, "").replace(/@v1$/, "");
+  const parts = raw.split("_").filter(Boolean);
+  const skip = new Set(["CAPTABLE", "AV", "OSS", "FUND", "DATA", "DAO"]);
+  const rest = skip.has(parts[0]) ? parts.slice(1) : parts;
+  const acronyms = new Set(["JV", "NAV", "LP", "GP", "OSS", "DAO", "FHE", "CCDP", "SBOM", "IP"]);
+  return rest.map(w => acronyms.has(w) ? w : w.charAt(0) + w.slice(1).toLowerCase()).join(" ");
+}
+function crumb(parts) {
+  return `<nav class="crumb">${parts.map((p, i) => {
+    const inner = p.href ? `<a href="${esc(p.href)}">${esc(p.label)}</a>` : `<span>${esc(p.label)}</span>`;
+    return i ? `<span class="sep">/</span>${inner}` : inner;
+  }).join("")}</nav>`;
+}
+function slugChips(slugs, linkMech) {
+  return `<div class="chip-row">${(slugs || []).map(s => linkMech
+    ? `<a class="chip" href="#mechanisms" data-mech="${esc(s)}">${esc(s)}</a>`
+    : `<span class="chip">${esc(s)}</span>`).join("")}</div>`;
+}
+
+function renderPlaybooksPane() {
+  pane("playbooks", `<div class="pane-inner" id="playbooks-root"></div>`);
+}
+
+function renderPlaybooksView(catId, bookId) {
+  const root = document.getElementById("playbooks-root");
+  if (!root) {
+    renderPlaybooksPane();
+    return renderPlaybooksView(catId, bookId);
+  }
+  if (bookId) {
+    const book = playbookBook(bookId);
+    if (book) {
+      root.innerHTML = renderBookOverview(book);
+      wirePlaybookMechChips(root);
+      loadPlaybookMarkdown(book);
+      return;
+    }
+  }
+  if (catId) {
+    const cat = playbookCategory(catId);
+    if (cat) {
+      root.innerHTML = renderCategoryOverview(cat);
+      return;
+    }
+  }
+  root.innerHTML = renderPlaybooksIndex();
+}
+
+function renderPlaybooksIndex() {
+  const cats = playbookCategories();
+  const cards = cats.map(cat => {
+    const copy = websiteUseCase(cat.use_case);
+    const books = booksInCategory(cat.id);
+    const personas = books.map(b => `<span class="book-link">${esc(b.user_type)}</span>`).join("");
+    return `<a class="use-case" href="#playbooks/${esc(cat.id)}">
+      <h3>${esc(cat.use_case)}</h3>
+      <p>${esc(copy.description || cat.compose_purpose)}</p>
+      <div class="chip-row">${(cat.mi_functions || []).map(f => `<span class="chip accent">${esc(f)}</span>`).join("")}</div>
+      ${personas}
+      <span class="open-hint">Three playbooks →</span>
+    </a>`;
+  }).join("");
+  return `${crumb([{ label: "Playbooks" }])}
+    <h2 class="section-title">Application Playbooks</h2>
+    <div class="book-intro">
+      <p><span class="k">Who</span> Six Covalence.info use cases, three user types each: the person who has to live with the split, not a generic admin.</p>
+      <p><span class="k">How</span> Open a category, pick a crystal, compose its recipe against the Mechanism Institute palette. Each book is Ember-deployable and hash-linked, not merged.</p>
+      <p><span class="k">Why</span> The compelling move is combinability: Shapley/CCDP/FHE thought, then a recipe you can search, preview, and refuse.</p>
+      <p style="margin:0.85rem 0 0"><a href="#pathways">Technical background: how books are built, Pathways Trusted Peering, TEEs, and FHE × Sealed Emergence</a></p>
+    </div>
+    <div class="stat-grid" style="grid-template-columns:repeat(3,1fr);margin:1.25rem 0 1.5rem">
+      <div class="stat"><strong>${playbookBooks().length}</strong><span>Playbooks</span></div>
+      <div class="stat"><strong>${cats.length}</strong><span>Use-case categories</span></div>
+      <div class="stat"><strong>${(playbookIndex().compose_recipes || []).length}</strong><span>Compose recipes</span></div>
+    </div>
+    <div class="use-case-grid">${cards}</div>`;
+}
+
+function renderCategoryOverview(cat) {
+  const copy = websiteUseCase(cat.use_case);
+  const books = booksInCategory(cat.id);
+  const cards = books.map(b => {
+    const recipe = playbookRecipe(b) || {};
+    return `<a class="book-card" href="${esc(bookHref(b))}">
+      <div class="persona">${esc(b.user_type)}</div>
+      <h3>${esc(prettyBookName(b.book_id))}</h3>
+      <p class="thesis">${esc(b.thesis)}</p>
+      <div class="book-id">${esc(b.book_id)}</div>
+      ${slugChips(b.mechanism_slugs)}
+      <span class="open-hint" style="margin-top:0.85rem">Recipe ${esc(recipe.id || b.compose_recipe)} →</span>
+    </a>`;
+  }).join("");
+  return `${crumb([{ href: "#playbooks", label: "Playbooks" }, { label: cat.use_case }])}
+    <h2 class="section-title">${esc(cat.use_case)}</h2>
+    <div class="book-intro">
+      <p><span class="k">Who</span> Three user types, three crystals. Each card is a person who has to live with the split: ${(books.map(b => b.user_type).filter(Boolean).join("; ")) || "operators in this use case"}.</p>
+      <p><span class="k">How</span> Open a crystal, pick one substrate, compose the bound recipe. ${esc(cat.compose_purpose || copy.description || "")}</p>
+      <p><span class="k">Why</span> ${esc(copy.description || "The same ownership question, fitted to this domain, with Mechanism Institute slugs you can search and refuse.")}</p>
+    </div>
+    <div class="chip-row" style="margin:0.5rem 0 0.85rem">${(cat.mi_functions || []).map(f => `<span class="chip accent">${esc(f)}</span>`).join("")}</div>
+    <div class="use-case-grid">${cards}</div>`;
+}
+
+function renderBookOverview(book) {
+  const cat = playbookCategory(book.category) || { use_case: book.category, id: book.category };
+  const recipe = playbookRecipe(book) || {};
+  const stacks = (book.stacks || []).map((s, i) => `
+    <div class="stack-card">
+      <div class="k">Recommended ${i + 1}</div>
+      <h4>${esc(s.name)}</h4>
+      <p>${esc(s.note || "")}</p>
+    </div>`).join("");
+  const exp = book.experimental_stack || {};
+  const expHtml = exp.name ? `<div class="stack-card exp"><div class="k">Experimental</div><h4>${esc(exp.name)}</h4><p>${esc(exp.note || "")}</p></div>` : "";
+  const paths = (book.pathways || []).map(p => `<li>${esc(p)}</li>`).join("");
+  const ext = (book.compose_external || []).map(p => `<li>${esc(p)}</li>`).join("") || "<li>None: shared substrate only</li>";
+  const peers = (book.novella_peers || []).map(p => `<span class="chip">${esc(p)}</span>`).join("");
+  const intro = bookIntro(book, cat, recipe);
+  const surface = (book.surface || []).map(s => `<span class="chip">${esc(s)}</span>`).join("");
+  return `${crumb([
+      { href: "#playbooks", label: "Playbooks" },
+      { href: `#playbooks/${esc(cat.id)}`, label: cat.use_case },
+      { label: prettyBookName(book.book_id) },
+    ])}
+    <p class="persona" style="margin:0 0 0.2rem">${esc(book.user_type)}</p>
+    <h2 class="section-title" style="margin-bottom:0.2rem">${esc(prettyBookName(book.book_id))}</h2>
+    <p class="book-id-line">${esc(book.book_id)}</p>
+    <div class="book-intro">
+      <p><span class="k">Who</span> ${esc(intro.who)}</p>
+      <p><span class="k">How</span> ${esc(intro.how)}</p>
+      <p><span class="k">Why</span> ${esc(intro.why)}</p>
+    </div>
+    <div class="stat-grid" style="grid-template-columns:repeat(4,1fr)">
+      <div class="stat"><strong>${(book.pathways || []).length}</strong><span>Domain pathways</span></div>
+      <div class="stat"><strong>${(book.mechanism_slugs || []).length}</strong><span>Bound slugs</span></div>
+      <div class="stat"><strong>${(book.stacks || []).length}+1</strong><span>Substrate stacks</span></div>
+      <div class="stat"><strong>${(book.sdg_nodes || []).length}</strong><span>SDG nodes</span></div>
+    </div>
+    <div class="pb-block" style="margin-bottom:1rem">
+      <h3>Surface</h3>
+      <p class="intro">The screens this person actually touches: not the protocol internals, the job. Home orients them; the workbench is where the domain object lives; Mechanisms is where they compose without leaving the book.</p>
+      <div class="chip-row">${surface}</div>
+    </div>
+    <div class="pb-split">
+      <div class="pb-block">
+        <h3>Compose recipe · ${esc(recipe.id || book.compose_recipe || "")}</h3>
+        <p class="intro">The combinability rule for this crystal. Search the palette, preview CoTable/CCDP effect, and refuse the anti-patterns. That is what makes the split replayable instead of a one-off negotiation.</p>
+        <p>${esc(recipe.purpose || "")}</p>
+        ${slugChips(recipe.mechanism_set || book.mechanism_slugs, true)}
+        ${(recipe.applicable_contexts || []).length ? `<p class="section-sub" style="margin-top:0.75rem">Applicable: ${(recipe.applicable_contexts || []).map(esc).join(", ")}</p>` : ""}
+        ${(recipe.anti_patterns || []).length ? `<p class="section-sub">Anti-patterns: ${(recipe.anti_patterns || []).map(esc).join(", ")}</p>` : ""}
+      </div>
+      <div class="pb-block">
+        <h3>Bound mechanisms</h3>
+        <p class="intro">Pinned Mechanism Institute slugs for this book. Click a chip to open search. No Institute prose is copied here; the slug is the contract.</p>
+        ${slugChips(book.mechanism_slugs, true)}
+        ${(book.sdg_nodes || []).length ? `<p class="section-sub" style="margin-top:0.85rem">SDG: ${(book.sdg_nodes || []).map(n => `<code>${esc(n)}</code>`).join(" · ")}</p>` : ""}
+        ${peers ? `<p class="section-sub" style="margin-top:0.5rem">Novella peers</p><div class="chip-row">${peers}</div>` : ""}
+      </div>
+    </div>
+    <div class="pb-block" style="margin-top:1rem">
+      <h3>Substrates: pick one</h3>
+      <p class="intro">Who runs this book in production. Choose one recommended stack (or the experimental pole), write it in VARIATIONS.md, and keep the other stacks as sealed-compare siblings rather than a merge.</p>
+      <div class="stack-grid">${stacks}${expHtml}</div>
+    </div>
+    <div class="pb-split">
+      <div class="pb-block">
+        <h3>Domain pathways</h3>
+        <ul class="path-list">${paths}</ul>
+      </div>
+      <div class="pb-block">
+        <h3>External compose</h3>
+        <ul class="path-list">${ext}</ul>
+      </div>
+    </div>
+    <details class="pb-block md-panel" style="margin-top:1rem" id="playbook-md" open>
+      <summary>Full playbook markdown</summary>
+      <p class="section-sub md-source">Source <code>${esc(book.dir)}/APPLICATION_PLAYBOOK.md</code></p>
+      <div class="md-body" id="playbook-md-body"></div>
+    </details>`;
+}
+
+function wirePlaybookMechChips(root) {
+  root.querySelectorAll("a.chip[data-mech]").forEach(a => {
+    a.addEventListener("click", () => { pendingMechQuery = a.dataset.mech || ""; });
+  });
+}
+
+function loadPlaybookMarkdown(book) {
+  const body = document.getElementById("playbook-md-body");
+  if (!body) return;
+  const paint = t => { body.innerHTML = renderMarkdown(t); };
+  if (book.markdown) {
+    paint(book.markdown);
+    return;
+  }
+  body.innerHTML = `<p class="section-sub">Loading…</p>`;
+  const url = encodeURI("/" + String(book.dir || "").replace(/^\/+/, "") + "/APPLICATION_PLAYBOOK.md");
+  fetch(url).then(r => {
+    if (!r.ok) throw new Error(String(r.status));
+    return r.text();
+  }).then(paint).catch(() => {
+    body.innerHTML = `<p class="section-sub">Could not load the playbook. Rebuild portal data with
+      <code>.venv/bin/python tools/portal/build_portal_data.py</code>
+      or serve the repo so <code>/applications/</code> is mounted.</p>`;
+  });
+}
+
+function renderReferencesPane() {
+  const cat = DATA.references || {};
+  const counts = cat.counts || {};
+  const items = cat.items || [];
+  const kinds = counts.kinds || {};
+  const clusters = counts.clusters || {};
+  const origins = Object.entries(cat.csv_origins || {});
+  const maxCluster = Math.max(1, ...Object.values(clusters));
+  const clusterRows = Object.entries(clusters).sort((a, b) => b[1] - a[1]).map(([name, n]) => `
+    <div class="tranche-row wide">
+      <span>${esc(name)}</span>
+      <div class="tranche-bar"><span style="display:block;height:100%;width:${Math.round(100 * n / maxCluster)}%;background:var(--primary);border-radius:4px"></span></div>
+      <span>${n}</span>
+    </div>`).join("");
+  const products = items.filter(i => i.cluster === "Covalence products");
+  const productCards = products.map(i => `
+    <div class="pb-block">
+      <h3><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.label)}</a></h3>
+      <p class="section-sub">${esc(i.host)} · wiki ${i.citation_count || 0}</p>
+    </div>`).join("");
+  const named = (cat.notion_named_nodes || []).filter(n => n.kind === "prototype" || n.kind === "project");
+  const namedHtml = named.slice(0, 16).map(n => `
+    <div class="pb-block">
+      <div class="persona">${esc(n.kind)}</div>
+      <h3>${esc(n.title)}</h3>
+      <p class="section-sub">Inbound ${n.inbound || 0}</p>
+    </div>`).join("");
+  const proto = items.filter(i => i.kind === "prototype" && i.label && i.label.includes("/"));
+  const protoRows = proto.map(i => `<tr>
+    <td><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.label)}</a></td>
+    <td>${(i.sources || []).map(esc).join(" · ")}</td>
+    <td>${(i.origins || []).map(esc).join(", ") || "n/a"}</td>
+    <td>${i.citation_count || 0}</td>
+  </tr>`).join("");
+  const fhe = items.filter(i => i.cluster === "Privacy & FHE substrate");
+  const fheRows = fhe.map(i => `<tr><td><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.label)}</a></td><td>${esc(i.host)}</td></tr>`).join("");
+  const peers = items.filter(i => i.cluster === "Peer protocols & products");
+  const peerRows = peers.map(i => `<tr><td><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.label)}</a></td><td>${esc(i.host)}</td></tr>`).join("");
+  const kindKeys = Object.keys(kinds);
+  const clusterKeys = Object.keys(clusters);
+  pane("references", `<div class="pane-inner">
+    <h2 class="section-title">Covalence reference map</h2>
+    <p class="section-sub">Outbound links from the Notion wiki (${counts.notion_pages || 212} pages) and Covalence Resources Sheet1.csv. ${counts.unique_external || items.length} unique URLs after collapsing GitHub to owner/repo.</p>
+    <div class="stat-grid" style="grid-template-columns:repeat(5,1fr);margin:1rem 0 1.25rem">
+      <div class="stat"><strong>${counts.unique_external || items.length}</strong><span>Unique URLs</span></div>
+      <div class="stat"><strong>${counts.csv_rows || 0}</strong><span>CSV rows</span></div>
+      <div class="stat"><strong>${kinds.prototype || 0}</strong><span>Prototypes</span></div>
+      <div class="stat"><strong>${kinds.project || 0}</strong><span>Projects</span></div>
+      <div class="stat"><strong>${kinds.concept || 0}</strong><span>Concepts</span></div>
+    </div>
+    <div class="origin-block">
+      <h3>Two unjoined indexes</h3>
+      <p>CSV ∩ Notion URL overlap is <strong>${counts.overlap || 0}</strong>. The resources sheet is a prior-art palette (Orpheus, David, Cameron, Karl, Natalia, Johnny, Linc, Connor). The wiki is a working graph. They have not been cross-walked as links.</p>
+    </div>
+    <div class="pb-split">
+      <div class="pb-block">
+        <h3>By kind</h3>
+        ${Object.entries(kinds).map(([k, n]) => `<div class="tranche-row wide"><span>${esc(k)}</span><div class="tranche-bar"><span style="display:block;height:100%;width:${Math.round(100 * n / Math.max(1, ...Object.values(kinds)))}%;background:var(--primary);border-radius:4px"></span></div><span>${n}</span></div>`).join("")}
+      </div>
+      <div class="pb-block">
+        <h3>By cluster</h3>
+        ${clusterRows}
+      </div>
+    </div>
+    <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Covalence-native layer</h3>
+    <p class="section-sub">Live hosts plus wiki nodes for Prizes, Lens, Claims/POC, film3, and mutual credit.</p>
+    <div class="ref-native">${productCards}${namedHtml}</div>
+    <h3 class="section-title" style="font-size:1.15rem">Code prototypes</h3>
+    <p class="section-sub">GitHub repositories cited from Notion or the resources sheet. Sheet-only rows show wiki citations of 0.</p>
+    <table><thead><tr><th>Repository</th><th>Source</th><th>Origin</th><th>Wiki pages</th></tr></thead><tbody>${protoRows}</tbody></table>
+    <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem" id="ref-sheet">Resources sheet</h3>
+    <div class="book-intro">
+      <p><span class="k">Who</span> Collaborators who dropped URLs onto the Covalence Resources sheet: ${esc(origins.map(([k]) => k).join(", ") || "the roster")}.</p>
+      <p><span class="k">How</span> Filter by origin or search the URL. This is the prior-art palette, unjoined from the Notion wiki (overlap ${counts.overlap || 0}).</p>
+      <p><span class="k">Why</span> The sheet is how the project remembered papers, prototypes, and talks by person, before those links were ever cross-walked into the working graph.</p>
+    </div>
+    <p class="section-sub">${origins.map(([k, v]) => `${esc(k)} (${v})`).join(" · ")}.</p>
+    <div class="stat-grid" style="grid-template-columns:repeat(3,1fr);margin:0.75rem 0 1rem">
+      <div class="stat"><strong>${(DATA.stakeholders.resources || []).length}</strong><span>Sheet rows</span></div>
+      <div class="stat"><strong>${origins.length}</strong><span>Origins</span></div>
+      <div class="stat"><strong>${counts.overlap || 0}</strong><span>CSV ∩ wiki overlap</span></div>
+    </div>
+    <div class="toolbar">
+      <input type="search" id="res-search" placeholder="Search URL or origin…" />
+      <select id="res-origin"><option value="">All origins</option>${Object.keys(cat.csv_origins || {}).map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join("")}</select>
+    </div>
+    <table><thead><tr><th>Origin</th><th>URL</th></tr></thead><tbody id="res-tbody"></tbody></table>
+    <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Wiki concept hubs</h3>
+    <p class="section-sub">Inbound content links after stripping navigation chrome.</p>
+    <table><thead><tr><th>Inbound</th><th>Kind</th><th>Page</th></tr></thead>
+    <tbody>${(cat.notion_hubs || []).map(h => `<tr><td>${h.inbound}</td><td>${esc(h.kind)}</td><td>${esc(h.title)}</td></tr>`).join("")}</tbody></table>
+    <details class="pb-block" style="margin-top:1.25rem">
+      <summary style="cursor:pointer;font-weight:650">Privacy and FHE substrate (${fhe.length})</summary>
+      <table><thead><tr><th>Reference</th><th>Host</th></tr></thead><tbody>${fheRows}</tbody></table>
+    </details>
+    <details class="pb-block" style="margin-top:0.75rem">
+      <summary style="cursor:pointer;font-weight:650">Peer protocols and products (${peers.length})</summary>
+      <table><thead><tr><th>Name</th><th>Host</th></tr></thead><tbody>${peerRows}</tbody></table>
+    </details>
+    <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Search the catalog</h3>
+    <p class="section-sub">All ${items.length} unique URLs. Filter by kind and cluster.</p>
+    <input class="mech-search" id="ref-q" type="search" placeholder="Search label, host, origin, cluster…" />
+    <p class="section-sub" style="margin:0 0 0.35rem">Kind</p>
+    <div class="mech-filters" id="ref-kind">${kindKeys.map(k => `<button type="button" data-kind="${esc(k)}">${esc(k)}</button>`).join("")}</div>
+    <p class="section-sub" style="margin:0 0 0.35rem">Cluster</p>
+    <div class="mech-filters" id="ref-cluster">${clusterKeys.map(k => `<button type="button" data-cluster="${esc(k)}">${esc(k)}</button>`).join("")}</div>
+    <p class="section-sub" id="ref-count"></p>
+    <div id="ref-grid" class="slug-grid" style="max-height:none"></div>
+  </div>`);
+  const qEl = document.getElementById("ref-q");
+  const kindEl = document.getElementById("ref-kind");
+  const clusterEl = document.getElementById("ref-cluster");
+  const out = document.getElementById("ref-grid");
+  const countEl = document.getElementById("ref-count");
+  let kind = "";
+  let cluster = "";
+  function paint() {
+    if (!qEl || !out) return;
+    const q = (qEl.value || "").toLowerCase().trim();
+    const hits = items.filter(row => {
+      if (kind && row.kind !== kind) return false;
+      if (cluster && row.cluster !== cluster) return false;
+      if (!q) return true;
+      const blob = [row.label, row.host, row.url, row.kind, row.cluster, (row.origins || []).join(" "), (row.sources || []).join(" ")].join(" ").toLowerCase();
+      return blob.includes(q);
+    });
+    if (countEl) countEl.textContent = `${hits.length} of ${items.length}`;
+    out.innerHTML = hits.map(row => `
+      <div class="slug-card">
+        <h5><a href="${esc(row.url)}" target="_blank" rel="noopener">${esc(row.label || row.host)}</a></h5>
+        <div class="meta">${esc(row.kind)} · ${esc(row.cluster)}</div>
+        <div class="meta">${esc(row.host)}${(row.origins || []).length ? " · " + row.origins.map(esc).join(", ") : ""}</div>
+        ${(row.sources || []).length ? `<div class="books">${row.sources.map(esc).join(" · ")}${row.citation_count ? " · wiki " + row.citation_count : ""}</div>` : ""}
+      </div>`).join("") || `<p class="section-sub">No matches.</p>`;
+  }
+  function toggle(el, key, get, set) {
+    if (!el) return;
+    el.querySelectorAll("button").forEach(b => {
+      b.onclick = () => {
+        const val = b.dataset[key];
+        set(get() === val ? "" : val);
+        el.querySelectorAll("button").forEach(x => x.classList.toggle("on", x.dataset[key] === get()));
+        paint();
+      };
+    });
+  }
+  if (qEl) qEl.oninput = paint;
+  toggle(kindEl, "kind", () => kind, v => { kind = v; });
+  toggle(clusterEl, "cluster", () => cluster, v => { cluster = v; });
+  paint();
+  wireResourcesSheet();
+}
+
+function wireResourcesSheet() {
+  const rows = DATA.stakeholders.resources || [];
+  const tbody = document.getElementById("res-tbody");
+  const search = document.getElementById("res-search");
+  const originEl = document.getElementById("res-origin");
+  if (!tbody || !search || !originEl) return;
+  const paintSheet = () => {
+    const q = (search.value || "").toLowerCase();
+    const origin = originEl.value;
+    const shown = rows.filter(r =>
+      (!origin || r.origin === origin) &&
+      (!q || (r.url || "").toLowerCase().includes(q) || (r.origin || "").toLowerCase().includes(q))
+    );
+    tbody.innerHTML = shown.map(r =>
+      `<tr><td>${esc(r.origin || "")}</td><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a></td></tr>`
+    ).join("") || `<tr><td colspan="2">No rows match.</td></tr>`;
+  };
+  search.oninput = paintSheet;
+  originEl.onchange = paintSheet;
+  paintSheet();
+}
+
+function renderPathwaysBriefingPane() {
+  const b = DATA.pathways_briefing || {};
+  if (!b.title) {
+    pane("pathways", `<div class="pane-inner"><p class="section-sub">Pathways briefing missing. Rebuild with <code>.venv/bin/python tools/portal/build_portal_data.py</code>.</p></div>`);
+    return;
+  }
+  const st = b.standard || {};
+  const pb = b.playbooks || {};
+  const pw = b.pathways || {};
+  const ptp = b.ptp || {};
+  const tee = b.tee || {};
+  const fhe = b.fhe || {};
+  const pipe = (pb.pipeline || []).map(s => `<div class="step"><div class="step-num">${esc(s.step)}</div><p>${esc(s.text)}</p></div>`).join("");
+  const cats = (pb.categories || []).map(c => `<div class="brief-card"><h4>${esc(c.use)}</h4><p>${esc(c.purpose)}</p></div>`).join("");
+  const construct = (pb.construction || []).map(p => `<p class="lede brief-open">${esc(p)}</p>`).join("");
+  const invariants = (pw.invariants || []).map(i => `<div class="brief-card"><h4>${esc(i.name)}</h4><p>${esc(i.text)}</p></div>`).join("");
+  const facets = (ptp.facets || []).map(f => `<tr><td><code>${esc(f.facet)}</code></td><td>${esc(String(f.order))}</td><td>${esc(f.kind)}</td><td>${esc(f.contents)}</td><td>${esc(f.visibility)}</td></tr>`).join("");
+  const facetRules = (ptp.facet_rules || []).map(p => `<li>${esc(p)}</li>`).join("");
+  const ladder = (ptp.ladder || []).map(l => `<div class="brief-card"><h4>${esc(l.level)}</h4><p>${esc(l.meaning)}</p></div>`).join("");
+  const arts = (ptp.artifacts || []).map(a => `<div class="brief-card" style="margin-bottom:0.75rem"><h4>${esc(a.name)}</h4><p><code>${esc(a.file)}</code></p><p style="margin-top:0.45rem">${esc(a.role)}</p></div>`).join("");
+  const loop = (ptp.loop || []).map((p, i) => `<li>${esc(p)}</li>`).join("");
+  const trust = (ptp.trust || []).map(p => `<p class="lede brief-open">${esc(p)}</p>`).join("");
+  const six = (tee.six_properties || []).map(s => `<div class="brief-card"><h4>${esc(s.name)}</h4><p>${esc(s.text)}</p></div>`).join("");
+  const layers = (tee.layers || []).map(l => `<div class="brief-card" style="margin-bottom:0.75rem"><h4>${esc(l.layer)}</h4><p>${esc(l.text)}</p></div>`).join("");
+  const cer = tee.ceremony || {};
+  const howTee = (tee.how_to_use || []).map(p => `<p class="lede brief-open">${esc(p)}</p>`).join("");
+  const limits = (tee.limits || []).map(p => `<li>${esc(p)}</li>`).join("");
+  const contracts = ((fhe.prizes || {}).contracts || []).map(c => `<tr><td><code>${esc(c.name)}</code></td><td>${esc(c.role)}</td></tr>`).join("");
+  const comps = (fhe.compositions || []).map(c => `<div class="brief-card" style="margin-bottom:1rem">
+      <h4>${esc(c.name)}</h4>
+      <p class="meta" style="color:var(--muted);font-size:0.78rem;margin:0.25rem 0 0.5rem">${esc(c.playbooks)}</p>
+      <p>${esc(c.how)}</p>
+      <p style="margin-top:0.55rem"><strong>Why this split.</strong> ${esc(c.why)}</p>
+    </div>`).join("");
+  const anti = (fhe.anti_confusion || []).map(p => `<li>${esc(p)}</li>`).join("");
+
+  pane("pathways", `<div class="pane-inner">
+    <p class="persona">Architecture 1.2.0 · RIS 1.2.0 · Governance and Boundary Classes</p>
+    <h2 class="section-title">${esc(b.title)}</h2>
+    <p class="section-sub">${esc(b.subtitle || "")}. ${esc(b.inherit || "")}. Catalogued ${esc(b.catalogued || "")}.</p>
+    ${b.framing ? `<div class="brief-fit"><strong>${esc(b.framing.title || "Framing")}</strong>${esc(b.framing.lede || "")}</div>
+    <div class="feature-grid" style="margin-bottom:1.25rem">${(b.framing.landscape || []).map(x => `<div class="brief-card"><h4>${esc(x.name)}</h4><p>${esc(x.text)}</p></div>`).join("")}</div>` : ""}
+    <div class="brief-fit"><strong>The composition, in one paragraph</strong>${esc(b.fit || "")}</div>
+    <div class="mech-filters" id="path-subtabs">
+      <button type="button" data-sec="standard" class="on">The standard</button>
+      <button type="button" data-sec="books">How books are built</button>
+      <button type="button" data-sec="ptp">Trusted Peering</button>
+      <button type="button" data-sec="tee">PTP with a TEE</button>
+      <button type="button" data-sec="fhe">Sealed Emergence × FHE</button>
+    </div>
+
+    <div class="brief-section on" data-sec="standard">
+      <p class="lede brief-open">${esc(st.lede || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem">The problem the language is for</h3>
+      <p class="lede brief-open">${esc(st.problem || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem">Pathways as a DSL</h3>
+      <p class="lede brief-open">${esc((st.dsl || {}).claim || "")}</p>
+      <div class="feature-grid">${((st.dsl || {}).properties || []).map(p => `<div class="brief-card"><h4>${esc(p.name)}</h4><p>${esc(p.text)}</p></div>`).join("")}</div>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Canon stack</h3>
+      <table><thead><tr><th>Document</th><th>Role</th></tr></thead><tbody>
+        ${(st.canon || []).map(c => `<tr><td><code>${esc(c.doc)}</code></td><td>${esc(c.role)}</td></tr>`).join("")}
+      </tbody></table>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Domain model</h3>
+      <table><thead><tr><th>Object</th><th>Identifier</th><th>Where it lives</th><th>What it is</th></tr></thead><tbody>
+        ${(st.objects || []).map(o => `<tr><td>${esc(o.name)}</td><td><code>${esc(o.id)}</code></td><td>${esc(o.lives)}</td><td>${esc(o.is)}</td></tr>`).join("")}
+      </tbody></table>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Two-layer taxonomy</h3>
+      <p class="lede brief-open">${esc(st.identity || "")}</p>
+      <p class="lede brief-open">${esc(st.registry || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem">YAML grammar (canonical surface here)</h3>
+      <table><thead><tr><th>Field</th><th>Role</th></tr></thead><tbody>
+        ${(st.yaml_fields || []).map(f => `<tr><td><code>${esc(f.field)}</code></td><td>${esc(f.role)}</td></tr>`).join("")}
+      </tbody></table>
+      ${st.example_yaml ? `<pre class="raw">${esc(st.example_yaml)}</pre>` : ""}
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Load-bearing invariants</h3>
+      <div class="feature-grid">${invariants}</div>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Governance lineage</h3>
+      <p class="lede brief-open">${esc(st.governance || "")}</p>
+      <p class="lede brief-open">${esc(st.conformance || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem">Shared Covalence catalog</h3>
+      <p class="lede brief-open">${esc(pw.shared_catalog || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem">Template versus run</h3>
+      <p class="lede brief-open">${esc(pw.run_vs_template || "")}</p>
+      <p class="lede brief-open">${esc(st.playbook_link || "")}</p>
+    </div>
+
+    <div class="brief-section" data-sec="books">
+      <h3 class="section-title" style="font-size:1.25rem;margin-top:0">How Application Playbooks are built</h3>
+      <p class="section-sub">Pathways, Trusted Peering, TEEs, and FHE composition with Covalence Prizes.</p>
+      <div class="book-intro">
+        <p><span class="k">Who</span> ${esc(pb.who || "")}</p>
+        <p><span class="k">How</span> ${esc(pb.how || "")}</p>
+        <p><span class="k">Why</span> ${esc(pb.why || "")}</p>
+      </div>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Generator pipeline</h3>
+      <div class="steps">${pipe}</div>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.75rem">What the generator actually emits</h3>
+      ${construct}
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Six website use cases</h3>
+      <div class="feature-grid">${cats}</div>
+      <p class="section-sub" style="margin-top:1rem">Open the crystals: <a href="#playbooks">Playbooks tab</a>. Parent: <code>applications/_shared/COVALENCE_APPLICATION_SUBSTRATE@v1.md</code>. Index: <code>applications/INDEX.yaml</code>.</p>
+    </div>
+
+    <div class="brief-section" data-sec="ptp">
+      <h3 class="section-title" style="font-size:1.15rem">The problem git cannot see</h3>
+      <p class="lede brief-open">${esc(ptp.problem || "")}</p>
+      <p class="lede brief-open">${esc(ptp.answer || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem">Nine facets</h3>
+      <table><thead><tr><th>Facet</th><th>Order</th><th>Kind</th><th>Contents</th><th>Default visibility</th></tr></thead><tbody>${facets}</tbody></table>
+      <ul>${facetRules}</ul>
+      <h3 class="section-title" style="font-size:1.15rem">Visibility ladder</h3>
+      <div class="feature-grid">${ladder}</div>
+      <p class="lede brief-open" style="margin-top:1rem">${esc(ptp.redaction || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem">Artifacts</h3>
+      ${arts}
+      <h3 class="section-title" style="font-size:1.15rem">The loop</h3>
+      <ol>${loop}</ol>
+      <h3 class="section-title" style="font-size:1.15rem">Trust, onboarding, entry co-sign</h3>
+      ${trust}
+      <div class="brief-warn"><strong>selftest</strong>${esc(ptp.selftest || "")}</div>
+    </div>
+
+    <div class="brief-section" data-sec="tee">
+      <h3 class="section-title" style="font-size:1.15rem">Why a TEE enters the protocol</h3>
+      <p class="lede brief-open">${esc(tee.problem || "")}</p>
+      <p class="lede brief-open">${esc(tee.pattern || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem">Six properties of a sovereign subprocessor</h3>
+      <div class="feature-grid">${six}</div>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Four composition layers</h3>
+      ${layers}
+      <h3 class="section-title" style="font-size:1.15rem">Sealed Emergence ceremony (Ember reference)</h3>
+      <div class="brief-two">
+        <div class="brief-card"><h4>State machine</h4><p>${esc(cer.machine || "")}</p></div>
+        <div class="brief-card"><h4>PSEC1 vault</h4><p>${esc(cer.vault || "")}</p></div>
+        <div class="brief-card"><h4>Hash-chained ledger</h4><p>${esc(cer.ledger || "")}</p></div>
+        <div class="brief-card"><h4>EmergenceCompare engine</h4><p>${esc(cer.engine || "")}</p></div>
+      </div>
+      <p class="lede brief-open">${esc(cer.two_composes || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem">How to use this with playbooks</h3>
+      ${howTee}
+      <h3 class="section-title" style="font-size:1.15rem">Honest limits</h3>
+      <ul>${limits}</ul>
+    </div>
+
+    <div class="brief-section" data-sec="fhe">
+      <p class="lede brief-open">The product loop lives on the <a href="#prizes">Prizes</a> tab (open → seal → value → plug strategy → pay). This subtab is the FHE × Sealed Emergence composition surface: when the object is a number versus when the object is a procedure.</p>
+      <p class="lede brief-open">${esc(fhe.complement || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem">Covalence Prizes FHE surface</h3>
+      <p class="lede brief-open">${esc((fhe.prizes || {}).credit || "")}</p>
+      <table><thead><tr><th>Contract</th><th>Role</th></tr></thead><tbody>${contracts}</tbody></table>
+      <p class="section-sub">${esc((fhe.prizes || {}).constraint || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Eight compositions with Sealed Emergence</h3>
+      ${comps}
+      <div class="brief-warn"><strong>Do not conflate the ledgers</strong></div>
+      <ul>${anti}</ul>
+    </div>
+
+    <h3 class="section-title" style="font-size:1.15rem;margin-top:1.75rem">If you only remember one composition</h3>
+    ${(b.opening || []).map(p => `<p class="lede brief-open">${esc(p)}</p>`).join("")}
+    <p class="section-sub" style="margin-top:1.5rem">${esc(b.honesty || "")}</p>
+  </div>`);
+
+  const sub = document.getElementById("path-subtabs");
+  if (sub) {
+    sub.querySelectorAll("button").forEach(btn => {
+      btn.onclick = () => {
+        const sec = btn.dataset.sec;
+        sub.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === btn));
+        document.querySelectorAll("#pane-pathways .brief-section").forEach(el => {
+          el.classList.toggle("on", el.dataset.sec === sec);
+        });
+      };
+    });
+  }
+}
+
+function renderBriefingPane() {
+  const b = DATA.briefing || {};
+  if (!b.title) {
+    pane("gsai", `<div class="pane-inner"><p class="section-sub">Briefing data missing. Rebuild with <code>.venv/bin/python tools/portal/build_portal_data.py</code>.</p></div>`);
+    return;
+  }
+  const labels = b.theme_labels || {};
+  const counts = b.theme_counts || { categories: [], data: [] };
+  const maxBar = Math.max(1, ...(counts.data || [1]));
+  const bars = (counts.categories || []).map((c, i) => {
+    const n = (counts.data || [])[i] || 0;
+    return `<div class="brief-bar-row"><span>${esc(c)}</span><div class="brief-bar-track"><div style="width:${(n / maxBar) * 100}%"></div></div><strong>${n}</strong></div>`;
+  }).join("");
+  const stats = (b.stats || []).map(s => `<div class="stat"><strong>${esc(s.value)}</strong><span>${esc(s.label)}</span></div>`).join("");
+  const projects = (b.projects || []).map(p => `<tr><td>${esc(p.name)}</td><td>${esc(p.since)}</td><td>${esc(p.scale)}</td><td>${esc(p.what)}</td><td>${esc(p.analog)}</td></tr>`).join("");
+  const past = (b.past || []).map(p => `<tr><td>${esc(p.name)}</td><td>${esc(p.when)}</td><td>${esc(p.notes)}</td></tr>`).join("");
+  const triad = (b.gs_triad || []).map(t => `<div class="brief-card"><h4>${esc(t.name)}</h4><p>${esc(t.text)}</p></div>`).join("");
+  const parties = (b.parties || []).map(p => `<tr><td>${esc(p.party)}</td><td>${esc(p.role)}</td></tr>`).join("");
+  const innovations = (b.innovations || []).map(inv => `
+    <div class="brief-card" style="margin-bottom:0.75rem">
+      <h4>${esc(inv.title)}</h4>
+      <p>${esc(inv.body)}</p>
+      <p style="margin-top:0.55rem"><strong>For Orpheus.</strong> ${esc(inv.for_orpheus)}</p>
+    </div>`).join("");
+  const mapping = (b.mapping || []).map(m => `<tr><td>${esc(m.cluster)}</td><td>${esc(m.their_object)}</td><td>${esc(m.our_object)}</td><td>${esc(m.fit)}</td></tr>`).join("");
+  const dupl = (b.dupl_steps || []).map(s => `<tr><td>${esc(s.step)}</td><td>${esc(s.ember)}</td><td>${esc(s.gsai)}</td></tr>`).join("");
+  const vectors = (b.vectors || []).map(v => `<tr><td>${esc(v.name)}</td><td>${esc(v.venue)}</td><td>${esc(v.run)}</td><td>${esc(v.why)}</td></tr>`).join("");
+  const honestyRows = (b.tabletop_honesty || []).map(r => `<tr><td>${esc(r.row)}</td><td>${esc(r.body)}</td></tr>`).join("");
+  const inv = b.invitation || {};
+  const invTriad = (inv.triad || []).map(t => `<tr><td>${esc(t.gsai)}</td><td>${esc(t.train)}</td></tr>`).join("");
+  const invPhases = (inv.phases || []).map(p => `<tr><td>${esc(p.phase)}</td><td>${esc(p.what)}</td></tr>`).join("");
+  const invNon = (inv.non_claims || []).map(n => `<li>${esc(n)}</li>`).join("");
+  const themeBtns = ["all", ...Object.keys(labels)].map(id => {
+    const label = id === "all" ? "All 17" : labels[id];
+    return `<button type="button" data-theme="${esc(id)}"${id === "all" ? " class=\"on\"" : ""}>${esc(label)}</button>`;
+  }).join("");
+
+  pane("gsai", `<div class="pane-inner">
+    <p class="persona">Briefing for ${esc(b.audience || "Orpheus Lummis")}</p>
+    <h2 class="section-title">${esc(b.title)}</h2>
+    <p class="section-sub">Catalogued ${esc(b.catalogued || "")}. Sources: ${(b.sources || []).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(String(u).replace("https://", ""))}</a>`).join(" · ")}</p>
+    <div class="brief-fit"><strong>The fit, in one sentence</strong>${esc(b.fit || "")}</div>
+    <div class="mech-filters" id="gsai-subtabs">
+      <button type="button" data-sec="thesis" class="on">Thesis</button>
+      <button type="button" data-sec="catalog">GSAI catalog</button>
+      <button type="button" data-sec="mapping">Stack mapping</button>
+      <button type="button" data-sec="rd">R&amp;D starting points</button>
+      <button type="button" data-sec="invite">Invitation</button>
+    </div>
+
+    <div class="brief-section on" data-sec="thesis">
+      <div class="stat-grid" style="grid-template-columns:repeat(4,1fr);margin-bottom:1.25rem">${stats}</div>
+      <h3 class="section-title" style="font-size:1.15rem">Orpheus in this picture</h3>
+      ${(b.orpheus || []).map(p => `<p class="lede brief-open">${esc(p)}</p>`).join("")}
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">HΩ current projects</h3>
+      <table><thead><tr><th>Project</th><th>Since</th><th>Scale</th><th>What it is</th><th>Collaboration-layer analog</th></tr></thead><tbody>${projects}</tbody></table>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Past and adjacent</h3>
+      <table><thead><tr><th>Effort</th><th>When</th><th>Parties / notes</th></tr></thead><tbody>${past}</tbody></table>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">The GS AI triad, and the missing fourth object</h3>
+      <div class="feature-grid" style="margin-bottom:1rem">${triad}</div>
+      <p class="lede brief-open">${esc(b.gs_note || "")}</p>
+      ${b.world_model_substrate ? `<div class="origin-block" id="gsai-world"><h3>${esc(b.world_model_substrate.title || "")}</h3><p>${esc(b.world_model_substrate.lede || "")}</p><p style="margin-top:0.7rem">${esc(b.world_model_substrate.body || "")}</p><p class="section-sub" style="margin-top:0.7rem">${esc(b.world_model_substrate.not_claimed || "")}</p></div>` : ""}
+      <div class="origin-block"><h3>Theme for Orpheus</h3><p>${esc(b.theme || "")}</p></div>
+    </div>
+
+    <div class="brief-section" data-sec="catalog">
+      <h3 class="section-title" style="font-size:1.15rem">Guaranteed Safe AI Seminars: parties, subjects, themes</h3>
+      <p class="section-sub">Series since April 2024. Intellectual frame: Towards Guaranteed Safe AI. Count of 17 catalogued talks, Apr 2024 to May 2026. Formal verification dominates; cooperation, constructability, and systemic oracles are present but thin. The collaboration-layer work fills those thinner clusters without competing on NN certificates. Source: horizonomega.org/seminars/gsai.</p>
+      <p class="section-sub" style="margin-bottom:0.35rem">GSAI talks by theme cluster. Horizontal: theme. Vertical: talk count.</p>
+      <div class="brief-bars">${bars}</div>
+      <p class="section-sub" style="margin:0 0 0.35rem">Filter by theme</p>
+      <div class="mech-filters" id="gsai-themes">${themeBtns}</div>
+      <table><thead><tr><th>When</th><th>Talk</th><th>Speaker / org</th><th>Subject</th><th>Hook for this stack</th></tr></thead>
+      <tbody id="gsai-seminar-rows"></tbody></table>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Institutions and named parties across HΩ</h3>
+      <table><thead><tr><th>Party</th><th>Role in the HΩ ecosystem</th></tr></thead><tbody>${parties}</tbody></table>
+    </div>
+
+    <div class="brief-section" data-sec="mapping">
+      <h3 class="section-title" style="font-size:1.15rem">What this stack actually innovated</h3>
+      <p class="section-sub">Four repositories, one argument: the process is the product, and the process can carry quantitative guarantees.</p>
+      ${innovations}
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem" id="gsai-mapping-table">GSAI theme × this stack</h3>
+      <table><thead><tr><th>GSAI cluster</th><th>Their object of proof</th><th>This stack's object of proof</th><th>Fit</th></tr></thead><tbody>${mapping}</tbody></table>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem" id="gsai-caim">CAIM × private incident fabric</h3>
+      <p class="section-sub"><a href="#fabric/pipe">Open the Incident fabric dual-pipe UX</a></p>
+      <p class="lede brief-open">${esc((b.caim || {}).intro || "")}</p>
+      <div class="brief-two">
+        <div class="brief-card"><h4>CAIM (public)</h4><p>${esc((b.caim || {}).public || "")}</p></div>
+        <div class="brief-card"><h4>Incident fabric (private)</h4><p>${esc((b.caim || {}).private || "")}</p></div>
+      </div>
+      <div class="brief-fit"><strong>Joint R&amp;D framing</strong>${esc((b.caim || {}).joint || "")}</div>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem" id="gsai-honesty">Incident-honor tabletop: wired vs cite-only</h3>
+      <table><thead><tr><th>Status</th><th>What it means</th></tr></thead><tbody>${honestyRows}</tbody></table>
+      <p class="section-sub"><a href="#fabric">Working surface: Incident fabric tab</a></p>
+      <h3 class="section-title" style="font-size:1.15rem">Covalence as the ownership and privacy plane</h3>
+      <p class="lede brief-open">${esc(b.covalence || "")}</p>
+    </div>
+
+    <div class="brief-section" data-sec="rd">
+      <h3 class="section-title" style="font-size:1.15rem">DUPL as the GSAI starting experiment</h3>
+      <p class="lede brief-open">${esc(b.dupl_intro || "")}</p>
+      <table><thead><tr><th>Step</th><th>What ran on Ember (H-EMB-VALIDATE)</th><th>GSAI reading</th></tr></thead><tbody>${dupl}</tbody></table>
+      <div class="brief-warn"><strong>Say this first in any GSAI room</strong>${esc(b.dupl_warn || "")}</div>
+      <h3 class="section-title" style="font-size:1.15rem" id="gsai-vectors">Five concrete R&amp;D and event vectors</h3>
+      <table><thead><tr><th>Vector</th><th>Venue</th><th>What to run</th><th>Why Orpheus would care</th></tr></thead><tbody>${vectors}</tbody></table>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Suggested opening to Orpheus</h3>
+      ${(b.opening || []).map(p => `<p class="lede brief-open">${esc(p)}</p>`).join("")}
+    </div>
+
+    <div class="brief-section" data-sec="invite">
+      <h3 class="section-title" style="font-size:1.15rem">${esc(inv.title || "Invitation")}</h3>
+      <p class="section-sub">${esc(inv.to || "")}</p>
+      ${b.world_model_substrate ? `<div class="brief-fit"><strong>${esc(b.world_model_substrate.title || "")}</strong>${esc(b.world_model_substrate.lede || "")} ${esc(b.world_model_substrate.body || "")}</div>` : ""}
+      <p class="lede brief-open">${esc(inv.ask || "")}</p>
+      <div class="brief-fit"><strong>Who owns what</strong>${esc(inv.split || "")}</div>
+      <p class="section-sub">${esc(inv.source || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">GSAI triad × cooperative training</h3>
+      <table><thead><tr><th>GSAI triad</th><th>Train.* object</th></tr></thead><tbody>${invTriad}</tbody></table>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Possible plan</h3>
+      <table><thead><tr><th>Phase</th><th>What</th></tr></thead><tbody>${invPhases}</tbody></table>
+      <div class="brief-warn"><strong>Print on the letter</strong><ul style="margin:0.4rem 0 0;padding-left:1.1rem">${invNon}</ul></div>
+    </div>
+
+    <p class="section-sub" style="margin-top:2rem">${esc(b.honesty || "")}</p>
+  </div>`);
+
+  const sub = document.getElementById("gsai-subtabs");
+  if (sub) {
+    sub.querySelectorAll("button").forEach(btn => {
+      btn.onclick = () => { location.hash = "gsai/" + btn.dataset.sec; };
+    });
+  }
+
+  const seminars = b.seminars || [];
+  const themeEl = document.getElementById("gsai-themes");
+  const rowsEl = document.getElementById("gsai-seminar-rows");
+  function paintSeminars(theme) {
+    const shown = theme === "all" ? seminars : seminars.filter(s => s.theme === theme);
+    if (rowsEl) {
+      rowsEl.innerHTML = shown.map(s => `<tr>
+        <td>${esc(s.when)}</td>
+        <td>${esc(s.title)}</td>
+        <td>${esc(s.speaker)} · ${esc(s.org)}</td>
+        <td>${esc(s.subject)}</td>
+        <td>${esc(s.hook)}</td>
+      </tr>`).join("");
+    }
+  }
+  paintSeminars("all");
+  if (themeEl) {
+    themeEl.querySelectorAll("button").forEach(btn => {
+      btn.onclick = () => {
+        themeEl.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === btn));
+        paintSeminars(btn.dataset.theme);
+      };
+    });
+  }
+}
+
+function renderIncidentFabricPane() {
+  const f = DATA.incident_fabric || {};
+  if (!f.title) {
+    pane("fabric", `<div class="pane-inner"><p class="section-sub">Incident fabric data missing. Rebuild with <code>.venv/bin/python tools/portal/build_portal_data.py</code>.</p></div>`);
+    return;
+  }
+  const tt = f.tabletop || {};
+  const emerged = tt.emerged_in || {};
+  const rem = tt.remediation || {};
+  const stub = tt.caim_stub || {};
+  const pipe = f.pipe || {};
+  const loop = f.loop || [];
+  const first = loop[0] || {};
+  const loopBtns = loop.map((s, i) => `<button type="button" class="fab-stage${i === 0 ? " on" : ""}" data-stage="${esc(s.id)}"><span class="n">${esc(s.step)}</span><strong>${esc((s.pathway || "").split("·")[0].trim())}</strong><span>${esc(s.exchanged || "").slice(0, 88)}</span></button>`).join("");
+  const stageHtml = (s) => `
+    <div class="brief-two">
+      <div class="brief-card"><h4>Exchanged (derived)</h4><p>${esc(s.exchanged || "")}</p></div>
+      <div class="brief-card"><h4>Never exchanged</h4><p>${esc(s.never || "")}</p></div>
+    </div>
+    <p class="section-sub" style="margin-top:0.35rem"><code>${esc(s.pathway || "")}</code></p>
+    <div class="brief-fit"><strong>GSAI trackback</strong>${esc(s.gsai || "")}</div>`;
+  const links = (tt.context_links || []).map(l => {
+    const pol = l.query_policy === "consent_required" ? "consent" : "open";
+    return `<tr><td><code>${esc(l.relation)}</code></td><td><span class="policy ${pol}">${esc(l.query_policy)}</span></td><td class="digest">${esc(l.digest)}</td></tr>`;
+  }).join("");
+  const ledger = (tt.ledger || []).map(e => `<tr><td>${esc(String(e.n))}</td><td><code>${esc(e.pathway)}</code></td><td>${esc(e.step)}</td></tr>`).join("");
+  const tbs = (f.trackbacks || []).map(t => {
+    const href = t.anchor ? `${t.href}/${t.anchor}` : t.href;
+    const sem = t.seminar ? `${t.seminar.when} · ${t.seminar.speaker}${t.seminar.org ? " · " + t.seminar.org : ""}` : "Briefing section";
+    const st = t.status === "wired" ? "Wired" : "Cite only";
+    return `<div class="tb-card">
+      <div class="tb-meta">${esc(st)} · ${esc(sem)}</div>
+      <h4><a href="${esc(href)}">${esc(t.to)}</a></h4>
+      <p><strong>From this tab.</strong> ${esc(t.from)}</p>
+      <p style="margin-top:0.45rem">${esc(t.why)}</p>
+    </div>`;
+  }).join("");
+  const pins = (f.pins || []).map(p => `<tr><td>${esc(p.plane)}</td><td><code>${esc(p.repo)}</code><br><span class="section-sub" style="margin:0">${esc(p.channel)}</span></td><td><code>${esc(p.id)}</code></td><td class="digest">${esc(p.hash)}</td><td>${esc(p.note)}</td></tr>`).join("");
+  const ctx = f.context || {};
+  const whyHere = ctx.why_here || {};
+  const comm = ctx.community || {};
+  const caim = ctx.caim || {};
+  const gsai = ctx.gsai || {};
+  const whyBody = (whyHere.body || []).map(p => `<p class="lede brief-open">${esc(p)}</p>`).join("");
+  const commRoles = (comm.roles || []).map(r => `<div class="brief-card"><h4>${esc(r.name)}</h4><p>${esc(r.text)}</p></div>`).join("");
+  const listHtml = (arr) => (arr || []).map(x => `<li>${esc(x)}</li>`).join("");
+
+  pane("fabric", `<div class="pane-inner">
+    <p class="persona">${esc(f.persona || "")}</p>
+    <h2 class="section-title">${esc(f.title)}</h2>
+    <p class="section-sub">${esc(f.subtitle || "")} Catalogued ${esc(f.catalogued || "")}.</p>
+    <p class="lede brief-open">${esc(f.why_lede || "")}</p>
+    <div class="brief-fit"><strong>The loop, in one sentence</strong>${esc(f.fit || "")}</div>
+    <div class="stat-grid" style="grid-template-columns:repeat(4,1fr);margin-bottom:1.15rem">
+      <div class="stat"><strong>${esc(tt.exp_calm_2 || "n/a")}</strong><span>EXP-CALM-2</span></div>
+      <div class="stat"><strong>${esc(tt.verdict || "")}</strong><span>Honor verdict</span></div>
+      <div class="stat"><strong>${(tt.ledger || []).length}</strong><span>Ledger steps</span></div>
+      <div class="stat"><strong>${(f.trackbacks || []).length}</strong><span>GSAI trackbacks</span></div>
+    </div>
+    <div class="mech-filters" id="fabric-subtabs">
+      <button type="button" data-sec="why" class="on">Why this is here</button>
+      <button type="button" data-sec="loop">The loop</button>
+      <button type="button" data-sec="tabletop">Tabletop</button>
+      <button type="button" data-sec="pipe">Dual pipe</button>
+      <button type="button" data-sec="gsai">GSAI trackbacks</button>
+      <button type="button" data-sec="pins">Pins</button>
+    </div>
+
+    <div class="brief-section on" data-sec="why">
+      <h3 class="section-title" style="font-size:1.15rem">${esc(whyHere.title || "Why this is here")}</h3>
+      <p class="lede brief-open">${esc(whyHere.lede || "")}</p>
+      ${whyBody}
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">${esc(comm.title || "Collaboration and curated community")}</h3>
+      <p class="lede brief-open">${esc(comm.lede || "")}</p>
+      <div class="brief-two">${commRoles}</div>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">${esc(caim.title || "CAIM")}</h3>
+      <div class="brief-two">
+        <div class="brief-card">
+          <h4>What it is</h4>
+          <ul>${listHtml(caim.is)}</ul>
+        </div>
+        <div class="brief-card">
+          <h4>What it could be</h4>
+          <ul>${listHtml(caim.could)}</ul>
+        </div>
+      </div>
+      <p class="section-sub">${esc(caim.not || "")} · <a href="https://caim.horizonomega.org/" target="_blank" rel="noopener">caim.horizonomega.org</a></p>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">${esc(gsai.title || "GSAI")}</h3>
+      <div class="brief-two">
+        <div class="brief-card">
+          <h4>What it is</h4>
+          <ul>${listHtml(gsai.is)}</ul>
+        </div>
+        <div class="brief-card">
+          <h4>What it could be</h4>
+          <ul>${listHtml(gsai.could)}</ul>
+        </div>
+      </div>
+      <p class="section-sub">${esc(gsai.not || "")} · <a href="#gsai/thesis">Open the GSAI briefing</a> · <a href="#gsai/mapping/gsai-caim">CAIM × fabric mapping</a> · <a href="#gsai/invite">Train.* invitation</a></p>
+    </div>
+
+    <div class="brief-section" data-sec="loop">
+      <p class="lede brief-open">Click a stage. Derived signal travels. Raw logs do not. Each stage names the GSAI shape it inherits, with full citations on the trackbacks subtab.</p>
+      <div class="fabric-loop" id="fabric-loop">${loopBtns}</div>
+      <div id="fabric-stage-detail">${stageHtml(first)}</div>
+      <p class="section-sub" style="margin-top:1rem"><a href="#gsai/mapping">GSAI mapping: CAIM × fabric</a> · <a href="#gsai/invite">Invitation: Train.* consumes class C from this loop</a></p>
+    </div>
+
+    <div class="brief-section" data-sec="tabletop">
+      <h3 class="section-title" style="font-size:1.15rem">Synthetic honor record</h3>
+      <p class="section-sub">${esc(tt.fixture || "")}. Two synthetic peers. Privacy audit refused a raw-log fixture.</p>
+      <div class="brief-two">
+        <div class="brief-card">
+          <h4>Incident (derived)</h4>
+          <p><code>${esc(tt.incident_class || "")}</code></p>
+          <p style="margin-top:0.4rem">Threat: <code>${esc(tt.threat_classification || "")}</code></p>
+          <p style="margin-top:0.4rem">Pattern: <code>${esc(rem.response_pattern_id || "")}</code> · split ${esc(rem.attribution_split || "")}</p>
+        </div>
+        <div class="brief-card">
+          <h4>Emerged in (categorical world)</h4>
+          <p>SDG <code>${esc(emerged.sdg_node || "")}</code></p>
+          <p style="margin-top:0.4rem">Triple <code>${esc(emerged.pathway_triple || "")}</code></p>
+          <p style="margin-top:0.4rem">Book <code>${esc(emerged.book_id || "")}</code></p>
+          <p style="margin-top:0.4rem"><a href="#gsai/thesis">GSAI: this is the collaboration-layer world model</a></p>
+        </div>
+      </div>
+      <p class="section-sub" style="margin-top:0.75rem">report_digest</p>
+      <p class="digest">${esc(tt.report_digest || "")}</p>
+      <p class="section-sub" style="margin-top:0.55rem">ledger_root</p>
+      <p class="digest">${esc(tt.ledger_root || "")}</p>
+      <p class="section-sub" style="margin-top:0.55rem">analysis_id (sha256 of IncidentHonor YAML)</p>
+      <p class="digest">${esc(tt.analysis_id || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Reporting Chain context_links</h3>
+      <table><thead><tr><th>Relation</th><th>Query policy</th><th>Upstream digest</th></tr></thead><tbody>${links}</tbody></table>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">PathwayRun ledger (declared flow ≡ evidence)</h3>
+      <table><thead><tr><th>#</th><th>Pathway</th><th>Step</th></tr></thead><tbody>${ledger}</tbody></table>
+      <p class="section-sub">Declared in <code>calm/incident-honor-ceremony.flow.calm.json</code>. Checker: <code>calm/isomorphism_check.py --flow</code>.</p>
+    </div>
+
+    <div class="brief-section" data-sec="pipe">
+      <h3 class="section-title" style="font-size:1.15rem">Public observatory × private fabric</h3>
+      <p class="lede brief-open">${esc(pipe.joint || "")}</p>
+      <div class="brief-two">
+        <div class="brief-card">
+          <h4>${esc(pipe.public_title || "Public")}</h4>
+          <p>${esc(pipe.public || "")}</p>
+          <p style="margin-top:0.55rem">Stub <code>${esc(stub.stub_id || "")}</code> · <code>${esc(stub.hazard_class || "")}</code> · ${esc(stub.corroboration || "")}</p>
+        </div>
+        <div class="brief-card">
+          <h4>${esc(pipe.private_title || "Private")}</h4>
+          <p>${esc(pipe.private || "")}</p>
+        </div>
+      </div>
+      <p class="section-sub"><a href="#gsai/mapping/gsai-caim">Trackback: GSAI CAIM × fabric</a> · <a href="#gsai/rd/gsai-vectors">Trackback: R&amp;D vector 2</a> · <a href="https://caim.horizonomega.org/" target="_blank" rel="noopener">caim.horizonomega.org</a> (shape only; not an API from this portal)</p>
+    </div>
+
+    <div class="brief-section" data-sec="gsai">
+      <h3 class="section-title" style="font-size:1.15rem">Trackbacks into the GSAI briefing</h3>
+      <p class="lede brief-open">Each row is a hash link into a GSAI subtab (and, where named, a heading). Wired means a fixture field or ledger object you can check. Cite only means briefing prose, not a runtime pin.</p>
+      ${tbs}
+    </div>
+
+    <div class="brief-section" data-sec="pins">
+      <h3 class="section-title" style="font-size:1.15rem">Cross-bundle pins</h3>
+      <p class="section-sub">Hash-linked only. The sealed July hypergraph bundle is not edited from this portal.</p>
+      <table><thead><tr><th>Plane</th><th>Repo / channel</th><th>Object</th><th>Digest</th><th>Note</th></tr></thead><tbody>${pins}</tbody></table>
+    </div>
+
+    <p class="section-sub" style="margin-top:2rem">${esc(f.honesty || "")}</p>
+  </div>`);
+
+  const sub = document.getElementById("fabric-subtabs");
+  if (sub) {
+    sub.querySelectorAll("button").forEach(btn => {
+      btn.onclick = () => { location.hash = "fabric/" + btn.dataset.sec; };
+    });
+  }
+  const loopEl = document.getElementById("fabric-loop");
+  const detail = document.getElementById("fabric-stage-detail");
+  if (loopEl && detail) {
+    loopEl.querySelectorAll("button.fab-stage").forEach(btn => {
+      btn.onclick = () => {
+        loopEl.querySelectorAll("button.fab-stage").forEach(x => x.classList.toggle("on", x === btn));
+        const s = loop.find(x => x.id === btn.dataset.stage) || first;
+        detail.innerHTML = stageHtml(s);
+      };
+    });
+  }
+}
+
+function renderPrizesPane() {
+  const p = DATA.prizes || {};
+  if (!p.title) {
+    pane("prizes", `<div class="pane-inner"><p class="section-sub">Prizes data missing. Rebuild with <code>.venv/bin/python tools/portal/build_portal_data.py</code>.</p></div>`);
+    return;
+  }
+  const loop = p.loop || [];
+  const first = loop[0] || {};
+  const inv = (DATA.code && DATA.code.prizes) || {};
+  const repos = inv.repos || {};
+  const standalone = repos.standalone || {};
+  const vendored = repos.artlery_vendored || {};
+  const contractsInv = inv.contracts || [];
+  const loopBtns = loop.map((s, i) => `<button type="button" class="fab-stage${i === 0 ? " on" : ""}" data-stage="${esc(s.id)}"><span class="n">${esc(s.step)}</span><strong>${esc(s.label || s.id)}</strong><span>${esc(s.exchanged || "").slice(0, 88)}</span></button>`).join("");
+  const stageHtml = (s) => `
+    <div class="brief-two">
+      <div class="brief-card"><h4>Exchanged</h4><p>${esc(s.exchanged || "")}</p></div>
+      <div class="brief-card"><h4>Never exchanged</h4><p>${esc(s.never || "")}</p></div>
+    </div>
+    <p class="section-sub" style="margin-top:0.35rem"><code>${esc(s.pathway || "")}</code> · ${esc(s.contract || "")}</p>`;
+  const contractRows = (p.contracts || []).map(c => `<tr><td><code>${esc(c.name)}</code></td><td>${esc(c.role)}</td></tr>`).join("");
+  const compose = (p.compose || []).map(c => `<div class="tb-card">
+      <div class="tb-meta">${esc(c.from)}</div>
+      <h4><a href="${esc(c.href)}">${esc(c.to)}</a></h4>
+      <p>${esc(c.why)}</p>
+    </div>`).join("");
+  const anti = (p.anti_confusion || []).map(a => `<li>${esc(a)}</li>`).join("");
+  const invRows = contractsInv.map(c => `<tr><td><code>${esc(c.path)}</code></td><td class="digest">${esc((c.standalone_sha256 || "").slice(0, 16))}…</td><td>${c.diverged ? "diverged" : "match"}</td></tr>`).join("");
+  const wiki = p.wiki || {};
+
+  pane("prizes", `<div class="pane-inner">
+    <p class="persona">${esc(p.persona || "")}</p>
+    <h2 class="section-title">${esc(p.title)}</h2>
+    <p class="section-sub">${esc(p.subtitle || "")} Catalogued ${esc(p.catalogued || "")}.</p>
+    <div class="brief-fit"><strong>The loop, in one sentence</strong>${esc(p.fit || "")}</div>
+    <div class="stat-grid" style="grid-template-columns:repeat(4,1fr);margin-bottom:1.15rem">
+      <div class="stat"><strong>${loop.length}</strong><span>Flow stages</span></div>
+      <div class="stat"><strong>${(p.contracts || []).length}</strong><span>Contract surfaces</span></div>
+      <div class="stat"><strong>${inv.any_diverged === false ? "match" : (inv.any_diverged ? "diverged" : "n/a")}</strong><span>Dual inventory</span></div>
+      <div class="stat"><strong>FHEVM</strong><span>Zama / fhEVM</span></div>
+    </div>
+    <div class="mech-filters" id="prizes-subtabs">
+      <button type="button" data-sec="flow" class="on">The loop</button>
+      <button type="button" data-sec="contracts">Contracts</button>
+      <button type="button" data-sec="compose">Compose</button>
+      <button type="button" data-sec="inventory">Inventory</button>
+    </div>
+
+    <div class="brief-section on" data-sec="flow">
+      <p class="lede brief-open">Click a stage. Contribution in, sealed valuation, strategy as a plug-in, payout out. Fabric sits beside this tab: it compares procedures. This tab evaluates numbers.</p>
+      <div class="fabric-loop" id="prizes-loop">${loopBtns}</div>
+      <div id="prizes-stage-detail">${stageHtml(first)}</div>
+      <p class="section-sub" style="margin-top:1rem"><a href="#fabric/loop">Fabric: honor a private incident</a> · <a href="#ccdp">CCDP valuation pipeline</a> · <a href="#pathways">Pathways FHE compositions</a></p>
+    </div>
+
+    <div class="brief-section" data-sec="contracts">
+      <h3 class="section-title" style="font-size:1.15rem">Contract surfaces</h3>
+      <p class="lede brief-open">${esc(p.credit || "")}</p>
+      <table><thead><tr><th>Contract</th><th>Role in the loop</th></tr></thead><tbody>${contractRows}</tbody></table>
+      <p class="section-sub">${esc(p.constraint || "")}</p>
+    </div>
+
+    <div class="brief-section" data-sec="compose">
+      <h3 class="section-title" style="font-size:1.15rem">What sits next to this loop</h3>
+      <p class="lede brief-open">Prizes is the executable allocation surface. These are hash links, not merges.</p>
+      ${compose}
+      <div class="brief-warn"><strong>Do not conflate the ledgers</strong></div>
+      <ul>${anti}</ul>
+    </div>
+
+    <div class="brief-section" data-sec="inventory">
+      <h3 class="section-title" style="font-size:1.15rem">Hash-linked inventory</h3>
+      <p class="section-sub">Not copied into this bundle. Canonical remote: <a href="${esc(p.repo || standalone.remote || "")}" target="_blank" rel="noopener">${esc((p.repo || standalone.remote || "").replace("https://", ""))}</a>.</p>
+      <div class="brief-two">
+        <div class="brief-card">
+          <h4>Standalone (canonical)</h4>
+          <p><code>${esc(standalone.git_head || "")}</code></p>
+          <p style="margin-top:0.4rem">${esc(standalone.path || "")}</p>
+        </div>
+        <div class="brief-card">
+          <h4>Artlery vendored</h4>
+          <p><code>${esc(vendored.git_head || "")}</code></p>
+          <p style="margin-top:0.4rem">${esc(vendored.path || "")}</p>
+        </div>
+      </div>
+      <p class="section-sub">Contract sha256 match: ${inv.any_diverged === false ? "any_diverged false" : "see rows"}.</p>
+      <table><thead><tr><th>Path</th><th>sha256 prefix</th><th>Vs Artlery</th></tr></thead><tbody>${invRows}</tbody></table>
+      ${wiki.href ? `<p class="section-sub" style="margin-top:1rem">Wiki node: <a href="${esc(wiki.href)}">${esc(wiki.title || "Covalence Prizes")}</a> (223 inbound links in the archive).</p>` : ""}
+      <p class="section-sub"><a href="#code">History Bundle → Code</a> still holds covalence.info beside this repo.</p>
+    </div>
+
+    <p class="section-sub" style="margin-top:2rem">${esc(p.honesty || "")}</p>
+  </div>`);
+
+  const sub = document.getElementById("prizes-subtabs");
+  if (sub) {
+    sub.querySelectorAll("button").forEach(btn => {
+      btn.onclick = () => { location.hash = "prizes/" + btn.dataset.sec; };
+    });
+  }
+  const loopEl = document.getElementById("prizes-loop");
+  const detail = document.getElementById("prizes-stage-detail");
+  if (loopEl && detail) {
+    loopEl.querySelectorAll("button.fab-stage").forEach(btn => {
+      btn.onclick = () => {
+        loopEl.querySelectorAll("button.fab-stage").forEach(x => x.classList.toggle("on", x === btn));
+        const s = loop.find(x => x.id === btn.dataset.stage) || first;
+        detail.innerHTML = stageHtml(s);
+      };
+    });
+  }
+}
+
+function renderCCDPPane() {
+  const c = DATA.ccdp || {};
+  const meta = c.meta || {};
+  const authors = (meta.authors && meta.authors.order) || ["Linc Gasking", "David Thomson", "Natalia Velez", "Orpheus Lummis"];
+  const pipeline = (c.domains || []).filter(d => ["baseline_contributions","kl_surprise","bayesian_adjustment","ccdp_implementation"].includes(d.id));
+  const pipelineHtml = pipeline.map((d, i) => {
+    const label = (d.label || d.id).replace(/\n/g, " ");
+    return `${i ? '<span class="arrow">→</span>' : ""}<span>${esc(label)}</span>`;
+  }).join("");
+  const chapters = (c.chapters || []).map(ch => `
+    <div class="ccdp-chapter">
+      <div class="mode">${esc(ch.mode || "")}</div>
+      <h4>${esc(ch.title || ch.id)}</h4>
+      ${ch.note ? `<p>${esc(ch.note)}</p>` : ""}
+      ${(ch.pathway_refs || []).length ? `<p style="font-size:0.75rem;color:var(--muted);margin-top:0.35rem"><code>${ch.pathway_refs.map(esc).join("</code> · <code>")}</code></p>` : ""}
+    </div>`).join("");
+  pane("ccdp", `<div class="pane-inner">
+    <h2 class="section-title">${esc(meta.display_name || "CCDP")}</h2>
+    <p class="author-credit"><strong>Authors (equal credit):</strong> ${authors.map(esc).join(" · ")}</p>
+    <p class="section-sub">${esc(c.thesis || "")}</p>
+    <div class="stat-grid" style="grid-template-columns:repeat(4,1fr);margin-bottom:1rem">
+      <div class="stat"><strong>${(c.chapters || []).length}</strong><span>Chapters</span></div>
+      <div class="stat"><strong>${(c.domains || []).length}</strong><span>SDG nodes</span></div>
+      <div class="stat"><strong>${(c.pathways || []).length}</strong><span>Pathways</span></div>
+      <div class="stat"><strong>15</strong><span>Source pages</span></div>
+    </div>
+    <h3 class="section-title" style="font-size:1.15rem">Valuation pipeline</h3>
+    <div class="ccdp-pipeline">${pipelineHtml || "<span>Baseline → KL → Bayesian → Implementation</span>"}</div>
+    <p class="section-sub">Sibling bundle <code>${esc(c.bundle_path || "collaboration/20260812-ccdp")}</code> · SHA-256 <code>${esc((meta.source_sha256 || "").slice(0,16))}…</code> · Hypergraph node <code>ccdp_protocol</code></p>
+    <h3 class="section-title" style="font-size:1.15rem">Playbook chapters</h3>
+    <div class="ccdp-chapters">${chapters}</div>
+  </div>`);
+}
+
+function renderMechanismsPane() {
+  const m = DATA.mechanisms || {};
+  const mi = m.mechanism_institute || {};
+  const cats = m.category_to_pillars || {};
+  const counts = m.categories || {};
+  const catRows = Object.entries(cats).map(([name, cfg]) => {
+    const count = counts[name] || 0;
+    const sec = (cfg.secondary || []).map(p => `<span class="pillar-tag">${esc(p)}</span>`).join("");
+    return `<div class="mech-cat">
+      <h4>${esc(name)} <span style="font-weight:500;color:var(--muted)">(${count})</span></h4>
+      <div class="meta"><span class="pillar-tag">${esc(cfg.primary)}</span>${sec}</div>
+      <p>${esc(cfg.thesis || "")}</p>
+    </div>`;
+  }).join("");
+  const recipes = (m.compose_recipes || []).map(r => `
+    <div class="recipe-card" data-recipe="${esc(r.id)}">
+      <h4>${esc(r.id)}</h4>
+      <p>${esc(r.purpose || "")}</p>
+      <p><code>${(r.mechanism_set || []).map(esc).join("</code> · <code>")}</code></p>
+      <p class="meta">Playbook: <a href="${esc(bookHrefById(r.binds_playbook))}"><code>${esc(r.binds_playbook || "")}</code></a>${r.binds_use_case ? ` · ${esc(r.binds_use_case)}` : ""}${r.user_type ? ` · ${esc(r.user_type)}` : ""}</p>
+      ${(r.anti_patterns || []).length ? `<p class="meta">Anti-patterns: ${(r.anti_patterns || []).map(esc).join(", ")}</p>` : ""}
+    </div>`).join("");
+  const functions = Object.keys(cats);
+  const pillars = [...new Set(Object.values(cats).flatMap(c => [c.primary, ...(c.secondary || [])].filter(Boolean)))];
+  const tranches = m.cotable_tranches || (DATA.stakeholders && DATA.stakeholders.tranches) || [];
+  pane("mechanisms", `<div class="pane-inner">
+    <h2 class="section-title">Mechanism Institute palette</h2>
+    <p class="section-sub">${esc(m.covalence_lineage || "")} Search 128 slugs; compose purpose recipes; reverse-link playbooks. No Mechanism Institute prose copied.</p>
+    <div class="stat-grid" style="grid-template-columns:repeat(4,1fr);margin-bottom:1.5rem">
+      <div class="stat"><strong>${m.mechanism_count || 0}</strong><span>Library mechanisms</span></div>
+      <div class="stat"><strong>${Object.keys(cats).length}</strong><span>MI functions</span></div>
+      <div class="stat"><strong>${(m.compose_recipes || []).length}</strong><span>Compose recipes</span></div>
+      <div class="stat"><strong>${(DATA.playbooks && DATA.playbooks.books || []).length}</strong><span>Bound playbooks</span></div>
+    </div>
+    <input class="mech-search" id="mech-q" type="search" placeholder="Search slug, name, alias, function, pillar, tranche, playbook…" />
+    <p class="section-sub" style="margin:0 0 0.35rem">Function</p>
+    <div class="mech-filters" id="mech-fn">${functions.map(f => `<button type="button" data-fn="${esc(f)}">${esc(f)}</button>`).join("")}</div>
+    <p class="section-sub" style="margin:0 0 0.35rem">Artlery pillar</p>
+    <div class="mech-filters" id="mech-pillar">${pillars.map(p => `<button type="button" data-pillar="${esc(p)}">${esc(p)}</button>`).join("")}</div>
+    <p class="section-sub" style="margin:0 0 0.35rem">CoTable tranche</p>
+    <div class="mech-filters" id="mech-tranche">${tranches.map(t => `<button type="button" data-tranche="${esc(t.id)}">${esc(t.label || t.id)}</button>`).join("")}</div>
+    <p class="section-sub" id="mech-count"></p>
+    <div id="mech-slugs" class="slug-grid"></div>
+    <div class="mech-layout" style="margin-top:1.5rem">
+      <div>
+        <h3 class="section-title" style="font-size:1.15rem">Seven functions → ownership pillars</h3>
+        <p class="section-sub">Structural encoding only. No Mechanism Institute prose copied.</p>
+        <div class="mech-cat-grid">${catRows}</div>
+      </div>
+      <div>
+        <h3 class="section-title" style="font-size:1.15rem">Combinability recipes</h3>
+        <p class="section-sub">Purpose-specific mechanism_set with applicable_contexts and anti_patterns. Evaluated via Artlery.Ownership.DynamicMechanism@v1.</p>
+        ${recipes}
+        <p class="section-sub" style="margin-top:1rem">Mirror: <a href="${esc(mi.library_url || "https://mechanism.institute/library/")}" target="_blank">Mechanism Institute</a>. Pathway <code>${esc(m.pathway || "")}</code>.</p>
+      </div>
+    </div>
+  </div>`);
+  wireMechanismSearch();
+}
+
+function wireMechanismSearch() {
+  const lib = (DATA.mechanisms && DATA.mechanisms.library) || [];
+  const qEl = document.getElementById("mech-q");
+  const fnEl = document.getElementById("mech-fn");
+  const pillarEl = document.getElementById("mech-pillar");
+  const trancheEl = document.getElementById("mech-tranche");
+  const out = document.getElementById("mech-slugs");
+  const countEl = document.getElementById("mech-count");
+  if (!qEl || !out) return;
+  let fn = "";
+  let pillar = "";
+  let tranche = "";
+  function paint() {
+    const q = (qEl.value || "").toLowerCase().trim();
+    const hits = lib.filter(row => {
+      if (fn && !(row.categories || []).includes(fn)) return false;
+      if (pillar && !(row.pillars || []).includes(pillar)) return false;
+      if (tranche && !(row.tranches || []).includes(tranche)) return false;
+      if (!q) return true;
+      const blob = [
+        row.slug, row.name, row.alias,
+        (row.categories || []).join(" "),
+        (row.pillars || []).join(" "),
+        (row.tranches || []).join(" "),
+        (row.playbooks || []).join(" ")
+      ].join(" ").toLowerCase();
+      return blob.includes(q);
+    });
+    if (countEl) countEl.textContent = `${hits.length} of ${lib.length} slugs`;
+    out.innerHTML = hits.slice(0, 128).map(row => `
+      <div class="slug-card">
+        <h5><code>${esc(row.slug)}</code></h5>
+        <div>${esc(row.name || "")}${row.alias ? ` <span style="color:var(--muted)">/ ${esc(row.alias)}</span>` : ""}</div>
+        <div class="meta">${(row.categories || []).map(esc).join(" · ")}</div>
+        ${(row.pillars || []).length ? `<div class="meta">${(row.pillars || []).map(esc).join(" · ")}</div>` : ""}
+        ${(row.playbooks || []).length ? `<div class="books">${row.playbooks.map(id => `<a href="${esc(bookHrefById(id))}">${esc(id)}</a>`).join(" · ")}</div>` : ""}
+      </div>`).join("") || `<p class="section-sub">No matches.</p>`;
+  }
+  function toggleGroup(el, key, get, set) {
+    if (!el) return;
+    el.querySelectorAll("button").forEach(b => {
+      b.onclick = () => {
+        const val = b.dataset[key];
+        set(get() === val ? "" : val);
+        el.querySelectorAll("button").forEach(x => x.classList.toggle("on", x.dataset[key] === get()));
+        paint();
+      };
+    });
+  }
+  qEl.oninput = paint;
+  toggleGroup(fnEl, "fn", () => fn, v => { fn = v; });
+  toggleGroup(pillarEl, "pillar", () => pillar, v => { pillar = v; });
+  toggleGroup(trancheEl, "tranche", () => tranche, v => { tranche = v; });
+  paint();
+}
+
+function renderHypergraphPane() {
+  const ledger = DATA.anchor_ledger || [];
+  const names = DATA.anchors || [];
+  pane("hypergraph", `<div class="graph-layout">
+    <div id="graph-stage">
+      <div id="graph-filters"></div>
+      <svg id="graph-svg"></svg>
+    </div>
+    <div id="graph-aside"><h2>Covalence SDG</h2><p class="section-sub">Shared Domain Graph: playbooks, MI compose, and the dual reference indexes. Click a node. Scroll to zoom, drag to pan.</p><p class="section-sub"><a href="#hypergraph/anchors">Cross-graph anchors</a> are below the map.</p><div id="graph-detail"></div></div>
+  </div>
+  <div class="pane-inner" id="hypergraph-anchors">
+    <h2 class="section-title">Cross-graph anchors</h2>
+    <p class="section-sub">Hash-linked sister bundles: PTP remergence substrate. These pins live on the same graph as the SDG; they are not a separate tab.</p>
+    <table><thead><tr><th>Local node</th><th>Remote</th><th>Relation</th></tr></thead><tbody>
+      ${ledger.map(a => `<tr>
+        <td><code>${esc(a.local_node)}</code></td>
+        <td>${esc(a.remote_graph || a.remote_path || "")}</td>
+        <td>${esc(a.relation || "")}</td>
+      </tr>`).join("")}
+    </tbody></table>
+    <h3 class="section-title" style="margin-top:2rem;font-size:1.25rem">tm: External names</h3>
+    <table><thead><tr><th>Anchor</th><th>Proper name</th><th>Stops short of</th></tr></thead><tbody>
+      ${names.map(a => `<tr><td><code>${esc(a.id)}</code></td><td>${esc(a.proper_name)}</td><td style="font-size:0.8rem;color:var(--muted)">${esc(a.stops_short||"")}</td></tr>`).join("")}
+    </tbody></table>
+  </div>`);
+  const filt = document.getElementById("graph-filters");
+  Object.entries(DATA.categories).forEach(([k, v]) => {
+    const b = document.createElement("button");
+    b.textContent = v.label || k;
+    b.className = "on";
+    b.onclick = () => { b.classList.toggle("on"); activeCats.has(k) ? activeCats.delete(k) : activeCats.add(k); drawGraph(); };
+    filt.appendChild(b);
+  });
+}
+
+function graphLabelLines(label) {
+  return String(label || "").split(/\n/).map(s => s.trim()).filter(Boolean);
+}
+
+function nodeRadius(d) {
+  const base = d.r || 12;
+  if (d.id === "covalence") return 11;
+  return Math.max(5.5, base * 0.48);
+}
+
+function graphColors() {
+  const dark = document.documentElement.getAttribute("data-theme") === "dark";
+  return {
+    link: dark ? GRAPH_LINK_DARK : GRAPH_LINK,
+    label: dark ? "#e2e8f0" : "#0f172a",
+    labelHalo: dark ? "rgba(3, 6, 32, 0.9)" : "#fff",
+  };
+}
+
+function seedGraphPositions(nodes, W, H) {
+  const order = ["root", "ownership", "privacy", "product", "mechanisms", "applications", "community", "collaboration", "corpus", "composite"];
+  const byCat = {};
+  nodes.forEach(n => { (byCat[n.cat] ||= []).push(n); });
+  const cats = order.filter(c => byCat[c]);
+  const R = Math.min(W, H) * 0.46;
+  const cx = W / 2, cy = H / 2 + 18;
+  nodes.forEach(n => {
+    if (n.id === "covalence") { n.x = cx; n.y = cy; return; }
+    const ci = Math.max(0, cats.indexOf(n.cat));
+    const siblings = byCat[n.cat] || [n];
+    const i = siblings.indexOf(n);
+    const slice = (2 * Math.PI) / Math.max(cats.length, 1);
+    const base = ci * slice - Math.PI / 2;
+    const t = siblings.length === 1 ? 0.5 : i / (siblings.length - 1);
+    const angle = base + (t - 0.5) * slice * 0.72;
+    const ring = (n.cat === "applications" || n.cat === "mechanisms" || n.cat === "corpus") ? 1.18 : 0.88;
+    n.x = cx + Math.cos(angle) * R * ring;
+    n.y = cy + Math.sin(angle) * R * ring;
+  });
+}
+
+function fitGraph(svg, zoom, root, W, H) {
+  const g = root.node();
+  if (!g) return;
+  const b = g.getBBox();
+  if (!b.width || !b.height) return;
+  const padX = 56;
+  const padTop = 92;
+  const padBot = 48;
+  const k = Math.min((W - padX * 2) / b.width, (H - padTop - padBot) / b.height) * 0.7;
+  const tx = W / 2 - k * (b.x + b.width / 2);
+  const ty = padTop + (H - padTop - padBot) / 2 - k * (b.y + b.height / 2);
+  svg.transition().duration(350).call(zoom.transform, d3.zoomIdentity.translate(tx, ty).scale(k));
+}
+
+function drawGraph() {
+  const svg = d3.select("#graph-svg");
+  const stage = document.getElementById("graph-stage");
+  if (!stage) return;
+  const W = stage.clientWidth, H = stage.clientHeight;
+  const colors = graphColors();
+  svg.selectAll("*").remove();
+  svg.attr("viewBox", `0 0 ${W} ${H}`);
+
+  const nodes = DATA.domains.filter(d => activeCats.has(d.cat)).map(d => ({
+    ...d, id: d.id, label: (d.label || d.id),
+  }));
+  const idSet = new Set(nodes.map(n => n.id));
+  const links = DATA.morphisms.filter(m => idSet.has(m.source) && idSet.has(m.target))
+    .map(m => ({ source: m.source, target: m.target, label: m.label }));
+
+  seedGraphPositions(nodes, W, H);
+  const core = nodes.find(n => n.id === "covalence");
+
+  sim = d3.forceSimulation(nodes)
+    .force("link", d3.forceLink(links).id(d => d.id).distance(188).strength(0.38))
+    .force("charge", d3.forceManyBody().strength(-220))
+    .force("center", d3.forceCenter(W / 2, H / 2 + 18).strength(0.06))
+    .force("collision", d3.forceCollide().radius(d => nodeRadius(d) + 36))
+    .force("radial", d3.forceRadial(d => d.id === "covalence" ? 0 : Math.min(W, H) * 0.36, W / 2, H / 2 + 18).strength(0.14));
+
+  if (core) { core.fx = W / 2; core.fy = H / 2 + 18; }
+
+  const root = svg.append("g");
+  const zoom = d3.zoom().scaleExtent([0.2, 2.2]).on("zoom", e => root.attr("transform", e.transform));
+  svg.call(zoom);
+  svg.call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(0.48).translate(-W / 2, -H / 2));
+
+  const link = root.append("g").attr("class", "graph-links").selectAll("line").data(links).join("line")
+    .attr("stroke", colors.link).attr("stroke-width", 1.1).attr("stroke-opacity", 0.85);
+  const node = root.append("g").attr("class", "graph-nodes").selectAll("g").data(nodes).join("g")
+    .attr("class", "graph-node").style("cursor", "pointer")
+    .call(d3.drag()
+      .on("start", (e,d) => { if (!e.active) sim.alphaTarget(0.25).restart(); d.fx = d.x; d.fy = d.y; })
+      .on("drag", (e,d) => { d.fx = e.x; d.fy = e.y; })
+      .on("end", (e,d) => { if (!e.active) sim.alphaTarget(0); if (d.id !== "covalence") { d.fx = null; d.fy = null; } }))
+    .on("click", (event, d) => {
+      root.selectAll(".graph-node").classed("selected", false);
+      d3.select(event.currentTarget).classed("selected", true);
+      showNodeDetail(d);
+    });
+
+  node.append("circle")
+    .attr("r", d => nodeRadius(d))
+    .attr("fill", d => CAT_COLORS[d.cat] || "#64748b")
+    .attr("fill-opacity", 0.75)
+    .attr("stroke", colors.labelHalo)
+    .attr("stroke-width", 0.85)
+    .attr("stroke-opacity", 0.55);
+
+  node.each(function(d) {
+    const r = nodeRadius(d);
+    const lines = graphLabelLines(d.label);
+    const text = d3.select(this).append("text")
+      .attr("text-anchor", "middle")
+      .attr("y", r + 12)
+      .attr("font-size", d.id === "covalence" ? "11px" : "9.5px")
+      .attr("font-weight", d.id === "covalence" ? "600" : "500")
+      .attr("fill", colors.label)
+      .attr("fill-opacity", 0.82)
+      .attr("stroke", colors.labelHalo)
+      .attr("stroke-width", 2.25)
+      .attr("paint-order", "stroke")
+      .attr("pointer-events", "none");
+    lines.forEach((line, i) => {
+      text.append("tspan").attr("x", 0).attr("dy", i === 0 ? 0 : "1.15em").text(line);
+    });
+  });
+
+  let ticks = 0;
+  sim.on("tick", () => {
+    link.attr("x1", d => d.source.x).attr("y1", d => d.source.y).attr("x2", d => d.target.x).attr("y2", d => d.target.y);
+    node.attr("transform", d => `translate(${d.x},${d.y})`);
+    ticks += 1;
+    if (ticks === 90) fitGraph(svg, zoom, root, W, H);
+  });
+}
+
+function nodePortalLink(d) {
+  if (d.id === "application_playbooks" || d.id === "application_substrate") {
+    return `<p style="font-size:0.78rem;margin-top:0.75rem"><a href="#playbooks">Open Playbooks tab</a></p>`;
+  }
+  if (d.id === "mechanism_institute" || d.id === "artlery_compose") {
+    return `<p style="font-size:0.78rem;margin-top:0.75rem"><a href="#mechanisms">Open Mechanisms tab</a></p>`;
+  }
+  if (d.id === "reference_catalog" || d.id === "code_prototypes" || d.id === "covalence_products" || d.id === "prior_art_corpus") {
+    return `<p style="font-size:0.78rem;margin-top:0.75rem"><a href="#references">Open References tab</a></p>`;
+  }
+  if (d.id === "ccdp_protocol") {
+    return `<p style="font-size:0.78rem;margin-top:0.75rem"><a href="#ccdp">Open CCDP tab</a></p>`;
+  }
+  return "";
+}
+
+function showNodeDetail(d) {
+  const morphs = DATA.morphisms.filter(m => m.source === d.id || m.target === d.id);
+  const he = DATA.hyperedges.filter(h => (h.nodes || []).includes(d.id));
+  document.getElementById("graph-detail").innerHTML = `
+    <h3 style="font-family:var(--sans);font-weight:600;margin:0 0 0.5rem">${esc(d.label.replace(/\\n/g," "))}</h3>
+    <p style="font-size:0.85rem;color:var(--ink2);line-height:1.45">${esc(d.desc || "")}</p>
+    ${d.anchor_ref ? `<p style="font-size:0.78rem;color:var(--primary)">${esc(d.anchor_ref)}</p>` : ""}
+    ${morphs.length ? `<p style="font-size:0.75rem;margin-top:0.75rem"><strong>Morphisms:</strong> ${morphs.map(m => esc(m.label)).join(", ")}</p>` : ""}
+    ${he.length ? `<p style="font-size:0.75rem"><strong>Hyperedges:</strong> ${he.map(h => esc(h.label)).join("; ")}</p>` : ""}
+    ${nodePortalLink(d)}`;
+}
+
+function renderDeckPane() {
+  const deck = (DATA.assets || []).find(a => a.id === "deck") || {};
+  const slides = deck.slides || [];
+  const n = slides.length || deck.slide_count || 0;
+  pane("deck", `<div class="pane-inner">
+    <div class="deck-intro">
+      <h2 class="section-title">Covalence Deck</h2>
+      <p><strong>Who.</strong> Collaborators, counsel, and partners who need the thesis in fourteen slides: living cap tables, FHE-private valuation, prize allocation as a shipped mechanism. <strong>How.</strong> Arrow keys, Prev/Next, or thumbnails. View only; nothing downloads. <strong>Why.</strong> It is the public argument that Covalence Prizes made executable, before you drop into playbooks or the graph.</p>
+    </div>
+    <div class="deck-viewer" id="deck-viewer">
+      <div class="deck-toolbar">
+        <div class="deck-nav">
+          <button type="button" id="deck-prev" aria-label="Previous slide">◀ Prev</button>
+          <span class="deck-counter" id="deck-counter">1 / ${n || "?"}</span>
+          <button type="button" id="deck-next" aria-label="Next slide">Next ▶</button>
+        </div>
+      </div>
+      <div class="deck-stage" id="deck-stage">
+        ${n ? "" : `<p style="color:#94a3b8">Run build_portal_data.py to rasterize slides.</p>`}
+      </div>
+      <div class="deck-thumbs" id="deck-thumbs"></div>
+    </div>
+  </div>`);
+  if (!n) return;
+  deckSlide = 0;
+  const thumbs = document.getElementById("deck-thumbs");
+  thumbs.innerHTML = slides.map((s, i) =>
+    `<div class="deck-thumb${i === 0 ? " active" : ""}" data-i="${i}"><img src="${esc(s)}" alt="Slide ${i+1}" draggable="false" /></div>`
+  ).join("");
+  function show(i) {
+    deckSlide = Math.max(0, Math.min(n - 1, i));
+    document.getElementById("deck-stage").innerHTML =
+      `<img src="${esc(slides[deckSlide])}" alt="Slide ${deckSlide+1}" draggable="false" />`;
+    document.getElementById("deck-counter").textContent = `${deckSlide + 1} / ${n}`;
+    document.getElementById("deck-prev").disabled = deckSlide === 0;
+    document.getElementById("deck-next").disabled = deckSlide === n - 1;
+    thumbs.querySelectorAll(".deck-thumb").forEach((el, j) => el.classList.toggle("active", j === deckSlide));
+    const active = thumbs.querySelector(".deck-thumb.active");
+    if (active) active.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+    const img = document.querySelector("#deck-stage img");
+    if (img) img.oncontextmenu = e => e.preventDefault();
+  }
+  document.getElementById("deck-prev").onclick = () => show(deckSlide - 1);
+  document.getElementById("deck-next").onclick = () => show(deckSlide + 1);
+  thumbs.querySelectorAll(".deck-thumb").forEach(el => el.onclick = () => show(+el.dataset.i));
+  document.getElementById("deck-stage").oncontextmenu = e => e.preventDefault();
+  document.getElementById("pane-deck").onkeydown = e => {
+    if (!document.getElementById("pane-deck").classList.contains("active")) return;
+    if (e.key === "ArrowLeft") show(deckSlide - 1);
+    if (e.key === "ArrowRight") show(deckSlide + 1);
+  };
+  show(0);
+  const deckPane = document.getElementById("pane-deck");
+  if (deckPane) deckPane.tabIndex = 0;
+}
+
+function renderAssetsPane() {
+  pane("assets", `<div class="pane-inner">
+    <h2 class="section-title">Asset Index</h2>
+    <p class="section-sub">All bundle artifacts. Click to open in viewer.</p>
+    <div class="toolbar">
+      <input type="search" id="asset-search" placeholder="Search assets…" />
+      <select id="asset-filter"><option value="">All categories</option></select>
+    </div>
+    <div class="asset-grid" id="asset-grid"></div>
+  </div>`);
+  const cats = [...new Set(DATA.assets.map(a => a.category))];
+  const sel = document.getElementById("asset-filter");
+  cats.forEach(c => { const o = document.createElement("option"); o.value = c; o.textContent = c; sel.appendChild(o); });
+  const render = () => {
+    const q = document.getElementById("asset-search").value.toLowerCase();
+    const cat = document.getElementById("asset-filter").value;
+    const grid = document.getElementById("asset-grid");
+    grid.innerHTML = DATA.assets.filter(a => (!cat || a.category === cat) && (!q || a.title.toLowerCase().includes(q) || a.category.includes(q)))
+      .map(a => `<div class="asset-card" data-path="${esc(a.path)}" data-kind="${a.kind}" data-title="${esc(a.title)}">
+        <div class="kind">${esc(a.category)} · ${a.kind}</div><h3>${esc(a.title)}</h3>
+        <p>${esc(a.path)}</p></div>`).join("");
+    grid.querySelectorAll(".asset-card").forEach(card => card.onclick = () => openAsset(card.dataset));
+  };
+  document.getElementById("asset-search").oninput = render;
+  document.getElementById("asset-filter").onchange = render;
+  render();
+}
+
+function openAsset({ path, kind, title }) {
+  if (kind === "slides") {
+    closeModal();
+    goTab("deck");
+    return;
+  }
+  if (kind === "csv") {
+    closeModal();
+    location.hash = "references/sheet";
+    return;
+  }
+  if (kind === "playbook") {
+    if ((title || "").toLowerCase().includes("use-case")) location.hash = "playbooks";
+    else goTab("ccdp");
+    return;
+  }
+  if (kind === "notion") {
+    closeModal();
+    goTab("notion");
+    return;
+  }
+  if (kind === "repo") {
+    closeModal();
+    if ((title || "").toLowerCase().includes("prizes")) goTab("prizes");
+    else goTab("code");
+    return;
+  }
+  openModal(title);
+  const body = document.getElementById("modal-body");
+  if (kind === "pdf") {
+    body.innerHTML = `<iframe src="${esc(path)}"></iframe>`;
+  } else if (kind === "image") {
+    body.innerHTML = `<img src="${esc(path)}" alt="${esc(title)}" />`;
+  } else {
+    fetch(path).then(r => r.text()).then(t => {
+      body.innerHTML = kind === "md" ? `<div class="md-body">${simpleMd(t)}</div>` : `<pre class="raw">${esc(t)}</pre>`;
+    }).catch(() => { body.innerHTML = `<p>Could not load ${esc(path)}</p>`; });
+  }
+}
+
+function renderStakeholdersPane() {
+  const tranches = DATA.stakeholders.tranches;
+  pane("stakeholders", `<div class="pane-inner">
+    <h2 class="section-title">Stakeholder CoTable</h2>
+    <div class="book-intro">
+      <p><span class="k">Who</span> Attributed collaborators on the seven-tranche waterfall. This tab is the roster, not the reading list.</p>
+      <p><span class="k">How</span> Search the table. Tranche weights are structural. Compensation is not encoded here.</p>
+      <p><span class="k">Why</span> Ownership is a living table of people. Prior-art URLs they contributed live on the <a href="#references/sheet">References</a> tab (resources sheet).</p>
+    </div>
+    <p class="section-sub">${DATA.stakeholders.collaborators.length} collaborators · seven-tranche waterfall</p>
+    <div class="tranche-list">${tranches.map(t => `
+      <div class="tranche-row">
+        <span>${esc(t.label)}</span>
+        <div class="tranche-bar"><span style="display:block;height:100%;width:${t.weight_pct}%;background:linear-gradient(90deg,var(--primary),var(--accent));border-radius:4px"></span></div>
+        <span>${t.weight_pct}%</span>
+      </div>`).join("")}</div>
+    <div class="toolbar"><input type="search" id="collab-search" placeholder="Search collaborators…" /></div>
+    <table><thead><tr><th>#</th><th>Name</th><th>Roles / notes</th></tr></thead><tbody id="collab-tbody"></tbody></table>
+  </div>`);
+  const tbody = document.getElementById("collab-tbody");
+  const render = () => {
+    const q = document.getElementById("collab-search").value.toLowerCase();
+    tbody.innerHTML = DATA.stakeholders.collaborators.filter(c => !q || c.display_name.toLowerCase().includes(q))
+      .map(c => `<tr><td>${c.roster_order}</td><td>${esc(c.display_name)}</td><td>${esc((c.roles||[]).join(", ") || c.note || "")}</td></tr>`).join("");
+  };
+  document.getElementById("collab-search").oninput = render;
+  render();
+}
+
+function notionCleanTitle(p) {
+  return String((p && p.title) || "Untitled").replace(/^\(9\+\)\s*/, "").replace(/\s+/g, " ").trim();
+}
+
+function notionPageByTitle(title) {
+  const t = String(title || "").replace(/\s+/g, " ").trim().toLowerCase();
+  const pages = DATA.notion.pages || [];
+  return pages.find(p => notionCleanTitle(p).toLowerCase() === t)
+    || pages.find(p => notionCleanTitle(p).toLowerCase().includes(t));
+}
+
+function nvChip(title) {
+  const p = notionPageByTitle(title);
+  if (!p) return `<span class="nv-chip" style="opacity:0.55">${esc(title)}</span>`;
+  return `<button type="button" class="nv-chip" data-open-page="${p.page_id}">${esc(notionCleanTitle(p))}</button>`;
+}
+
+function nvChips(titles) {
+  return `<div class="nv-chips">${titles.map(nvChip).join("")}</div>`;
+}
+
+const NOTION_THEMES = [
+  { id: "sync", label: "The weekly mind", re: /20\d{2}W\d+|1:1s engineering|weekly project sync|weekly cycles|work journal|^Meetings$|Hiring Task|^@December|Brainstorming meeting|Meet with David/i },
+  { id: "fhe", label: "Privacy substrate", re: /\bFHE\b|fhevm|homomorphic|Aztec|Privacy-Preserving|Verifiable Fully|call-privacy/i },
+  { id: "game", label: "Valuation theory", re: /Shapley|Harsanyi|Nash|VCG|bargaining|veil of ignorance|Cooperative game|Algorithmic Game|Contract theory|^AMMs$|Leaderless auctions|original position|Cooperative AI|Foundations of Cooperative/i },
+  { id: "prizes", label: "Products in the wild", re: /Prizes|Lens|Claims|Prism|Offer system|covalence\.info|product mini|Scientific Hypotheses|OpenDataHack|Juicecrowd|Covalence on Covalence/i },
+  { id: "poc", label: "Proofs of concept", re: /POC|demo|Prototype design|October 2023|Dec 2023|December 2023|discussion experiments|Code snippets|Selection of smart|Rust smart|Filecoin|smart contract formal/i },
+  { id: "credit", label: "Credit & contribution", re: /mutual credit|Sardex|Collaborative finance|CCDP|Reciprocal Stake|Fairshare|Collaborative Contribution|Harsanyi|zk actions over treasury/i },
+  { id: "dao", label: "Institutions & DAOs", re: /DAO|Metagov|Plural|Governable|Open Agency|AI governance|AI for institutions|Decentralized social|ndao|gov4git|Model-Based Institutional|To What Degree|Beyond DAOs|Open Problems in DAOs|DAO science|Global institutions|collaboration network/i },
+  { id: "legal", label: "Cap tables & legal form", re: /Pulley|Magna|IP framework|Series-LLC|private equity|Investor|LEGALBENCH|WeFunder|Clerkly|Systems of private|Hiring 2024|Org admin|CRM/i },
+  { id: "media", label: "Media, film3, public voice", re: /film3|MediaStake|Blog|Demo video|Forum|Marketing/i },
+  { id: "events", label: "Grants, events, adjacent orgs", re: /grant|Hackathon|Denver|Dora|ETH Online|Summit|Conference|RWC|Devcon|Bangkok|Octant|Artizen|100 Builders|Soroban|fhenix|Web3 Grants|^Events|Ecosystem tracker|Ragtag|Horizon Omega|^Gaia$|with Octant|with 100|ETH Denver/i },
+  { id: "origin", label: "Charter & method", re: /charter|Project overview|Project document|Theory of change|Covalence \(previous\)|High Level Design|Onboarding|Methodolog|Notes, Wiki|^Notes$|Questioning assumptions|Leading and following|S-process|Importance, Neglectedness|User stories|Potential use|Potential projects|^Projects$|Request for proposals|specific proposals|comments by Orpheus/i },
+  { id: "ux", label: "Interface & craft", re: /UX |Accessibility|User stor|Liked websites|UI toolkits|Onboarding|Service dependencies/i },
+  { id: "readings", label: "Readings & prior art", re: /Readings|Related|Adjacent|Prior work|^Links$|papers|Protocol studies|Foundations|lectures|various links|WIP related|Liked websites|IAP:|Collective Intelligence|Carbon black|Elliptic|mercury|Exactera|Valence|varia|Standby|^TBD$|^WIP$|^Archive$|^Public$|^New page|Complex Systems|Dynamical Systems|Market Design|Circular Economy|Greathan|zuzalu|Page \d/i },
+];
+
+function clusterNotionPages() {
+  const used = new Set();
+  const groups = NOTION_THEMES.map(th => ({ ...th, pages: [] }));
+  const other = [];
+  (DATA.notion.pages || []).forEach(p => {
+    const title = notionCleanTitle(p);
+    const hit = groups.find(g => g.re.test(title));
+    if (hit) { hit.pages.push(p); used.add(p.page_id); }
+    else other.push(p);
+  });
+  if (other.length) groups.push({ id: "other", label: "Other working notes", pages: other });
+  return groups.filter(g => g.pages.length);
+}
+
+function bindNotionReader() {
+  const reader = document.getElementById("notion-reader");
+  if (!reader || reader.dataset.bound) return;
+  reader.dataset.bound = "1";
+  reader.addEventListener("click", e => {
+    const chip = e.target.closest("[data-open-page]");
+    if (chip) {
+      location.hash = "notion/" + chip.dataset.openPage;
+      return;
+    }
+    const jump = e.target.closest("[data-jump]");
+    if (jump) {
+      const el = document.getElementById(jump.dataset.jump);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    if (e.target.closest("#nv-back")) location.hash = "notion";
+  });
+}
+
+function markNotionList(pageId) {
+  document.querySelectorAll(".notion-item").forEach(i => {
+    i.classList.toggle("active", (i.dataset.id || "") === (pageId || "__journey__"));
+  });
+}
+
+function showNotionJourney() {
+  const reader = document.getElementById("notion-reader");
+  if (!reader) return;
+  bindNotionReader();
+  markNotionList("__journey__");
+  const n = (DATA.notion.pages || []).length;
+  const refs = DATA.references || {};
+  const counts = refs.counts || {};
+  const groups = clusterNotionPages();
+  const origins = Object.entries(refs.csv_origins || {}).map(([k, v]) => `${k} (${v})`).join(" · ");
+  const themeIndex = groups.map(g => `
+    <div class="nv-theme" id="nv-theme-${g.id}">
+      <h4>${esc(g.label)} · ${g.pages.length}</h4>
+      <div class="nv-chips">${g.pages.map(p =>
+        `<button type="button" class="nv-chip" data-open-page="${p.page_id}">${esc(notionCleanTitle(p))}</button>`
+      ).join("")}</div>
+    </div>`).join("");
+
+  reader.innerHTML = `
+  <article class="nv">
+    <p class="nv-kicker">Notion archive · ${n} pages · ${counts.unique_external || 362} outbound URLs</p>
+    <h2>The Covalence journey</h2>
+    <p class="lede">This index is a mind, not a filing cabinet. Read left to right and you get weekly residue. Read for theme and you watch a single question change clothes: how do collaborators own what they make together, without a central accountant seeing every private number?</p>
+    <nav class="nv-toc">
+      <button type="button" data-jump="nv-origin">Origin</button>
+      <button type="button" data-jump="nv-bargain">Bargaining table</button>
+      <button type="button" data-jump="nv-privacy">Privacy</button>
+      <button type="button" data-jump="nv-products">Products</button>
+      <button type="button" data-jump="nv-weekly">Weekly mind</button>
+      <button type="button" data-jump="nv-institutions">Institutions</button>
+      <button type="button" data-jump="nv-table">Who owns the table</button>
+      <button type="button" data-jump="nv-library">Two libraries</button>
+      <button type="button" data-jump="nv-landed">Where it landed</button>
+      <button type="button" data-jump="nv-index">All ${n} pages</button>
+    </nav>
+    <div class="nv-era">
+      <div><strong>2023</strong>Charter, demos, ETH Online, first POCs. The name looking for a mechanism.</div>
+      <div><strong>Early 2024</strong>FHE turn, Prizes, Denver, weekly dual-tempo syncs. Theory meets a contract.</div>
+      <div><strong>Mid 2024</strong>Lens, Claims, film3, grants, DAO science. Products teach the thesis.</div>
+      <div><strong>2025-26</strong>CCDP, CoTable, 18 playbooks, this portal. Exploration compresses into crystals.</div>
+    </div>
+
+    <h3 id="nv-origin">I. A name looking for a mechanism</h3>
+    <p>The earliest pages are not a product. They are a charter arguing with itself. ${nvChip("Project charter Covalence 2023")} sits beside ${nvChip("Covalence (previous)")}, already a palimpsest. ${nvChip("Weekly cycles 2023")} and the September demos (${nvChip("demo sep 2023")}, ${nvChip("demo video script sep 2023")}) show a team trying to <em>show</em> collaborative ownership before they could encode it. By autumn the work had a spec-shaped hunger: ${nvChip("October 2023 POC spec")}, then ${nvChip("Covalence Dec 2023")} and ${nvChip("Covalence POC December 2023")}. Public shots at existence (${nvChip("on ETH Online 2023")}, ${nvChip("DoraHacks Nov 2023 application")}) are not marketing so much as experiments in whether the outside world could pronounce the idea.</p>
+    <p>${nvChip("High Level Design Goals and System Overview")} and ${nvChip("Theory of change")} are the spine of that year: valuation and distribution as one act; methodology as something a group crafts, uses, and iterates. ${nvChip("Questioning assumptions and choices")} is the habit that kept the wiki from freezing into a pitch deck. ${nvChip("Potential use cases")} already names the six rooms this portal later built playbooks for cap tables, media, open source, funds, datasets, and DAOs, years before they were crystals.</p>
+    ${nvChips(["Project charter Covalence 2023", "Theory of change", "High Level Design Goals and System Overview", "Potential use cases", "Prototype design", "Onboarding"])}
+
+    <h3 id="nv-bargain">II. The bargaining table</h3>
+    <p>Under the demos is a library of fairness. The wiki does not treat “split the pie” as a spreadsheet problem. It treats it as a century of theory: ${nvChip("Shapley value")}, ${nvChip("Harsanyi dividend")}, ${nvChip("a game of Nash bargaining for creative collaboration")}, ${nvChip("Search for a Nash bargaining solution with respect to the random dictator policy")}, ${nvChip("VCG auction")}, ${nvChip("Leaderless auctions")}, ${nvChip("original position / veil of ignorance")}. ${nvChip("Cooperative game theory")} and ${nvChip("Algorithmic Game Theory (Roughgarden lectures)")} are study notes with operational intent. ${nvChip("Contract theory")} and ${nvChip("AMMs")} ask what happens when the split has to live inside a market, not a seminar.</p>
+    <p>This is the interior of the project: contribution is not hours, and ownership is not a round-number. If you cannot see everyone’s inputs, you still owe them a rule. That sentence is why privacy arrives next, and why ${nvChip("Collaborative Contribution Distribution Protocol (CCDP)")} later becomes the valuation protocol that can sit under a CoTable without pretending the inputs were public.</p>
+    ${nvChips(["Shapley value", "Harsanyi dividend", "VCG auction", "Cooperative game theory", "Collaborative Contribution Distribution Protocol (CCDP)", "Covalence as data generator for ML"])}
+
+    <h3 id="nv-privacy">III. Privacy as a design constraint</h3>
+    <p>FHE is not a feature page that wandered in. It is the only way the bargaining table survives contact with real organizations. ${nvChip("FHE")}, ${nvChip("fhevm")}, ${nvChip("fhevm - Confidential EVM Smart Contracts using Fully Homomorphic Encryption")}, ${nvChip("Ideas on the practice of homomorphic smart contracts")}, ${nvChip("Verifiable Fully Homomorphic Encryption")}, ${nvChip("Aztec")}. The stack search is earnest and comparative. Conferences are treated as field sites: ${nvChip("FHE Summit 2024")}, ${nvChip("FHE.org Toronto 2024 Conference")}, ${nvChip("RWC 2024 and FHE conf")}, ${nvChip("FHE virtual call for call-privacy")}.</p>
+    <p>The public site would later say “opt-in privacy.” The wiki already knew the harder version: methodologies where <em>everything</em> can be private, including the rates people dare not speak. That is the line from theory to ${nvChip("Covalence Prizes – fhenix grant application")}: a grant not as trophy but as a substrate bet.</p>
+    ${nvChips(["FHE", "fhevm", "Aztec", "FHE Summit 2024", "Covalence Prizes – fhenix grant application", "Privacy-Preserving Smart Contract-Based Customer Feedback System"])}
+
+    <h3 id="nv-products">IV. Products that taught the thesis</h3>
+    <p>Covalence did not wait for a finished philosophy. It shipped skins until one of them told the truth. ${nvChip("Covalence Prizes")} is the densest node in the wiki (223 inbound links): allocation as a contract, strategies as plugins, experiments as zips. ${nvChip("Covalence Lens")} and ${nvChip("Covalence Lens Data Pipeline Specification")} try to <em>see</em> contribution, the observational twin of Prizes. ${nvChip("Covalence Claims prototype")} and ${nvChip("Covalence Prism")} test other verbs: claim, refract. ${nvChip("Offer system")} and its task board are the human workflow trying to catch up with the contract.</p>
+    <p>Media is not a side quest. ${nvChip("film3 Covalence POC planning")} and ${nvChip("MediaStakehodlr - Arbitrum Stylus Sprint Application")} (another 200-plus inbound hub) are the same ownership question asked in a cutting room. ${nvChip("Covalence OpenDataHack")} asks it of datasets. ${nvChip("Covalence Juicecrowd")} and ${nvChip("Covalence Soroban Grant")} are distribution experiments. ${nvChip("covalence.info")} is the public face that this portal hash-inventories rather than copies. ${nvChip("Covalence Product Scientific Hypotheses")} is the rare page that admits the products are experiments on a thesis, not the thesis itself.</p>
+    ${nvChips(["Covalence Prizes", "Covalence Lens", "Covalence Claims prototype", "Covalence Prism", "film3 Covalence POC planning", "covalence.info", "Covalence OpenDataHack"])}
+
+    <h3 id="nv-weekly">V. The weekly mind</h3>
+    <p>From 2024W02 the archive splits into two tempos: Project sync and R&amp;D sync. That split is the project’s nervous system. One lane keeps the ship pointed; the other lets theory and prototypes collide. The sequence runs through spring (W03 through W11, a ragtag week, then W13, a jump to W24, W27, W29) and it is more revealing than any roadmap. ${nvChip("Weekly project sync methodology")} is the meta-page; ${nvChip("1:1s engineering")} is the intimate register; ${nvChip("Work journal")} is the unperformed self. ${nvChip("Brainstorming meeting DJ Natalia Orpheus Feb 2024")} is a named triangle that later becomes CCDP authorship and CoTable attribution.</p>
+    <p>${nvChip("ETH Denver 2024")} and ${nvChip("Covalence Hackathon April 2024")} puncture the weekly rhythm with public pressure. ${nvChip("Hiring 2024Q1")} and ${nvChip("Covalence Ragtag")} / ${nvChip("Ragtag Ecosystem")} show a team trying to be an institution without pretending it already was one. ${nvChip("@December 13, 2024")} is a dated hub with 216 inbound links, a winter node the wiki kept pointing at, as if the year needed a place to stand.</p>
+    ${nvChips(["Weekly project sync methodology", "2024W02 R&D sync", "2024W05 R&D sync", "Brainstorming meeting DJ Natalia Orpheus Feb 2024", "ETH Denver 2024", "Covalence Hackathon April 2024", "@December 13, 2024"])}
+
+    <h3 id="nv-institutions">VI. Institutions, not just contracts</h3>
+    <p>A prize contract is not a society. The wiki knows this and reads accordingly: ${nvChip("DAO science")}, ${nvChip("Open Problems in DAOs")}, ${nvChip("Beyond DAOs: Design Decisions for Internet Organizations")}, ${nvChip("Measuring decentralization in DAOs: Lessons from nation-states")}, ${nvChip("DAO science event in Bangkok 2024 (Road to Devcon)")}. ${nvChip("Metagov")}, ${nvChip("Plural tech")}, ${nvChip("IAP: Decentralized Society, Cooperation, and Plurality")}, ${nvChip("Governable Spaces: Democratic Design for Online Life")}, ${nvChip("Model-Based Institutional Design")}, ${nvChip("To What Degree Can We Design Society?")}. These are not bookmarks. They are the fear that mechanism without institution is just a clever split.</p>
+    <p>${nvChip("AI for institutions")} and ${nvChip("AI governance")} push the same fear into 2025 (${nvChip("Decentralized social infrastructure in AISU 2025")}). ${nvChip("open mutual credit system")}, ${nvChip("Mutual credit")}, and ${nvChip("Sardex")} remember that some of the oldest answers are ledgers of trust, not tokens. ${nvChip("gov4git")} and ${nvChip("ndao")} are adjacent attempts to govern without a company. CCDP is Covalence’s own answer: a protocol for contribution that can be valued, privately, and then distributed.</p>
+    ${nvChips(["DAO science", "Metagov", "Plural tech", "open mutual credit system", "Collaborative Contribution Distribution Protocol (CCDP)", "AI for institutions"])}
+
+    <h3 id="nv-table">VII. Who owns the table</h3>
+    <p>While theory and FHE were being studied, another shelf filled with the ugly questions of form. ${nvChip("Pulley")}, ${nvChip("Magna")}, ${nvChip("WeFunder")}, ${nvChip("IP framework")}, ${nvChip("Systems of private equity")}, ${nvChip("Reflexive Mutual Series-LLC")}, ${nvChip("The Fairshare Model")}, ${nvChip("Reciprocal Stakeholding: A New Economic Networking Primitive")}. This is the cap-table problem in civilian clothes: how do you keep a living table of who did what, across entities that refuse to merge?</p>
+    <p>${nvChip("Investor Database")}, ${nvChip("Hiring 2024Q1")}, ${nvChip("Org admin")}, and the CRM pages are the operational shadow of that question. The later CoTable PDF and seven-tranche waterfall in this bundle are not a new idea. They are this shelf, compressed. Artlery’s dynamic cap table is the same shelf, put to work. The 18 use-case playbooks are the shelf taught to speak in Mechanism Institute slugs.</p>
+    ${nvChips(["Pulley", "IP framework", "The Fairshare Model", "Reciprocal Stakeholding: A New Economic Networking Primitive", "Reflexive Mutual Series-LLC", "Systems of private equity"])}
+
+    <h3 id="nv-library">VIII. Two libraries that never met</h3>
+    <p>The wiki is one library: 212 pages, 5,145 internal links, 357 outbound mentions. The other library is the resources sheet: 33 URLs keyed by origin (${esc(origins || "collaborators")}). Their URL overlap is <strong>zero</strong>. The project thought in two unjoined indexes: a working graph (Prizes, Lens, syncs, readings) and a prior-art palette (Orpheus, David, Cameron, Karl, Natalia, Johnny, Linc, Connor) that never got cross-walked as links.</p>
+    <p>That is why the ${counts.unique_external || 362} URLs in the <a href="#references">References</a> tab matter. They are the weather around this mind: 57 papers and essays, 42 GitHub prototypes, 20 peer protocols, 19 FHE-substrate links, 7 Covalence product hosts, 7 cap-table tools. ${nvChip("Readings")}, ${nvChip("Prior work")}, ${nvChip("Related projects")}, ${nvChip("Adjacent projects")}, ${nvChip("Links")}, ${nvChip("Covalence papers")} are the wiki trying to metabolize that weather. It never finished. The catalog in this portal is the first time both shelves sit in one room.</p>
+    ${nvChips(["Readings", "Prior work", "Related projects", "Adjacent projects", "Links", "Covalence papers", "Protocol studies"])}
+
+    <h3 id="nv-landed">IX. Where the arc landed</h3>
+    <p>By the time this bundle was assembled, the wiki’s exploration had been compressed, not replaced. Collaborative ownership became a CoTable and a waterfall. Private valuation became an FHE node and a CCDP playbook. Prizes remained the contract that proved allocation could ship. The six use cases from the early pages became <a href="#playbooks">18 crystals</a> (three user types each), searchable against 128 Mechanism Institute slugs, with Artlery as overlay rather than fork. Novella was hash-linked as a media spine instead of merged. Ember remained the sealed-emergence peer.</p>
+    <p>The journey in this archive is the part that cannot be compressed: the weekly arguments, the grant applications that taught the stack, the readings that refused to stay academic, the products that failed or pivoted until one of them was true enough to keep. Open a page from the chips, or from the full index below. You are not browsing files. You are walking the interior of the question Covalence never stopped asking.</p>
+    <p><a href="#playbooks">Use-case playbooks</a> · <a href="#mechanisms">Mechanism search</a> · <a href="#references">Reference catalog</a> · <a href="#hypergraph">Shared domain graph</a></p>
+
+    <h3 id="nv-index">Thematic index: every archived page</h3>
+    <p>Each chip opens the page. Themes are assigned from titles; a page appears once, in the first matching shelf.</p>
+    ${themeIndex}
+    <p class="nv-note">Structural reading of titles, dates, inbound hubs, and the reference catalog. Block text stays in the page viewer. It is not copied into the domain graph.</p>
+  </article>`;
+  reader.scrollTop = 0;
+}
+
+function renderNotionPane() {
+  pane("notion", `<div class="pane-inner" style="padding:0;max-width:none;height:100%">
+    <div class="notion-split">
+      <div class="notion-list">
+        <input type="search" id="notion-search" placeholder="Filter ${DATA.notion.pages.length} pages…" />
+        <div id="notion-items"></div>
+      </div>
+      <div class="notion-reader" id="notion-reader"></div>
+    </div>
+  </div>`);
+  bindNotionReader();
+  const items = document.getElementById("notion-items");
+  const render = () => {
+    const q = document.getElementById("notion-search").value.toLowerCase();
+    const journey = `<div class="notion-item journey" data-id="__journey__">
+        <div>The Covalence journey</div>
+        <div class="meta">Narrative index · ${DATA.notion.pages.length} pages</div></div>`;
+    items.innerHTML = journey + DATA.notion.pages.filter(p => !q || (p.title||"").toLowerCase().includes(q))
+      .map(p => `<div class="notion-item" data-id="${p.page_id}">
+        <div>${esc(notionCleanTitle(p))}</div>
+        <div class="meta">${p.block_count||0} blocks</div></div>`).join("");
+    items.querySelectorAll(".notion-item").forEach(el => {
+      el.onclick = () => {
+        location.hash = el.dataset.id === "__journey__" ? "notion" : "notion/" + el.dataset.id;
+      };
+    });
+    const cur = parseHash();
+    markNotionList(cur.pane === "notion" && cur.cat ? cur.cat : "__journey__");
+  };
+  document.getElementById("notion-search").oninput = render;
+  render();
+}
+
+async function loadNotionPage(pageId, el) {
+  if (!pageId || pageId === "__journey__") {
+    showNotionJourney();
+    return;
+  }
+  bindNotionReader();
+  markNotionList(pageId);
+  if (el) el.classList.add("active");
+  const reader = document.getElementById("notion-reader");
+  if (!reader) return;
+  reader.innerHTML = `<p style="color:var(--muted)">Loading…</p>`;
+  const base = "../notion-archive/pages/" + pageId;
+  try {
+    const meta = await fetch(base + "/metadata.json").then(r => r.json());
+    const blocks = await fetch(base + "/blocks.json").then(r => r.json());
+    const title = notionCleanTitle(meta);
+    reader.innerHTML = `
+      <p class="nv-back"><button type="button" id="nv-back">← The Covalence journey</button></p>
+      <h2 style="font-family:var(--sans);font-weight:700;margin:0 0 0.5rem">${esc(title)}</h2>
+      <p style="font-size:0.78rem;color:var(--muted);margin-bottom:1rem">
+        <a href="${esc(meta.url)}" target="_blank">Open in Notion</a> · ${meta.block_count} blocks · ${meta.content_sha256?.slice(0,12)}…
+      </p>
+      <img src="${base}/screenshot.png" alt="Screenshot" style="max-width:100%;border-radius:8px;margin-bottom:1rem;border:1px solid var(--line)" onerror="this.style.display='none'" />
+      ${(blocks.blocks||[]).filter(b => b.text).map(b => `<div class="notion-block">${esc(b.text)}</div>`).join("") || `<p class="notion-block empty">No text blocks extracted.</p>`}`;
+    reader.scrollTop = 0;
+  } catch (e) {
+    reader.innerHTML = `<p class="nv-back"><button type="button" id="nv-back">← The Covalence journey</button></p><p>Could not load page ${esc(pageId)}</p>`;
+  }
+}
+
+function renderCodePane() {
+  const w = DATA.code.website || {};
+  pane("code", `<div class="pane-inner">
+    <h2 class="section-title">Source Code Repositories</h2>
+    <p class="section-sub">Hash-linked from /Users/djathomson/Projects/Covalence. Not copied into bundle.</p>
+    <div class="code-grid">
+      <div class="code-card">
+        <h3>covalence-prizes</h3>
+        <p><a href="#prizes">Open the Prizes tab</a> for the allocation loop. Repo: <a href="https://github.com/CovalenceNetwork/covalence-prizes" target="_blank" rel="noopener">github.com/CovalenceNetwork/covalence-prizes</a></p>
+        <p style="font-size:0.82rem;color:var(--muted)">FHEVM · PrizeManager · PrizeContract · StrategyRegistry</p>
+      </div>
+      <div class="code-card">
+        <h3>covalence.info</h3>
+        <p><a href="https://github.com/CovalenceNetwork/covalence.info" target="_blank">github.com/CovalenceNetwork/covalence.info</a></p>
+        <p style="font-size:0.82rem;color:var(--muted)">Astro 4 · ${w.source_file_count||115} source files inventoried</p>
+        <pre class="raw">corpus_root_hash: ${esc(w.corpus_root_hash || "")}</pre>
+      </div>
+    </div>
+  </div>`);
+}
+
+function openModal(title) {
+  document.getElementById("modal-title").textContent = title;
+  document.getElementById("modal-body").innerHTML = "";
+  document.getElementById("modal").classList.add("open");
+}
+function closeModal() { document.getElementById("modal").classList.remove("open"); }
+
+function esc(s) { return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;"); }
+
+function mdInline(s) {
+  return esc(s)
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, text, href) => {
+      if (/^https?:\/\//i.test(href)) {
+        return `<a href="${esc(href)}" target="_blank" rel="noopener">${text}</a>`;
+      }
+      return `<span class="md-ref">${text}</span>`;
+    });
+}
+
+function mdTable(rows) {
+  const cells = line => line.replace(/^\||\|$/g, "").split("|").map(c => c.trim());
+  const body = rows.filter(r => !/^\|?\s*:?-+:?\s*(\|\s*:?-+:?\s*)+$/.test(r));
+  if (!body.length) return "";
+  const head = cells(body[0]);
+  const rest = body.slice(1);
+  const th = head.map(c => `<th>${mdInline(c)}</th>`).join("");
+  const tr = rest.map(r => `<tr>${cells(r).map(c => `<td>${mdInline(c)}</td>`).join("")}</tr>`).join("");
+  return `<table><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table>`;
+}
+
+function renderMarkdown(src) {
+  const lines = String(src || "").replace(/\r\n/g, "\n").split("\n");
+  const out = [];
+  let i = 0;
+  let list = null;
+  const flushList = () => {
+    if (list) { out.push(list === "ul" ? "</ul>" : "</ol>"); list = null; }
+  };
+  while (i < lines.length) {
+    const line = lines[i];
+    const fence = line.match(/^```(\w*)\s*$/);
+    if (fence) {
+      flushList();
+      const buf = [];
+      i += 1;
+      while (i < lines.length && !/^```/.test(lines[i])) { buf.push(lines[i]); i += 1; }
+      i += 1;
+      out.push(`<pre><code>${esc(buf.join("\n"))}</code></pre>`);
+      continue;
+    }
+    const heading = line.match(/^(#{1,4})\s+(.+)$/);
+    if (heading) {
+      flushList();
+      const n = heading[1].length;
+      out.push(`<h${n}>${mdInline(heading[2])}</h${n}>`);
+      i += 1;
+      continue;
+    }
+    if (/^>\s?/.test(line)) {
+      flushList();
+      const q = [];
+      while (i < lines.length && /^>\s?/.test(lines[i])) {
+        q.push(lines[i].replace(/^>\s?/, ""));
+        i += 1;
+      }
+      out.push(`<blockquote><p>${mdInline(q.join(" "))}</p></blockquote>`);
+      continue;
+    }
+    if (/^---+\s*$/.test(line)) { flushList(); out.push("<hr>"); i += 1; continue; }
+    if (/^\|/.test(line)) {
+      flushList();
+      const rows = [];
+      while (i < lines.length && /^\|/.test(lines[i])) { rows.push(lines[i]); i += 1; }
+      out.push(mdTable(rows));
+      continue;
+    }
+    const ul = line.match(/^[-*]\s+(.+)$/);
+    const ol = line.match(/^\d+\.\s+(.+)$/);
+    if (ul || ol) {
+      const typ = ul ? "ul" : "ol";
+      if (list !== typ) { flushList(); out.push(typ === "ul" ? "<ul>" : "<ol>"); list = typ; }
+      out.push(`<li>${mdInline((ul || ol)[1])}</li>`);
+      i += 1;
+      continue;
+    }
+    if (!line.trim()) { flushList(); i += 1; continue; }
+    flushList();
+    const para = [];
+    while (
+      i < lines.length && lines[i].trim()
+      && !/^(#{1,4})\s+/.test(lines[i]) && !/^```/.test(lines[i])
+      && !/^>\s?/.test(lines[i]) && !/^[-*]\s+/.test(lines[i])
+      && !/^\d+\.\s+/.test(lines[i]) && !/^---+\s*$/.test(lines[i])
+      && !/^\|/.test(lines[i])
+    ) {
+      para.push(lines[i]);
+      i += 1;
+    }
+    out.push(`<p>${mdInline(para.join(" "))}</p>`);
+  }
+  flushList();
+  return out.join("\n");
+}
+
+function simpleMd(t) { return renderMarkdown(t); }
+
+boot();
+window.addEventListener("resize", () => { if (document.getElementById("pane-hypergraph")?.classList.contains("active")) drawGraph(); });
+</script>
+</body>
+</html>

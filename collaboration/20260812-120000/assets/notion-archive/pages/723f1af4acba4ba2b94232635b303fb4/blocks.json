@@ -1,0 +1,382 @@
+{
+  "blocks": [
+    {
+      "block_id": "723f1af4-acba-4ba2-b942-32635b303fb4",
+      "text": "Selection of smart contracts toolkit",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "648dfeea-f020-4f2b-9957-b82457647f69",
+      "text": "Systems of private equity",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9efeff39-3688-40d9-af14-d816280cf781",
+      "text": "Plural tech",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a250eff9-ceb9-4c94-b5f6-955b0a463259",
+      "text": "zk actions over treasury",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b2128532-1473-43dd-8226-a02f664cb812",
+      "text": "Markets and the Future of the Circular Economy",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "723f1af4-acba-4ba2-b942-32635b303fb4",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "723f1af4-acba-4ba2-b942-32635b303fb4",
+      "text": "Selection of smart contracts toolkit",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 80,
+        "width": 539.140625,
+        "height": 38.3984375
+      }
+    },
+    {
+      "block_id": "723f1af4-acba-4ba2-b942-32635b303fb4",
+      "text": "Table\nNew",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 126.3984375,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "723f1af4-acba-4ba2-b942-32635b303fb4",
+      "text": "Name\nDefining characteristics\ncomposition\ninterchain\ncompatibility with Rust ecosystem\nGrants program\nNotes\nURL\nImport from Rust\nWasm\nFHE\nfuzz\neasy template(s)\nSoroban\non Stellar\nStylus\non Arbitrum chains\nEVM-oriented\n\n\ninterop between Solidity and Stylus programs\n\n\nyes\nCosmWasm\non Cosmos chains\n- Actor model\n- instantiate, execute, query as standard entry points \n- IBC\n- relies on JSON schemas for structuring messages\nIBC\nyes\nInk!\nSynchronous execution model\n\nPolkadot chains?\nw\nFe\nEVM\nMove\nNew page",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 166.3984375,
+        "width": 2333,
+        "height": 502
+      }
+    },
+    {
+      "block_id": "723f1af4-acba-4ba2-b942-32635b303fb4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 202.3984375,
+        "width": 2333,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "bdb800f2-4803-4b82-9fd8-48c054e9b93f",
+      "text": "Soroban\non Stellar",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 202.3984375,
+        "width": 2333,
+        "height": 37
+      }
+    },
+    {
+      "block_id": "47ffa545-11df-4e13-aab8-8639a6bd1d55",
+      "text": "Stylus\non Arbitrum chains\nEVM-oriented\n\n\ninterop between Solidity and Stylus programs\n\n\nyes",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 239.3984375,
+        "width": 2333,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "776008be-2e1e-49d0-88ac-f88654316f57",
+      "text": "CosmWasm\non Cosmos chains\n- Actor model\n- instantiate, execute, query as standard entry points \n- IBC\n- relies on JSON schemas for structuring messages\nIBC\nyes",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 317.3984375,
+        "width": 2333,
+        "height": 162
+      }
+    },
+    {
+      "block_id": "d710ffa8-899f-4e28-a04a-401344fe8b67",
+      "text": "Ink!\nSynchronous execution model\n\nPolkadot chains?\nw",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 479.3984375,
+        "width": 2333,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "12da1c08-7d6d-48f8-a6f7-e3ad39be526c",
+      "text": "Fe\nEVM",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 557.3984375,
+        "width": 2333,
+        "height": 37
+      }
+    },
+    {
+      "block_id": "590a6223-38c6-4732-92e7-3ac2d47ab781",
+      "text": "Move",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 594.3984375,
+        "width": 2333,
+        "height": 37
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/723f1af4acba4ba2b94232635b303fb4?v=dc21eaa394b14e5881f546fb5b368c07&pvs=28",
+    "/p/covalenceteam/Systems-of-private-equity-648dfeeaf0204f2b9957b82457647f69?pvs=28",
+    "/p/covalenceteam/Plural-tech-9efeff39368840d9af14d816280cf781?pvs=28",
+    "/p/covalenceteam/zk-actions-over-treasury-a250eff9ceb94c94b5f6955b0a463259?pvs=28",
+    "/p/covalenceteam/Markets-and-the-Future-of-the-Circular-Economy-b2128532147343dd8226a02f664cb812?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18"
+  ]
+}

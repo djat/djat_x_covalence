@@ -1,0 +1,76 @@
+schema: cross-bundle-anchor/1.0
+channel_id: djat-covalence-usecase-playbooks-20260812
+declared_at: 2026-08-12T15:00:00Z
+merge_policy: hash_linked_cross_reference_only
+
+local_genesis:
+  repo: djat_x_covalence
+  snapshot: collaboration/20260812-120000
+  channel: djat-covalence-20260812
+  bundle_id: djat-covalence-genesis-20260812
+
+peer_genesis:
+  repo: djat_x_ptp
+  snapshot: collaboration/20260803-ptp-genesis
+  bundle_root_hash: 16394e1205a16a5fe05a6958fa253fea4c883d7be69ad02b8a4e474462d55236
+
+pins:
+  ccdp:
+    repo: djat_x_covalence
+    snapshot: collaboration/20260812-ccdp
+    channel: djat-ccdp-20260812
+    remote_ids: [Covalence.Valuation.CCDP@v1]
+  ember:
+    repo: djat_x_ember
+    channel: djat-ember-20260807
+    remote_ids: [SEALED_EMERGENCE@v1]
+    note: Sibling-build contract §6; EmergenceCompare across stacks.
+  novella_instance_8:
+    repo: djat_x_novella
+    snapshot: collaboration/20260603-120000
+    channel: djat-novella-20260603
+    bundle_root_hash: f451d8bcf9b60b24679249025e26175b5cb0089a80c6088b77021936523941fc
+    role: editorial_technique_commons_and_h_nov_seal
+  novella_instance_9:
+    repo: djat_x_novella
+    snapshot: collaboration/20260803-ecosystem-portal
+    channel: djat-novella-ecosystem-20260803
+    bundle_root_hash: 6e6f4d3ff40f7d4f56072fe6eed46502c5bb279043054d1c4613b6483e45a3ac
+    role: document_facet
+  artlery_mi_mirror:
+    repo: djat_x_artlery
+    channel: djat-artlery-20260717
+    pathway: Artlery.Ownership.DynamicMechanism@v1
+    index: assets/mechanism-institute-mirror/mechanisms-index.yaml
+    note: Structural slugs only; no Mechanism Institute prose copied.
+
+interop_facets:
+  technique_recipes:
+    maps_to_ptp: pathway
+    default_posture: shareable_selective_import
+  timeline_geometry:
+    maps_to_ptp: document
+    default_posture: shareable
+  attestation_ledger:
+    maps_to_ptp: document
+    default_posture: shareable
+  economic_table:
+    maps_to_ptp: document
+    default_posture: shareable_selective
+    note: CoTable tranche weights and CCDP allocation weights, not private rates.
+  substrate_stack:
+    maps_to_ptp: null
+    default_posture: diverged_opaque
+  media_essence:
+    maps_to_ptp: runtime
+    default_posture: ref_digest
+  private_rates:
+    maps_to_ptp: runtime
+    default_posture: digest_only
+
+media_bundle_canon:
+  path: collaboration-pathways/canon/MEDIA_BUNDLE_TECHNIQUE.md
+  repo: djat_x_novella
+  snapshot: collaboration/20260803-ecosystem-portal
+
+playbooks_index: applications/INDEX.yaml

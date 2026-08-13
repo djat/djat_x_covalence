@@ -1,0 +1,26 @@
+# pathway: CapTable.Grant.Import@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: CapTable
+subdomain: Grant
+action: Import
+version: 1
+display_name: "CapTable Grant Import"
+description: |
+  Domain pathway for COVALENCE_CAPTABLE_HOLDER_VERIFY@v1: Holder verifies diluted percent and vest without seeing anyone else's grants.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+steps:
+  - agent_id: application
+    order: 1
+    skill: import
+    config:
+      book_id: COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+    expected_output: "CapTable.Grant.Import@v1 completed"
+tags: ["covalence", "playbook"]

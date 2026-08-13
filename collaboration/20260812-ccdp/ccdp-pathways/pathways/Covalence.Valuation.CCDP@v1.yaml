@@ -1,0 +1,50 @@
+domain: Covalence
+subdomain: Valuation
+action: CCDP
+version: 1
+channel: djat-ccdp-20260812
+display_name: "Collaborative Contribution Distribution Protocol: full pipeline"
+playbook: application-playbooks/CCDP_APPLICATION_PLAYBOOK.md
+
+authors:
+  credit: equal
+  order: [Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis]
+
+description: >
+  End-to-end CCDP valuation: establish role baselines, quantify contribution
+  divergence (KL surprise), Bayesian-adjust for qualitative factors, emit
+  allocation weights composable with CoTable tranches and prize strategies.
+
+technique_lineage:
+  - Covalence.Valuation.CCDP.Baseline@v1
+  - Covalence.Valuation.CCDP.KLSurprise@v1
+  - Covalence.Valuation.CCDP.BayesianAdjust@v1
+  - Covalence.Valuation.CCDP.BenchmarkTransition@v1
+  - "Covalence CoTable weighted waterfall"
+  - "covalence-prizes / FHE aggregate (optional private inputs)"
+
+source_document:
+  path: reference/CCDP.pdf
+  sha256: "4bd48bd16fae2e0be264bc067b6c53e99e64b71a9aa7147561eb3d3472a56123"
+
+steps:
+  - agent_id: ccdp_valuation
+    order: 1
+    skill: establish_baselines
+    pathway_ref: Covalence.Valuation.CCDP.Baseline@v1
+  - agent_id: ccdp_valuation
+    order: 2
+    skill: compute_kl_surprise
+    pathway_ref: Covalence.Valuation.CCDP.KLSurprise@v1
+  - agent_id: ccdp_valuation
+    order: 3
+    skill: bayesian_adjust
+    pathway_ref: Covalence.Valuation.CCDP.BayesianAdjust@v1
+  - agent_id: ccdp_valuation
+    order: 4
+    skill: emit_allocation_weights
+    boundary_class: deterministic
+
+emerges_toward: [covalence:ccdp_protocol, covalence:allocation_strategies]
+
+tags: [covalence, valuation, ccdp, kl-divergence, bayesian, transfer-pricing]

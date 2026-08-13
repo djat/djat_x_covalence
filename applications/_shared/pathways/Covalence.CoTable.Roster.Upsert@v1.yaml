@@ -1,0 +1,27 @@
+# pathway: Covalence.CoTable.Roster.Upsert@v1
+# bound_agents: [cotable, persist]
+# requires_appendix_F: [cotable, persist]
+# narrative_anchor: chapter:6
+
+domain: Covalence
+subdomain: CoTable.Roster
+action: Upsert
+version: 1
+display_name: "Upsert a CoTable roster row"
+description: |
+  Add or update a stakeholder without writing private compensation.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  party_id: string
+  roles: list
+  entity_id: string
+output_contract:
+  roster_digest: string
+steps:
+  - agent_id: cotable
+    order: 1
+    skill: upsert_roster
+    config:
+      table: roster
+tags: ["covalence", "playbook"]

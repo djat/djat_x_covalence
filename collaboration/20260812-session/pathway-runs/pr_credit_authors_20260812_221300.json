@@ -1,0 +1,17 @@
+{
+  "schema": "pathway-run/1.0",
+  "pathway_run_id": "pr_credit_authors_20260812_221300",
+  "pathway_id": "Covalence.Portal.CreditAuthors@v1",
+  "status": "completed",
+  "parent_run": "pr_session_20260812_210400",
+  "started_at": "2026-08-13T04:13:00Z",
+  "completed_at": "2026-08-13T04:15:00Z",
+  "inputs": {
+    "order_requested": ["Linc Gasking", "David Thomson", "Natalia Velez", "Orpheus Lummis"]
+  },
+  "outputs": {
+    "credit": "equal",
+    "order": ["Linc Gasking", "David Thomson", "Natalia Velez", "Orpheus Lummis"],
+    "source_of_truth": "collaboration/20260812-ccdp/application-playbooks/playbook-manifest.yaml"
+  }
+}

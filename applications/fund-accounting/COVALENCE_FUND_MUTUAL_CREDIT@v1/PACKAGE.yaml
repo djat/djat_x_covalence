@@ -1,0 +1,14 @@
+package_version: '1.0'
+package_id: covalence_fund_mutual_credit-v1
+book_id: COVALENCE_FUND_MUTUAL_CREDIT@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+channel: djat-covalence-usecase-playbooks-20260812
+conformance_target_default: S
+playbook: APPLICATION_PLAYBOOK.md
+pathways_index: pathways-index.yaml
+mechanism_slugs:
+- mutual-credit
+- automated-market-maker
+- demurrage
+- swapper
+compose_recipe: portco-early-fungibility

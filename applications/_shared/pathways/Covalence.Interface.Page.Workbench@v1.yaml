@@ -1,0 +1,21 @@
+# pathway: Covalence.Interface.Page.Workbench@v1
+# bound_agents: [session, application]
+# requires_appendix_F: [session, application]
+# narrative_anchor: chapter:2
+
+domain: Covalence
+subdomain: Interface.Page
+action: Workbench
+version: 1
+display_name: "Domain workbench"
+description: |
+  Primary work surface for the bound playbook's domain object.
+autonomy_band: A2
+boundary_class: deterministic
+steps:
+  - agent_id: application
+    order: 1
+    skill: render_page
+    config:
+      route: /workbench
+tags: ["covalence", "playbook"]

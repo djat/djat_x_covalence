@@ -1,0 +1,646 @@
+{
+  "blocks": [
+    {
+      "block_id": "0e41ec8c-fc82-4061-85d5-aca93d98664c",
+      "text": "High Level Design Goals and System Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9787fd2e-a69d-46c6-b784-f93baeaf9801",
+      "text": "Liked websites",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4a9fafb6-3d89-437e-9957-3a48df08b39e",
+      "text": "Web3 Grants initiative",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4b36fc1c-81bf-4e18-b500-25786f19db56",
+      "text": "FHE Summit 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "723f1af4-acba-4ba2-b942-32635b303fb4",
+      "text": "Selection of smart contracts toolkit",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0e41ec8c-fc82-4061-85d5-aca93d98664c",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0e41ec8c-fc82-4061-85d5-aca93d98664c",
+      "text": "High Level Design Goals and System Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 96
+      }
+    },
+    {
+      "block_id": "0f07f447-c06d-478c-b282-9c296300b29a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 268,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8992c830-f526-46dc-b04c-abb7f69a3ab0",
+      "text": "High Level Design Goals",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 308,
+        "width": 720,
+        "height": 79
+      }
+    },
+    {
+      "block_id": "935a4b0c-d198-4d77-8af8-913105c76872",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 387,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e6b067a7-61c0-48bd-8830-d1510258c5bd",
+      "text": "Transparent, pluggable, evolvable, dynamic valuation models and mechanics",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 427,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "e6b067a7-61c0-48bd-8830-d1510258c5bd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 461,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a226b19e-8100-4599-9f22-9dc0d320720c",
+      "text": "Simplifying the math and explainability of any stakeholders position",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 462,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a226b19e-8100-4599-9f22-9dc0d320720c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 491,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "530ed30b-0a5c-4164-aa19-d89b13c3ba77",
+      "text": "Transparency without needing access to sensitive corporate data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 492,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "530ed30b-0a5c-4164-aa19-d89b13c3ba77",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 521,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6748c517-5875-46af-8426-b98e198870e1",
+      "text": "Fair tax treatment, so that new stakeholders get the type of day 0 treatment that founders",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 522,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6748c517-5875-46af-8426-b98e198870e1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 551,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ed496807-d59a-4a48-ad87-3fdf1fb897f1",
+      "text": "Massive reduction in counterparty risk related to actually owning/possessing in tokenized form in a wallet rather than some spreadsheet",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 552,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "ed496807-d59a-4a48-ad87-3fdf1fb897f1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 605,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b9316825-ef98-4847-a8b5-858483d91e3e",
+      "text": "System Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 611,
+        "width": 720,
+        "height": 79
+      }
+    },
+    {
+      "block_id": "8b680b63-0bd6-423a-b6ed-72c9a57b4ab8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 690,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5e912dd9-91cd-429d-a31e-45f7b7d6ad09",
+      "text": "Retroactive Tokenized Enterprise Valuation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 730,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "0a802636-cef2-4bef-912c-e5ee8b52204d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 788,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b50fce10-1689-4edf-8d37-95c8a996b493",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 828,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4b76457f-415e-4cf9-8bfb-174a4151745e",
+      "text": "Valuation credits function as points, as a type of credit issuance and “float”",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 868,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1d33e727-713a-489d-bc77-671e2efc328c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 908,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bc72a057-3bb0-40a3-9fb0-4ca0cf996680",
+      "text": "Provide a tokenized enterprise valuation algorithm, which is an internal algorithm that gets calculated retroactively, and assigned to wallets/accounts based on a waterfall distribution schedule agreed to by members (future token holders).",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 948,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "280abb53-e151-4bd0-8637-3c5b499f5ea4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1036,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1b9ac011-4198-4817-a943-3722939c1380",
+      "text": "This valuation represents a class of stakeholders, where the agreement is that they have to have their percentages and rights treated identically amongst them (core principle), and when there is ever an investor valuation, it must be non-dilutive, pending approval of the governance related to token holders agreeing collectively to a specific dilution ratio.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1076,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "ffaf966f-84dd-40aa-813e-7cfb0edf4689",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1188,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4317536f-4e28-4be1-8143-49f6fa4a73a7",
+      "text": "For example, the algorithm could run at year three (different scenarios, eventually one final transaction), and retroactively value the enterprise at $15M, with a specific waterfall payout of the tokens. However, it’s just a valuation, there isn’t a security transaction to validate the valuation at that stage.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1228,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "79d174b0-847c-4e9b-b9ae-c31024239555",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1340,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2d1471b5-eb42-4c42-920a-4efbbeed2df8",
+      "text": "The valuation points along the way are determined by profit only, which can be super low, and so the tax basis will be the enterprise value at that time for each person who enters the company and does some sort of retroactive “mark to market” calculation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1380,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "3248e488-5457-4747-9d01-5a2e48bce5b7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "06d134da-ace0-4313-b827-8a525ce60fd3",
+      "text": "If investors come in and invest $5M at a $35M valuation a day later, they would implicitly only have $5M/$35M, leaving ~57% of the company to allocate in the future.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1508,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "0765c5ca-ea12-4279-93c0-870bcc3fa516",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1572,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "53d123d3-6a5f-4bab-a2f4-b3fe02c9c0fc",
+      "text": "Going forward, percentages are calculated in a similar way, only based on new value created in the company.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1612,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "a2334946-9091-4fc7-abe9-a8c091862e74",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1676,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a78206c7-2518-48a5-a467-265fc396c055",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1716,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/High-Level-Design-Goals-and-System-Overview-0e41ec8cfc82406185d5aca93d98664c?pvs=28",
+    "/p/covalenceteam/Liked-websites-9787fd2ea69d46c6b784f93baeaf9801?pvs=28",
+    "/p/covalenceteam/Web3-Grants-initiative-4a9fafb63d89437e99573a48df08b39e?pvs=28",
+    "/p/covalenceteam/FHE-Summit-2024-4b36fc1c81bf4e18b50025786f19db56?pvs=28",
+    "/p/covalenceteam/723f1af4acba4ba2b94232635b303fb4?v=dc21eaa394b14e5881f546fb5b368c07&pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18"
+  ]
+}

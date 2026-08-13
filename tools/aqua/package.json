@@ -1,0 +1,12 @@
+{
+  "name": "covalence-aqua",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AquaTree attestations for Covalence pathway templates and runs",
+  "scripts": {
+    "aquafy": "node make_aqua_trees.js"
+  },
+  "dependencies": {
+    "aqua-js-sdk": "^3.2.1-45"
+  }
+}

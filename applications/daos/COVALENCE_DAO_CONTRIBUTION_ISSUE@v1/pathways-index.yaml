@@ -1,0 +1,10 @@
+package: COVALENCE_DAO_CONTRIBUTION_ISSUE@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- DAO.Worklog.Submit@v1
+- DAO.Role.Baseline@v1
+- DAO.Issue.Preview@v1
+- DAO.FHE.Aggregate@v1
+- DAO.Token.Claim@v1
+compose_external:
+- Covalence.Valuation.CCDP@v1

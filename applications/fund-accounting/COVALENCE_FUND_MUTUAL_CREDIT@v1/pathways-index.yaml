@@ -1,0 +1,10 @@
+package: COVALENCE_FUND_MUTUAL_CREDIT@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- Fund.Credit.Open@v1
+- Fund.Credit.Limit@v1
+- Fund.Net.Settle@v1
+- Fund.Index.Join@v1
+- Fund.Convert.OnExit@v1
+- Fund.Risk.Reflective@v1
+compose_external: []

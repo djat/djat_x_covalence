@@ -1,0 +1,1546 @@
+{
+  "blocks": [
+    {
+      "block_id": "1bbdf8c1-affd-4b9e-a72d-3805ea61f327",
+      "text": "Request for proposals",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5996b673-8950-4aee-99d1-41ac9a8ed6d6",
+      "text": "Adjacent projects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9695d5ee-6d94-4a63-a3ad-eef0cd880e2b",
+      "text": "Covalence papers",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f6dd17ab-709d-4b37-886d-a88c2e4c3487",
+      "text": "Privacy-Preserving Smart Contract-Based Customer Feedback System",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1a453ba8-e54e-469c-901b-2f3acbe3b448",
+      "text": "Filecoin EVM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "32cf30f6-9bfe-4311-b87f-d4a4a6b75307",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "32cf30f6-9bfe-4311-b87f-d4a4a6b75307",
+      "text": "Covalence Prizes – fhenix grant application",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 200,
+        "width": 720,
+        "height": 96
+      }
+    },
+    {
+      "block_id": "57fe890b-ca9f-4a34-a39c-7111815af177",
+      "text": "High level description of the project",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 312,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "8ff7076a-6721-47cd-9e0b-077e5bbcd969",
+      "text": "Covalence Prizes is a decentralized platform for prize creation, management, and distribution using homomorphic smart contracts. The project aims to create a secure, efficient, and globally accessible system for incentivizing innovation and work through various prize mechanisms. It allows for community involvement in criteria selection and evaluation, flexible reward mechanisms (monetary and non-monetary), and privacy-preserving evaluations using homomorphic encryption.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 379.1953125,
+        "width": 720,
+        "height": 160
+      }
+    },
+    {
+      "block_id": "cee609d9-1aea-4b30-9963-5ac0bee6eae8",
+      "text": "Repository: https://github.com/CovalenceNetwork/covalence-prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 539.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "659b5210-e667-4912-bb00-a1bdb0998f2b",
+      "text": "App URL (forthcoming): prizes.covalence.network",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 579.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5250ce6f-4e0a-4fc7-827e-91d6d25c91a5",
+      "text": "Problem / solution",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 619.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "356c15c3-a029-47e4-abca-19cfedf791b2",
+      "text": "Traditional prize systems often lack transparency, suffer from centralized control, and fail to protect the privacy of participants and evaluators. This can lead to inefficiencies, potential bias, and reduced participation in important innovation challenges.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 686.390625,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "63c3ae1a-a190-4efa-b6ec-60c386af7e45",
+      "text": "Covalence Prizes addresses these issues by leveraging blockchain technology and homomorphic encryption to create a transparent, decentralized, and privacy-preserving prize system. By using smart contracts, the platform ensures immutable records of prize details, submissions, and evaluations. The use of homomorphic encryption allows for private computations, enabling evaluators to provide honest assessments without revealing sensitive information.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 774.390625,
+        "width": 720,
+        "height": 160
+      }
+    },
+    {
+      "block_id": "774352bc-a26d-46d7-9b48-3298039a452f",
+      "text": "Detailed product / network improvement description",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 934.390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "a7618c82-2df2-4a32-85f8-5fc1e0013a03",
+      "text": "Covalence Prizes is a decentralized platform for prize creation, management, and distribution using homomorphic smart contracts. The project aims to create a secure, efficient, and globally accessible system for incentivizing innovation and work through various prize mechanisms. It allows for community involvement in criteria selection and evaluation, flexible reward mechanisms (monetary and non-monetary), and privacy-preserving evaluations using homomorphic encryption.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1001.5859375,
+        "width": 720,
+        "height": 160
+      }
+    },
+    {
+      "block_id": "3bbeb609-6cc3-462d-ab60-a767cd267398",
+      "text": "Covalence Prizes consists of these components:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1161.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e3949e48-b088-49fa-9670-bcacd0942b51",
+      "text": "Smart contracts:\nPrizeManager: Handles admin management, prize creation, and prize retrieval.\nPrizeContract: Manages the lifecycle of individual prizes, including submission management, evaluator management, and reward allocation.\nIAllocationStrategy: Interface for different reward allocation strategies.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1201.5859375,
+        "width": 720,
+        "height": 149
+      }
+    },
+    {
+      "block_id": "c76482df-443a-43a3-83d3-81f70b0184b4",
+      "text": "PrizeManager: Handles admin management, prize creation, and prize retrieval.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1235.5859375,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "c76482df-443a-43a3-83d3-81f70b0184b4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1265.5859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "210e524a-217a-46e9-8c68-e7fbc9ff554a",
+      "text": "PrizeContract: Manages the lifecycle of individual prizes, including submission management, evaluator management, and reward allocation.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1266.5859375,
+        "width": 682,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "210e524a-217a-46e9-8c68-e7fbc9ff554a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1319.5859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a8e3a14a-62ef-486b-8a66-d32691407485",
+      "text": "IAllocationStrategy: Interface for different reward allocation strategies.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1320.5859375,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "a8e3a14a-62ef-486b-8a66-d32691407485",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1349.5859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "493ff83f-5a7f-47a6-acce-86f31fa8cabd",
+      "text": "Web application:\nProvides a simple UI for all stakeholders: organizers, evaluators, participants, and the public.\nIntegrates with web3 wallets for secure interactions with the smart contracts.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1350.5859375,
+        "width": 720,
+        "height": 114
+      }
+    },
+    {
+      "block_id": "30cb98e3-258d-4c0b-b760-c3dd192728b1",
+      "text": "Provides a simple UI for all stakeholders: organizers, evaluators, participants, and the public.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1379.5859375,
+        "width": 682,
+        "height": 55
+      }
+    },
+    {
+      "block_id": "30cb98e3-258d-4c0b-b760-c3dd192728b1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1433.5859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "29ffa864-95b6-4345-b216-22ce018ffe36",
+      "text": "Integrates with web3 wallets for secure interactions with the smart contracts.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1434.5859375,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "29ffa864-95b6-4345-b216-22ce018ffe36",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1463.5859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11316ab2-0bc4-4741-a0c1-ed2deac00e7e",
+      "text": "Homomorphic encryption layer:\nUtilizes fhenix to enable private computations on encrypted data.\nEnsures that sensitive evaluation data remains confidential while still allowing for verifiable computations.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1464.5859375,
+        "width": 720,
+        "height": 119
+      }
+    },
+    {
+      "block_id": "7b52cf01-b3bf-43f5-849a-6cc4e191de3c",
+      "text": "Utilizes fhenix to enable private computations on encrypted data.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1493.5859375,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "7b52cf01-b3bf-43f5-849a-6cc4e191de3c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1523.5859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "54f25184-c03e-4453-a9bf-d4d9f788a410",
+      "text": "Ensures that sensitive evaluation data remains confidential while still allowing for verifiable computations.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1524.5859375,
+        "width": 682,
+        "height": 53
+      }
+    },
+    {
+      "block_id": "54f25184-c03e-4453-a9bf-d4d9f788a410",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1577.5859375,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "036880e9-5db0-4fe5-8446-b583d96945aa",
+      "text": "The system supports various prize types and can be adapted for different use cases, such as research grants, hackathons, innovation challenges, and more.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1583.5859375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "2e55e9fc-78c5-49f8-a940-05ff51ab247f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1647.5859375,
+        "width": 720,
+        "height": 670.046875
+      }
+    },
+    {
+      "block_id": "6e090bd5-276a-4227-b6c6-3fc870cca846",
+      "text": "Go-to-market and commercialization plan (if applicable)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2317.6328125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "da86c07c-1f14-49ef-a964-b128cc52a2fe",
+      "text": "We have two initial committed concrete use cases for the project:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2384.828125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "aa30f1b5-9ea8-4677-a361-ff1fcdffca7d",
+      "text": "Prize for the AI Safety Unconference 2025",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2424.828125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "aa30f1b5-9ea8-4677-a361-ff1fcdffca7d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2458.828125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f6ec713e-10b9-4521-9c55-0f51fb29dacb",
+      "text": "Prizes for scientific innovation network within a ‘biomass waste stream → energy → advanced carbon product’ ecosystem called “Regenerative Industrial”\nFirst prize will be to generate graphene purely from plant matter with net-negative emissions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2459.828125,
+        "width": 720,
+        "height": 113
+      }
+    },
+    {
+      "block_id": "c9dd1ef3-cc9d-4323-92fc-9f4aa0081a05",
+      "text": "First prize will be to generate graphene purely from plant matter with net-negative emissions",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2512.828125,
+        "width": 682,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "c9dd1ef3-cc9d-4323-92fc-9f4aa0081a05",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2566.828125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "043ed688-944d-4ace-bd3d-1509c8255f44",
+      "text": "We hope to find partnerships to implement the prize systems – e.g. for hackathon platforms, crypto projects, in R&D innovation, etc. Beyond this, it is possible to productize the system and make it available as a SaaS.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2572.828125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "bc3b6a12-77f7-49a3-b64b-2533c6d7ab0f",
+      "text": "Team",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2660.828125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "7cba7e18-3608-416d-b267-99582fd3ff66",
+      "text": "Orpheus: CTO of Covalence, experienced developer, and winner of many hackathons https://github.com/orpheuslummis. Additionally, founder of Horizon Events.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2728.0234375,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "7cba7e18-3608-416d-b267-99582fd3ff66",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2786.0234375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1be67448-7369-4056-bdfb-668051e7dafa",
+      "text": "DJ: CEO of Covalence, seasoned entrepreneur with multiple successful exits, early MuleSoft employee, author of first dWeb zero-knowledge web browser, https://github.com/djat, https://djat.eco",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2787.0234375,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "1be67448-7369-4056-bdfb-668051e7dafa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2864.0234375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a09cd92e-30fe-4e57-8704-27f43a9038db",
+      "text": "Fred: CPO of Covalence, quantitative researcher by background, designing automated systems and human-machine interfaces, with deep experience in the trading industry at top hedge funds & proprietary trading firms https://www.linkedin.com/in/frederic-boyer-644270",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2865.0234375,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "a09cd92e-30fe-4e57-8704-27f43a9038db",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2942.0234375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e1e58d71-dde9-4173-83c4-0701eb8f4494",
+      "text": "Milestones and budget",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2948.0234375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "32a6a8cc-603b-461b-b047-7bbfe56b7535",
+      "text": "FHE smart contract integration (2 weeks)\nAdapt PrizeContract and allocation strategy for FHE using Fhenix\nDevelop basic unit tests for FHE integration\nBudget: $3,000-6,000\nDistribution: 60% of total budget",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3015.21875,
+        "width": 720,
+        "height": 155
+      }
+    },
+    {
+      "block_id": "d4f189b1-faf7-4c59-a415-c6cd22f7918d",
+      "text": "Adapt PrizeContract and allocation strategy for FHE using Fhenix",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3049.21875,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "d4f189b1-faf7-4c59-a415-c6cd22f7918d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3079.21875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6b45b169-ef1b-4274-b441-1071634018a5",
+      "text": "Develop basic unit tests for FHE integration",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3080.21875,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6b45b169-ef1b-4274-b441-1071634018a5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3109.21875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "70a488ee-bc28-4cc3-be9c-7a54500c10f8",
+      "text": "Budget: $3,000-6,000",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3110.21875,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "70a488ee-bc28-4cc3-be9c-7a54500c10f8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3139.21875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a9b4acff-251d-400f-a8ef-78d1fe74ed92",
+      "text": "Distribution: 60% of total budget",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3140.21875,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "a9b4acff-251d-400f-a8ef-78d1fe74ed92",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3169.21875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1c9dfeb3-2880-4d33-aded-e90280a6acd5",
+      "text": "Frontend development and integration (1.5 weeks)\nImplement core flows for organizers, evaluators, and contestants\nIntegrate wallet functionality and Fhenixjs\nPerform basic integration with FHE-enabled smart contracts\nBudget: $1,500-3,000\nDistribution: 30% of total budget",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3170.21875,
+        "width": 720,
+        "height": 180
+      }
+    },
+    {
+      "block_id": "cb4557b5-7803-4f6c-8df8-9eb8570fc1b8",
+      "text": "Implement core flows for organizers, evaluators, and contestants",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3199.21875,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "cb4557b5-7803-4f6c-8df8-9eb8570fc1b8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3229.21875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "64928973-201c-4388-b2f5-1d82f86b9d76",
+      "text": "Integrate wallet functionality and Fhenixjs",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3230.21875,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "64928973-201c-4388-b2f5-1d82f86b9d76",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3259.21875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "26a3b0fe-3958-4141-bdee-f45c40804c5d",
+      "text": "Perform basic integration with FHE-enabled smart contracts",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3260.21875,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "26a3b0fe-3958-4141-bdee-f45c40804c5d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3289.21875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7d48d582-7845-44b7-afc0-f6717f9cba88",
+      "text": "Budget: $1,500-3,000",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3290.21875,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7d48d582-7845-44b7-afc0-f6717f9cba88",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3319.21875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2731a675-fa5d-43a4-b8fe-211e775a9c1e",
+      "text": "Distribution: 30% of total budget",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3320.21875,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "2731a675-fa5d-43a4-b8fe-211e775a9c1e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3349.21875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "631800c8-fd28-49d9-bb9d-2250e6fa1cb6",
+      "text": "Testing and documentation (0.5 weeks)\nConduct thorough testing and essential bug fixes\nCreate basic documentation and explanatory materials\nBudget: $500-1,000\nDistribution: 10% of total budget",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3350.21875,
+        "width": 720,
+        "height": 155
+      }
+    },
+    {
+      "block_id": "bb8638be-0611-4479-a6f4-6832c325ccf7",
+      "text": "Conduct thorough testing and essential bug fixes",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3379.21875,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "bb8638be-0611-4479-a6f4-6832c325ccf7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3409.21875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ab8b744a-a555-46bb-8ffb-6846894c377a",
+      "text": "Create basic documentation and explanatory materials",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3410.21875,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ab8b744a-a555-46bb-8ffb-6846894c377a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3439.21875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0cc57bbd-4a09-4144-a9ca-e3d2519876d5",
+      "text": "Budget: $500-1,000",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3440.21875,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0cc57bbd-4a09-4144-a9ca-e3d2519876d5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3469.21875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a2a320f1-2462-4e2b-8e26-1e1ad55906f3",
+      "text": "Distribution: 10% of total budget",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3470.21875,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "a2a320f1-2462-4e2b-8e26-1e1ad55906f3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3499.21875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c0eb9f1e-974b-490e-8a34-a1b1471f73dc",
+      "text": "Total Budget: $5,000-10,000\nTotal Timeline: 4 weeks (July 2024)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3505.21875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "17c4c072-b96d-49c4-8339-bc42cfadac71",
+      "text": "Performance milestones",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3569.21875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "b62a5fbb-250b-4897-86fb-b27628a87272",
+      "text": "FHE smart contract integration\nKPI: Successful adaptation of PrizeContract to use Fhenix FHE for at least two core operations (e.g., encrypted voting, private reward calculation)\nKPI: 100% pass rate on basic unit tests for FHE integration\nKPI: Demonstration of of the prize creation and evaluation process using FHE on Fhenix testnet\nBudget release: 60% upon completion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3636.4140625,
+        "width": 720,
+        "height": 203
+      }
+    },
+    {
+      "block_id": "88731633-e466-47ef-9370-b0e9ab52899c",
+      "text": "KPI: Successful adaptation of PrizeContract to use Fhenix FHE for at least two core operations (e.g., encrypted voting, private reward calculation)",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3670.4140625,
+        "width": 682,
+        "height": 55
+      }
+    },
+    {
+      "block_id": "88731633-e466-47ef-9370-b0e9ab52899c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3724.4140625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "784f843e-1b39-4184-a8b7-1d7378efab17",
+      "text": "KPI: 100% pass rate on basic unit tests for FHE integration",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3725.4140625,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "784f843e-1b39-4184-a8b7-1d7378efab17",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3754.4140625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "751e5daa-a3f5-4fd0-be9d-3afe87fc4211",
+      "text": "KPI: Demonstration of of the prize creation and evaluation process using FHE on Fhenix testnet",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3755.4140625,
+        "width": 682,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "751e5daa-a3f5-4fd0-be9d-3afe87fc4211",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3808.4140625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "72aa89a4-ab2a-44c7-9cd9-3f77a51bf650",
+      "text": "Budget release: 60% upon completion",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3809.4140625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "72aa89a4-ab2a-44c7-9cd9-3f77a51bf650",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3838.4140625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "91161a22-e3c4-45a2-9d35-f8788ad7fcfe",
+      "text": "Frontend development and integration\nKPI: Functional implementation of basic flows for organizer, evaluator, and contestant roles\nKPI: Successful integration with metamask as web3 wallet, with deployment on fhenix testnet\nKPI: Demonstration of frontend interaction with FHE-enabled smart contracts for prize creation and simple evaluation\nBudget release: 30% upon completion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3839.4140625,
+        "width": 720,
+        "height": 222
+      }
+    },
+    {
+      "block_id": "487820c5-125a-4171-91b9-7a2799bfba82",
+      "text": "KPI: Functional implementation of basic flows for organizer, evaluator, and contestant roles",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3868.4140625,
+        "width": 682,
+        "height": 55
+      }
+    },
+    {
+      "block_id": "487820c5-125a-4171-91b9-7a2799bfba82",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3922.4140625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3bf18f42-f309-473a-8246-4ed8758adf97",
+      "text": "KPI: Successful integration with metamask as web3 wallet, with deployment on fhenix testnet",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3923.4140625,
+        "width": 682,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "3bf18f42-f309-473a-8246-4ed8758adf97",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3976.4140625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9fdb776c-e432-47f6-863a-7b6795106540",
+      "text": "KPI: Demonstration of frontend interaction with FHE-enabled smart contracts for prize creation and simple evaluation",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3977.4140625,
+        "width": 682,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "9fdb776c-e432-47f6-863a-7b6795106540",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4030.4140625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "149ba928-cefb-4c44-b664-446d896a83bf",
+      "text": "Budget release: 30% upon completion",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4031.4140625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "149ba928-cefb-4c44-b664-446d896a83bf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4060.4140625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1e0a84fb-6f9c-4d78-af3a-67f87fd79170",
+      "text": "Testing and documentation\nKPI: Identification and resolution of critical bugs in both smart contracts and frontend\nKPI: Creation of basic developer documentation covering main components and functions\nKPI: Production of a brief (1-2 page) technical overview explaining the system's use of Fhenix FHE\nBudget release: 10% upon completion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4061.4140625,
+        "width": 720,
+        "height": 203
+      }
+    },
+    {
+      "block_id": "1c15c4d7-7aa9-42e4-a2d8-bbe7991b05f1",
+      "text": "KPI: Identification and resolution of critical bugs in both smart contracts and frontend",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4090.4140625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "1c15c4d7-7aa9-42e4-a2d8-bbe7991b05f1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4120.4140625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "90a540e7-8e33-4abd-9068-cb76dae5cd52",
+      "text": "KPI: Creation of basic developer documentation covering main components and functions",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4121.4140625,
+        "width": 682,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "90a540e7-8e33-4abd-9068-cb76dae5cd52",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4174.4140625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "60951fa5-7f93-447c-b459-544e1996d22f",
+      "text": "KPI: Production of a brief (1-2 page) technical overview explaining the system's use of Fhenix FHE",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4175.4140625,
+        "width": 682,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "60951fa5-7f93-447c-b459-544e1996d22f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4228.4140625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9ed10bf9-bf52-4c79-80e1-d7684178464f",
+      "text": "Budget release: 10% upon completion",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4229.4140625,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "9ed10bf9-bf52-4c79-80e1-d7684178464f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 4258.4140625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0fb8e39d-9a4d-419e-bc28-3d12d2328ddd",
+      "text": "Final KPI: Successful demonstration of a complete prize cycle (creation, submission, encrypted evaluation, and result revelation) on Fhenix testnet by the end of July 2024.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4264.4140625,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "05bffffc-5ec5-46cf-944d-2666f78f3a03",
+      "text": "Notes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4328.4140625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "a538bc0c-74c4-4a4f-a5cf-94344a479dab",
+      "text": "We believe this project can benefit Fhenix in multiple ways:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4395.609375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a26624fa-5837-4c00-8601-65b8bb87a11f",
+      "text": "Real world use case demonstration: when applying this to the AI Safety Unconference 2025 and the Regenerative Industrial uses cases.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4435.609375,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "a26624fa-5837-4c00-8601-65b8bb87a11f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4493.609375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d1e82b61-2708-46d7-81e8-34fdbe5176b1",
+      "text": "Technical validation and feedback loop of Fhenix.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4494.609375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d1e82b61-2708-46d7-81e8-34fdbe5176b1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4523.609375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "da6ab6a7-fcab-4d12-b187-d023f3188bed",
+      "text": "More code examples of Fhenix leads to humans and AIs understanding it.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4524.609375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "da6ab6a7-fcab-4d12-b187-d023f3188bed",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4553.609375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a19efc10-df1a-424c-b073-279103778d91",
+      "text": "Feedback welcome!",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4559.609375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "87ee3107-e7f4-4fc8-949e-a82d79cdb1ac",
+      "text": "Contact o@horizonomega.org via email or orpheuslummis on telegram.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4599.609375,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Request-for-proposals-1bbdf8c1affd4b9ea72d3805ea61f327?pvs=28",
+    "/p/covalenceteam/Adjacent-projects-5996b67389504aee99d141ac9a8ed6d6?pvs=28",
+    "/p/covalenceteam/Covalence-papers-9695d5ee6d944a63a3adeef0cd880e2b?pvs=28",
+    "/p/covalenceteam/Privacy-Preserving-Smart-Contract-Based-Customer-Feedback-System-f6dd17ab709d4b37886da88c2e4c3487?pvs=28",
+    "/p/covalenceteam/Filecoin-EVM-1a453ba8e54e469c901b2f3acbe3b448?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "https://github.com/CovalenceNetwork/covalence-prizes",
+    "http://prizes.covalence.network/",
+    "https://www.covalence.info/",
+    "https://github.com/orpheuslummis",
+    "https://www.horizonevents.info/",
+    "https://github.com/djat",
+    "https://djat.eco/",
+    "https://www.linkedin.com/in/frederic-boyer-644270",
+    "mailto:o@horizonomega.org"
+  ]
+}

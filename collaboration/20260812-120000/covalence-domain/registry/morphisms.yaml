@@ -1,0 +1,41 @@
+# Covalence SDG: directed morphisms
+
+registry_version: "1.0"
+sdg_domain: covalence
+
+morphisms:
+  - { source: collaborative_ownership, target: waterfall_tranches, label: "distributes via", type: ownership }
+  - { source: collaborative_ownership, target: stakeholder_roster, label: "enumerates", type: attribution }
+  - { source: collaborative_ownership, target: fhe_valuation, label: "valued by", type: privacy }
+  - { source: fhe_valuation, target: prize_mechanisms, label: "executed in", type: privacy }
+  - { source: prize_mechanisms, target: allocation_strategies, label: "selects", type: product }
+  - { source: prize_mechanisms, target: experiment_archives, label: "packaged in", type: product }
+  - { source: stakeholder_roster, target: prior_art_corpus, label: "contributed", type: attribution }
+  - { source: appreciation_peer_review, target: waterfall_tranches, label: "tranche 7 of", type: ownership }
+  - { source: institutional_topology, target: sealed_emergence_bridge, label: "operationalized via", type: collaboration }
+  - { source: public_website, target: covalence, label: "public face of", type: corpus }
+  - { source: notion_knowledge_base, target: prior_art_corpus, label: "extends", type: corpus }
+  - { source: covalence, target: collaborative_ownership, label: "centers on", type: ownership }
+  - { source: collaborative_ownership, target: ccdp_protocol, label: "valued by", type: valuation }
+  - { source: fhe_valuation, target: ccdp_protocol, label: "private inputs to", type: privacy }
+  - { source: ccdp_protocol, target: allocation_strategies, label: "selects", type: product }
+  - { source: collaborative_ownership, target: novella_media_bridge, label: "economic spine for", type: collaboration }
+  - { source: novella_media_bridge, target: sealed_emergence_bridge, label: "dual-release via", type: collaboration }
+  - { source: novella_media_bridge, target: ccdp_protocol, label: "attested edits valued by", type: valuation }
+  - { source: covalence, target: application_playbooks, label: "instantiates as", type: applications }
+  - { source: application_substrate, target: application_playbooks, label: "parents", type: applications }
+  - { source: application_playbooks, target: collaborative_ownership, label: "cap-table crystals bind", type: ownership }
+  - { source: application_playbooks, target: novella_media_bridge, label: "AV crystals hash-link", type: collaboration }
+  - { source: application_playbooks, target: ccdp_protocol, label: "valued by", type: valuation }
+  - { source: application_playbooks, target: mechanism_institute, label: "searches / composes", type: mechanisms }
+  - { source: mechanism_institute, target: artlery_compose, label: "evaluated via", type: mechanisms }
+  - { source: mechanism_institute, target: prize_mechanisms, label: "palette for", type: product }
+  - { source: artlery_compose, target: ccdp_protocol, label: "overlay on", type: valuation }
+  - { source: notion_knowledge_base, target: reference_catalog, label: "outbound index of", type: corpus }
+  - { source: prior_art_corpus, target: reference_catalog, label: "CSV index of", type: corpus }
+  - { source: reference_catalog, target: code_prototypes, label: "clusters", type: product }
+  - { source: reference_catalog, target: covalence_products, label: "clusters", type: corpus }
+  - { source: public_website, target: covalence_products, label: "hosts", type: corpus }
+  - { source: prize_mechanisms, target: covalence_products, label: "ships as", type: product }
+  - { source: experiment_archives, target: code_prototypes, label: "packaged from", type: product }
+  - { source: fhe_valuation, target: code_prototypes, label: "prototyped in", type: privacy }

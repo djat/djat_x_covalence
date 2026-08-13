@@ -1,0 +1,515 @@
+{
+  "blocks": [
+    {
+      "block_id": "b8ea0a4d-a94a-412b-b86d-1153426169cf",
+      "text": "Magna",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0e41ec8c-fc82-4061-85d5-aca93d98664c",
+      "text": "High Level Design Goals and System Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "40db2a1c-9d1b-4671-bc36-2a13868d5d0c",
+      "text": "Events tracker",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4a9fafb6-3d89-437e-9957-3a48df08b39e",
+      "text": "Web3 Grants initiative",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4b36fc1c-81bf-4e18-b500-25786f19db56",
+      "text": "FHE Summit 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "31693eb6-a92e-4d45-ad99-23e7617e424b",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "31693eb6-a92e-4d45-ad99-23e7617e424b",
+      "text": "Clerkly Handbooks",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "555cad32-4af0-4210-8e2c-46944a0faa0d",
+      "text": "Legal concepts for Founders",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "d6915aae-7f1c-4b20-965c-fa11030c132f",
+      "text": "https://handbooks.clerky.com/legal-concepts",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 287.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17186922-2306-4539-96ac-9725d77d6ad3",
+      "text": "CTO usually not an officer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 327.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2d139396-6e45-45bc-b5c9-809f4a1d309b",
+      "text": "stockholders control who is on the board, which in turn controls the corporation through the corporation's officers.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 367.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "23cbb04b-588d-441c-929b-03dd4c590a28",
+      "text": "Preferred stock has additional rights and privileges that common stock does not have, with respect to liquidation and dividend preferences, at a minimum. Startups typically issue common stock to founders, employees, and consultants, and issue preferred stock only to investors.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 431.1953125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "1920087c-1a51-49fa-afb9-43e570ba7d24",
+      "text": "A corporation's stock can be organized into classes, which must be defined in the certificate of incorporation. Most startups start off with one class of common stock, conveniently called Common Stock. When they raise venture capital, startups typically amend their certificate of incorporation to create a class of preferred stock, conveniently called Preferred Stock.12",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 519.1953125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "8e276b0b-978b-4d92-81b9-1a3cf6b6a613",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 631.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0374d290-4e94-4924-83fd-7d83412c162c",
+      "text": "83(b) election",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 671.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ba524889-a87f-4cb5-93d2-c14f2af8e1d2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 711.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "de2a067c-f3a0-48b0-9d4c-a7c6ddc1798f",
+      "text": "startups typically try to avoid prematurely causing an increase in the common stock FMV, to maximize the value of the equity compensation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 751.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "c8ebf78c-0077-4820-a8eb-062bdca88038",
+      "text": "founders typically contribute cash to the corporation in the form of a simple loan. With a simple loan, the company would be obligated to repay the founder at a later time, along with nominal interest.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 815.1953125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "8382c09d-d954-4bf1-816e-4959c84b5eb5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 903.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "32b2f2f8-e4ba-4c22-a4e8-2fc46be26279",
+      "text": "409A compliance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 943.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "95aea1ab-f34e-47b8-8708-3e68b9fb41d8",
+      "text": "the safest way for startups to comply with 409A is to obtain a 409A valuation from a qualified independent appraiser when they are ready to issue stock options. A 409A valuation attempts to determine the FMV of the startup's common stock as of a specific date, known as the valuation date.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 983.1953125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "49a0ec95-415f-4789-b5f0-34954da3142d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1095.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "69df23df-9405-413c-83dd-0c4b0d4a35ee",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1135.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0a81ffa8-25df-4f1b-b685-62e498691237",
+      "text": "Startup incorporation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1175.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "e1e93e7a-f6df-4011-a55a-475f1e92cf70",
+      "text": "https://handbooks.clerky.com/startup-incorporation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1242.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "897ff095-fbb9-40e2-a969-0f58e9f4568e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1282.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2c569f10-0331-440e-8970-ee499b9d9918",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1322.390625,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Magna-b8ea0a4da94a412bb86d1153426169cf?pvs=28",
+    "/p/covalenceteam/High-Level-Design-Goals-and-System-Overview-0e41ec8cfc82406185d5aca93d98664c?pvs=28",
+    "/p/covalenceteam/Events-tracker-40db2a1c9d1b4671bc362a13868d5d0c?pvs=28",
+    "/p/covalenceteam/Web3-Grants-initiative-4a9fafb63d89437e99573a48df08b39e?pvs=28",
+    "/p/covalenceteam/FHE-Summit-2024-4b36fc1c81bf4e18b50025786f19db56?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "https://handbooks.clerky.com/legal-concepts",
+    "https://handbooks.clerky.com/legal-concepts/core#officers",
+    "https://handbooks.clerky.com/glossary#liquidation-preference",
+    "https://handbooks.clerky.com/glossary#dividend-preference",
+    "https://handbooks.clerky.com/glossary#corporation",
+    "https://handbooks.clerky.com/glossary#certificate-of-incorporation",
+    "https://handbooks.clerky.com/glossary#startup",
+    "https://handbooks.clerky.com/legal-concepts/core#footnote-12",
+    "https://handbooks.clerky.com/glossary#stock-option",
+    "https://handbooks.clerky.com/glossary#fair-market-value",
+    "https://handbooks.clerky.com/glossary#common-stock",
+    "https://handbooks.clerky.com/startup-incorporation"
+  ]
+}

@@ -1,0 +1,1936 @@
+{
+  "blocks": [
+    {
+      "block_id": "7f53f925-6171-4925-b79d-af83f8bbfc5b",
+      "text": "Questioning assumptions and choices",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "540b259c-7265-4b61-bb32-5b953b03d06e",
+      "text": "Complex Systems Modeling of Community Inclusion Currencies",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "089f0c59-d76d-4664-8642-cbd9226b7f37",
+      "text": "AI for institutions",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0e41ec8c-fc82-4061-85d5-aca93d98664c",
+      "text": "High Level Design Goals and System Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "31693eb6-a92e-4d45-ad99-23e7617e424b",
+      "text": "Clerkly Handbooks",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7f53f925-6171-4925-b79d-af83f8bbfc5b",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7f53f925-6171-4925-b79d-af83f8bbfc5b",
+      "text": "Questioning assumptions and choices",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 96
+      }
+    },
+    {
+      "block_id": "f460db97-d72d-40e4-94d6-d69066d2c79f",
+      "text": "Privacy and its importance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 268,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "d496c169-e3ea-4de7-b01e-fd8b06b16562",
+      "text": "There is no single, universally accepted definition of privacy. It can can be viewed as a moral value, a legal right, or a social convention, each requiring different forms of protection.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 335.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "7755a6c0-d982-41fa-8cfe-4dcd79992c42",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 399.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0f4a2b0a-c027-437a-a2c8-c92e92ea8b34",
+      "text": "Some historical points:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 439.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d5c94075-ff40-40c1-a749-df9f3734e8b9",
+      "text": "Aristotelian distinction: 'polis' (public) vs 'oikos' (private)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 479.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "d5c94075-ff40-40c1-a749-df9f3734e8b9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 513.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9c25733b-e2bd-41f0-a004-8a4aef556fba",
+      "text": "Warren and Brandeis (1890): \"the right to be let alone\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 514.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9c25733b-e2bd-41f0-a004-8a4aef556fba",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 543.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e8ee2b92-9ecc-4552-9603-ff6db9f5f64e",
+      "text": "Universal Declaration of Human Rights (1948): Article 12 recognizes the right to privacy as a human right",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 544.1953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "e8ee2b92-9ecc-4552-9603-ff6db9f5f64e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 597.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "283867b2-cfa6-4e43-8fde-6324142c4929",
+      "text": "General Data Protection Regulation (GDPR) (2018) as a comprehensive legal framework in the EU protecting personal data, …",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 598.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "283867b2-cfa6-4e43-8fde-6324142c4929",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 651.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e646f4a4-af5d-497c-aca0-4938bc68be97",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 657.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "90048664-9cd7-4cc3-a90e-a82bc5178496",
+      "text": "Dimensions of privacy:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 697.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "55c8585f-0d35-41a7-8834-be9cd22d2b9c",
+      "text": "Informational: Control over personal data collection, use, dissemination",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 737.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "55c8585f-0d35-41a7-8834-be9cd22d2b9c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 771.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1baedcc1-b4e7-406b-b4ec-b373b8fecb6f",
+      "text": "Decisional: Autonomy in decision-making",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 772.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1baedcc1-b4e7-406b-b4ec-b373b8fecb6f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 801.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8002072a-680e-494a-a191-daf7fd5685bc",
+      "text": "Local: Freedom from physical space intrusions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 802.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8002072a-680e-494a-a191-daf7fd5685bc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 831.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "859e3309-26b2-45dd-98fa-a19d4920d47b",
+      "text": "Bodily: Protection against physical intrusions or observations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 832.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "859e3309-26b2-45dd-98fa-a19d4920d47b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 861.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "964247e1-ab65-44ec-8eb2-f0cff6e4ed7d",
+      "text": "Intellectual: Freedom of thought and expression",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 862.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "964247e1-ab65-44ec-8eb2-f0cff6e4ed7d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 891.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "fbc68f24-d982-495d-b4dc-267b9794c032",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 897.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d334ee00-2dc8-422d-8e59-0eb3c2670ad2",
+      "text": "Tensions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 937.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3ba5d757-2e1b-4879-9346-261dbcab8050",
+      "text": "Balancing individual rights with societal interests",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 977.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "3ba5d757-2e1b-4879-9346-261dbcab8050",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1011.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7eb29e80-873d-4c82-8f36-d573b47c997e",
+      "text": "Privacy as personal right vs. social good",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1012.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7eb29e80-873d-4c82-8f36-d573b47c997e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1041.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2ee748e5-d140-4d71-90d5-8527c323877a",
+      "text": "Democratic oversight vs. personal boundaries",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1042.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2ee748e5-d140-4d71-90d5-8527c323877a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1071.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8d80b114-ee42-417e-afa1-88489f768d9c",
+      "text": "Protection from threats vs. freedom from surveillance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1072.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "8d80b114-ee42-417e-afa1-88489f768d9c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1101.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "fff60dc0-98c1-8029-b235-d0b01e2a871b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1107.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "04a7612f-45d0-4d12-ba17-703b78ead84f",
+      "text": "Tech challenges:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1147.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "32f592c6-1173-49db-afa1-6fe6d7b8fef5",
+      "text": "The core of it, cryptography is hard, system privacy is even more difficult",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1187.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "32f592c6-1173-49db-afa1-6fe6d7b8fef5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1221.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "066dbeab-d2da-4ebb-8f98-a94bf6f856bb",
+      "text": "System privacy is complex than individual components and that is embedded in a large complex world",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1222.1953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "066dbeab-d2da-4ebb-8f98-a94bf6f856bb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1275.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "27f0326d-8ce0-4ba1-8827-7cc388c7f87f",
+      "text": "Data persistence: Digital footprints and the right to be forgotten",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1276.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "27f0326d-8ce0-4ba1-8827-7cc388c7f87f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1305.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "44de5c85-0ba4-40ef-8778-3402e1f92efe",
+      "text": "Inference attacks: Re-identification through data correlation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1306.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "44de5c85-0ba4-40ef-8778-3402e1f92efe",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1335.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "de74bee6-9629-41ca-98ec-c7aa209bf7b2",
+      "text": "Side-channel vulnerabilities: Information leakage through indirect observations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1336.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "de74bee6-9629-41ca-98ec-c7aa209bf7b2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1365.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e48673a7-e598-4265-b0b7-5188edf39f35",
+      "text": "Quantum computing implications: Potential vulnerabilities in current cryptographic systems",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1366.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "e48673a7-e598-4265-b0b7-5188edf39f35",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1395.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "458774da-8b53-4cc8-8177-ccea19d8b837",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1401.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d0ec0f99-bbac-4601-9c0c-d369f9085a1d",
+      "text": "Importance of privacy",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1441.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "21e46d54-39f8-481d-8bee-12d65f582d28",
+      "text": "Intrinsic value: Essential for individual dignity and autonomy. Personal solitude and freedom from surveillance as components of human dignity",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1481.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "21e46d54-39f8-481d-8bee-12d65f582d28",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1539.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b2c1c47a-60fb-4c16-8738-1a45e6b394bc",
+      "text": "Instrumental value: Enables intimate relationships and personal trust. Supports other important aspects of life.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1540.1953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "b2c1c47a-60fb-4c16-8738-1a45e6b394bc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1593.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2f4b5601-25a7-44cb-a29a-972d4ea1fc8c",
+      "text": "Democratic value: Enables free participation in public discourse. Protects against manipulation and coercion.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1594.1953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "2f4b5601-25a7-44cb-a29a-972d4ea1fc8c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1647.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "edc2c01e-2690-4eaf-9788-dea7aee54422",
+      "text": "Risk management: Protection against present and future exploitation of personal information",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1648.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "edc2c01e-2690-4eaf-9788-dea7aee54422",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1677.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2161dc6c-5a21-4821-81ca-933f23274203",
+      "text": "Authenticity and auton: Allows for experimentation, mistakes, and personal growth without public judgment",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1678.1953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "2161dc6c-5a21-4821-81ca-933f23274203",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1731.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c4c9b270-ee89-43fd-a933-cc8c56e0f86f",
+      "text": "Compliance: Facilitates adherence to legal and regulatory requirements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1732.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "c4c9b270-ee89-43fd-a933-cc8c56e0f86f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1761.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "35bd2e66-64fd-4fa7-9c05-bcb4d8bbe93a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1767.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "40a229af-6d80-461f-ad42-36baa250d263",
+      "text": "Balancing interests: Negotiating boundaries between societal needs and individual rights. Establishing legal frameworks to protect privacy while addressing public interests",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1807.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "e0232070-603e-44c1-a711-78d7bbc7292e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1871.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f726144d-be11-4da5-a359-44bd5954e1de",
+      "text": "Selective privacy: In contrast to total privacy or complete transparency, a selective or gradual privacy approach is preferred: Recognizes issues with full public visibility (e.g., in current blockchain ecosystems). Advocates for confidentiality in specific applications. Allows for contextual decisions on privacy levels",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1911.1953125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "35cc8737-ddb1-4496-b381-17c497806d32",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2023.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "390e8c56-eb06-4921-b64f-6e2030fd6eaf",
+      "text": "In the current blockchain ecosystem, everything is public, which is problematic. Our vision is of  computation with selective privacy.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2063.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "fb1edea1-34a8-44ab-8676-615420850823",
+      "text": "Why FHE ?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2127.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "cfd15b99-59af-4ea3-b45e-b6c0786aec69",
+      "text": "THIS SECTION IS WIP, incomplete",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2194.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fb21ff81-60f0-412b-b3f6-794990afabfd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2234.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "064c411e-b6c4-4430-a5b1-3ce5976f35c5",
+      "text": "There is a working primary thesis that maintaining privacy of inputs and outputs will lead to more honest and candid participation in the process.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2274.390625,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "4634d7d0-6a3c-44b7-9c54-d9d30989d4b4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2338.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "730fb7ea-c940-480d-be8f-dd43e616662e",
+      "text": "We are considering a privacy approaches that would potentially be compatible with our goal of privacy-preserving smart contracts.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2378.390625,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "a3673daf-ae10-49c4-803e-07663dfd0d9f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2442.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "94c11abe-99ac-4ae2-8c04-6c62b5ee2504",
+      "text": "We consider the following criteria:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2482.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9560cdc2-86ec-43bb-87d8-a61e5797fe9c",
+      "text": "Input privacy: The inputs to a smart contract remain confidential from all parties except the input provider, including other participants, external observers, and the contract executor.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2522.390625,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "9560cdc2-86ec-43bb-87d8-a61e5797fe9c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2580.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "28f4fc5a-3788-4cdd-a88a-63115cb4c1ae",
+      "text": "Output privacy: The results of a smart contract execution are only revealed to authorized parties as defined by the contract logic, and remain confidential from all other entities.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2581.390625,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "28f4fc5a-3788-4cdd-a88a-63115cb4c1ae",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2634.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e7a54195-ae78-48df-8f19-8ac978e0d0df",
+      "text": "Identity privacy: The property that prevents the linking of smart contract interactions to real-world identities, ensuring that participation in a contract doesn't reveal the identity of the participants to other parties or observers.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2635.390625,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "e7a54195-ae78-48df-8f19-8ac978e0d0df",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2712.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f9ee1157-df9e-4800-a74e-9de4167ac965",
+      "text": "Binding: The property that ensures once a party commits to a certain input or action in the smart contract, it is computationally infeasible for them to later deny or alter that commitment without detection.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2713.390625,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "f9ee1157-df9e-4800-a74e-9de4167ac965",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2790.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ecf151bd-e052-40a9-8ea3-7dc448b63736",
+      "text": "Non-interactivity: The property of a smart contract system that minimizes the number of interactive steps required between parties during contract execution, ideally requiring only a single round of communication per party.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2791.390625,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "ecf151bd-e052-40a9-8ea3-7dc448b63736",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2868.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "aa47716f-cb64-4f8c-830f-6e41f873631c",
+      "text": "Auditability:  The ability for designated auditors to verify the correctness of smart contract execution, including the integrity of inputs and outputs, without compromising the privacy guarantees of the system.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2869.390625,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "aa47716f-cb64-4f8c-830f-6e41f873631c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2946.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0b6adc8a-ee76-4d7a-adaa-e7aa7a761a4f",
+      "text": "Fairness: The guarantee that no party can gain a significant advantage by deviating from the protocol, such that if one party receives the output, all other parties are also guaranteed to receive their outputs.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2947.390625,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "0b6adc8a-ee76-4d7a-adaa-e7aa7a761a4f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3024.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0a484e16-e23a-4820-b59a-a25aa278aad4",
+      "text": "Trust assumptions: The assumptions about the honesty or behavior of participants (e.g., semi-honest vs. malicious).",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3025.390625,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "0a484e16-e23a-4820-b59a-a25aa278aad4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3078.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8463bb8c-ae7c-4fe3-b760-f47d6cd25931",
+      "text": "Cost: Computational and communication overhead involved in the protocol.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3079.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8463bb8c-ae7c-4fe3-b760-f47d6cd25931",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3108.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9ef98515-a3ff-47e5-898f-4d835d86e45c",
+      "text": "Interoperability with the smart contract / blockchain ecosystem, including economic transactions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3109.390625,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "9ef98515-a3ff-47e5-898f-4d835d86e45c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3162.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1af3f1c1-7f47-49d9-8e4e-7b535d3b897a",
+      "text": "Computational trust: Crypto-economic guarantees provided by blockchain consensus mechanisms or from verifiable computation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3163.390625,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "1af3f1c1-7f47-49d9-8e4e-7b535d3b897a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3216.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "df5e26ca-4020-457a-92d6-818d10c1c48c",
+      "text": "Key management: Secure generation, distribution, and management of cryptographic keys.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3217.390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "df5e26ca-4020-457a-92d6-818d10c1c48c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3246.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f31c7db4-5462-43ec-b2ef-7bb809ab42a6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3252.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e8271b3e-f309-4777-9c35-7a5bbb77d5a9",
+      "text": "Definitions of our contenders:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3292.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5b2bf16b-4eb4-46b0-aa76-99d1bbe07433",
+      "text": "Zero-knowledge proofs: Cryptographic protocol that allows a prover to convince a verifier that a statement is true without revealing any information about the statement itself, other than its validity. This ensures that no additional knowledge is transferred beyond the fact that the statement is correct.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3332.390625,
+        "width": 720,
+        "height": 107
+      }
+    },
+    {
+      "block_id": "5b2bf16b-4eb4-46b0-aa76-99d1bbe07433",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3438.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "91901488-5827-4ae4-89bc-4843fadf48e8",
+      "text": "Fully homomorphic encryption: Encryption scheme that permits computation on ciphertexts, producing an encrypted result which, when decrypted, matches the result of operations performed on the plaintexts. This allows for secure data processing without exposing the data itself.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3439.390625,
+        "width": 720,
+        "height": 102
+      }
+    },
+    {
+      "block_id": "91901488-5827-4ae4-89bc-4843fadf48e8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3540.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2f8f1093-d6f0-40d6-9a34-d70477f557ae",
+      "text": "Multiparty computation: Cryptographic protocol that enables multiple parties to jointly compute a function over their inputs while keeping those inputs private. The protocol ensures that no information about the inputs is revealed to any party, other than what can be inferred from the output of the function.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3541.390625,
+        "width": 720,
+        "height": 102
+      }
+    },
+    {
+      "block_id": "2f8f1093-d6f0-40d6-9a34-d70477f557ae",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3642.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "85e16c18-100f-485d-b160-d9b59816aa59",
+      "text": "Trusted execution environments: Secure area within a processor that guarantees code and data loaded inside are protected with respect to confidentiality and integrity. TEEs provide a hardware-based isolated execution environment, ensuring that even privileged software such as the operating system cannot access the protected data.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3643.390625,
+        "width": 720,
+        "height": 107
+      }
+    },
+    {
+      "block_id": "85e16c18-100f-485d-b160-d9b59816aa59",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3744.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "630349d2-cf38-4b39-8507-053fd9ccfff7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3750.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f4cf1b4e-d7e6-407a-b04a-78a131b02ecc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3790.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "93c972e8-8815-4dba-9fb3-0ee9ccdd3ab6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3830.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "79b9b0ff-da30-49a0-ba53-a581519241f8",
+      "text": "Criteria\n\t\nFully Homomorphic Encryption (FHE)\n\t\nSecure Multi-Party Computation (MPC)\n\t\nTrusted Execution Environments (TEEs)\n\n\nInput Privacy\n\t\nProvides strong input privacy as computations are performed on encrypted data without the need for decryption, ensuring no input data is exposed at any stage.\n\t\nMaintains strong input privacy through secret sharing and secure computation protocols, ensuring inputs are not revealed.\n\t\nProvides strong input privacy by securing inputs within a hardware-protected enclave, preventing external access.\n\n\nOutput Privacy\n\t\nEnsures strong output privacy; computation results remain encrypted and can only be decrypted by authorized parties.\n\t\nEnsures strong output privacy, with results revealed only to the intended recipients.\n\t\nEnsures strong output privacy, keeping computation results confidential within the enclave until explicitly released.\n\n\nIdentity Privacy\n\t\nOffers strong identity privacy since all interactions and data remain encrypted, preventing linkage of activities to participant identities.\n\t\nProvides good identity privacy through the use of anonymous protocols, preventing identity linkage.\n\t\nOffers good identity privacy, although the level of privacy may depend on the specific implementation of the enclave.\n\n\nBinding\n\t\nGuarantees binding through cryptographic means, making it computationally infeasible to alter committed inputs or actions.\n\t\nEnsures binding by using protocols that secure commitment to inputs and actions, making it difficult to alter commitments.\n\t\nEnsures binding through hardware-based enclave attestation, guaranteeing the integrity of inputs and actions.\n\n\nNon-Interactivity\n\t\nAchieves strong non-interactivity after the initial setup, eliminating the need for multiple rounds of communication.\n\t\nGenerally weak in non-interactivity, as MPC typically requires multiple rounds of communication between parties.\n\t\nAchieves strong non-interactivity after initial setup, as computations within the enclave do not require further interaction.\n\n\nAuditability\n\t\nAuditability is possible but complex, as it requires sophisticated mechanisms to audit encrypted logs without compromising privacy.\n\t\nOffers good auditability, allowing verification of outputs while keeping inputs confidential.\n\t\nPossible auditability through hardware attestation mechanisms, allowing verification of the enclave's integrity.\n\n\nFairness\n\t\nFairness is achievable through protocol design, ensuring that all parties receive their outcomes fairly without the risk of deviation.\n\t\nAchievable through the use of fair exchange protocols, ensuring that all parties receive their outputs fairly.\n\t\nCan be enforced within the enclave, although it is susceptible to denial-of-service attacks that can disrupt execution.\n\n\nTrust Assumptions\n\t\nRelies on minimal trust assumptions, depending solely on the hardness of cryptographic problems.\n\t\nVariable trust assumptions, capable of operating under both semi-honest and malicious adversary models.\n\t\nRequires high trust in the hardware manufacturer and the secure boot process to ensure enclave integrity.\n\n\nCost\n\t\nIncurs high computational and storage costs due to the complexity of homomorphic operations and the large size of ciphertexts.\n\t\nHigh communication and computational costs due to the need for extensive interaction and protocol execution.\n\t\nMedium cost, involving hardware expenses and potential performance overhead, especially for memory-bound tasks.\n\n\nInteroperability\n\t\nEmerging interoperability with blockchain systems, demonstrated by projects like fhevm, though integration is still in early stages.\n\t\nChallenging to integrate with blockchain systems due to the complexity of managing multi-round interactions and state.\n\t\nEasier integration with blockchain systems due to direct support for secure enclaves, but dependent on hardware compatibility.\n\n\nSecurity\n\t\nProvides strong security, with potential resistance to quantum attacks based on the cryptographic foundations.\n\t\nProvides strong security based on standard cryptographic assumptions.\n\t\nProvides medium security, with strong hardware-backed isolation but susceptible to side-channel and physical attacks.\n\n\nKey Management\n\t\nRequires complex key management, necessitating secure generation, distribution, and handling of encryption keys.\n\t\nInvolves complex key management, requiring secure key sharing and coordination protocols.\n\t\nManaged securely within the enclave, relying on the hardware's built-in security features.",
+      "tag": "div",
+      "geometry": {
+        "x": 270,
+        "y": 3870.390625,
+        "width": 930,
+        "height": 1184
+      }
+    },
+    {
+      "block_id": "79b9b0ff-da30-49a0-ba53-a581519241f8",
+      "text": "Criteria\n\t\nFully Homomorphic Encryption (FHE)\n\t\nSecure Multi-Party Computation (MPC)\n\t\nTrusted Execution Environments (TEEs)\n\n\nInput Privacy\n\t\nProvides strong input privacy as computations are performed on encrypted data without the need for decryption, ensuring no input data is exposed at any stage.\n\t\nMaintains strong input privacy through secret sharing and secure computation protocols, ensuring inputs are not revealed.\n\t\nProvides strong input privacy by securing inputs within a hardware-protected enclave, preventing external access.\n\n\nOutput Privacy\n\t\nEnsures strong output privacy; computation results remain encrypted and can only be decrypted by authorized parties.\n\t\nEnsures strong output privacy, with results revealed only to the intended recipients.\n\t\nEnsures strong output privacy, keeping computation results confidential within the enclave until explicitly released.\n\n\nIdentity Privacy\n\t\nOffers strong identity privacy since all interactions and data remain encrypted, preventing linkage of activities to participant identities.\n\t\nProvides good identity privacy through the use of anonymous protocols, preventing identity linkage.\n\t\nOffers good identity privacy, although the level of privacy may depend on the specific implementation of the enclave.\n\n\nBinding\n\t\nGuarantees binding through cryptographic means, making it computationally infeasible to alter committed inputs or actions.\n\t\nEnsures binding by using protocols that secure commitment to inputs and actions, making it difficult to alter commitments.\n\t\nEnsures binding through hardware-based enclave attestation, guaranteeing the integrity of inputs and actions.\n\n\nNon-Interactivity\n\t\nAchieves strong non-interactivity after the initial setup, eliminating the need for multiple rounds of communication.\n\t\nGenerally weak in non-interactivity, as MPC typically requires multiple rounds of communication between parties.\n\t\nAchieves strong non-interactivity after initial setup, as computations within the enclave do not require further interaction.\n\n\nAuditability\n\t\nAuditability is possible but complex, as it requires sophisticated mechanisms to audit encrypted logs without compromising privacy.\n\t\nOffers good auditability, allowing verification of outputs while keeping inputs confidential.\n\t\nPossible auditability through hardware attestation mechanisms, allowing verification of the enclave's integrity.\n\n\nFairness\n\t\nFairness is achievable through protocol design, ensuring that all parties receive their outcomes fairly without the risk of deviation.\n\t\nAchievable through the use of fair exchange protocols, ensuring that all parties receive their outputs fairly.\n\t\nCan be enforced within the enclave, although it is susceptible to denial-of-service attacks that can disrupt execution.\n\n\nTrust Assumptions\n\t\nRelies on minimal trust assumptions, depending solely on the hardness of cryptographic problems.\n\t\nVariable trust assumptions, capable of operating under both semi-honest and malicious adversary models.\n\t\nRequires high trust in the hardware manufacturer and the secure boot process to ensure enclave integrity.\n\n\nCost\n\t\nIncurs high computational and storage costs due to the complexity of homomorphic operations and the large size of ciphertexts.\n\t\nHigh communication and computational costs due to the need for extensive interaction and protocol execution.\n\t\nMedium cost, involving hardware expenses and potential performance overhead, especially for memory-bound tasks.\n\n\nInteroperability\n\t\nEmerging interoperability with blockchain systems, demonstrated by projects like fhevm, though integration is still in early stages.\n\t\nChallenging to integrate with blockchain systems due to the complexity of managing multi-round interactions and state.\n\t\nEasier integration with blockchain systems due to direct support for secure enclaves, but dependent on hardware compatibility.\n\n\nSecurity\n\t\nProvides strong security, with potential resistance to quantum attacks based on the cryptographic foundations.\n\t\nProvides strong security based on standard cryptographic assumptions.\n\t\nProvides medium security, with strong hardware-backed isolation but susceptible to side-channel and physical attacks.\n\n\nKey Management\n\t\nRequires complex key management, necessitating secure generation, distribution, and handling of encryption keys.\n\t\nInvolves complex key management, requiring secure key sharing and coordination protocols.\n\t\nManaged securely within the enclave, relying on the hardware's built-in security features.",
+      "tag": "div",
+      "geometry": {
+        "x": 381,
+        "y": 3878.390625,
+        "width": 708,
+        "height": 1168
+      }
+    },
+    {
+      "block_id": "79b9b0ff-da30-49a0-ba53-a581519241f8",
+      "text": "Criteria\n\t\nFully Homomorphic Encryption (FHE)\n\t\nSecure Multi-Party Computation (MPC)\n\t\nTrusted Execution Environments (TEEs)\n\n\nInput Privacy\n\t\nProvides strong input privacy as computations are performed on encrypted data without the need for decryption, ensuring no input data is exposed at any stage.\n\t\nMaintains strong input privacy through secret sharing and secure computation protocols, ensuring inputs are not revealed.\n\t\nProvides strong input privacy by securing inputs within a hardware-protected enclave, preventing external access.\n\n\nOutput Privacy\n\t\nEnsures strong output privacy; computation results remain encrypted and can only be decrypted by authorized parties.\n\t\nEnsures strong output privacy, with results revealed only to the intended recipients.\n\t\nEnsures strong output privacy, keeping computation results confidential within the enclave until explicitly released.\n\n\nIdentity Privacy\n\t\nOffers strong identity privacy since all interactions and data remain encrypted, preventing linkage of activities to participant identities.\n\t\nProvides good identity privacy through the use of anonymous protocols, preventing identity linkage.\n\t\nOffers good identity privacy, although the level of privacy may depend on the specific implementation of the enclave.\n\n\nBinding\n\t\nGuarantees binding through cryptographic means, making it computationally infeasible to alter committed inputs or actions.\n\t\nEnsures binding by using protocols that secure commitment to inputs and actions, making it difficult to alter commitments.\n\t\nEnsures binding through hardware-based enclave attestation, guaranteeing the integrity of inputs and actions.\n\n\nNon-Interactivity\n\t\nAchieves strong non-interactivity after the initial setup, eliminating the need for multiple rounds of communication.\n\t\nGenerally weak in non-interactivity, as MPC typically requires multiple rounds of communication between parties.\n\t\nAchieves strong non-interactivity after initial setup, as computations within the enclave do not require further interaction.\n\n\nAuditability\n\t\nAuditability is possible but complex, as it requires sophisticated mechanisms to audit encrypted logs without compromising privacy.\n\t\nOffers good auditability, allowing verification of outputs while keeping inputs confidential.\n\t\nPossible auditability through hardware attestation mechanisms, allowing verification of the enclave's integrity.\n\n\nFairness\n\t\nFairness is achievable through protocol design, ensuring that all parties receive their outcomes fairly without the risk of deviation.\n\t\nAchievable through the use of fair exchange protocols, ensuring that all parties receive their outputs fairly.\n\t\nCan be enforced within the enclave, although it is susceptible to denial-of-service attacks that can disrupt execution.\n\n\nTrust Assumptions\n\t\nRelies on minimal trust assumptions, depending solely on the hardness of cryptographic problems.\n\t\nVariable trust assumptions, capable of operating under both semi-honest and malicious adversary models.\n\t\nRequires high trust in the hardware manufacturer and the secure boot process to ensure enclave integrity.\n\n\nCost\n\t\nIncurs high computational and storage costs due to the complexity of homomorphic operations and the large size of ciphertexts.\n\t\nHigh communication and computational costs due to the need for extensive interaction and protocol execution.\n\t\nMedium cost, involving hardware expenses and potential performance overhead, especially for memory-bound tasks.\n\n\nInteroperability\n\t\nEmerging interoperability with blockchain systems, demonstrated by projects like fhevm, though integration is still in early stages.\n\t\nChallenging to integrate with blockchain systems due to the complexity of managing multi-round interactions and state.\n\t\nEasier integration with blockchain systems due to direct support for secure enclaves, but dependent on hardware compatibility.\n\n\nSecurity\n\t\nProvides strong security, with potential resistance to quantum attacks based on the cryptographic foundations.\n\t\nProvides strong security based on standard cryptographic assumptions.\n\t\nProvides medium security, with strong hardware-backed isolation but susceptible to side-channel and physical attacks.\n\n\nKey Management\n\t\nRequires complex key management, necessitating secure generation, distribution, and handling of encryption keys.\n\t\nInvolves complex key management, requiring secure key sharing and coordination protocols.\n\t\nManaged securely within the enclave, relying on the hardware's built-in security features.",
+      "tag": "div",
+      "geometry": {
+        "x": 389,
+        "y": 3886.390625,
+        "width": 1035.2265625,
+        "height": 1136
+      }
+    },
+    {
+      "block_id": "afb3bc4e-613f-4ed0-a30d-7dee6bce2770",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5054.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b63dd72d-8da7-4254-be74-43bf59a57a21",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5094.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "27a362b5-33ff-4477-a842-8e554afc7eb3",
+      "text": "Why Solidity ?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5134.390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "5940d0d8-3a75-43a7-852c-0dafd1909eb2",
+      "text": "Because that’s where the blockchain FHE is for now.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5201.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "425d5e16-090b-457e-a187-a930e61ac0a4",
+      "text": "It would be nice to instead use Rust smart contracts (e.g. CosmWasm or Soroban) with FHE co-processors, and the technological is not too far IMO.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5241.5859375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "8f846181-5c07-4a27-859a-cdf72abb1341",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5305.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "06b5b496-07d5-457d-b148-bd7e93124641",
+      "text": "Why ETH ?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5345.5859375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "81743fec-8596-4756-a363-1220c1cea254",
+      "text": "We use Solidity. Also, it’s the biggest blockchain ecosystem.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5412.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "79043920-6f32-4f1e-8eb2-ef8b9fd87f5c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5452.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "61f188a6-b201-4a3d-82fe-2c4030d782ee",
+      "text": "Why FHE_VM ?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5492.78125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "cb6a4c96-9765-498c-9862-d3d02f1d64bd",
+      "text": "It’s state of the art blockchain FHE.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5559.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d8d397e0-b994-4136-8891-51e9699e1397",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5599.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "15c6b7cf-df10-4453-a69c-b9cb2316d068",
+      "text": "Why Fhenix ?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5639.9765625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "07340bc8-726b-4ab8-b41f-ec54e75c2933",
+      "text": "WIP",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5707.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fc796ce9-52b9-4c89-af81-3a8d641ba127",
+      "text": "The contenders for fhevm are zama, inco, fhenix.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5747.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ec68d921-8fef-4e26-94c8-1bf4d09d51ff",
+      "text": "It’s likely that we can relatively easily transfer from one to the other.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5787.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ee3c652d-54aa-494c-8a75-1d0dd03a91c7",
+      "text": "The mission of fhenix is to bring fhevm to production.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5827.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4302ff71-e9a0-4d88-9f46-55d6b7e0e333",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5867.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "654561ad-bbfc-42da-8849-3456c7eeef1f",
+      "text": "Impact of time window for rollups",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5907.171875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "7b5ab36c-dd54-4f9a-b9f6-aa5517e7cf3c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5974.3671875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f6d61228-a9ba-48f6-aa2a-980c77b29193",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6014.3671875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "36c7d669-00ae-4cfa-a784-d5582835ce8b",
+      "text": "References",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6054.3671875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "fff60dc0-98c1-80a6-af4e-f3dcbcbde5a5",
+      "text": "zkHawk: Practical Private Smart Contracts from MPC-based Hawk",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6121.5625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "fff60dc0-98c1-80a6-af4e-f3dcbcbde5a5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6155.5625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ad9f4644-7473-43d9-a2ae-084c2f9d85eb",
+      "text": "Multiverse of HawkNess: A Universally-Composable MPC-Based Hawk Variant",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6156.5625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ad9f4644-7473-43d9-a2ae-084c2f9d85eb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6185.5625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "824a2119-381a-4959-82eb-37c5f6a40594",
+      "text": "SoK: Privacy-preserving smart contract",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6186.5625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "824a2119-381a-4959-82eb-37c5f6a40594",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6215.5625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1351c70e-8c38-4d71-bfe6-6b79b7ec68e2",
+      "text": "Analyzing Privacy-Preserving Smart Contracts",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6216.5625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1351c70e-8c38-4d71-bfe6-6b79b7ec68e2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6245.5625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6b5cd3c3-4377-4bc4-bece-d05265e3b487",
+      "text": "FHE Summit 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6246.5625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6b5cd3c3-4377-4bc4-bece-d05265e3b487",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6275.5625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "265af0bf-3b4f-4997-b54b-cc8a880b14ef",
+      "text": "https://x.com/buchmanster/status/1816084691784720887",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6276.5625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "265af0bf-3b4f-4997-b54b-cc8a880b14ef",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6305.5625,
+        "width": 682,
+        "height": 0
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/Questioning-assumptions-and-choices-7f53f92561714925b79daf83f8bbfc5b?pvs=28",
+    "/p/covalenceteam/Complex-Systems-Modeling-of-Community-Inclusion-Currencies-540b259c72654b61bb325b953b03d06e?pvs=28",
+    "/p/covalenceteam/AI-for-institutions-089f0c59d76d46648642cbd9226b7f37?pvs=28",
+    "/p/covalenceteam/High-Level-Design-Goals-and-System-Overview-0e41ec8cfc82406185d5aca93d98664c?pvs=28",
+    "/p/covalenceteam/Clerkly-Handbooks-31693eb6a92e4d45ad9923e7617e424b?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "https://x.com/buchmanster/status/1816084691784720887"
+  ]
+}

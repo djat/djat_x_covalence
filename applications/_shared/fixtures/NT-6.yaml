@@ -1,0 +1,4 @@
+fixture_id: NT-6
+asserts: Primary domain pathway happy path
+expect: pass
+inherited_by: all child books

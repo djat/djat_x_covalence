@@ -1,0 +1,1926 @@
+{
+  "blocks": [
+    {
+      "block_id": "15981d3c-ea59-41f9-a0a2-0816dc824e92",
+      "text": "Prototype design",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "03b32ac4-1378-4211-b4bb-6ccbe6cb6159",
+      "text": "📆\nEvents",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "836fe719-3791-4918-b871-3bd166087592",
+      "text": "👋\nMarketing",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "946463e0-0aec-442e-a6b4-2abe7e4acc82",
+      "text": "Offer system",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ddada651-48dd-48b0-a336-e4dc46e1771d",
+      "text": "Covalence Hackathon April 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15981d3c-ea59-41f9-a0a2-0816dc824e92",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15981d3c-ea59-41f9-a0a2-0816dc824e92",
+      "text": "Prototype design",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 156,
+        "width": 738,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "f8e10faf-5bb7-44e1-8fe8-ab5af5663150",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 220,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cedae0e9-fcbe-4e2d-97ae-ce8db028764c",
+      "text": "UX flow",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 260,
+        "width": 738,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "795b0095-b703-4331-8676-25515a44d07e",
+      "text": "Landing-Page / Home Page with Covalence Info",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 327.1953125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bc69f1aa-69d2-41db-948d-facf7eeb07ff",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 367.1953125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6580081f-a58c-4933-b9d4-2e59a7012e1c",
+      "text": "Onboarding Process",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 407.1953125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "be16fa34-fef6-48bf-a380-e0dc1f9f9f48",
+      "text": "Wallet Connection ⇒ Takes you to DashBoard. ( Bind wallet address to UserName and Store) ⇒ SignTransactMessage",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 447.1953125,
+        "width": 738,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "be16fa34-fef6-48bf-a380-e0dc1f9f9f48",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 505.1953125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9284320c-d96b-4e98-922a-51c1ca88c678",
+      "text": "Dashboard",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 506.1953125,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9284320c-d96b-4e98-922a-51c1ca88c678",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 535.1953125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "18c2e8a3-6062-4808-a68b-1d64df5c2d61",
+      "text": "Creates group ⇒ Can set members",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 536.1953125,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "18c2e8a3-6062-4808-a68b-1d64df5c2d61",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 565.1953125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2afc5e02-e38f-4404-bc2d-411c1bfe847c",
+      "text": "Add Team mates / invite Team members ⇒ <name: || ethAddrr> ⇒ Generates link for the team mates to join the Space/circle/organisation.",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 566.1953125,
+        "width": 738,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "2afc5e02-e38f-4404-bc2d-411c1bfe847c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 619.1953125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7e223d13-c62a-441c-9734-474a172724e4",
+      "text": "Invited Team-mate connects wallet and signs a message ⇒ no need to bind wallet name will be retrieved from the invite ⇒ SignTransactMessage to confirm wallet and name binding",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 620.1953125,
+        "width": 738,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "7e223d13-c62a-441c-9734-474a172724e4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 673.1953125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c885a5f4-35f8-4446-807a-3e1d8caf90ed",
+      "text": "Vault is Created upon Space/circle/registration. Vaults can be funded by any Team member",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 674.1953125,
+        "width": 738,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "c885a5f4-35f8-4446-807a-3e1d8caf90ed",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 727.1953125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "47a9bba5-f628-4477-b8a9-9165e87aa4b1",
+      "text": "Methodology selection",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 733.1953125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "eef40395-97cb-4ec4-8fb0-ede5a4fecfb5",
+      "text": "Methodology configuration",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 773.1953125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8e82f09e-13da-4ae3-9114-dae24917a86d",
+      "text": "Team Leader Creates The methodology by setting steps of evaluation and assigning scales to the evaluation scores (based on effort / contribution / vibes)",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 813.1953125,
+        "width": 738,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "3c5e788f-6c87-481f-8f1f-b203530956a6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 877.1953125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7d93640e-56bb-4603-898c-757060b79d81",
+      "text": "Engaging with the methodology",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 917.1953125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "eec0042e-273d-4cef-9980-88694fafdda4",
+      "text": "TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 957.1953125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "74b121b5-dc0c-43fd-b9cd-b98417952fc0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 997.1953125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b9b05c31-8c7d-48e5-b954-b48b4e4353b1",
+      "text": "Results",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1037.1953125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0f5684cb-5f87-4290-abb1-cbaad3550de0",
+      "text": "TBDzo",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1077.1953125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e45bb9fc-60c8-4434-8525-424334227842",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1117.1953125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5092d28c-aa97-47b6-ae83-16174c77f014",
+      "text": "Planning",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1157.1953125,
+        "width": 738,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "59413ced-2018-4cac-9b7c-e9e97f2010a9",
+      "text": "MVP phase 1",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1224.390625,
+        "width": 738,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "329c5af6-8d1b-4341-a4a9-3376b3aac8c9",
+      "text": "no vault",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1282.390625,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "329c5af6-8d1b-4341-a4a9-3376b3aac8c9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 1316.390625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5e6eb69d-f144-45ba-9d3c-3e8e7971cdff",
+      "text": "no email",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1317.390625,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5e6eb69d-f144-45ba-9d3c-3e8e7971cdff",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 1346.390625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "44333a5e-69b1-4ea7-b41f-4f86e959d2e8",
+      "text": "already deployed with admin address hardcoded",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1347.390625,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "44333a5e-69b1-4ea7-b41f-4f86e959d2e8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 1376.390625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ca6ccf69-5e36-4e42-a7b8-408281218dac",
+      "text": "MVP phase 2",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1382.390625,
+        "width": 738,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "f8d9ea2e-9a17-49e1-b6bf-f84dd1aea5c0",
+      "text": "factory which deploys a new contract for a group",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1440.390625,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "f8d9ea2e-9a17-49e1-b6bf-f84dd1aea5c0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 1474.390625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ddd1e949-6f20-430f-ac2f-55d114f2818e",
+      "text": "vault",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1475.390625,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ddd1e949-6f20-430f-ac2f-55d114f2818e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 1504.390625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "48b5ad84-962a-4443-be6b-c28b0dd6dc40",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1510.390625,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0c1fa274-b5d5-4bcd-b0e2-7bed170c2dc9",
+      "text": "Contract",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1550.390625,
+        "width": 738,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "e9f62eb3-4727-4b19-be15-3741d20e2c2c",
+      "text": "// One contract per group\ncontract Covalence {\n\tstruct Member {\n\t\taddress wallet;\n\t\tstring name;\n\t}\n\n\tstruct Votes {\n\t\t[]address members\n\t\t[]uint256 score\n\t}\n\n\tmapping(address => Member) members;\n\tmapping(address => Votes} votes;\n\tmapping(address => Share) resultingShares;\n\n\t// POC methodology: one round, every member 'votes' on the others, along the dimensions\n\n\tevent RoundReadyToEnd()\n\t\n\t// administration\n\tfunction setMembers([]address members) onlyOwner\n\tfunction setDimensions([]string dimensionNames, []uint256 weights) onlyOwner\n\tfunction startRound() onlyOwner\n\tfunction endRound() onlyOwner // will compute\n\n\t// member participates\n\t// give a score on each dimension to each other member\n\tfunction vote([][]Vote) {\n\t\temit RoundReadyToEnd\n\t}\n\n\t// apply the methodology (N dimensions, algorithm to compute the distribution)\n\tfunction computeRound() ...\n}\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1617.5859375,
+        "width": 738,
+        "height": 801.9453125
+      }
+    },
+    {
+      "block_id": "171af1a1-a4a6-4369-a17a-48c901d5996c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2419.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "329bec58-8ad7-44fe-a740-6a7d7509849f",
+      "text": "nextjs",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2459.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1b75f292-e2a2-46d8-a999-2237857ca76e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2499.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4f5a9010-4a22-4364-adeb-d5608a46bf87",
+      "text": "web3.js or ethers.js",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2539.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "39c3eec1-a69b-4854-949e-c8edd3d00c7c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2579.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "851eb490-5ba0-4a6c-9faf-5a089c09fc6e",
+      "text": "https://docs.openzeppelin.com/contracts/4.x/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2619.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d890807d-d9e3-49a6-a9e2-8f55f5536522",
+      "text": "has EnumerableMap allowing map iteration",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2659.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "344289d6-3fcb-46ff-a927-b30680a339a1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2699.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3336def0-c759-4201-8547-401e649b83ee",
+      "text": "setup frontend",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2739.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a3aac2bf-6cac-48c4-90cd-a12513a419b7",
+      "text": "setup contracts",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2779.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6a75ef4e-dfef-455a-8389-bf145356c9e8",
+      "text": "merge them",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2819.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11859f9d-5ab0-4bb7-85a7-4f7d2a9f1c07",
+      "text": "go in the UX flow and see which methods are relevant",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2859.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "05be5e59-48a2-4b54-843a-4b38fccc133d",
+      "text": "figure out the UX components",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2899.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "195226ae-6c3f-4624-9754-c7f992c3f813",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2939.53125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0b1dbbe7-7f03-4d5d-82bc-e33073617297",
+      "text": "frontend backend interactions (MVP phase 1)",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 2979.53125,
+        "width": 738,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "48fa7b9a-33e6-426f-8ff6-e1cda4a47a7d",
+      "text": "we assume the contract is already deployed on the testnet, with a specific address for the admin",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 3046.7265625,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d89cad90-5706-4546-91b1-49e162edb508",
+      "text": "admin connects to https://app.covalence/admin",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 3086.7265625,
+        "width": 738,
+        "height": 80
+      }
+    },
+    {
+      "block_id": "c797e32c-a554-4381-bfdb-87f81287b58e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 396,
+        "y": 3120.7265625,
+        "width": 702,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b0688652-3e66-464b-a06b-7fc69f679a27",
+      "text": "relating flow with contract signature",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 3166.7265625,
+        "width": 738,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "fa1692c1-71b9-4f18-946b-ca2326f02e32",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 3233.921875,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a356769a-628e-4202-a2b4-736908df52c1",
+      "text": "struct Member {\n    address wallet;\n    string name;\n}\n\nstruct EvalDimensions {\n    string[] name;\n    uint256[] weight;\n}\n\nstruct Votes {\n    address[] members;\n    uint256[][] scores;\n    bool hasVoted;\n}\n\nstruct Round {\n    bool done;\n}\n\nenum Methodology {linearCombination}\n\nMember[] public members\nmapping(address => Votes) private votes\nEvalDimensions private evalDimensions\nmapping(address => uint256) public resultingShares\nRound public round\nmapping(address => uint256) memberIndex\nMethodology public methodology\n\nevent RoundReadyToEnd()\nevent NewRoundStarted()\nevent NewMembersSet()\nevent NewDimensionsSet()\n\nconstructor()\nsetMembers(Member[] memory _members)\ngetMembers() public view returns (Member[] memory)\nsetDimensions(string[] memory dimensionNames, uint256[] memory weights)\ngetEvalDimensions() public view returns (string[] memory, uint256[] memory)\nisRoundDone() public view returns (bool)\nstartRound()\nendRound()\nvote(uint256[][] memory scores)\ngetVotesForMember(address _member) public view returns (address[] memory, uint256[][] memory)\ncomputeRound()\nmethodologyLinearCombination()\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 3273.921875,
+        "width": 738,
+        "height": 1046.7265625
+      }
+    },
+    {
+      "block_id": "8a7504cc-afe3-4d8f-99d3-a4a367d3be32",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 4320.6484375,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "56391b84-5762-49f8-95c4-9ababcd8c390",
+      "text": "// simple flow for now\n\n// admin\nsetMembers(members)\nsetDimensions(names, weights)\nstartRound()\n\n// each member\nvote(votes)\n\n// admin\nendRound() // (idea: if there is vault, then the vault should pay that transation somehow)\n\n// then  results\nresultingShares\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 4360.6484375,
+        "width": 738,
+        "height": 393.9765625
+      }
+    },
+    {
+      "block_id": "24d77108-c752-4e69-9e2d-639184bdbe7a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 4754.625,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "dbc238f2-5033-4ab6-8ac7-d4260b998b46",
+      "text": "simpler flow (phase 1)\n2",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 4794.625,
+        "width": 738,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "24b92abd-c9c6-4bc3-9d73-6ea8bbdde638",
+      "text": "assumptions:",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 4861.8203125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3745c011-1b52-4230-9fad-e32e6b8e87a4",
+      "text": "the contract is pre-deployed and one admin (contract owner) has control",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 4901.8203125,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "3745c011-1b52-4230-9fad-e32e6b8e87a4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 4935.8203125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "28911e70-345d-4fbb-b04e-80b1d0bfa994",
+      "text": "admin is also member",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 4936.8203125,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "28911e70-345d-4fbb-b04e-80b1d0bfa994",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 4965.8203125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6393171a-758f-40cc-9fde-5624edcfb7f1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 4971.8203125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c0bb8dd8-6011-4215-9e96-91c6728ba11a",
+      "text": "dashboard - see status and results",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5011.8203125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "52eac895-5123-4c45-82e5-d1662944b109",
+      "text": "round",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5051.8203125,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "52eac895-5123-4c45-82e5-d1662944b109",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5085.8203125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "eda7c44a-d0fc-425c-ac0c-f85428a1076e",
+      "text": "members",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5086.8203125,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "eda7c44a-d0fc-425c-ac0c-f85428a1076e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5115.8203125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "32300721-8571-4d17-8802-8ccf701c170b",
+      "text": "methodology",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5116.8203125,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "32300721-8571-4d17-8802-8ccf701c170b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5145.8203125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2ab39998-df9b-4059-97a4-4cf77d25319c",
+      "text": "resultingShares (after the round is completed)",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5146.8203125,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2ab39998-df9b-4059-97a4-4cf77d25319c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5175.8203125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ac6e5652-76c9-4c79-a4a6-01b1ada991f9",
+      "text": "EvalDimensions",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5176.8203125,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ac6e5652-76c9-4c79-a4a6-01b1ada991f9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5205.8203125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ab1daa17-d77c-4934-aad7-8c81f3097bd2",
+      "text": "endRound() (button ‘usable’ when the round is ready to end) (most costly transaction)",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5206.8203125,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ab1daa17-d77c-4934-aad7-8c81f3097bd2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5235.8203125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2ff1ee82-87d2-4aed-a48b-42e9c597e8dc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5241.8203125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "80e639c2-a54c-47c4-92d1-0f15839064f3",
+      "text": "admin",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5281.8203125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1b9d3715-ea9a-4aa2-8be9-798bbf24165c",
+      "text": "setMembers(members)",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5321.8203125,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "1b9d3715-ea9a-4aa2-8be9-798bbf24165c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5355.8203125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0c6390a2-4c1a-4665-924c-279479fa7cfe",
+      "text": "setDimensions(names, weights)",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5356.8203125,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0c6390a2-4c1a-4665-924c-279479fa7cfe",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5385.8203125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7342a95d-bafe-47fe-afa5-28c5b16d04f0",
+      "text": "startRound()",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5386.8203125,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "7342a95d-bafe-47fe-afa5-28c5b16d04f0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5415.8203125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3b15f433-9b08-471b-aa33-6c77c33ff47f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5421.8203125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "49bf6f74-dbe4-4e94-918e-8180dab7808f",
+      "text": "vote",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5461.8203125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c8436b43-cfea-463f-82fb-ec56517f9573",
+      "text": "EvalDimensions",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5501.8203125,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "c8436b43-cfea-463f-82fb-ec56517f9573",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5535.8203125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "63e39f80-499a-4f5a-83e2-96ab1a55474c",
+      "text": "vote(votes)",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5536.8203125,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "63e39f80-499a-4f5a-83e2-96ab1a55474c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5565.8203125,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "dee2493d-52e9-4de7-a433-c9ccb82d8079",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5571.8203125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f705fbae-6c12-45a2-9a32-55e434749031",
+      "text": "deploy on FEVM and store data on Filecoin?",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5611.8203125,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9cf22d9e-ac51-4af6-a533-50b52f69709f",
+      "text": "phase 2 ideation",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5651.8203125,
+        "width": 738,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "38f1b83d-da2a-4c67-b00e-6115974eeae3",
+      "text": "integration the bounties (Filecoin or something)",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5719.015625,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "38f1b83d-da2a-4c67-b00e-6115974eeae3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5753.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "03e9acff-fbcf-48d3-84ff-3a9584367946",
+      "text": "have multiple groups",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5754.015625,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "03e9acff-fbcf-48d3-84ff-3a9584367946",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5783.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "360ee753-ba16-42f5-a662-54070114a5fd",
+      "text": "vault per group",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5784.015625,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "360ee753-ba16-42f5-a662-54070114a5fd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5813.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "81962eb3-ae91-44de-8b7a-35181b99771a",
+      "text": "oracle (e.g. github pull requests from chainlink)",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5814.015625,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "81962eb3-ae91-44de-8b7a-35181b99771a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5843.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "47dc9667-7fb1-4f92-bde8-a24a12f40d70",
+      "text": "selecting one of multiple methodologies (prebuilt)",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5844.015625,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "47dc9667-7fb1-4f92-bde8-a24a12f40d70",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5873.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "22e274b5-99b0-41ac-9119-e50a1e93eda4",
+      "text": "multiple rounds",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5874.015625,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "22e274b5-99b0-41ac-9119-e50a1e93eda4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5903.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "cf290269-8fbb-4c06-b204-e2d2ede7451a",
+      "text": "solving",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5904.015625,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "cf290269-8fbb-4c06-b204-e2d2ede7451a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 5933.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1fbb734d-9ffe-45ed-9582-ddf923afa7d1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5939.015625,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "796209c9-96a5-4599-9d22-cf2dcc979a23",
+      "text": "CONSIDERED BOUNTIES SO FAR!",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 5979.015625,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4e6e81e7-8938-4322-b3a2-55ead6ce7ebd",
+      "text": "Table Land: SQL DB?",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6019.015625,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "4e6e81e7-8938-4322-b3a2-55ead6ce7ebd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 6053.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3bac2fed-c86a-443a-94ac-93d35ccaf59e",
+      "text": "NFT.storage : hashing data and storing hash in contract",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6054.015625,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3bac2fed-c86a-443a-94ac-93d35ccaf59e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 6083.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6a444ce4-cbc9-4f07-98a8-3149db011b00",
+      "text": "ChainLink: …",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6084.015625,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6a444ce4-cbc9-4f07-98a8-3149db011b00",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 6113.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0d6bb1d6-b848-4243-916a-a4dbb417f0e6",
+      "text": "FVM Data DAOS / FVM WILDCARD: deploy on FVM?",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6114.015625,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "0d6bb1d6-b848-4243-916a-a4dbb417f0e6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 6143.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "125c3af1-64ca-45d9-ba7c-3281eb08cd52",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6149.015625,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e497459d-53f1-467a-b197-f903bc072f6d",
+      "text": "NOTE:      //How about for the first phase admin adds members once while creating the group(updating members can come in later in the UI) && we have pre-defined evaluations set with the weights?\nContract Functions",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6189.015625,
+        "width": 738,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "7056aa96-9c6b-4e3d-a152-fdbe4ed457ab",
+      "text": "getGroupsByAddress: return all the groups an address is affiliated to.",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6301.015625,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "7056aa96-9c6b-4e3d-a152-fdbe4ed457ab",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 6335.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "60ef6054-fc10-4fbd-bfd5-d3272e74400b",
+      "text": "getMembersByGroupAddress: return all addresses (members) in a group",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6336.015625,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "60ef6054-fc10-4fbd-bfd5-d3272e74400b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 6365.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d64222af-ad2c-4376-b07c-aaf499ba0b99",
+      "text": "CreateGroup: msg.sender == admin == owner == teamLeader, params (string _groupName,  address [] members )    // Create group function could also have params to accept evaluation names and the weight.\nCreate Group function limited to 4 slots when adding members (in other words maybe just 5 people inna team? or it could be more?)",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6366.015625,
+        "width": 738,
+        "height": 126
+      }
+    },
+    {
+      "block_id": "d64222af-ad2c-4376-b07c-aaf499ba0b99",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 6491.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "fe9e2df7-5e90-4c6f-a753-a97a3c80beb5",
+      "text": "SetDimension: onlyOwner, params(uint256 _groupID / contractAddr, string [] names, uint256 [] weight / score / scale",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6492.015625,
+        "width": 738,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "fe9e2df7-5e90-4c6f-a753-a97a3c80beb5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 6545.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f9bd76cd-fd39-4430-b61a-ea5f79f4eed7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6551.015625,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3b43baee-d715-4f17-bbe5-c2b73d615dc0",
+      "text": "FRONT-END TASK",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6591.015625,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e8d2257f-81ea-49ee-973d-d17252b783c2",
+      "text": "Design the Dashboard Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6631.015625,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "e8d2257f-81ea-49ee-973d-d17252b783c2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 6665.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "29893bfb-f3d6-450d-8bdf-a58061008f9a",
+      "text": "Write the Create Group function to interact with the smart contract",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6666.015625,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "29893bfb-f3d6-450d-8bdf-a58061008f9a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 6695.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "65f93cfc-f46b-4d4c-8a8b-2649b93b71fa",
+      "text": "Design the Voting Page",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6696.015625,
+        "width": 738,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "65f93cfc-f46b-4d4c-8a8b-2649b93b71fa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 6725.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "750e8c01-325b-4eb9-b588-e5acd5bc96b0",
+      "text": "Look for suitable Bounties to be implemented either in the Frontend or the Contract",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6726.015625,
+        "width": 738,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "750e8c01-325b-4eb9-b588-e5acd5bc96b0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 398,
+        "y": 6755.015625,
+        "width": 700,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "dbb1635d-8459-4dbb-a939-2f54e443e3e4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 6761.015625,
+        "width": 738,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/Prototype-design-15981d3cea5941f9a0a20816dc824e92?pvs=28",
+    "/p/covalenceteam/Events-03b32ac413784211b4bb6ccbe6cb6159?pvs=28",
+    "/p/covalenceteam/Marketing-836fe71937914918b8713bd166087592?pvs=28",
+    "/p/covalenceteam/Offer-system-946463e00aec442ea6b42abe7e4acc82?pvs=28",
+    "/p/covalenceteam/Covalence-Hackathon-April-2024-ddada65148dd48b0a336e4dc46e1771d?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/Covalence-OpenDataHack-222325b20d0a48bcaac333d3679b3d9a?pvs=18",
+    "https://docs.openzeppelin.com/contracts/4.x/",
+    "http://nft.storage/"
+  ]
+}

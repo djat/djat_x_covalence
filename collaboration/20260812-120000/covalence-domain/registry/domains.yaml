@@ -1,0 +1,177 @@
+# Covalence Shared Domain Graph: objects of category Covalence
+#
+# Structural encoding only. No extracted IP prose in desc fields beyond attribution.
+# Source trees hash-linked from /Users/djathomson/Projects/Covalence and sister bundles.
+
+registry_version: "1.0"
+category: Covalence
+sdg_domain: covalence
+description: >
+  Objects of the Covalence SDG: collaborative ownership, FHE privacy substrate,
+  prize mechanisms, 18 use-case playbooks, Mechanism Institute compose,
+  stakeholder attribution, dual reference indexes (wiki + CSV), and
+  public-facing product corpus. Morphisms in morphisms.yaml; pullbacks in
+  composite-domains.yaml.
+
+ownership_anchor: tm:covalence-network
+privacy_anchor: tm:fhenixprotocol
+
+categories:
+  root:           { label: "Root",                    color: "#1a1a1a" }
+  ownership:      { label: "Ownership & Cap Table",   color: "#9468c7" }
+  privacy:        { label: "FHE & Privacy",           color: "#6ea8d4" }
+  product:        { label: "Prize Mechanisms",        color: "#3aadad" }
+  applications:   { label: "Use-case Playbooks",      color: "#5b6abf" }
+  mechanisms:     { label: "Mechanism Institute",     color: "#4a8a8a" }
+  community:      { label: "Collaborators & Corpus", color: "#c75f3a" }
+  collaboration:  { label: "Institutional Topology",  color: "#c7923a" }
+  corpus:         { label: "Public Corpus",           color: "#7bc73a" }
+  composite:      { label: "Emergent (pullback)",     color: "#c7c0b0" }
+
+domains:
+  - id: covalence
+    label: "Covalence"
+    cat: root
+    r: 22
+    desc: "Root of the Covalence Shared Domain Graph."
+
+  - id: collaborative_ownership
+    label: "Collaborative\nOwnership"
+    cat: ownership
+    r: 17
+    anchor_ref: tm:covalence-cotable
+    desc: "CoTable stakeholder table and seven-tranche waterfall model."
+
+  - id: waterfall_tranches
+    label: "Waterfall\nTranches"
+    cat: ownership
+    r: 14
+    desc: "Seven weighted distribution tranches from CoTable (structural reference)."
+
+  - id: fhe_valuation
+    label: "FHE\nValuation"
+    cat: privacy
+    r: 14
+    anchor_ref: tm:fhenixprotocol
+    desc: "Private rate aggregation over encrypted inputs (Zama/fhEVM lineage)."
+
+  - id: prize_mechanisms
+    label: "Prize\nMechanisms"
+    cat: product
+    r: 16
+    anchor_ref: tm:covalence-prizes
+    desc: "covalence-prizes contract system: PrizeManager, PrizeContract, strategies."
+
+  - id: allocation_strategies
+    label: "Allocation\nStrategies"
+    cat: product
+    r: 13
+    desc: "StrategyRegistry plugin pattern and LinearAllocationStrategy variants."
+
+  - id: stakeholder_roster
+    label: "Stakeholder\nRoster"
+    cat: community
+    r: 15
+    desc: "Attributed collaborators from CoTable PDF and STAKEHOLDER_TABLE.v1.yaml."
+
+  - id: prior_art_corpus
+    label: "Prior Art\nCorpus"
+    cat: community
+    r: 12
+    desc: "Resources CSV index: 33 URLs keyed by origin collaborator. Unjoined from the wiki outbound graph (overlap 0)."
+
+  - id: institutional_topology
+    label: "Institutional\nTopology"
+    cat: collaboration
+    r: 14
+    anchor_ref: tm:martin-wainstein
+    desc: "JDA to SPV flow diagram: attributed, not endorsed."
+
+  - id: appreciation_peer_review
+    label: "Appreciation\nPeer Review"
+    cat: community
+    r: 11
+    desc: "Tranche 7: intersubjective gratitude signal (structural reference)."
+
+  - id: sealed_emergence_bridge
+    label: "Sealed Emergence\nBridge"
+    cat: collaboration
+    r: 13
+    anchor_ref: tm:sealed-emergence
+    desc: "Operational proof plane via djat_x_ember: sovereign peer alignment."
+
+  - id: public_website
+    label: "Public\nWebsite"
+    cat: corpus
+    r: 14
+    anchor_ref: tm:covalence-info
+    desc: "covalence.info Astro site: hash-inventoried, not content-encoded."
+
+  - id: notion_knowledge_base
+    label: "Notion\nKnowledge Base"
+    cat: corpus
+    r: 12
+    anchor_ref: tm:notion-covalenceteam
+    desc: "Full-workspace Notion archive: 212 pages. Outbound URLs feed the reference catalog separately from the CSV."
+
+  - id: experiment_archives
+    label: "Experiment\nArchives"
+    cat: product
+    r: 11
+    desc: "Packaged zips: fheauction, april experiment, prizes-fhevm."
+
+  - id: ccdp_protocol
+    label: "CCDP\nProtocol"
+    cat: product
+    r: 15
+    anchor_ref: tm:ccdp-protocol
+    desc: "Collaborative Contribution Distribution Protocol: KL+Bayesian valuation (Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis)."
+
+  - id: novella_media_bridge
+    label: "Novella\nMedia Bridge"
+    cat: collaboration
+    r: 13
+    anchor_ref: tm:novella-media-bundle
+    desc: "Hash-linked Novella editorial spine: OTIO, technique commons, Media Bundle, Studio/Ella playbooks. No repo merge."
+
+  - id: application_playbooks
+    label: "18 Use-case\nPlaybooks"
+    cat: applications
+    r: 16
+    desc: "Six categories × three user types: cap-table, music-movies, open-source, fund-accounting, open-datasets, DAOs. Ember-style crystals on the application substrate."
+
+  - id: application_substrate
+    label: "Application\nSubstrate"
+    cat: applications
+    r: 12
+    desc: "Shared pathways, MI pointer legend, and Artlery.Ownership.DynamicMechanism compose: parent of the 18 crystals."
+
+  - id: mechanism_institute
+    label: "Mechanism\nInstitute"
+    cat: mechanisms
+    r: 15
+    desc: "128 MI slugs searchable in-portal. Search/Compose pathways bind crystals to the palette; option aliases to participation-option."
+
+  - id: artlery_compose
+    label: "Artlery\nCompose"
+    cat: mechanisms
+    r: 12
+    desc: "Hash-linked Artlery overlay: DynamicMechanism evaluate pathway. Not a fork."
+
+  - id: reference_catalog
+    label: "Reference\nCatalog"
+    cat: corpus
+    r: 15
+    desc: "362 unique outbound URLs. Wiki and CSV are two unjoined indexes (overlap 0). Kinds: 206 concept, 89 project, 42 prototype, 21 media, 4 infra."
+
+  - id: code_prototypes
+    label: "Code\nPrototypes"
+    cat: product
+    r: 12
+    desc: "42 GitHub owner/repo collapses from the reference catalog: fhevm, prizes, experiments, sister repos."
+
+  - id: covalence_products
+    label: "Covalence\nProducts"
+    cat: corpus
+    r: 13
+    desc: "Live hosts plus wiki nodes: covalence.info, alpha, docs, forum, space/film3, Horizon Events, Prizes, Lens, Claims."

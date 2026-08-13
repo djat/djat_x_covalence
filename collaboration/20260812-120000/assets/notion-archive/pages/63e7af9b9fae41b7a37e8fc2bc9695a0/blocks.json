@@ -1,0 +1,1648 @@
+{
+  "blocks": [
+    {
+      "block_id": "63e7af9b-9fae-41b7-a37e-8fc2bc9695a0",
+      "text": "2024W04 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ae6ed537-9591-4991-ac7b-6e2fc47dd697",
+      "text": "2024W05 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0e7da305-000b-486d-8953-f027fa1d24bb",
+      "text": "2024W07 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1381eb71-1576-43fc-bf0f-cd7406e5e1cc",
+      "text": "2024W08 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a75baf9d-887c-4277-9e14-202738401e36",
+      "text": "2024W05 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "63e7af9b-9fae-41b7-a37e-8fc2bc9695a0",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "63e7af9b-9fae-41b7-a37e-8fc2bc9695a0",
+      "text": "2024W04 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "63e7af9b-9fae-41b7-a37e-8fc2bc9695a0",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 212,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "63e7af9b-9fae-41b7-a37e-8fc2bc9695a0",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 250,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "63e7af9b-9fae-41b7-a37e-8fc2bc9695a0",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 288,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "63e7af9b-9fae-41b7-a37e-8fc2bc9695a0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 383,
+        "y": 412,
+        "width": 708,
+        "height": 27
+      }
+    },
+    {
+      "block_id": "03e699e4-6474-4af2-bb66-27fe22a4bdd3",
+      "text": "Updates",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "99515c22-27d6-4747-889f-389a96e186b1",
+      "text": "(see chat)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 535.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9cfc3a6c-6ea8-4e56-9487-319005b68143",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 575.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5fbcff52-74e0-4ac4-a6a2-540241bff87e",
+      "text": "Film3 discussion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 615.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "afdd61ec-7e89-4112-adad-300cb14ec74a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 682.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5841fc1a-703d-45cb-869a-8f71c4775b8e",
+      "text": "“claiming with the stab",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 722.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cef79a19-1f53-46ab-8703-0110f4b59487",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 762.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e534973c-2caf-4658-b791-20fc50639658",
+      "text": "magic link login — stub account",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 802.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "31de2757-f9fc-45aa-ae30-5c30dd08c60b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 842.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "248c80e3-dc41-410d-a35a-352696d257e8",
+      "text": "db\nuser data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 882.390625,
+        "width": 720,
+        "height": 80
+      }
+    },
+    {
+      "block_id": "aafd7694-11b6-48ae-9b42-541c8f3341df",
+      "text": "user data",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 916.390625,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "326897a0-bb53-4d50-8a5c-4fb9cc6a7429",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 962.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ea04aff2-8dda-4f6d-9950-4512c1f759a3",
+      "text": "login with metamask — actual",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1002.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bb278b18-8377-4014-ba13-c2c0bc08f03c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1042.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9e92e01c-a49d-4e0c-9216-1d1a43d8a3b7",
+      "text": "assuming user have no experience with web3",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1082.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ccf67a06-ae33-46aa-ab8f-d52585a8aece",
+      "text": "although, all tickets were NFT gated",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1122.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cee2ec63-6fa9-4d92-aefe-1e277bd25b7a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1162.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "87448644-5c1d-410d-8e17-e847fdc44226",
+      "text": "FHE backend working",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1202.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "efecee7f-4136-4978-8ada-c177c3672765",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1242.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "325ccb2a-c442-487b-bd94-27c0e547950f",
+      "text": "key transfer claiming after the fact? too complex, let user bring their own wallet",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1282.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0e18a26c-f783-4258-afe0-ae55971969db",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1322.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ebf1e3b1-8e71-4804-b383-9e8d6b63224e",
+      "text": "requirements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1362.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "76190a88-a874-4d46-a0f7-42fe619cd14b",
+      "text": "magic link authentication, to map the user data to the user (need email to map to user data)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1402.390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "76190a88-a874-4d46-a0f7-42fe619cd14b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1436.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "280ff34d-71ed-4546-ad1d-5c4b897fe503",
+      "text": "web3 login",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1437.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "280ff34d-71ed-4546-ad1d-5c4b897fe503",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1466.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ff6f595b-1f6c-4097-a7b8-9c319f1f8326",
+      "text": "basic info: title, name, email, survey answers",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1467.390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ff6f595b-1f6c-4097-a7b8-9c319f1f8326",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1496.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1137817f-9bb3-4a2a-bdb5-7e93581961c7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1502.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "54824621-3569-45bf-9cee-ce94918a8bba",
+      "text": "idea: use thirdweb for simplicity",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1542.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9086f28f-5bec-4b71-95a5-dd6bd8a18546",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1582.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7e8919db-7608-4224-8cf7-3c0716272c1b",
+      "text": "action items",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1622.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b5dcbe32-caff-4038-897c-ac0cd8e091f4",
+      "text": "update the system design to include this and a backend",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1662.390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "b5dcbe32-caff-4038-897c-ac0cd8e091f4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1696.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "95b443e0-6337-4871-aba6-baa82ec35011",
+      "text": "flesh out the UX regarding this",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1697.390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "95b443e0-6337-4871-aba6-baa82ec35011",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1726.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2baf312c-69ca-4178-9db1-467afe942afc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1732.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "05d6c864-3b9e-4c99-a79c-c44801d7a8b9",
+      "text": "UX ideation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1772.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "69d65901-c29c-46ab-8e0b-f7641ca889b7",
+      "text": "email login",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1812.390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "69d65901-c29c-46ab-8e0b-f7641ca889b7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1846.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "41483ec3-be2c-4190-b132-aba55e7d0488",
+      "text": "welcome - identifying them “please ack”",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1847.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "41483ec3-be2c-4190-b132-aba55e7d0488",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1876.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c7be8b74-be1a-4604-a30b-e1748dc54397",
+      "text": "web3 login",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1877.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c7be8b74-be1a-4604-a30b-e1748dc54397",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1906.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c27ece09-9563-4f51-833c-d6fcdf225fb8",
+      "text": "…",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1907.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c27ece09-9563-4f51-833c-d6fcdf225fb8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1936.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "93e5dea3-3698-4838-99bd-fb93ad90b818",
+      "text": "valuation info",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1937.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "93e5dea3-3698-4838-99bd-fb93ad90b818",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1966.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "eb02d013-0be5-48cf-9c54-f6261707dc84",
+      "text": "auction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1967.390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "eb02d013-0be5-48cf-9c54-f6261707dc84",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1996.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ef427f14-16b4-49a8-95ac-fa6cf6cf07cc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2002.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "77a4bc6d-a229-4685-ae98-9f16fe7400a8",
+      "text": "Auction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2042.390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "2b3371b0-cce7-46b2-a4f0-88cc319e0122",
+      "text": "Test: Do people understand it?\nis a natural lang description sufficient?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2109.5859375,
+        "width": 720,
+        "height": 80
+      }
+    },
+    {
+      "block_id": "6f0af30b-92bf-4029-af99-818da07bcc7e",
+      "text": "is a natural lang description sufficient?",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2143.5859375,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ebe0c21e-4289-4912-9fe8-57964a46367a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2189.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4924412a-02ab-4696-8f4a-67141ec5dd46",
+      "text": "mechanism tranches",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2229.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f32068bd-6be7-443e-a7bb-15ffb30525ab",
+      "text": "ordering",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2269.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "f32068bd-6be7-443e-a7bb-15ffb30525ab",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2303.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c01c0c86-76a8-46fa-ad9d-395e8e732541",
+      "text": "dollar weighting",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2304.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "c01c0c86-76a8-46fa-ad9d-395e8e732541",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2333.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e45ea15b-0b89-4dc9-87a1-9805ed3d461c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2339.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "85494cfa-b37c-4f06-8fb5-dccfc316394e",
+      "text": "‘goals’",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2379.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ad8d823d-23af-438b-93d7-57f2a797960e",
+      "text": "build value for community in layers. incentivize to get in the community, value holders.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2419.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ad8d823d-23af-438b-93d7-57f2a797960e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2453.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "706fb285-b949-44a5-887c-7fbe0e4d7f79",
+      "text": "close loop - not reaching for more users - tickets are for the inner community",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2454.5859375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "706fb285-b949-44a5-887c-7fbe0e4d7f79",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2483.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f6a9b68c-018f-48f1-a787-89b4df49bc82",
+      "text": "random lottery of ticket holder",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2484.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "f6a9b68c-018f-48f1-a787-89b4df49bc82",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2513.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "37c09e48-f749-4738-b952-fdcf8a88941a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2519.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e31da1a1-d616-4ee4-927d-94f475f1231a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2559.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8e7ed280-79ca-486d-bf52-150d0f7bf2d7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2599.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "45ae8457-4dd4-47de-be0c-8e46957be431",
+      "text": "notes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2639.5859375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "bd917c3f-04d6-4df7-b5a3-6c64d4c1e12e",
+      "text": "Cadence of releasing whatever is there\neven if it’s not done\ntwo weeks of development\npattern of defining ‘done’ from a quality perspective",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2706.78125,
+        "width": 720,
+        "height": 200
+      }
+    },
+    {
+      "block_id": "2574b080-7985-428c-8a1e-b8cd258b37ad",
+      "text": "even if it’s not done",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2740.78125,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e851095c-6c96-4ac1-bdcb-84edd1927563",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2780.78125,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a62a8f6b-3196-45de-b97d-bab904cd4f08",
+      "text": "two weeks of development",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2820.78125,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c02d7c00-ad44-408d-8642-c2799c8cdf49",
+      "text": "pattern of defining ‘done’ from a quality perspective",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2860.78125,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c279cd41-eb46-4e3a-9d2e-253fe509fab8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2906.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d64bd68c-08bf-4d1c-af4e-8c0e270eb9a6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2946.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "059af721-8f65-4b9b-9d59-e0a87a2d0571",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2986.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "90abb0fc-6257-48bd-9625-bfd0bc101cd6",
+      "text": "story deck",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3026.78125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "4ae3e1f0-c33f-471d-bfff-eda82c46fa4e",
+      "text": "presentable and shareable",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3093.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "24513dd7-aee2-4e99-9283-b001ba40844d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3133.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e86cd1d8-d8cb-4db7-9084-eba61c1b3ed5",
+      "text": "to extend existing DAOs??",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3173.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "235a7d88-429a-40b3-a766-17727db31fbd",
+      "text": "DAO framework",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3213.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "dabb7381-5ddd-4367-b421-3bec0fe30fa9",
+      "text": "the market is more about non-Web3 projects",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3253.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6112c10f-43d0-41f9-8a47-73c598e2a419",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3293.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "895fffa7-7dfc-424e-a637-67c1b628b478",
+      "text": "Carta tracking 2.5 trillion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3333.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0b67cbb3-e618-4b16-8719-c0f0b3b0c13f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3373.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f630b358-ec39-4b72-813a-614038e76f58",
+      "text": "case studies",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3413.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9f3f9397-d1fa-48a9-9109-81b0cc5e7191",
+      "text": "Film3 festival",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3453.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cd43d271-ccef-48ce-9bb9-b3a16b481ffd",
+      "text": "simplify",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3493.9765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "cd43d271-ccef-48ce-9bb9-b3a16b481ffd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3527.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a48db229-53f6-4388-b980-06e5066d80df",
+      "text": "add pictures",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3528.9765625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a48db229-53f6-4388-b980-06e5066d80df",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3557.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8d53a120-5339-4180-9524-88ff836a8fec",
+      "text": "include 1 minute demo?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3558.9765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "8d53a120-5339-4180-9524-88ff836a8fec",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3587.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "68f10f92-29cb-4959-bdd0-8f245f2b0748",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3593.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "73f72139-78fd-4938-841e-d93c6a20093d",
+      "text": "Ragtag",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3633.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1a51458f-24e0-40bc-9309-c27c55607fed",
+      "text": "images",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3673.9765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "1a51458f-24e0-40bc-9309-c27c55607fed",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3707.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8f3b5316-3edf-4132-9609-11c80cfe652d",
+      "text": "include 1 minute demo?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3708.9765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "8f3b5316-3edf-4132-9609-11c80cfe652d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3737.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "66534076-fda0-43f0-9971-9e21b388a583",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3743.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c7c03f95-0270-4a65-87a2-b849e377d9f0",
+      "text": "Quorum1",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3783.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f9a75fe1-099b-4fd3-82ca-bc9bcafd7e53",
+      "text": "Q credits",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3823.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f9a75fe1-099b-4fd3-82ca-bc9bcafd7e53",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3857.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "79985f27-cbad-4829-ac24-216744fc0489",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3863.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "866c10b4-63c2-4617-bea1-b46d0ea72453",
+      "text": "Compile the Compiler",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3903.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "de28ac8c-6d57-43da-9d7f-b7ef90507dc9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3943.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13e9fef3-5c91-4a5d-97e8-958b83e0c30e",
+      "text": "…",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3983.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a3a50cd4-767b-47f2-93e0-af80751e4417",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4023.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cd4f0428-2d89-438c-b8f5-2fbee0bbc548",
+      "text": "collabathon",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4063.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "63ae2e59-e491-4ea4-a844-b16b52d70d91",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4103.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "06f2dd59-8b78-4127-8779-81700c91bfa5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4143.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "043e25fb-10f4-4184-92b2-cc299455fdd1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4183.9765625,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "73dd5282-e2a9-4246-ba63-ececc5bb2adf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4196.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2ea79da7-fa52-4d6a-88c5-64ea3570a84d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4236.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "72c4fdba-c0d3-44d9-bfde-f1f8b193424e",
+      "text": "record",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4276.9765625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "9a78586d-4a21-4d95-b4e5-d0e8e808bc3a",
+      "text": "1I-pnWZfpCrhRzHa8DIjxd-4FKNUtjK4E​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4344.171875,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/2024W04-R-D-sync-63e7af9b9fae41b7a37e8fc2bc9695a0?pvs=28",
+    "/p/covalenceteam/2024W05-Project-sync-ae6ed53795914991ac7b6e2fc47dd697?pvs=28",
+    "/p/covalenceteam/2024W07-R-D-sync-0e7da305000b486d8953f027fa1d24bb?pvs=28",
+    "/p/covalenceteam/2024W08-R-D-sync-1381eb71157643fcbf0fcd7406e5e1cc?pvs=28",
+    "/p/covalenceteam/2024W05-R-D-sync-a75baf9d887c42779e14202738401e36?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=18",
+    "https://drive.google.com/file/d/1I-pnWZfpCrhRzHa8DIjxd-4FKNUtjK4E/view"
+  ]
+}

@@ -1,0 +1,26 @@
+# pathway: Covalence.Interface.Page.Mechanisms@v1
+# bound_agents: [session, application, mechanism_palette, pathway]
+# requires_appendix_F: [session, application, mechanism_palette, pathway]
+# narrative_anchor: chapter:3
+
+domain: Covalence
+subdomain: Interface.Page
+action: Mechanisms
+version: 1
+display_name: "Mechanisms tab: search and combinability"
+description: |
+  Search the Mechanism Institute palette; compose purpose recipes; bind to this playbook.
+autonomy_band: A2
+boundary_class: deterministic
+steps:
+  - agent_id: application
+    order: 1
+    skill: render_page
+    config:
+      route: /mechanisms
+  - agent_id: pathway
+    order: 2
+    skill: invoke
+    config:
+      template: Covalence.Mechanism.Search@v1
+tags: ["covalence", "playbook"]

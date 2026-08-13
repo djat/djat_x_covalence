@@ -1,0 +1,547 @@
+{
+  "blocks": [
+    {
+      "block_id": "946463e0-0aec-442e-a6b4-2abe7e4acc82",
+      "text": "Offer system",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "03b32ac4-1378-4211-b4bb-6ccbe6cb6159",
+      "text": "📆\nEvents",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "836fe719-3791-4918-b871-3bd166087592",
+      "text": "👋\nMarketing",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "63e7af9b-9fae-41b7-a37e-8fc2bc9695a0",
+      "text": "2024W04 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7e9d312e-de56-4f16-a95d-86552eb0e778",
+      "text": "2024W03 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f97cea51-9607-448f-b63c-dacbf1113cd0",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f97cea51-9607-448f-b63c-dacbf1113cd0",
+      "text": "Covalence Ragtag",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "3294a1f4-ff16-493b-a89a-fc97242fea4e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "918bad00-803e-4f35-9159-d65dbfc870ab",
+      "text": "timeline",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "811d96d5-8dfe-478d-bb34-8102bdb821ee",
+      "text": "Jan - Mar 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 327.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d762f21f-5e31-48f4-98d4-23b2619a75d1",
+      "text": "goal",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 367.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "5481d9ba-8e2c-4ff0-a070-dde6700c25af",
+      "text": "1st step\ndefine ‘captable management’ of the Ragtag project\nand not to provide Covalence as a system for the artists",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 434.390625,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "4f8b43a9-c538-4eb5-853e-3ae206abe673",
+      "text": "define ‘captable management’ of the Ragtag project",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 468.390625,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b0a942e1-8a27-42ef-bbe8-8aeabdb6e49e",
+      "text": "and not to provide Covalence as a system for the artists",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 508.390625,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "753ddd73-0d81-4a72-99a7-9f4cab2d8ad4",
+      "text": "2nd (out of scope)\nprovide Covalence as an integration in the Ragtag system",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 554.390625,
+        "width": 720,
+        "height": 80
+      }
+    },
+    {
+      "block_id": "9a1e0dcc-10e5-4e6c-bf33-2081deea0c07",
+      "text": "provide Covalence as an integration in the Ragtag system",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 588.390625,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "73689d76-d35b-4171-ad00-d7a5986d047f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 634.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f2892a49-6976-48e4-9d4b-d48cec5e89a6",
+      "text": "stakeholders",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 674.390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "fc514c97-d794-4049-8b1c-ed26cdbfb27c",
+      "text": "Covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 741.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0812fa3b-e327-4126-9829-fa88a6319868",
+      "text": "Ragtag community TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 781.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "999553c8-9a23-4b84-af37-79ca86e08cdc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 821.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d5ba60d2-fab4-4ee7-acca-3abed041019d",
+      "text": "notes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 861.5859375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "e8b26868-af4d-4387-af6c-f1c893cd73c1",
+      "text": "Ragtag as 501c6\nmembership org \n‘no ownership’\njust governance by community\nit is an open standard",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 928.78125,
+        "width": 720,
+        "height": 200
+      }
+    },
+    {
+      "block_id": "cc41224b-e721-4eaa-a2f5-32682be81826",
+      "text": "membership org",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 962.78125,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7c3818a6-ed7f-4d63-b0ce-c465ca42ea71",
+      "text": "‘no ownership’",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1002.78125,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "76798536-f417-4ad3-8a93-3c89a438f955",
+      "text": "just governance by community",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1042.78125,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e64a6a30-0adb-42d4-a7e6-af74d46d9548",
+      "text": "it is an open standard",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1082.78125,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "72f0c590-3684-40a6-8a5d-fad50e01b09f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1128.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d8dfb5e6-efab-4c7f-b91b-957abd9084c0",
+      "text": "Covalence to figure out governance, capital structure",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1168.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4981f545-45a9-4b65-a4ab-653342e7e786",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1208.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4927a088-56de-42fb-9202-9a0cea6f5cc0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1248.78125,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Offer-system-946463e00aec442ea6b42abe7e4acc82?pvs=28",
+    "/p/covalenceteam/Events-03b32ac413784211b4bb6ccbe6cb6159?pvs=28",
+    "/p/covalenceteam/Marketing-836fe71937914918b8713bd166087592?pvs=28",
+    "/p/covalenceteam/2024W04-R-D-sync-63e7af9b9fae41b7a37e8fc2bc9695a0?pvs=28",
+    "/p/covalenceteam/2024W03-Project-sync-7e9d312ede564f16a95d86552eb0e778?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=18"
+  ]
+}

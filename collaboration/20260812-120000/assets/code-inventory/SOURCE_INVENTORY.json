@@ -1,0 +1,1374 @@
+{
+  "schema": "covalence-source-inventory/1.0",
+  "generated_at": "2026-08-12T17:29:08Z",
+  "standalone_root": "/Users/djathomson/Projects/Covalence",
+  "reference_artifacts": [
+    {
+      "path": "/Users/djathomson/Projects/Covalence/Covalence Ownership Stakeholder CoTable for the Covalence Project.pdf",
+      "basename": "Covalence Ownership Stakeholder CoTable for the Covalence Project.pdf",
+      "content_sha256": "fb5531cc42631b0b7112366b33cd8621e06321327fc6acb49213abb48cf6de00",
+      "size_bytes": 151365
+    },
+    {
+      "path": "/Users/djathomson/Downloads/Covalence CoTable for the Covalence Project (1).pdf",
+      "basename": "Covalence CoTable for the Covalence Project (1).pdf",
+      "content_sha256": "761f22ee726dbe1bbad609cebe09cfea41267027b9c3221706d3090ac44e5764",
+      "size_bytes": 151365
+    },
+    {
+      "path": "/Users/djathomson/Downloads/Covalence Resources - Sheet1.csv",
+      "basename": "Covalence Resources - Sheet1.csv",
+      "content_sha256": "a81c1edae5e4bb132a1f2bb413dd10a169b5330664f6bed65e590e5eae5a0620",
+      "size_bytes": 2282
+    },
+    {
+      "path": "/Users/djathomson/Projects/Covalence/covalence-prizes-fhevm-main.zip",
+      "basename": "covalence-prizes-fhevm-main.zip",
+      "content_sha256": "f4463618b77c477a771c3f86db0d86c15fed046f7705456a267d2f150a87bb46",
+      "size_bytes": 105011
+    },
+    {
+      "path": "/Users/djathomson/Projects/Covalence/fheauction-main.zip",
+      "basename": "fheauction-main.zip",
+      "content_sha256": "672dce1e73bb13d36970cdf46c90adf454aed9922d47c8d52da97384f0670f54",
+      "size_bytes": 118954
+    },
+    {
+      "path": "/Users/djathomson/Projects/Covalence/2024april_experiment-main.zip",
+      "basename": "2024april_experiment-main.zip",
+      "content_sha256": "c5309779015f2f3e9f49d3c19848a628724653f2b4ff1d31b00ef5faca3ff0ac",
+      "size_bytes": 10643
+    },
+    {
+      "path": "/Users/djathomson/Projects/Covalence/covalence_logo.xcf",
+      "basename": "covalence_logo.xcf",
+      "content_sha256": "b28a10543322a28d1e28d7a83d74869549559c1eaafe415e3364144f7d5ee1d2",
+      "size_bytes": 443684
+    }
+  ],
+  "covalence_prizes": {
+    "standalone": {
+      "path": "/Users/djathomson/Projects/Covalence/covalence-prizes",
+      "git": {
+        "head": "24fe1451bc28cb4855d66ee37cc07255a2b06545",
+        "branch": "wip",
+        "remote_origin": "https://github.com/CovalenceNetwork/covalence-prizes",
+        "last_commit": "24fe145 wip"
+      },
+      "remote_url": "https://github.com/CovalenceNetwork/covalence-prizes",
+      "contracts": {
+        "contracts/PrizeManager.sol": "b8cc60e483c67b5893c9970d839b771d3628e628de8e11ac3f89e91f6a70719b",
+        "contracts/PrizeContract.sol": "eb00487923f6a4174f2113647b8f79799dd9fcabc2b8e237d6160a1a1b50c9a0",
+        "contracts/PrizeContractFHE.sol": "401f4e7d1cd51e7bc668fba49c87c89a7063b253ba035a64825535f8ad159b38",
+        "contracts/StrategyRegistry.sol": "fda433e756fd7f5d0ec2fd722e51fe19d917c7d1f12395c3ee998841bd9f2db0",
+        "contracts/strategies/LinearAllocationStrategy.sol": "7e7da0ad653adb9fe46d3fdfebdecb704f16108245d9e6cbb3b38adc7c9f2c6d",
+        "contracts/strategies/LinearAllocationStrategyFHE.sol": "e261e28eb1cc1ad860c31389b689d9a7fae669b277c21fd5c39b7bedfeba3c3c",
+        "contracts/interfaces/IAllocationStrategyFHE.sol": "eb05199ca9a002ec90a48d63230fbd1015e1a2fc73d6b37123ac4cab4cfbbcff"
+      },
+      "canonical_preference": true
+    },
+    "artlery_vendored": {
+      "path": "/Users/djathomson/Projects/djat_x_artlery/Covalence/covalence-prizes",
+      "git": {
+        "head": "092d8d79a4425a9afea125f30db235ac165cd6d2",
+        "branch": "feature/sovereign-substrate-exhibition-designer",
+        "remote_origin": "https://github.com/djat/djat_x_artlery.git",
+        "last_commit": "092d8d7 Initial Artlery collaboration portal and corpus."
+      },
+      "parent_repo": "djat_x_artlery",
+      "note": "Vendored copy; no standalone .git. Contract hashes are authority.",
+      "contracts": {
+        "contracts/PrizeManager.sol": "b8cc60e483c67b5893c9970d839b771d3628e628de8e11ac3f89e91f6a70719b",
+        "contracts/PrizeContract.sol": "eb00487923f6a4174f2113647b8f79799dd9fcabc2b8e237d6160a1a1b50c9a0",
+        "contracts/PrizeContractFHE.sol": "401f4e7d1cd51e7bc668fba49c87c89a7063b253ba035a64825535f8ad159b38",
+        "contracts/StrategyRegistry.sol": "fda433e756fd7f5d0ec2fd722e51fe19d917c7d1f12395c3ee998841bd9f2db0",
+        "contracts/strategies/LinearAllocationStrategy.sol": "7e7da0ad653adb9fe46d3fdfebdecb704f16108245d9e6cbb3b38adc7c9f2c6d",
+        "contracts/strategies/LinearAllocationStrategyFHE.sol": "e261e28eb1cc1ad860c31389b689d9a7fae669b277c21fd5c39b7bedfeba3c3c",
+        "contracts/interfaces/IAllocationStrategyFHE.sol": "eb05199ca9a002ec90a48d63230fbd1015e1a2fc73d6b37123ac4cab4cfbbcff"
+      }
+    },
+    "contract_divergence": {
+      "contracts/strategies/LinearAllocationStrategyFHE.sol": {
+        "standalone": "e261e28eb1cc1ad860c31389b689d9a7fae669b277c21fd5c39b7bedfeba3c3c",
+        "artlery_vendored": "e261e28eb1cc1ad860c31389b689d9a7fae669b277c21fd5c39b7bedfeba3c3c",
+        "diverged": false
+      },
+      "contracts/strategies/LinearAllocationStrategy.sol": {
+        "standalone": "7e7da0ad653adb9fe46d3fdfebdecb704f16108245d9e6cbb3b38adc7c9f2c6d",
+        "artlery_vendored": "7e7da0ad653adb9fe46d3fdfebdecb704f16108245d9e6cbb3b38adc7c9f2c6d",
+        "diverged": false
+      },
+      "contracts/interfaces/IAllocationStrategyFHE.sol": {
+        "standalone": "eb05199ca9a002ec90a48d63230fbd1015e1a2fc73d6b37123ac4cab4cfbbcff",
+        "artlery_vendored": "eb05199ca9a002ec90a48d63230fbd1015e1a2fc73d6b37123ac4cab4cfbbcff",
+        "diverged": false
+      },
+      "contracts/StrategyRegistry.sol": {
+        "standalone": "fda433e756fd7f5d0ec2fd722e51fe19d917c7d1f12395c3ee998841bd9f2db0",
+        "artlery_vendored": "fda433e756fd7f5d0ec2fd722e51fe19d917c7d1f12395c3ee998841bd9f2db0",
+        "diverged": false
+      },
+      "contracts/PrizeManager.sol": {
+        "standalone": "b8cc60e483c67b5893c9970d839b771d3628e628de8e11ac3f89e91f6a70719b",
+        "artlery_vendored": "b8cc60e483c67b5893c9970d839b771d3628e628de8e11ac3f89e91f6a70719b",
+        "diverged": false
+      },
+      "contracts/PrizeContract.sol": {
+        "standalone": "eb00487923f6a4174f2113647b8f79799dd9fcabc2b8e237d6160a1a1b50c9a0",
+        "artlery_vendored": "eb00487923f6a4174f2113647b8f79799dd9fcabc2b8e237d6160a1a1b50c9a0",
+        "diverged": false
+      },
+      "contracts/PrizeContractFHE.sol": {
+        "standalone": "401f4e7d1cd51e7bc668fba49c87c89a7063b253ba035a64825535f8ad159b38",
+        "artlery_vendored": "401f4e7d1cd51e7bc668fba49c87c89a7063b253ba035a64825535f8ad159b38",
+        "diverged": false
+      }
+    },
+    "any_diverged": false
+  },
+  "covalence_info": {
+    "standalone": {
+      "repo": "/Users/djathomson/Projects/Covalence/covalence.info",
+      "git": {
+        "head": "f82e125fa8828a1189ae000fbb496efe5b3225ec",
+        "branch": "main",
+        "remote_origin": "https://github.com/CovalenceNetwork/covalence.info.git",
+        "last_commit": "f82e125 add disrupt3rs logo"
+      },
+      "remote_url": "https://github.com/CovalenceNetwork/covalence.info",
+      "deploy_targets": [
+        "vercel",
+        "netlify"
+      ],
+      "framework": "astro@4",
+      "source_files": [
+        {
+          "rel_path": "LICENSE.md",
+          "content_sha256": "6b7e2fe59d6b85c47fd2de8cad65db3c37b84e8bbf662f37a7c7cc7fd1cfea25",
+          "size_bytes": 1065
+        },
+        {
+          "rel_path": "README.md",
+          "content_sha256": "e9be07132f4b5fc664efbd5a88773e5e4b0f1a1f35e5dd4e9ccf7fb61fb5ed6c",
+          "size_bytes": 180
+        },
+        {
+          "rel_path": "astro.config.mjs",
+          "content_sha256": "23dc439fea612f038888ac5191f2212d381518c8df1eee4e1c1ea8b48bc4d650",
+          "size_bytes": 2099
+        },
+        {
+          "rel_path": "netlify.toml",
+          "content_sha256": "9c2690dd3c2fda778f0438aae8bb9235ceeda344b4a777f51493ee5dfedfbc87",
+          "size_bytes": 209
+        },
+        {
+          "rel_path": "package.json",
+          "content_sha256": "e909c48d302f449edd7aa9c95ba263653ff3368dc3c40f618358f16c67e6bac9",
+          "size_bytes": 1555
+        },
+        {
+          "rel_path": "public/_headers",
+          "content_sha256": "2ef2181407ab48b36ca1a747669c163cfe4414885fe7ac39ccb26e819ee8f837",
+          "size_bytes": 62
+        },
+        {
+          "rel_path": "public/decapcms/config.yml",
+          "content_sha256": "387fed9664155482714a4f2d73ec0a668511862ddcac63814a33cc488493fcc9",
+          "size_bytes": 926
+        },
+        {
+          "rel_path": "public/decapcms/index.html",
+          "content_sha256": "ef6feb7fc11dfa24d8b0328da06cbedc50cc4c13dd00df6ac48f4decf2354648",
+          "size_bytes": 501
+        },
+        {
+          "rel_path": "public/robots.txt",
+          "content_sha256": "3a125e84a637dc3f5442bb6949fa200056f37db4627b4c2a3addc55bbb89b703",
+          "size_bytes": 23
+        },
+        {
+          "rel_path": "src/assets/favicons/apple-touch-icon.png",
+          "content_sha256": "dd6978f2f7440e0f27d8c1fa1eb46920837523b7941eda5db1c21252afa662ee",
+          "size_bytes": 25560
+        },
+        {
+          "rel_path": "src/assets/favicons/favicon.ico",
+          "content_sha256": "123dd83a7e4015f5fc02dbd28a077b2c5620255ad14b027b376dccb8f682be79",
+          "size_bytes": 15406
+        },
+        {
+          "rel_path": "src/assets/images/app-store.png",
+          "content_sha256": "4cd7a2ffddef89be53999ab475cf7ecb93c5caa18bf74d8bbde0cb2c29551126",
+          "size_bytes": 11251
+        },
+        {
+          "rel_path": "src/assets/images/default.png",
+          "content_sha256": "282411d85f9fd1bf7b4feef247d01c65a55b8b17b8339643eda7a01fe348a275",
+          "size_bytes": 216444
+        },
+        {
+          "rel_path": "src/assets/images/google-play.png",
+          "content_sha256": "2a9ea62e408d3eb7f7c62a48d112adeddc090afb0c8b69e60d256e2db06eb391",
+          "size_bytes": 13307
+        },
+        {
+          "rel_path": "src/assets/images/logo.png",
+          "content_sha256": "282411d85f9fd1bf7b4feef247d01c65a55b8b17b8339643eda7a01fe348a275",
+          "size_bytes": 216444
+        },
+        {
+          "rel_path": "src/assets/images/logo_alpha.png",
+          "content_sha256": "9be2ba5b06e1183da59760e74a7fe23505cf307bc575011947a84667c5dbb079",
+          "size_bytes": 129841
+        },
+        {
+          "rel_path": "src/assets/images/others/disrupt3rs.png",
+          "content_sha256": "3f18ee668f7760831a151c01d7234f1cc1cbc632d770d7179e1b9d08f55afe45",
+          "size_bytes": 19938
+        },
+        {
+          "rel_path": "src/assets/images/others/disrupters_logo.png",
+          "content_sha256": "2d511b1a1ce3a6bb7d992709f24ade4cba32a3189dc670a5b79f1aee8edf9db0",
+          "size_bytes": 47952
+        },
+        {
+          "rel_path": "src/assets/images/others/disrupters_logo.svg",
+          "content_sha256": "94d8962204baab6121b25f65ad85b9a47b097fde987a1af09b80eb1f9cf078ee",
+          "size_bytes": 11113
+        },
+        {
+          "rel_path": "src/assets/images/others/film3.png",
+          "content_sha256": "5c6f6624622de1f6125fdbebfa423df8693c55ac44cea5a0bf9353f587e7b428",
+          "size_bytes": 91607
+        },
+        {
+          "rel_path": "src/assets/styles/tailwind.css",
+          "content_sha256": "533067f57cb83bacd4420e9db4122b5d0d090d89fd576b1aecb07260ab9b8412",
+          "size_bytes": 2301
+        },
+        {
+          "rel_path": "src/components/CustomStyles.astro",
+          "content_sha256": "ced101e5452bd435ff7ddeaa8099e40fb7dfdac4e0afaaf68a7e00724848da6a",
+          "size_bytes": 1332
+        },
+        {
+          "rel_path": "src/components/Favicons.astro",
+          "content_sha256": "64f247d93881066609197f8be63651073d565753553ccd9ca038bcb61494a222",
+          "size_bytes": 443
+        },
+        {
+          "rel_path": "src/components/Logo.astro",
+          "content_sha256": "0eb9a67315c56d1361aa5ae1e1349d50e2c0c96d95571829425488e445fc9068",
+          "size_bytes": 420
+        },
+        {
+          "rel_path": "src/components/blog/Grid.astro",
+          "content_sha256": "51fe4793856fbf255efaaee3a68c38f27bc523d306d669a7493e39f7b017af3d",
+          "size_bytes": 305
+        },
+        {
+          "rel_path": "src/components/blog/GridItem.astro",
+          "content_sha256": "a541975747bfee8061ce47e35d309a011e1290de69f3f45827b44b7100a1b87c",
+          "size_bytes": 1444
+        },
+        {
+          "rel_path": "src/components/blog/Headline.astro",
+          "content_sha256": "0ead0513c05e7dca6f01e36740441d1fb1ce5c34f8eab5662d1368b8539191f9",
+          "size_bytes": 458
+        },
+        {
+          "rel_path": "src/components/blog/List.astro",
+          "content_sha256": "1f9d41c0c8962fc5b9c593f9c6236b136b4459a4c9206adc09a697f4986f2d18",
+          "size_bytes": 308
+        },
+        {
+          "rel_path": "src/components/blog/ListItem.astro",
+          "content_sha256": "880ea1d79ab24e20b5b02a1b45d4e36e33b79f642c5aedf7b1cc76c672b74fbc",
+          "size_bytes": 2730
+        },
+        {
+          "rel_path": "src/components/blog/Pagination.astro",
+          "content_sha256": "36f1358b2e0c6730f3e4f2e9224f45422b887eb196afa8cb73be747bc1287e48",
+          "size_bytes": 1055
+        },
+        {
+          "rel_path": "src/components/blog/SinglePost.astro",
+          "content_sha256": "6938e2935ed0d6c08dbaa97afbeebb22eeb55843408d2e547438ba1d7fdbfaaf",
+          "size_bytes": 3175
+        },
+        {
+          "rel_path": "src/components/blog/Tags.astro",
+          "content_sha256": "d928e4f3e6c16b5acdd6c43deae52fad1dc186c458ba1b4c26ca47b35927bbe4",
+          "size_bytes": 1160
+        },
+        {
+          "rel_path": "src/components/blog/ToBlogLink.astro",
+          "content_sha256": "854e45c6d1e4c8af9833a4a6ae01283b4d8305a6183e3195fe8fcffd53dce7fe",
+          "size_bytes": 670
+        },
+        {
+          "rel_path": "src/components/common/Analytics.astro",
+          "content_sha256": "799ae2cba5e706aa6bb59b24dc99b9412141f49bf416135fc2550fe170a9e9ba",
+          "size_bytes": 302
+        },
+        {
+          "rel_path": "src/components/common/ApplyColorMode.astro",
+          "content_sha256": "cdd15fbc50b9be918037e7425daecf5f11162fc187b4b7dfd219d2549dec3f70",
+          "size_bytes": 950
+        },
+        {
+          "rel_path": "src/components/common/BasicScripts.astro",
+          "content_sha256": "df7d1481a52c5bd460701cb7a0cd02038ed18ee37b7900244ed065f5345662b2",
+          "size_bytes": 5204
+        },
+        {
+          "rel_path": "src/components/common/CommonMeta.astro",
+          "content_sha256": "8a11b3100660172f305103e0d547d23161ef645a4030872826c1076529f1b223",
+          "size_bytes": 215
+        },
+        {
+          "rel_path": "src/components/common/Image.astro",
+          "content_sha256": "825126884534068b5457f74eda7827094231021573a3374124ad2edb39e11804",
+          "size_bytes": 1215
+        },
+        {
+          "rel_path": "src/components/common/Metadata.astro",
+          "content_sha256": "3d3ecb109c8e95429fe86132f967a579a676e759beeb590a390cb67448272101",
+          "size_bytes": 1942
+        },
+        {
+          "rel_path": "src/components/common/SiteVerification.astro",
+          "content_sha256": "87be8e53ac7a65117c346d198a50b220ca5597d88cb36aa5cfdf120d8f8f8bc5",
+          "size_bytes": 163
+        },
+        {
+          "rel_path": "src/components/common/SocialShare.astro",
+          "content_sha256": "f9f45cb86ee5780df73ceb6b572001ad93837d3c2b150bb25258872728001093",
+          "size_bytes": 1770
+        },
+        {
+          "rel_path": "src/components/common/SplitbeeAnalytics.astro",
+          "content_sha256": "1942f8a9528de07c0438f50e8c1e49153ae20867c60af5ed38766de2f1ac8983",
+          "size_bytes": 235
+        },
+        {
+          "rel_path": "src/components/common/ToggleMenu.astro",
+          "content_sha256": "386b75fbcbecfdb783cc7222865227bf237f20d55453625479c258dfcdf47d64",
+          "size_bytes": 1016
+        },
+        {
+          "rel_path": "src/components/common/ToggleTheme.astro",
+          "content_sha256": "6b5650cde164a413a5e22ef2a003cb4e12a117472aa26d83c4ecadf9c6774763",
+          "size_bytes": 764
+        },
+        {
+          "rel_path": "src/components/ui/Background.astro",
+          "content_sha256": "53119ead30a1962adb238e12c76dfa93b928c03bd1ce75dd303aeea49e715a34",
+          "size_bytes": 150
+        },
+        {
+          "rel_path": "src/components/ui/Button.astro",
+          "content_sha256": "cae150eb96158b7f14816a23034b81be367318471fc0b32f169009f832e5c366",
+          "size_bytes": 1093
+        },
+        {
+          "rel_path": "src/components/ui/ContactForm.astro",
+          "content_sha256": "b85523bc8d887ea9afda042fd5b69439165d389549b30802c21a327f5f2a4deb",
+          "size_bytes": 2543
+        },
+        {
+          "rel_path": "src/components/ui/DListItem.astro",
+          "content_sha256": "519a11adf5b2bb637bb89675821e1c1271403f02931390627224329d0bdd0d47",
+          "size_bytes": 575
+        },
+        {
+          "rel_path": "src/components/ui/Form.astro",
+          "content_sha256": "7fc255c2137feb7db622c6c366817e82d26d0224d0ed8d393be1f41b6036c1b9",
+          "size_bytes": 2329
+        },
+        {
+          "rel_path": "src/components/ui/Headline.astro",
+          "content_sha256": "9cb7696ee42e05b24d80db2ae65b3f7805407b12891e81eec692e41280fb8ccd",
+          "size_bytes": 1105
+        },
+        {
+          "rel_path": "src/components/ui/ItemGrid.astro",
+          "content_sha256": "1dabd1d13057bd9c6ab38c2f5332110eb7eacf309ebd4f5fee35792eb3be8711",
+          "size_bytes": 2203
+        },
+        {
+          "rel_path": "src/components/ui/ItemGrid2.astro",
+          "content_sha256": "6fb4db27b460fd3d3566076ac618e5745b90bc43d3991051d3f0e1fb65904a69",
+          "size_bytes": 2246
+        },
+        {
+          "rel_path": "src/components/ui/Timeline.astro",
+          "content_sha256": "ab8410495d3ceddcd1294d038b08f57c6b44d0de2267eb367341677110240288",
+          "size_bytes": 2363
+        },
+        {
+          "rel_path": "src/components/ui/WidgetWrapper.astro",
+          "content_sha256": "06e7c5f7aa16da2c05298d46c399ba15d9bfbf83149bcc0050c804bd0b65e294",
+          "size_bytes": 686
+        },
+        {
+          "rel_path": "src/components/widgets/Announcement.astro",
+          "content_sha256": "66147fdd23b7f8aaba4e79e6984f06124d04a6d602160fc75db1c43ab48cc09c",
+          "size_bytes": 905
+        },
+        {
+          "rel_path": "src/components/widgets/BlogHighlightedPosts.astro",
+          "content_sha256": "dba0a1136cbd6145449d4f0571d66b837881a675eb28f4f1133dbf6fb415f31e",
+          "size_bytes": 1790
+        },
+        {
+          "rel_path": "src/components/widgets/BlogLatestPosts.astro",
+          "content_sha256": "1f90a5cb98635ffe03936969a39da7f362b813dbe2f17c009a2b8522ce573a25",
+          "size_bytes": 1667
+        },
+        {
+          "rel_path": "src/components/widgets/Brands.astro",
+          "content_sha256": "d7cf136efe02b4479d0c13174fa852c684141da08008452c04b6ae823050ec66",
+          "size_bytes": 1146
+        },
+        {
+          "rel_path": "src/components/widgets/CallToAction.astro",
+          "content_sha256": "87f28763d00692ba815e70fd2eac0bf5dfe586dec9f8e38ba229691e5021619f",
+          "size_bytes": 1750
+        },
+        {
+          "rel_path": "src/components/widgets/Contact.astro",
+          "content_sha256": "31b1fb1400da0d52756bfba2c037549a97cdf60f3879d1e9217a7ea32318d88a",
+          "size_bytes": 1161
+        },
+        {
+          "rel_path": "src/components/widgets/Content.astro",
+          "content_sha256": "788b00af4adb583cecb3c4bad70597297fc79a7f041d0f3c4c47082da9e13f55",
+          "size_bytes": 3024
+        },
+        {
+          "rel_path": "src/components/widgets/FAQs.astro",
+          "content_sha256": "4bd3a89be083d25dcb1e2fcc1a417a1446bddb38338567aa752894e68c9d5178",
+          "size_bytes": 884
+        },
+        {
+          "rel_path": "src/components/widgets/Features.astro",
+          "content_sha256": "2779256ac02a837c27b64e3e97ae20df65fc19fbe5ed4ee3033bb574722e7eca",
+          "size_bytes": 1091
+        },
+        {
+          "rel_path": "src/components/widgets/Features2.astro",
+          "content_sha256": "c2f8996af558c05ab2dc8a42567365b08ae64fe4d84ab6f5f4b97372096f85e3",
+          "size_bytes": 1391
+        },
+        {
+          "rel_path": "src/components/widgets/Features3.astro",
+          "content_sha256": "c2a8b710b3c122a54bd38131fe13e29137a4c6fb250733ced404f2da55beb67a",
+          "size_bytes": 1879
+        },
+        {
+          "rel_path": "src/components/widgets/Footer.astro",
+          "content_sha256": "8235cb7659672cdedeb73ab75703fb25ab492d50a8b5ca2f9d3c47164f7e1ff6",
+          "size_bytes": 3362
+        },
+        {
+          "rel_path": "src/components/widgets/Header.astro",
+          "content_sha256": "858c17bbfc19139066c76a10a13c4937417cf234ae67ecb3bfc3e6ac087c9a73",
+          "size_bytes": 5350
+        },
+        {
+          "rel_path": "src/components/widgets/Hero.astro",
+          "content_sha256": "bbcd69e5fee39256afef245f95b66b4dab52cbc68901eb4c612833c0a6bbbc57",
+          "size_bytes": 2910
+        },
+        {
+          "rel_path": "src/components/widgets/Hero2.astro",
+          "content_sha256": "35c686a8a43c644075b2172f87e107e4c35c21af702dfde24ef0b1f60cd2965c",
+          "size_bytes": 3044
+        },
+        {
+          "rel_path": "src/components/widgets/HeroText.astro",
+          "content_sha256": "f2c0745349e0d05d102dc7d1e21945eebb5923651fac345c444e5567292240da",
+          "size_bytes": 2254
+        },
+        {
+          "rel_path": "src/components/widgets/Note.astro",
+          "content_sha256": "69438f161a370c02ad82d3cd040bce6ac9aae72ad7e31f1c8ebca80afae8afab",
+          "size_bytes": 405
+        },
+        {
+          "rel_path": "src/components/widgets/Pricing.astro",
+          "content_sha256": "870deb203cd1ce511b693ddec59a1d77cc0a05cdbddd68e2dfd9bbddce6983df",
+          "size_bytes": 4446
+        },
+        {
+          "rel_path": "src/components/widgets/Stats.astro",
+          "content_sha256": "bc08dca67ed5a213a265299ce1b55f2a5224dca69f4a88afc056d8e6523ae778",
+          "size_bytes": 1546
+        },
+        {
+          "rel_path": "src/components/widgets/Steps.astro",
+          "content_sha256": "6bc0b0f2a5356ee5ce7fb7d9156461a04817412e44ce03c4e0dfe34335b3b86d",
+          "size_bytes": 1902
+        },
+        {
+          "rel_path": "src/components/widgets/Steps2.astro",
+          "content_sha256": "2ddf7746dbd8d532ee2e997c2e420bdd0feec2281fb436addf91560527448d99",
+          "size_bytes": 2720
+        },
+        {
+          "rel_path": "src/components/widgets/Testimonials.astro",
+          "content_sha256": "fdefb4cf95dc81ff22557ed8bc9f11cb65f88ba5c403f790ad3c108c5d032f02",
+          "size_bytes": 2566
+        },
+        {
+          "rel_path": "src/config.yaml",
+          "content_sha256": "e29e8df69bce1f74b1218c4fedb0f99e7bc97373c8cb5fb9643360d348232efa",
+          "size_bytes": 2659
+        },
+        {
+          "rel_path": "src/content/config.ts",
+          "content_sha256": "c977be0182921e575372839cb7a4d91c3e463c76c942bd3e465cdf43d88c9e02",
+          "size_bytes": 1612
+        },
+        {
+          "rel_path": "src/content/post/astrowind-template-in-depth.mdx",
+          "content_sha256": "44ca420b5e94e39e4d79c5f84e57be7c8832c5cd70564727d33aaf4c01460afd",
+          "size_bytes": 8288
+        },
+        {
+          "rel_path": "src/content/post/get-started-website-with-astro-tailwind-css.md",
+          "content_sha256": "30a28854aa8ca50f89e63b95f816780f1f0a26775ebb7a9ef533a4d4d7c2bc9f",
+          "size_bytes": 9441
+        },
+        {
+          "rel_path": "src/content/post/how-to-customize-astrowind-to-your-brand.md",
+          "content_sha256": "cc8defffa1c407354881484251dca1d9a8a801614e9910740d51a59a8704c3b2",
+          "size_bytes": 12082
+        },
+        {
+          "rel_path": "src/content/post/landing.md",
+          "content_sha256": "c158bb29c4a1da44c65102fa7cd6d3b45ab888d558b5239d67db9202c331cfdb",
+          "size_bytes": 10310
+        },
+        {
+          "rel_path": "src/content/post/markdown-elements-demo-post.mdx",
+          "content_sha256": "b75969550ecd7e7e6075c19b3f235e058eb1468ffce4551de1a48301fbb48d57",
+          "size_bytes": 13944
+        },
+        {
+          "rel_path": "src/content/post/useful-resources-to-create-websites.md",
+          "content_sha256": "b4cc36cb56484b2d6a74d0fa2ba7150a0e84e814d72a6eaf66f5b3776f2a351a",
+          "size_bytes": 17591
+        },
+        {
+          "rel_path": "src/env.d.ts",
+          "content_sha256": "551640686561d12f7ea71ed8936c4583bf477aaf00daaa521f98f909788c1d84",
+          "size_bytes": 193
+        },
+        {
+          "rel_path": "src/layouts/LandingLayout.astro",
+          "content_sha256": "9828476b3ff0283631d997b59293840baa809c8cb5de26b852534f6ea9e323a5",
+          "size_bytes": 793
+        },
+        {
+          "rel_path": "src/layouts/Layout.astro",
+          "content_sha256": "bd6574863c2faddadeadcdac3c4669d50ce36c53fee6aa498d4d32fb560f10f7",
+          "size_bytes": 1480
+        },
+        {
+          "rel_path": "src/layouts/MarkdownLayout.astro",
+          "content_sha256": "c7e8a8dc0eb7df74c183ad5b43e71e65409bb0c15bbb14a68bb3686210e696d3",
+          "size_bytes": 873
+        },
+        {
+          "rel_path": "src/layouts/PageLayout.astro",
+          "content_sha256": "6e7172fa8909efc05d04187f6464c42104c53d5eba6537b6e43de9df7b273f1a",
+          "size_bytes": 723
+        },
+        {
+          "rel_path": "src/navigation.js",
+          "content_sha256": "e71c7428f015ef55f5cdc5950056fd260c0f4eaa2e625edb294b66b008b2793b",
+          "size_bytes": 2191
+        },
+        {
+          "rel_path": "src/pages/404.astro",
+          "content_sha256": "bc1c62c3247fdaf03cc68bead3140f25bef1f4d9d03d80a70d65ec605e4145cf",
+          "size_bytes": 900
+        },
+        {
+          "rel_path": "src/pages/[...blog]/[...page].astro",
+          "content_sha256": "7c0a8134af149fb7c31d52add74db65585e40ac3ce5e16244a0f028f1d7386df",
+          "size_bytes": 1656
+        },
+        {
+          "rel_path": "src/pages/[...blog]/[category]/[...page].astro",
+          "content_sha256": "bff021626c9acf8b0c47595a40a079f60289e804d46e3a3e3447dbdbd870f0b4",
+          "size_bytes": 1258
+        },
+        {
+          "rel_path": "src/pages/[...blog]/[tag]/[...page].astro",
+          "content_sha256": "51d93bc47a63100d086f58097e19dc945e692eadb9c9dee397bb5a2c92a4b74d",
+          "size_bytes": 1151
+        },
+        {
+          "rel_path": "src/pages/[...blog]/index.astro",
+          "content_sha256": "20e65f39fe2fe5a6f3ca271a9dcbfc2c3d004eca0f13a01019aea8ac0af996ec",
+          "size_bytes": 1544
+        },
+        {
+          "rel_path": "src/pages/about.astro",
+          "content_sha256": "ddd436aab72389123120b16977bf960c00d3de440775ad47e4b08a3dffe207a0",
+          "size_bytes": 1078
+        },
+        {
+          "rel_path": "src/pages/careers.astro",
+          "content_sha256": "e6c22201fed06edf631c003f6f905a0f9ca44efd026cc310a6074d3e3ac0e88e",
+          "size_bytes": 1502
+        },
+        {
+          "rel_path": "src/pages/contact.astro",
+          "content_sha256": "ce698e7fe45b0ee22a6cf0eceb6984e09b4c73d5ee3af384fe3b5fa8493b4442",
+          "size_bytes": 1249
+        },
+        {
+          "rel_path": "src/pages/index.astro",
+          "content_sha256": "be4d24ea48a577c1ccc2a931ac2654318fc1ac764aa1c7958d55d169d2bf4718",
+          "size_bytes": 8552
+        },
+        {
+          "rel_path": "src/pages/privacy.md",
+          "content_sha256": "f6a9fb6cc577d6d0fea8af83c5aabec5c15128b966510738363d6e7882d46d7a",
+          "size_bytes": 14900
+        },
+        {
+          "rel_path": "src/pages/rss.xml.ts",
+          "content_sha256": "c9cf7cff534b7e3b519930b4335aaec0aca9c57530cba11fee2bfe23a515f847",
+          "size_bytes": 876
+        },
+        {
+          "rel_path": "src/pages/services.astro",
+          "content_sha256": "8854bcfcb479bd13d93455e1887f566a398da944dd9c285ad5635a788297627c",
+          "size_bytes": 9207
+        },
+        {
+          "rel_path": "src/pages/terms.md",
+          "content_sha256": "43cc8cb0b4b60f6dbf3e31852428a03d3c565361a60168bf2b888f7909694739",
+          "size_bytes": 10144
+        },
+        {
+          "rel_path": "src/types.d.ts",
+          "content_sha256": "b8c16ba6e5af27c2884202eaa0898c2a1e8f60007cc1c1f8f3b2d75a16a44f74",
+          "size_bytes": 5344
+        },
+        {
+          "rel_path": "src/utils/blog.ts",
+          "content_sha256": "9c92f56a13ac903c31bd6c811d4e4d29e643fd3416e26650c3065e6bff70301d",
+          "size_bytes": 6546
+        },
+        {
+          "rel_path": "src/utils/config.ts",
+          "content_sha256": "1c17ffdeb45df728e6ff48fe25ab21219b3fbef743b466c0b957f134a068b054",
+          "size_bytes": 3840
+        },
+        {
+          "rel_path": "src/utils/directories.ts",
+          "content_sha256": "75b49809612f83e6fb160ae75be0f27f3bb191f7876dc08ca7cac76e4d64cb9c",
+          "size_bytes": 508
+        },
+        {
+          "rel_path": "src/utils/frontmatter.mjs",
+          "content_sha256": "653754f06424f9b7de2c08c6c6462d883490c25a3ba9b6f2d13c455dcbe7a152",
+          "size_bytes": 880
+        },
+        {
+          "rel_path": "src/utils/images-optimization.ts",
+          "content_sha256": "4d5baab83c729ccc62876526299cc38afe8ef2c0d55701beb3de24906cd6654e",
+          "size_bytes": 9278
+        },
+        {
+          "rel_path": "src/utils/images.ts",
+          "content_sha256": "a632cf09351ccdee557499bc029c66e19ab7fa7e0d7b205301d10c0765405a10",
+          "size_bytes": 2711
+        },
+        {
+          "rel_path": "src/utils/permalinks.ts",
+          "content_sha256": "7a2b25d47bd4d598b75803395567cd2cc00df81835f542db4f8b7593a011262f",
+          "size_bytes": 2117
+        },
+        {
+          "rel_path": "src/utils/tasks.mjs",
+          "content_sha256": "c464752975683021d174fe6c482a6fe7eb66079937e9cec01036c27d38b1179b",
+          "size_bytes": 1725
+        },
+        {
+          "rel_path": "src/utils/utils.ts",
+          "content_sha256": "e1d31b7412c284b903c86d6230520605214ff588c58aa4e7aa6198d1e1d53ad4",
+          "size_bytes": 1637
+        },
+        {
+          "rel_path": "tailwind.config.cjs",
+          "content_sha256": "40d8a15c51ad511c85422fe86dd20895741e157cd0bfaa4a9d404f57b1d9009e",
+          "size_bytes": 767
+        },
+        {
+          "rel_path": "vercel.json",
+          "content_sha256": "ec7b92cd105d750870a708a6ef6d381aadc467f8a57925356bc221bce3c306a1",
+          "size_bytes": 252
+        }
+      ],
+      "source_file_count": 115,
+      "public_routes": [
+        "/",
+        "/about",
+        "/services",
+        "/contact",
+        "/careers",
+        "/privacy",
+        "/terms"
+      ],
+      "corpus_root_hash": "d3aa5f8d58a155c1877f7d5edb403c53e1fdd6f6873e4cab19ff75f631253781"
+    },
+    "artlery_vendored": {
+      "repo": "/Users/djathomson/Projects/djat_x_artlery/Covalence/covalence.info",
+      "git": {
+        "head": "092d8d79a4425a9afea125f30db235ac165cd6d2",
+        "branch": "feature/sovereign-substrate-exhibition-designer",
+        "remote_origin": "https://github.com/djat/djat_x_artlery.git",
+        "last_commit": "092d8d7 Initial Artlery collaboration portal and corpus."
+      },
+      "remote_url": "https://github.com/CovalenceNetwork/covalence.info",
+      "deploy_targets": [
+        "vercel",
+        "netlify"
+      ],
+      "framework": "astro@4",
+      "source_files": [
+        {
+          "rel_path": "LICENSE.md",
+          "content_sha256": "6b7e2fe59d6b85c47fd2de8cad65db3c37b84e8bbf662f37a7c7cc7fd1cfea25",
+          "size_bytes": 1065
+        },
+        {
+          "rel_path": "README.md",
+          "content_sha256": "e9be07132f4b5fc664efbd5a88773e5e4b0f1a1f35e5dd4e9ccf7fb61fb5ed6c",
+          "size_bytes": 180
+        },
+        {
+          "rel_path": "astro.config.mjs",
+          "content_sha256": "23dc439fea612f038888ac5191f2212d381518c8df1eee4e1c1ea8b48bc4d650",
+          "size_bytes": 2099
+        },
+        {
+          "rel_path": "netlify.toml",
+          "content_sha256": "9c2690dd3c2fda778f0438aae8bb9235ceeda344b4a777f51493ee5dfedfbc87",
+          "size_bytes": 209
+        },
+        {
+          "rel_path": "package.json",
+          "content_sha256": "e909c48d302f449edd7aa9c95ba263653ff3368dc3c40f618358f16c67e6bac9",
+          "size_bytes": 1555
+        },
+        {
+          "rel_path": "public/_headers",
+          "content_sha256": "2ef2181407ab48b36ca1a747669c163cfe4414885fe7ac39ccb26e819ee8f837",
+          "size_bytes": 62
+        },
+        {
+          "rel_path": "public/decapcms/config.yml",
+          "content_sha256": "387fed9664155482714a4f2d73ec0a668511862ddcac63814a33cc488493fcc9",
+          "size_bytes": 926
+        },
+        {
+          "rel_path": "public/decapcms/index.html",
+          "content_sha256": "ef6feb7fc11dfa24d8b0328da06cbedc50cc4c13dd00df6ac48f4decf2354648",
+          "size_bytes": 501
+        },
+        {
+          "rel_path": "public/robots.txt",
+          "content_sha256": "3a125e84a637dc3f5442bb6949fa200056f37db4627b4c2a3addc55bbb89b703",
+          "size_bytes": 23
+        },
+        {
+          "rel_path": "src/assets/favicons/apple-touch-icon.png",
+          "content_sha256": "dd6978f2f7440e0f27d8c1fa1eb46920837523b7941eda5db1c21252afa662ee",
+          "size_bytes": 25560
+        },
+        {
+          "rel_path": "src/assets/favicons/favicon.ico",
+          "content_sha256": "123dd83a7e4015f5fc02dbd28a077b2c5620255ad14b027b376dccb8f682be79",
+          "size_bytes": 15406
+        },
+        {
+          "rel_path": "src/assets/images/app-store.png",
+          "content_sha256": "4cd7a2ffddef89be53999ab475cf7ecb93c5caa18bf74d8bbde0cb2c29551126",
+          "size_bytes": 11251
+        },
+        {
+          "rel_path": "src/assets/images/default.png",
+          "content_sha256": "282411d85f9fd1bf7b4feef247d01c65a55b8b17b8339643eda7a01fe348a275",
+          "size_bytes": 216444
+        },
+        {
+          "rel_path": "src/assets/images/google-play.png",
+          "content_sha256": "2a9ea62e408d3eb7f7c62a48d112adeddc090afb0c8b69e60d256e2db06eb391",
+          "size_bytes": 13307
+        },
+        {
+          "rel_path": "src/assets/images/logo.png",
+          "content_sha256": "282411d85f9fd1bf7b4feef247d01c65a55b8b17b8339643eda7a01fe348a275",
+          "size_bytes": 216444
+        },
+        {
+          "rel_path": "src/assets/images/logo_alpha.png",
+          "content_sha256": "9be2ba5b06e1183da59760e74a7fe23505cf307bc575011947a84667c5dbb079",
+          "size_bytes": 129841
+        },
+        {
+          "rel_path": "src/assets/images/others/disrupt3rs.png",
+          "content_sha256": "3f18ee668f7760831a151c01d7234f1cc1cbc632d770d7179e1b9d08f55afe45",
+          "size_bytes": 19938
+        },
+        {
+          "rel_path": "src/assets/images/others/disrupters_logo.png",
+          "content_sha256": "2d511b1a1ce3a6bb7d992709f24ade4cba32a3189dc670a5b79f1aee8edf9db0",
+          "size_bytes": 47952
+        },
+        {
+          "rel_path": "src/assets/images/others/disrupters_logo.svg",
+          "content_sha256": "94d8962204baab6121b25f65ad85b9a47b097fde987a1af09b80eb1f9cf078ee",
+          "size_bytes": 11113
+        },
+        {
+          "rel_path": "src/assets/images/others/film3.png",
+          "content_sha256": "5c6f6624622de1f6125fdbebfa423df8693c55ac44cea5a0bf9353f587e7b428",
+          "size_bytes": 91607
+        },
+        {
+          "rel_path": "src/assets/styles/tailwind.css",
+          "content_sha256": "533067f57cb83bacd4420e9db4122b5d0d090d89fd576b1aecb07260ab9b8412",
+          "size_bytes": 2301
+        },
+        {
+          "rel_path": "src/components/CustomStyles.astro",
+          "content_sha256": "ced101e5452bd435ff7ddeaa8099e40fb7dfdac4e0afaaf68a7e00724848da6a",
+          "size_bytes": 1332
+        },
+        {
+          "rel_path": "src/components/Favicons.astro",
+          "content_sha256": "64f247d93881066609197f8be63651073d565753553ccd9ca038bcb61494a222",
+          "size_bytes": 443
+        },
+        {
+          "rel_path": "src/components/Logo.astro",
+          "content_sha256": "0eb9a67315c56d1361aa5ae1e1349d50e2c0c96d95571829425488e445fc9068",
+          "size_bytes": 420
+        },
+        {
+          "rel_path": "src/components/blog/Grid.astro",
+          "content_sha256": "51fe4793856fbf255efaaee3a68c38f27bc523d306d669a7493e39f7b017af3d",
+          "size_bytes": 305
+        },
+        {
+          "rel_path": "src/components/blog/GridItem.astro",
+          "content_sha256": "a541975747bfee8061ce47e35d309a011e1290de69f3f45827b44b7100a1b87c",
+          "size_bytes": 1444
+        },
+        {
+          "rel_path": "src/components/blog/Headline.astro",
+          "content_sha256": "0ead0513c05e7dca6f01e36740441d1fb1ce5c34f8eab5662d1368b8539191f9",
+          "size_bytes": 458
+        },
+        {
+          "rel_path": "src/components/blog/List.astro",
+          "content_sha256": "1f9d41c0c8962fc5b9c593f9c6236b136b4459a4c9206adc09a697f4986f2d18",
+          "size_bytes": 308
+        },
+        {
+          "rel_path": "src/components/blog/ListItem.astro",
+          "content_sha256": "880ea1d79ab24e20b5b02a1b45d4e36e33b79f642c5aedf7b1cc76c672b74fbc",
+          "size_bytes": 2730
+        },
+        {
+          "rel_path": "src/components/blog/Pagination.astro",
+          "content_sha256": "36f1358b2e0c6730f3e4f2e9224f45422b887eb196afa8cb73be747bc1287e48",
+          "size_bytes": 1055
+        },
+        {
+          "rel_path": "src/components/blog/SinglePost.astro",
+          "content_sha256": "6938e2935ed0d6c08dbaa97afbeebb22eeb55843408d2e547438ba1d7fdbfaaf",
+          "size_bytes": 3175
+        },
+        {
+          "rel_path": "src/components/blog/Tags.astro",
+          "content_sha256": "d928e4f3e6c16b5acdd6c43deae52fad1dc186c458ba1b4c26ca47b35927bbe4",
+          "size_bytes": 1160
+        },
+        {
+          "rel_path": "src/components/blog/ToBlogLink.astro",
+          "content_sha256": "854e45c6d1e4c8af9833a4a6ae01283b4d8305a6183e3195fe8fcffd53dce7fe",
+          "size_bytes": 670
+        },
+        {
+          "rel_path": "src/components/common/Analytics.astro",
+          "content_sha256": "799ae2cba5e706aa6bb59b24dc99b9412141f49bf416135fc2550fe170a9e9ba",
+          "size_bytes": 302
+        },
+        {
+          "rel_path": "src/components/common/ApplyColorMode.astro",
+          "content_sha256": "cdd15fbc50b9be918037e7425daecf5f11162fc187b4b7dfd219d2549dec3f70",
+          "size_bytes": 950
+        },
+        {
+          "rel_path": "src/components/common/BasicScripts.astro",
+          "content_sha256": "df7d1481a52c5bd460701cb7a0cd02038ed18ee37b7900244ed065f5345662b2",
+          "size_bytes": 5204
+        },
+        {
+          "rel_path": "src/components/common/CommonMeta.astro",
+          "content_sha256": "8a11b3100660172f305103e0d547d23161ef645a4030872826c1076529f1b223",
+          "size_bytes": 215
+        },
+        {
+          "rel_path": "src/components/common/Image.astro",
+          "content_sha256": "825126884534068b5457f74eda7827094231021573a3374124ad2edb39e11804",
+          "size_bytes": 1215
+        },
+        {
+          "rel_path": "src/components/common/Metadata.astro",
+          "content_sha256": "3d3ecb109c8e95429fe86132f967a579a676e759beeb590a390cb67448272101",
+          "size_bytes": 1942
+        },
+        {
+          "rel_path": "src/components/common/SiteVerification.astro",
+          "content_sha256": "87be8e53ac7a65117c346d198a50b220ca5597d88cb36aa5cfdf120d8f8f8bc5",
+          "size_bytes": 163
+        },
+        {
+          "rel_path": "src/components/common/SocialShare.astro",
+          "content_sha256": "f9f45cb86ee5780df73ceb6b572001ad93837d3c2b150bb25258872728001093",
+          "size_bytes": 1770
+        },
+        {
+          "rel_path": "src/components/common/SplitbeeAnalytics.astro",
+          "content_sha256": "1942f8a9528de07c0438f50e8c1e49153ae20867c60af5ed38766de2f1ac8983",
+          "size_bytes": 235
+        },
+        {
+          "rel_path": "src/components/common/ToggleMenu.astro",
+          "content_sha256": "386b75fbcbecfdb783cc7222865227bf237f20d55453625479c258dfcdf47d64",
+          "size_bytes": 1016
+        },
+        {
+          "rel_path": "src/components/common/ToggleTheme.astro",
+          "content_sha256": "6b5650cde164a413a5e22ef2a003cb4e12a117472aa26d83c4ecadf9c6774763",
+          "size_bytes": 764
+        },
+        {
+          "rel_path": "src/components/ui/Background.astro",
+          "content_sha256": "53119ead30a1962adb238e12c76dfa93b928c03bd1ce75dd303aeea49e715a34",
+          "size_bytes": 150
+        },
+        {
+          "rel_path": "src/components/ui/Button.astro",
+          "content_sha256": "cae150eb96158b7f14816a23034b81be367318471fc0b32f169009f832e5c366",
+          "size_bytes": 1093
+        },
+        {
+          "rel_path": "src/components/ui/ContactForm.astro",
+          "content_sha256": "b85523bc8d887ea9afda042fd5b69439165d389549b30802c21a327f5f2a4deb",
+          "size_bytes": 2543
+        },
+        {
+          "rel_path": "src/components/ui/DListItem.astro",
+          "content_sha256": "519a11adf5b2bb637bb89675821e1c1271403f02931390627224329d0bdd0d47",
+          "size_bytes": 575
+        },
+        {
+          "rel_path": "src/components/ui/Form.astro",
+          "content_sha256": "7fc255c2137feb7db622c6c366817e82d26d0224d0ed8d393be1f41b6036c1b9",
+          "size_bytes": 2329
+        },
+        {
+          "rel_path": "src/components/ui/Headline.astro",
+          "content_sha256": "9cb7696ee42e05b24d80db2ae65b3f7805407b12891e81eec692e41280fb8ccd",
+          "size_bytes": 1105
+        },
+        {
+          "rel_path": "src/components/ui/ItemGrid.astro",
+          "content_sha256": "1dabd1d13057bd9c6ab38c2f5332110eb7eacf309ebd4f5fee35792eb3be8711",
+          "size_bytes": 2203
+        },
+        {
+          "rel_path": "src/components/ui/ItemGrid2.astro",
+          "content_sha256": "6fb4db27b460fd3d3566076ac618e5745b90bc43d3991051d3f0e1fb65904a69",
+          "size_bytes": 2246
+        },
+        {
+          "rel_path": "src/components/ui/Timeline.astro",
+          "content_sha256": "ab8410495d3ceddcd1294d038b08f57c6b44d0de2267eb367341677110240288",
+          "size_bytes": 2363
+        },
+        {
+          "rel_path": "src/components/ui/WidgetWrapper.astro",
+          "content_sha256": "06e7c5f7aa16da2c05298d46c399ba15d9bfbf83149bcc0050c804bd0b65e294",
+          "size_bytes": 686
+        },
+        {
+          "rel_path": "src/components/widgets/Announcement.astro",
+          "content_sha256": "66147fdd23b7f8aaba4e79e6984f06124d04a6d602160fc75db1c43ab48cc09c",
+          "size_bytes": 905
+        },
+        {
+          "rel_path": "src/components/widgets/BlogHighlightedPosts.astro",
+          "content_sha256": "dba0a1136cbd6145449d4f0571d66b837881a675eb28f4f1133dbf6fb415f31e",
+          "size_bytes": 1790
+        },
+        {
+          "rel_path": "src/components/widgets/BlogLatestPosts.astro",
+          "content_sha256": "1f90a5cb98635ffe03936969a39da7f362b813dbe2f17c009a2b8522ce573a25",
+          "size_bytes": 1667
+        },
+        {
+          "rel_path": "src/components/widgets/Brands.astro",
+          "content_sha256": "d7cf136efe02b4479d0c13174fa852c684141da08008452c04b6ae823050ec66",
+          "size_bytes": 1146
+        },
+        {
+          "rel_path": "src/components/widgets/CallToAction.astro",
+          "content_sha256": "87f28763d00692ba815e70fd2eac0bf5dfe586dec9f8e38ba229691e5021619f",
+          "size_bytes": 1750
+        },
+        {
+          "rel_path": "src/components/widgets/Contact.astro",
+          "content_sha256": "31b1fb1400da0d52756bfba2c037549a97cdf60f3879d1e9217a7ea32318d88a",
+          "size_bytes": 1161
+        },
+        {
+          "rel_path": "src/components/widgets/Content.astro",
+          "content_sha256": "788b00af4adb583cecb3c4bad70597297fc79a7f041d0f3c4c47082da9e13f55",
+          "size_bytes": 3024
+        },
+        {
+          "rel_path": "src/components/widgets/FAQs.astro",
+          "content_sha256": "4bd3a89be083d25dcb1e2fcc1a417a1446bddb38338567aa752894e68c9d5178",
+          "size_bytes": 884
+        },
+        {
+          "rel_path": "src/components/widgets/Features.astro",
+          "content_sha256": "2779256ac02a837c27b64e3e97ae20df65fc19fbe5ed4ee3033bb574722e7eca",
+          "size_bytes": 1091
+        },
+        {
+          "rel_path": "src/components/widgets/Features2.astro",
+          "content_sha256": "c2f8996af558c05ab2dc8a42567365b08ae64fe4d84ab6f5f4b97372096f85e3",
+          "size_bytes": 1391
+        },
+        {
+          "rel_path": "src/components/widgets/Features3.astro",
+          "content_sha256": "c2a8b710b3c122a54bd38131fe13e29137a4c6fb250733ced404f2da55beb67a",
+          "size_bytes": 1879
+        },
+        {
+          "rel_path": "src/components/widgets/Footer.astro",
+          "content_sha256": "8235cb7659672cdedeb73ab75703fb25ab492d50a8b5ca2f9d3c47164f7e1ff6",
+          "size_bytes": 3362
+        },
+        {
+          "rel_path": "src/components/widgets/Header.astro",
+          "content_sha256": "858c17bbfc19139066c76a10a13c4937417cf234ae67ecb3bfc3e6ac087c9a73",
+          "size_bytes": 5350
+        },
+        {
+          "rel_path": "src/components/widgets/Hero.astro",
+          "content_sha256": "bbcd69e5fee39256afef245f95b66b4dab52cbc68901eb4c612833c0a6bbbc57",
+          "size_bytes": 2910
+        },
+        {
+          "rel_path": "src/components/widgets/Hero2.astro",
+          "content_sha256": "35c686a8a43c644075b2172f87e107e4c35c21af702dfde24ef0b1f60cd2965c",
+          "size_bytes": 3044
+        },
+        {
+          "rel_path": "src/components/widgets/HeroText.astro",
+          "content_sha256": "f2c0745349e0d05d102dc7d1e21945eebb5923651fac345c444e5567292240da",
+          "size_bytes": 2254
+        },
+        {
+          "rel_path": "src/components/widgets/Note.astro",
+          "content_sha256": "69438f161a370c02ad82d3cd040bce6ac9aae72ad7e31f1c8ebca80afae8afab",
+          "size_bytes": 405
+        },
+        {
+          "rel_path": "src/components/widgets/Pricing.astro",
+          "content_sha256": "870deb203cd1ce511b693ddec59a1d77cc0a05cdbddd68e2dfd9bbddce6983df",
+          "size_bytes": 4446
+        },
+        {
+          "rel_path": "src/components/widgets/Stats.astro",
+          "content_sha256": "bc08dca67ed5a213a265299ce1b55f2a5224dca69f4a88afc056d8e6523ae778",
+          "size_bytes": 1546
+        },
+        {
+          "rel_path": "src/components/widgets/Steps.astro",
+          "content_sha256": "6bc0b0f2a5356ee5ce7fb7d9156461a04817412e44ce03c4e0dfe34335b3b86d",
+          "size_bytes": 1902
+        },
+        {
+          "rel_path": "src/components/widgets/Steps2.astro",
+          "content_sha256": "2ddf7746dbd8d532ee2e997c2e420bdd0feec2281fb436addf91560527448d99",
+          "size_bytes": 2720
+        },
+        {
+          "rel_path": "src/components/widgets/Testimonials.astro",
+          "content_sha256": "fdefb4cf95dc81ff22557ed8bc9f11cb65f88ba5c403f790ad3c108c5d032f02",
+          "size_bytes": 2566
+        },
+        {
+          "rel_path": "src/config.yaml",
+          "content_sha256": "e29e8df69bce1f74b1218c4fedb0f99e7bc97373c8cb5fb9643360d348232efa",
+          "size_bytes": 2659
+        },
+        {
+          "rel_path": "src/content/config.ts",
+          "content_sha256": "c977be0182921e575372839cb7a4d91c3e463c76c942bd3e465cdf43d88c9e02",
+          "size_bytes": 1612
+        },
+        {
+          "rel_path": "src/content/post/astrowind-template-in-depth.mdx",
+          "content_sha256": "44ca420b5e94e39e4d79c5f84e57be7c8832c5cd70564727d33aaf4c01460afd",
+          "size_bytes": 8288
+        },
+        {
+          "rel_path": "src/content/post/get-started-website-with-astro-tailwind-css.md",
+          "content_sha256": "30a28854aa8ca50f89e63b95f816780f1f0a26775ebb7a9ef533a4d4d7c2bc9f",
+          "size_bytes": 9441
+        },
+        {
+          "rel_path": "src/content/post/how-to-customize-astrowind-to-your-brand.md",
+          "content_sha256": "cc8defffa1c407354881484251dca1d9a8a801614e9910740d51a59a8704c3b2",
+          "size_bytes": 12082
+        },
+        {
+          "rel_path": "src/content/post/landing.md",
+          "content_sha256": "c158bb29c4a1da44c65102fa7cd6d3b45ab888d558b5239d67db9202c331cfdb",
+          "size_bytes": 10310
+        },
+        {
+          "rel_path": "src/content/post/markdown-elements-demo-post.mdx",
+          "content_sha256": "b75969550ecd7e7e6075c19b3f235e058eb1468ffce4551de1a48301fbb48d57",
+          "size_bytes": 13944
+        },
+        {
+          "rel_path": "src/content/post/useful-resources-to-create-websites.md",
+          "content_sha256": "b4cc36cb56484b2d6a74d0fa2ba7150a0e84e814d72a6eaf66f5b3776f2a351a",
+          "size_bytes": 17591
+        },
+        {
+          "rel_path": "src/env.d.ts",
+          "content_sha256": "551640686561d12f7ea71ed8936c4583bf477aaf00daaa521f98f909788c1d84",
+          "size_bytes": 193
+        },
+        {
+          "rel_path": "src/layouts/LandingLayout.astro",
+          "content_sha256": "9828476b3ff0283631d997b59293840baa809c8cb5de26b852534f6ea9e323a5",
+          "size_bytes": 793
+        },
+        {
+          "rel_path": "src/layouts/Layout.astro",
+          "content_sha256": "bd6574863c2faddadeadcdac3c4669d50ce36c53fee6aa498d4d32fb560f10f7",
+          "size_bytes": 1480
+        },
+        {
+          "rel_path": "src/layouts/MarkdownLayout.astro",
+          "content_sha256": "c7e8a8dc0eb7df74c183ad5b43e71e65409bb0c15bbb14a68bb3686210e696d3",
+          "size_bytes": 873
+        },
+        {
+          "rel_path": "src/layouts/PageLayout.astro",
+          "content_sha256": "6e7172fa8909efc05d04187f6464c42104c53d5eba6537b6e43de9df7b273f1a",
+          "size_bytes": 723
+        },
+        {
+          "rel_path": "src/navigation.js",
+          "content_sha256": "e71c7428f015ef55f5cdc5950056fd260c0f4eaa2e625edb294b66b008b2793b",
+          "size_bytes": 2191
+        },
+        {
+          "rel_path": "src/pages/404.astro",
+          "content_sha256": "bc1c62c3247fdaf03cc68bead3140f25bef1f4d9d03d80a70d65ec605e4145cf",
+          "size_bytes": 900
+        },
+        {
+          "rel_path": "src/pages/[...blog]/[...page].astro",
+          "content_sha256": "7c0a8134af149fb7c31d52add74db65585e40ac3ce5e16244a0f028f1d7386df",
+          "size_bytes": 1656
+        },
+        {
+          "rel_path": "src/pages/[...blog]/[category]/[...page].astro",
+          "content_sha256": "bff021626c9acf8b0c47595a40a079f60289e804d46e3a3e3447dbdbd870f0b4",
+          "size_bytes": 1258
+        },
+        {
+          "rel_path": "src/pages/[...blog]/[tag]/[...page].astro",
+          "content_sha256": "51d93bc47a63100d086f58097e19dc945e692eadb9c9dee397bb5a2c92a4b74d",
+          "size_bytes": 1151
+        },
+        {
+          "rel_path": "src/pages/[...blog]/index.astro",
+          "content_sha256": "20e65f39fe2fe5a6f3ca271a9dcbfc2c3d004eca0f13a01019aea8ac0af996ec",
+          "size_bytes": 1544
+        },
+        {
+          "rel_path": "src/pages/about.astro",
+          "content_sha256": "ddd436aab72389123120b16977bf960c00d3de440775ad47e4b08a3dffe207a0",
+          "size_bytes": 1078
+        },
+        {
+          "rel_path": "src/pages/careers.astro",
+          "content_sha256": "e6c22201fed06edf631c003f6f905a0f9ca44efd026cc310a6074d3e3ac0e88e",
+          "size_bytes": 1502
+        },
+        {
+          "rel_path": "src/pages/contact.astro",
+          "content_sha256": "ce698e7fe45b0ee22a6cf0eceb6984e09b4c73d5ee3af384fe3b5fa8493b4442",
+          "size_bytes": 1249
+        },
+        {
+          "rel_path": "src/pages/index.astro",
+          "content_sha256": "be4d24ea48a577c1ccc2a931ac2654318fc1ac764aa1c7958d55d169d2bf4718",
+          "size_bytes": 8552
+        },
+        {
+          "rel_path": "src/pages/privacy.md",
+          "content_sha256": "f6a9fb6cc577d6d0fea8af83c5aabec5c15128b966510738363d6e7882d46d7a",
+          "size_bytes": 14900
+        },
+        {
+          "rel_path": "src/pages/rss.xml.ts",
+          "content_sha256": "c9cf7cff534b7e3b519930b4335aaec0aca9c57530cba11fee2bfe23a515f847",
+          "size_bytes": 876
+        },
+        {
+          "rel_path": "src/pages/services.astro",
+          "content_sha256": "8854bcfcb479bd13d93455e1887f566a398da944dd9c285ad5635a788297627c",
+          "size_bytes": 9207
+        },
+        {
+          "rel_path": "src/pages/terms.md",
+          "content_sha256": "43cc8cb0b4b60f6dbf3e31852428a03d3c565361a60168bf2b888f7909694739",
+          "size_bytes": 10144
+        },
+        {
+          "rel_path": "src/types.d.ts",
+          "content_sha256": "b8c16ba6e5af27c2884202eaa0898c2a1e8f60007cc1c1f8f3b2d75a16a44f74",
+          "size_bytes": 5344
+        },
+        {
+          "rel_path": "src/utils/blog.ts",
+          "content_sha256": "9c92f56a13ac903c31bd6c811d4e4d29e643fd3416e26650c3065e6bff70301d",
+          "size_bytes": 6546
+        },
+        {
+          "rel_path": "src/utils/config.ts",
+          "content_sha256": "1c17ffdeb45df728e6ff48fe25ab21219b3fbef743b466c0b957f134a068b054",
+          "size_bytes": 3840
+        },
+        {
+          "rel_path": "src/utils/directories.ts",
+          "content_sha256": "75b49809612f83e6fb160ae75be0f27f3bb191f7876dc08ca7cac76e4d64cb9c",
+          "size_bytes": 508
+        },
+        {
+          "rel_path": "src/utils/frontmatter.mjs",
+          "content_sha256": "653754f06424f9b7de2c08c6c6462d883490c25a3ba9b6f2d13c455dcbe7a152",
+          "size_bytes": 880
+        },
+        {
+          "rel_path": "src/utils/images-optimization.ts",
+          "content_sha256": "4d5baab83c729ccc62876526299cc38afe8ef2c0d55701beb3de24906cd6654e",
+          "size_bytes": 9278
+        },
+        {
+          "rel_path": "src/utils/images.ts",
+          "content_sha256": "a632cf09351ccdee557499bc029c66e19ab7fa7e0d7b205301d10c0765405a10",
+          "size_bytes": 2711
+        },
+        {
+          "rel_path": "src/utils/permalinks.ts",
+          "content_sha256": "7a2b25d47bd4d598b75803395567cd2cc00df81835f542db4f8b7593a011262f",
+          "size_bytes": 2117
+        },
+        {
+          "rel_path": "src/utils/tasks.mjs",
+          "content_sha256": "c464752975683021d174fe6c482a6fe7eb66079937e9cec01036c27d38b1179b",
+          "size_bytes": 1725
+        },
+        {
+          "rel_path": "src/utils/utils.ts",
+          "content_sha256": "e1d31b7412c284b903c86d6230520605214ff588c58aa4e7aa6198d1e1d53ad4",
+          "size_bytes": 1637
+        },
+        {
+          "rel_path": "tailwind.config.cjs",
+          "content_sha256": "40d8a15c51ad511c85422fe86dd20895741e157cd0bfaa4a9d404f57b1d9009e",
+          "size_bytes": 767
+        },
+        {
+          "rel_path": "vercel.json",
+          "content_sha256": "ec7b92cd105d750870a708a6ef6d381aadc467f8a57925356bc221bce3c306a1",
+          "size_bytes": 252
+        }
+      ],
+      "source_file_count": 115,
+      "public_routes": [
+        "/",
+        "/about",
+        "/services",
+        "/contact",
+        "/careers",
+        "/privacy",
+        "/terms"
+      ],
+      "corpus_root_hash": "d3aa5f8d58a155c1877f7d5edb403c53e1fdd6f6873e4cab19ff75f631253781"
+    }
+  },
+  "standalone_top_level": [
+    {
+      "name": "2024april_experiment-main.zip",
+      "kind": "file",
+      "content_sha256": "c5309779015f2f3e9f49d3c19848a628724653f2b4ff1d31b00ef5faca3ff0ac"
+    },
+    {
+      "name": "Covalence Ownership Stakeholder CoTable for the Covalence Project.pdf",
+      "kind": "file",
+      "content_sha256": "fb5531cc42631b0b7112366b33cd8621e06321327fc6acb49213abb48cf6de00"
+    },
+    {
+      "name": "covalence-prizes",
+      "kind": "dir",
+      "content_sha256": null
+    },
+    {
+      "name": "covalence-prizes-fhevm-main.zip",
+      "kind": "file",
+      "content_sha256": "f4463618b77c477a771c3f86db0d86c15fed046f7705456a267d2f150a87bb46"
+    },
+    {
+      "name": "covalence.info",
+      "kind": "dir",
+      "content_sha256": null
+    },
+    {
+      "name": "covalence_logo.xcf",
+      "kind": "file",
+      "content_sha256": "b28a10543322a28d1e28d7a83d74869549559c1eaafe415e3364144f7d5ee1d2"
+    },
+    {
+      "name": "fheauction-main.zip",
+      "kind": "file",
+      "content_sha256": "672dce1e73bb13d36970cdf46c90adf454aed9922d47c8d52da97384f0670f54"
+    }
+  ]
+}

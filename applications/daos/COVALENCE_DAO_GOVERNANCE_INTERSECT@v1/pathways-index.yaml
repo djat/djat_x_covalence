@@ -1,0 +1,11 @@
+package: COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- DAO.Proposal.Draft@v1
+- DAO.Vote.Token@v1
+- DAO.Vote.CoTable@v1
+- DAO.Intersect.Risk@v1
+- DAO.Tally.Compose@v1
+- DAO.Execute.Queue@v1
+compose_external:
+- Editorial.Commons.PromoteToCanon@v1

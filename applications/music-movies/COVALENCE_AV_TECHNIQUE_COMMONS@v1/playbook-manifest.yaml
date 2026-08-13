@@ -1,0 +1,53 @@
+manifest_version: '1.0'
+playbook_id: COVALENCE_AV_TECHNIQUE_COMMONS@v1
+display_name: COVALENCE_AV_TECHNIQUE_COMMONS@v1
+user_type: Editor / technique author
+category: music-movies
+conformance_target: S
+thesis: Editorial technique commons become a Covalence stakeholder class; music split
+  sheets are a variation.
+mechanism_slugs:
+- token-curated-registry
+- peer-review
+- impact-certificate
+- quadratic-attention-payments
+- soulbound-token
+compose_recipe: frankenbits-canon-plus-influence
+sdg_nodes:
+- collaborative_ownership
+- ccdp_protocol
+- novella_media_bridge
+- appreciation_peer_review
+stacks:
+- name: node-sqlite-technique-ledger
+  note: Node + SQLite technique ledger + OTIO markers
+- name: ember-studio-cvm
+  note: Ember Studio attested commons builds
+- name: python-oracle-csv
+  note: FastAPI + streaming/oracle CSV for music activity tranche
+experimental_stack:
+  name: ptp-technique-recipes-openreel
+  note: PTP selective import of technique_recipes; OpenReel MIT without Novella binaries
+chapters:
+- id: home
+  title: Home
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Home@v1
+- id: workbench
+  title: Workbench
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Workbench@v1
+- id: mechanisms
+  title: Mechanisms
+  mode: NORMATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Mechanisms@v1
+  - Covalence.Mechanism.Search@v1
+  - Covalence.Mechanism.Compose@v1
+- id: runs
+  title: Run viewer
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.RunViewer@v1

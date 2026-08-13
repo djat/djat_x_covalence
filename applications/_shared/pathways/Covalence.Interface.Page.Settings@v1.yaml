@@ -1,0 +1,21 @@
+# pathway: Covalence.Interface.Page.Settings@v1
+# bound_agents: [session, application]
+# requires_appendix_F: [session, application]
+# narrative_anchor: chapter:4
+
+domain: Covalence
+subdomain: Interface.Page
+action: Settings
+version: 1
+display_name: "Settings"
+description: |
+  Identity, substrate choice, export, logout.
+autonomy_band: A2
+boundary_class: deterministic
+steps:
+  - agent_id: application
+    order: 1
+    skill: render_page
+    config:
+      route: /settings
+tags: ["covalence", "playbook"]

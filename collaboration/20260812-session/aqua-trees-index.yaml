@@ -1,0 +1,949 @@
+# AquaTree attestation index - Aqua Protocol v3.2 (aqua-js-sdk)
+# Each artifact carries a sidecar <artifact>.aqua.json: genesis (file) + did:key signature revision.
+# Local did:key only. Not TSA-witnessed. Not on-chain. Verify with aqua-js-sdk verifyAquaTree.
+aqua_protocol_version: "3.2"
+sdk: "aqua-js-sdk@3.2.1-45"
+sign_type: did_key
+signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+count: 188
+trees:
+  - artifact: applications/_shared/pathways-index.yaml
+    tree: applications/_shared/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x23c2a8569a463feebae8e4664d0259151c89d2ba025f63baf498682a9b3aea3d
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Build.Orchestration.Root@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Build.Orchestration.Root@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xfd89ae8ae7adfdf5cb97c63cb80d16e35a9ce93060641804076fd4719c01e96f
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.CoTable.Holder.View@v1.yaml
+    tree: applications/_shared/pathways/Covalence.CoTable.Holder.View@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x826aaf720fdbce61f5ab6bc5a06202d5729a7d678b0866215c9aea02b82785e1
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.CoTable.Roster.Upsert@v1.yaml
+    tree: applications/_shared/pathways/Covalence.CoTable.Roster.Upsert@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xef7277957c52c41b435f0a001033afd4e31ca8eab17b93b02497f78e94bcae16
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.CoTable.Tranche.Configure@v1.yaml
+    tree: applications/_shared/pathways/Covalence.CoTable.Tranche.Configure@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xddef42207b9f79c74b6d4540f4b7e06ad6ee719db5b44ec9a91c7d17405306a4
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.CoTable.Waterfall.Project@v1.yaml
+    tree: applications/_shared/pathways/Covalence.CoTable.Waterfall.Project@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x809ed12ec6860f3013de78123bfc7932fb1b7588dee1fa3ee398fa8d420be29f
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Identity.DidBind@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Identity.DidBind@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xb20a276b1969bfb1d01c3b495837f339bc2f824164df6f7267cebc3f207188e8
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Identity.Login@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Identity.Login@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x5c707b26b4a0208bb631061bcbb9143ea588bb10b1ee74772b5ac1fc23ec4467
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Identity.Logout@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Identity.Logout@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xe11826d35004c76c877631f733b337631990818b78cf64c391889df63ecd01db
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Identity.Register@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Identity.Register@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x9f5675edaac9801309c1a7b559f5f7c109fc0512a6b286f54d3116849de68830
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Interface.Page.Home@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Interface.Page.Home@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x4d3790ad37f571df3ed178cc8dd95afd6706b1cfc0a8a2cb42cb3f75e84cb8c2
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Interface.Page.Mechanisms@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Interface.Page.Mechanisms@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x0bb85a8e2ab9c2a77802e0c95d90c0181ac4fe9de9656e45e407d5c432585db5
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Interface.Page.Picker@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Interface.Page.Picker@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x86b2ff797768767552de2b4ec114d388fa49a10ceed4caabf424a5371bec8c4d
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Interface.Page.RunViewer@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Interface.Page.RunViewer@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x1f6722ba6ea3f151a40aee5f4931f1cb98234c622ca50e4690b722fe9ae58354
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Interface.Page.Settings@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Interface.Page.Settings@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x9b4c885673323cca12fd5fb84a986a2faf09c2947dbbbd2cec2ede258733669b
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Interface.Page.Workbench@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Interface.Page.Workbench@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x7c8f4c68a0779f2b8420d70021245b03d4ab16563cc7f205d6d3087439c64894
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Mechanism.BindPlaybook@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Mechanism.BindPlaybook@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x63d7167072b97422a55ecc96bec4903362847724006a29532d4d92736586bb2f
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Mechanism.Compose@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Mechanism.Compose@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xde9b62976b04fe466a6733038aafcab600acf7448ed316fda11d6ba7384dced4
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Mechanism.Explain@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Mechanism.Explain@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xecb6252d930fd6ca67a13f3ac77e9301324f5ebc7e392d3ab82b0e0a045e9edb
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Mechanism.Search@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Mechanism.Search@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x7b572be56f5740541a010907e1f5a7e4223de57589cf0806c085bfc014a50335
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Test.Backend.Suite@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Test.Backend.Suite@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x4350bfdf9594f6d8978e5fdc2b2471eb4213a90d7ae01ebd58bbdcb00f34ace1
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Test.Conformance.Suite@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Test.Conformance.Suite@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xb2153f9990fce7a072946d378f30db80a40a2c53e89d02851273f9c14c4b0439
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/_shared/pathways/Covalence.Test.Frontend.Suite@v1.yaml
+    tree: applications/_shared/pathways/Covalence.Test.Frontend.Suite@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x948a42dcebc552246625c14b16b5b37f3294f7019754bfcaa06e2c3fc9677983
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways-index.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xa3ac34a02f7e5754ebe1d54ee20a783b3a19c8257cdbac532748696391ad7375
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.Align.Tranches@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.Align.Tranches@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x028e2422db83bb31f7f0d1cb83a90e0e00229296e5a6434939d02a7a220afd68
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.JV.Create@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.JV.Create@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x4660952aa77b57ef37dd5d2a6e539b560c7b48fa5b6287a6198cfe9cb48de9d3
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.Party.Pin@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.Party.Pin@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x0a277a33d8aaad3c43a5acf12b9dd0141b2dd0ded90a3d8217377e85eb9e486a
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.Risk.EntityIntersect@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.Risk.EntityIntersect@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x4780b6b651faf76ba26833ea81ffce7a8747c11d8190e408a1867ec4a0ee455e
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.Roster.SealSubmit@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1/pathways/CapTable.Roster.SealSubmit@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x38451c4d37e42737b1915e30b7b1f3383d2aeb79bc70bfe99ecfc1ed1158683a
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways-index.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x615bf65b911e97e48fac1a36a8cfffbf34231aa3d42d48502432d8fe6492c91e
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.FHE.Dilution@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.FHE.Dilution@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xe8a3f1482aaab8e2a527e63a67fa77e9d0c280bfbfd1aa9f67df136d04754a9d
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.Grant.Import@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.Grant.Import@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xa0a5c459586d51bac57e5c997a7a204636f3affbb47f724fefcb33cb4375dd7a
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.Holder.SealQuery@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.Holder.SealQuery@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x3ef244c42bf4b2f0e33fe89e846018e2b7f4a306b8ca87f19f03b3bc8270eb89
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.Privacy.AssertDerived@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.Privacy.AssertDerived@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x94c26a90e65f9ca7ba2ceff04fa42be8783cf2bb7f1a52741e9c5585e68c781c
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.WhatIf.Round@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1/pathways/CapTable.WhatIf.Round@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xc4f047e40f82caa0ecb6ba9102e4cde84aca4337dcb50d548d047b588a30cc0c
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways-index.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x985cd9686729d39c8102ad8752d8baaa36a7c3a894477c2f56fc8772f364c37b
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.CCDP.AdvisorIP@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.CCDP.AdvisorIP@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xf7040375f2f709ed4c77002d4e027d68e8250d3f0000c7be1d3bf36c49c93103
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Export.CounselPack@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Export.CounselPack@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xf9ddf51e1a7bc899daa55bc12aae54835f85a0ee6457efca7e04fa29e1171107
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Instrument.ConvertSAFE@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Instrument.ConvertSAFE@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xb398310c916e632b177ddbc83beaaaf49c104173a68ba00f488e717796a7b590
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Pool.Refresh@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Pool.Refresh@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x0d0a8acca222ddc74be29b4ddfc85a274de1c59f91559e4b7e385c160e5d1a1e
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Round.Configure@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Round.Configure@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x523a01d12a7ba8ac02136498f07b12a03446253334e13d9344a333a33e103579
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Waterfall.PricedRound@v1.yaml
+    tree: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1/pathways/CapTable.Waterfall.PricedRound@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x2fefabaf967f52209f3c184e098155d73a540910a0732def7a686504769b8dfd
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways-index.yaml
+    tree: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xbc2d5f30dbf1e43f3bb2f366f113f2f6bab6bf412a86d307d9c48218fa28eeb0
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.FHE.Aggregate@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.FHE.Aggregate@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x2e8c673d2d53a124de8e95bd7db1c6fb69653c06aa4b297cc57d095707c9d6f1
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.Issue.Preview@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.Issue.Preview@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x57550e827c6a7ee21c714926c8ffae42fa2ae1bddc34a24153b2019e09bd0bc2
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.Role.Baseline@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.Role.Baseline@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x367565c8608856ccb9caa1f8af044866763312fc32b6288e5c8a27cbadaba107
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.Token.Claim@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.Token.Claim@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xddd9c3076dab440616eb4c701e5558fbe064a229d31fcac2254ea974f68a77d9
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.Worklog.Submit@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1/pathways/DAO.Worklog.Submit@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x51775a9bf33682b62035d10a68a39b637addc65db645238eedeeeb00e20c544d
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways-index.yaml
+    tree: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xae2bb3afb526065a89cd0adcd2535a56ec1b98b0a503143ab4183dd00cb77410
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Execute.Queue@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Execute.Queue@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xd3039106f6d3ff4ada09eb164d81192027d13c2879821f393476a6affa6a321e
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Intersect.Risk@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Intersect.Risk@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xba2bf57d0a82165313bf15efa5149ce458016b239759bfb5a006fc218b7760c1
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Proposal.Draft@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Proposal.Draft@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x55a8cd52093b474bf351137d7d4ac540bf83f989948f4c5e185cb79693bcff37
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Tally.Compose@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Tally.Compose@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xae0a1a97039fc524729bbd423259c94d08e207f683aa17128e2e4c374d02182a
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Vote.CoTable@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Vote.CoTable@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x95e71772f1f7d4a52374b918b299a6d8d43116c6701b9fa188dacb61aef6849b
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Vote.Token@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1/pathways/DAO.Vote.Token@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x7648322cc88e1108394e2695f49866a879e6dbd8c8f3003094e5384ea752be04
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways-index.yaml
+    tree: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xdf01a23e8f47899d83adda298a055098109775661b7bce3c1a89ae5dc4f682ca
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Module.Risk@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Module.Risk@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x05e3506061193be69538e88c4254baa74a18a307dd3153659eff5870e5947926
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Pause.Guardian@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Pause.Guardian@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x9675bb6c8a9472a3fee8a071ddc24fad5e16b1be563da77cfcdda6b07ab88dfd
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Policy.Issuance@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Policy.Issuance@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xcd5411c09d7b384716da076b89105a03becc542723b453bafe003d6d1d089a27
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Report.Transparency@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Report.Transparency@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x67ea6e740e689d3402d34c34e20cc042b10ed2c5dca48ce0358dda57977c55fd
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Treasury.Disburse@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Treasury.Disburse@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x248603056c1a9568dcd669f4c07105dde79b12f7d09a028ad270fe7a48dbca89
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Vest.Schedule@v1.yaml
+    tree: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1/pathways/DAO.Vest.Schedule@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x29565d841dac9266b96f56cdff446ce50f20df5a558e8418febcbf59c9120392
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways-index.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x32511afc65e6d0bb8da412ff1a59a002444701c3aa415c374e4e89f05c969fc2
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.Carry.Waterfall@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.Carry.Waterfall@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xf2f6bcacdd83fe18a59f313dbff3a9eac92dd4a7aab9bf77b7d23fe484923d46
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.Close.Commitments@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.Close.Commitments@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x589f8f8d32ff44f1d9f810160c66389c21c238b9c37212caa12b16c3911da57b
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.Fee.Management@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.Fee.Management@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x6d63f4170e28a39f0c2f7f3d97ba0d52f9c48950e65c3077eb8f3288e02c5495
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.Index.Overlay@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.Index.Overlay@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xaf0d6c0d61766745522daf9e3de2f9baddf8bef616863817af582dab7b3ab57f
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.NAV.Compute@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.NAV.Compute@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x789fa14be0057370f607067866d9f3634384f99ced75086cf0b625c4e6d8a936
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.SPV.Stack@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1/pathways/Fund.SPV.Stack@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xe8426df813e350fe901ad42dec64bb0595db3e074697d81e5c095ac06b453ffd
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways-index.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xef067742a9575dc643f9a1eab4b44e8377daaa4884b86646e57a07b60e9b72a5
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.Call.Ack@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.Call.Ack@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xf40fcacc323697ca6efbe5da326fef673d48e9a44c1bc3b11999e689d22370fd
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.Fee.Check@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.Fee.Check@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xa61166396030569f59b18b6b8cf1f5178412e6b8b3a22e8f50e735785c64b02d
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.LP.SealPosition@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.LP.SealPosition@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x611c25915ecf845b558458c18db4c5f01627715196f08688a131cad73008ca16
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.NAV.Verify@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.NAV.Verify@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x81600caf9a6b9592daa776700ce1027263bfd2ed37410d1b5ffcd90480fd88a2
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.Statement.Serve@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1/pathways/Fund.Statement.Serve@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x42171f6913aa9e431225ac732bc712746312080a5f91eb16bc32fd9e1b751bf3
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways-index.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x1c9d9866ce425c855610da911039b0e5faabda4df5271f8f4bf7c7a39193b819
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Convert.OnExit@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Convert.OnExit@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x51c0562f9a8516951307951477a8885a19dd209d3f68588762646442345f1575
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Credit.Limit@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Credit.Limit@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xf66702e96739ed58445b6ecb21df0968916ea1c8ee22882d6ee5899b95bb19bd
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Credit.Open@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Credit.Open@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xbc94cab6af58c163d7fb92b5243debda41b276181225c1fbbac076a55b62bde8
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Index.Join@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Index.Join@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x7a72406499f5e39f07e922f15c0e347237512a8c7947f0a70ef25279b479a183
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Net.Settle@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Net.Settle@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x1236bcc14eb854cfee5d62b8f0fc83f2208e0b3273b492440313100d148a785b
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Risk.Reflective@v1.yaml
+    tree: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1/pathways/Fund.Risk.Reflective@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xa28d6f773ba7bf9cd45110c8cee4d0e42998eb4e0503298def646b2aae608167
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways-index.yaml
+    tree: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x0597693eedfec7d6df465c28e3ddbffb44265249bda0724a95cc507710e479ca
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Bundle.ExtendMedia@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Bundle.ExtendMedia@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x2ce271cc1febf711454a95842193c6493dece7c438ffb8a1ccfac410cbecc83e
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Ceremony.CommitTerms@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Ceremony.CommitTerms@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x3a75b076f6a3146f6adb56673c2d2835998d33a6db246287862637239fc270c4
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.FHE.RateAggregate@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.FHE.RateAggregate@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xdbf0297d1f1afd4a61f7ac7945df42affebb7ea25d1dd432f4374ac17c1031b5
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Otio.InventoryClosure@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Otio.InventoryClosure@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xd7626d0ca147f0c28b8f65a8bb2ae9e32f4cd7c6f064cda9521f05557e755f18
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Partner.ArtCraftRoute@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Partner.ArtCraftRoute@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x9b05bbc2e05aff35aec68226fbed5d36dda9dfafb301ff1212b58feb77773bcf
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Partner.MediabunnyBind@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Partner.MediabunnyBind@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x132829f9ca93059889201a1a769565cbee22521004b51f5cc21d08a031bfea8b
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.RateCard.Seal@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.RateCard.Seal@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x114fe680d0ac1d90404e4debf2d4607b107582f4feac893ade7815e72f942147
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Territory.Define@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1/pathways/AV.Territory.Define@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x5dacc3f50ddde903f0c50577673ad4a8ff9a430e1bae07a9c6f179a195de7d5f
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways-index.yaml
+    tree: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x1423f56c879898d29f66873570d9e3b15814172f4e0b84f93e8150d8e1fa749d
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Lockbox.CommitDigest@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Lockbox.CommitDigest@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x24ff4f1fc8adc2f63398c8433e7b6e8078ab65b543d5ed8185364b0642988ffc
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Otio.IngestMarkers@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Otio.IngestMarkers@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x517260daf1738181d2039566c80067676656510cbddcf431ba3bf21a528ff0a5
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Residual.Guild@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Residual.Guild@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x719e3718d3113c923bd8f9d3899823d77082c141c360d7e4e13623ce65acff57
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Role.Baseline@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Role.Baseline@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x7de0bebe468c7638814c8182fb4d8299b2f084c1db4d9dadf66ff2291d95acb0
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Studio.SessionBind@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Studio.SessionBind@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x555bae3af546b16c358a1fea663ba2924e7cb973a8fac82db0b80aa9051b1b65
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Waterfall.Project@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1/pathways/AV.Waterfall.Project@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x32a6c49dfef2655001a9a09783903e73b72f25ab586ebee1e3f1313482c01ebb
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways-index.yaml
+    tree: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x6ed9829efded475e2f664b90700920609c616ede1e0a1125ac538def31cb23bd
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Audience.Fingerprint@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Audience.Fingerprint@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x20071e1e4f5e408c2de2306bac3df9c0798a775f0e29616621ea38b450c66ceb
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.CCDP.TechniqueSurprise@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.CCDP.TechniqueSurprise@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x3af3f39ab3f712e7093f1260cf9416e9b3530a7f100e1c2edd1e12230034ec18
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Commons.Promote@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Commons.Promote@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x7b3860cc4e047fc3c4e4e683c8f1bba4103d1806f183bcd54445bceb8ee8727a
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Consent.ExportTier@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Consent.ExportTier@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xd851eb14f838d33054b3183bdb8a4bb9fcf28bf21619e4fd30db8b7fedd67690
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Payout.Project@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Payout.Project@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x4b77dfa788c8c6b411e9088b648bf1d28cf3ebf7377965fa8ca01531b9d15332
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Split.Sheet@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Split.Sheet@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xfb9c38c593726d503055db5411feadff721bbdd3d4f40493686e04bdb88941d1
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Technique.ComposeMeta@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Technique.ComposeMeta@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x9b601f75a5eed6c5114c7f34afb6ab45650edd45628c9211e0e0b645c24e93ef
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Technique.Register@v1.yaml
+    tree: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1/pathways/AV.Technique.Register@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x5cfff170aced8f599e87a28030c0d44894449475d276de223c69aabe73e6df5c
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways-index.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x3960eb5bb985c5da7c3e41be17781c9f2cdbf3921d6434872948d316c61f1695
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Auction.FHE@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Auction.FHE@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x115aea308aa5a95a42b6034305f88ecfc0b24479677a8c0031a5605f52675af8
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Bid.Seal@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Bid.Seal@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x11d7ab262dc137a6746ce1797b3fbdf14f31a5d227d5db69746b904a804a49f0
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Eligibility.Prove@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Eligibility.Prove@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xedb3cd09cb71eb95d880cc20ecfcb79571605dba064804d9c2d115e6c07a262f
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.License.Grant@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.License.Grant@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xdeff54f0dabb4dcf2c31188934ea5ecd757977bc05a2e8d4948846bd1393d24f
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Lot.List@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Lot.List@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x9a767a5921c38f1524f97f7837e82a4ba61e480c4a68319a86ba5e57617673a9
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Use.Attest@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1/pathways/Data.Use.Attest@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x44cea7ea61ac1dd64478f577f87a118e02f626434443549337d5d6a0f62efd93
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways-index.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x0d232fdb5d3870234a04cab9345a20d4a24d9178f9819f1499f382852ee3a0d4
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.CCDP.Retroactive@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.CCDP.Retroactive@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xba01c48e25629f7e5d0c8642ece32e07d969e7a4d8e43f17d601c606378b5544
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Card.Publish@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Card.Publish@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x7e16254870b267b258bd8bfd7f5a81e470ee85fdf47792711963cc0d8841d9b5
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Consent.Aggregate@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Consent.Aggregate@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x130d04420151b5eb686a684296d5b18734eab02a897deb27eba58c3f3ec5eb5b
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Downstream.Attest@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Downstream.Attest@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xd8c37ca7fb1253530b6bacdb6851afa5848ec1e4eea2f01878ed5a046b482732
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.License.Offer@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.License.Offer@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x96cd91c30b76437904cb01afbca3368899ae2a13a796c675d73e25a6838fcada
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Provenance.Anchor@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Provenance.Anchor@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xf16dc1c0d9f500a3aaff35757529a8c24c5ba65244b15309e573c3a29ca6613d
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Royalty.Project@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1/pathways/Data.Royalty.Project@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xdf21834e19176b7fa9a040c80cda0cd554eaeee2b3be7c7c00854c9110931d17
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways-index.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xad067f03a579678e7da9533641cf6fc6274065ba220897553a8486646f3275b2
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Cohort.Join@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Cohort.Join@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x4cf86a777742a5e1da27b92dcb5d5a0c001e8946f3f63a5d1afc8636f930d0e4
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Exit.Forget@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Exit.Forget@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x8e218ed6c5e2ae83660e5363b17837c84ee082d4733ddb3c38ef2e3a0c89d31f
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.FHE.Royalty@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.FHE.Royalty@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x36c2fcade6e6baa03bb3d5d7a684cd045db77380ceefc5223f5359ae8204fd25
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Privacy.Floor@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Privacy.Floor@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x71dff76df8da0b94bbd62ef9af4e356be69d2f4f9a32a013127c6d57c373264a
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Statement.Serve@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Statement.Serve@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x94fab6d9c9842de6bbaabc56239c5179a4cafe8481228ab5a2fe1af1341be4e6
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Subject.SealContribute@v1.yaml
+    tree: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1/pathways/Data.Subject.SealContribute@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x9d2d5e661778ff4ee1a1fcf288516597282e10a7499c341cd663bfec9f2a1083
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways-index.yaml
+    tree: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xca102d94751cf30ad20a9f0dd0632f629c66fa35b9fda8fd43e659bb34da5edc
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Exception.Vendor@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Exception.Vendor@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x66e4d06f1b593d3e230518e39547b302af267badb536f76b91a739d3d0718819
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Levy.Allocate@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Levy.Allocate@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xad593dcd2a8acdf275b3a224646c8fd5a6390b9baedb21afbae561bc399e6405
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Payout.Disburse@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Payout.Disburse@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x7a40cdf4dad997fe2c5cf2a6e264b508bfc5f1272190e0a7d99813b15e1959c3
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Risk.Support@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Risk.Support@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xbcbf8fad1f44739dcc488679191e2ed930245d30e11d7fbe786a588adb993504
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.SBOM.Ingest@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.SBOM.Ingest@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x5645b43819a5155c236992a336ac3ab010f6e3c49eacfd19f07fbbc3b8649062
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Usage.Derive@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1/pathways/OSS.Usage.Derive@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xa30b6a54b2fd73708657994b65902d629ac27b30b409233228233191fa3745a2
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways-index.yaml
+    tree: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xfc8a292a1a506bc9baea43a7eb0555fb8d85e3f748b81f0dfb8103eb6c276980
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Clawback.Trigger@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Clawback.Trigger@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x2ea2bf21ccf97df2395277eb92437db657063eef23b0a365a34a151c16609a4a
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Disburse.Tranche@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Disburse.Tranche@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x2a4915a2d4a7671718bd23f8e4d746f5d54b53182c2b177830d14eea75c47ac3
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Grant.RFP@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Grant.RFP@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x0e9a593656a52371e5a9112f8b41dbbaa5e1eafbe3b83e4381ccec460b59cffe
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Milestone.Attest@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Milestone.Attest@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x713f50c9da4b0035a28d901945db4ee64948f60764836549ac705da9cc829936
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Partner.AttestedBoundary@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Partner.AttestedBoundary@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xd3f2af2c0660eb2f2a378e2d2d187e68939531321632adaf0feb920b043ab73c
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Proposal.Seal@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Proposal.Seal@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x905b3672c601534c9d19e1b6e288002a7243f85955a71b5459a3bbad0a3bc367
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Review.Bayesian@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1/pathways/OSS.Review.Bayesian@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xabbc51b78d292ad9ea0bec57a81c2e3f2c47d388e362ebf0d96ace8cc392630c
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways-index.yaml
+    tree: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x5b9f47befacc01c741f7d87f522663b9d3f939cfcf4db485526ffa938364dc52
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.BusFactor.Score@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.BusFactor.Score@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x167fea36d9840e42cdb36aaa895c825f68985b9ba7a5cc7f49fa5086c478f1ec
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.Endowment.Draw@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.Endowment.Draw@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xf958fe303d8fac7ce26ec86c93cc1a75a1ff6f497b0ee3a1e9acb6b231480465
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.Patch.KLSurprise@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.Patch.KLSurprise@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xac14b944e74ea49528d6b9046c78b40d96f6d3e006009765329c4fd7f5d6f149
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.Repo.Ingest@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.Repo.Ingest@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x53409e2daf9c266e2e8766b359e872ed283e45ade56c21f0b71e5e2b6a6f5159
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.SupportRisk.Model@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.SupportRisk.Model@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x803d8f298f1e1cbbe0400d5534acf290f6483ce91ba03345098e88cb5822555b
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.Waterfall.Maintainers@v1.yaml
+    tree: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1/pathways/OSS.Waterfall.Maintainers@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x1522c3c48604ef885f8efd4ab3fdd20cfeedf243c4e7cb413b2e792e1628ecb8
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-120000/covalence-pathways/pathways/Covalence.Code.InventoryWebsite.v1.yaml
+    tree: collaboration/20260812-120000/covalence-pathways/pathways/Covalence.Code.InventoryWebsite.v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x86a463d8e6c3cdb2c3b45a7f8ba9513433f47dbecfefad68e4ab6f7e1987d749
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-120000/pathway-runs/pr_notion_crawl_20260812_174106.json
+    tree: collaboration/20260812-120000/pathway-runs/pr_notion_crawl_20260812_174106.json.aqua.json
+    revisions: 2
+    genesis_hash: 0xe7616cd7ac693202a3cb93734c31a72d976a9e42ef8de50f7078ca12ebe39f9d
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-120000/pathway-runs/pr_notion_crawl_20260812_183100.json
+    tree: collaboration/20260812-120000/pathway-runs/pr_notion_crawl_20260812_183100.json.aqua.json
+    revisions: 2
+    genesis_hash: 0x5b3dd76524e0939effe20052578625daf4057ba9c05466a464fcfabe200cbc86
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-ccdp/ccdp-pathways/pathways-index.yaml
+    tree: collaboration/20260812-ccdp/ccdp-pathways/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xea2d7f375d7d2d98f909281095864abee907435d07db272cec6da8cd3656f74c
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP.Baseline@v1.yaml
+    tree: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP.Baseline@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x418c30a5f7a1f08f6c0f983205ac119da25f617bfbd9fc08ba6b7675aef85b5b
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP.BayesianAdjust@v1.yaml
+    tree: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP.BayesianAdjust@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xbe51da49ec18e412642b09793747cac4348aed21e1ada19922377c284f393ae9
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP.BenchmarkTransition@v1.yaml
+    tree: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP.BenchmarkTransition@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xf3332719433776edda3af73279d36ac18a6b739f02a1a960fab673b82f787214
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP.KLSurprise@v1.yaml
+    tree: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP.KLSurprise@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x358137739b02dac1de8969cbfde9b924fbde6c6b8d9409bbb7c92f81b835538b
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP@v1.yaml
+    tree: collaboration/20260812-ccdp/ccdp-pathways/pathways/Covalence.Valuation.CCDP@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x9ac7370ce3f4f051ccf7985663ff4de9c9bcf666fe3e113c34e246913be73286
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathway-runs/pr_aquafy_session_20260812_224500.json
+    tree: collaboration/20260812-session/pathway-runs/pr_aquafy_session_20260812_224500.json.aqua.json
+    revisions: 2
+    genesis_hash: 0x4f1c0b0b29de018d40fabdf52328e5e5977c4b8ff40b820d0fd6a04dd71bc08c
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathway-runs/pr_brief_and_copy_20260812_210400.json
+    tree: collaboration/20260812-session/pathway-runs/pr_brief_and_copy_20260812_210400.json.aqua.json
+    revisions: 2
+    genesis_hash: 0xeb163f03ecfef013bc29729bde5b8e11ea9a4e9461d71285fb241a75ae17250f
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathway-runs/pr_census_pathways_20260812_224500.json
+    tree: collaboration/20260812-session/pathway-runs/pr_census_pathways_20260812_224500.json.aqua.json
+    revisions: 2
+    genesis_hash: 0xd3d86167d9788c7a67ab1654f47fe5ec69715bc6f630e56aa943f98578cfbfa7
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathway-runs/pr_consolidate_nav_20260812_220700.json
+    tree: collaboration/20260812-session/pathway-runs/pr_consolidate_nav_20260812_220700.json.aqua.json
+    revisions: 2
+    genesis_hash: 0x58aa16c9edb812766901ee868d64987143e84113e11c32b5861f2c8dcc7a639b
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathway-runs/pr_credit_authors_20260812_221300.json
+    tree: collaboration/20260812-session/pathway-runs/pr_credit_authors_20260812_221300.json.aqua.json
+    revisions: 2
+    genesis_hash: 0x3374b9d9e973db86d2638c559b98f37c603a163bbb7ac902d08dd1426da89cd8
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathway-runs/pr_fabric_context_20260812_222500.json
+    tree: collaboration/20260812-session/pathway-runs/pr_fabric_context_20260812_222500.json.aqua.json
+    revisions: 2
+    genesis_hash: 0x153f783b7acc7f8ffaa14b6640264bbd3aa49c726aa6b781f8451da07e37fa17
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathway-runs/pr_frame_pathways_20260812_211600.json
+    tree: collaboration/20260812-session/pathway-runs/pr_frame_pathways_20260812_211600.json.aqua.json
+    revisions: 2
+    genesis_hash: 0xb619f8fa4ec26c395180577618eadeb84ab73df8eff951f3ddefdb3a5717a249
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathway-runs/pr_gate_and_deploy_20260812_223100.json
+    tree: collaboration/20260812-session/pathway-runs/pr_gate_and_deploy_20260812_223100.json.aqua.json
+    revisions: 2
+    genesis_hash: 0x71f37ceef65744f826c5686f3f8ad23590375e74e89a18e615d13e4a4baf1fa8
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathway-runs/pr_gsai_invite_20260812_213600.json
+    tree: collaboration/20260812-session/pathway-runs/pr_gsai_invite_20260812_213600.json.aqua.json
+    revisions: 2
+    genesis_hash: 0x2235ef8efd63dd6fc5b717fda8acb8137b442f5a7c2e6e65dfdedce30bdb6c0c
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathway-runs/pr_incident_fabric_20260812_212800.json
+    tree: collaboration/20260812-session/pathway-runs/pr_incident_fabric_20260812_212800.json.aqua.json
+    revisions: 2
+    genesis_hash: 0x08fb9bdbd3cd4f8f41b32815631fcffb8d15f9e8008e50c27af4aeab17c8d3eb
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathway-runs/pr_prizes_flow_20260812_221900.json
+    tree: collaboration/20260812-session/pathway-runs/pr_prizes_flow_20260812_221900.json.aqua.json
+    revisions: 2
+    genesis_hash: 0x7d552add3d59f6dfbc84b74a5c29b3708468fefb8d6519048e266c5ebc979993
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathway-runs/pr_push_private_org_20260812_224500.json
+    tree: collaboration/20260812-session/pathway-runs/pr_push_private_org_20260812_224500.json.aqua.json
+    revisions: 2
+    genesis_hash: 0x48555a8c3756384bd36bc5558669fb8b298c8d808c2bcc8bb22d57ac76880e97
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathway-runs/pr_session_20260812_210400.json
+    tree: collaboration/20260812-session/pathway-runs/pr_session_20260812_210400.json.aqua.json
+    revisions: 2
+    genesis_hash: 0x6858abf01fad21ec33b22180ff2b97e59e78feb30dfe535ffe25d0a20b06f1f2
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/pathways-census.yaml
+    tree: collaboration/20260812-session/pathways-census.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x7cd71a01a29da035da6ecbe327664b8d97bacc004fc8ee6c8b6e3c2b5f3852ab
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways-index.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways-index.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xf6d3b0694d46e53dc22ef9ba1f45a4fc63b8f6a97ced0439f583177148d2728f
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways/Covalence.Attestation.AquafySession@v1.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways/Covalence.Attestation.AquafySession@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x7801341496d2192a630ebb0c9073154d3b389ad5dba7b945ab127e8241ca0b5e
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways/Covalence.Catalog.CensusPathways@v1.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways/Covalence.Catalog.CensusPathways@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x805245b7db7f199cf08f1dbb1707cdb275cd8f91c7212dec52b23dc0ae518b76
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways/Covalence.GSAI.InviteCooperativeTraining@v1.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways/Covalence.GSAI.InviteCooperativeTraining@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x01ac60afe0eb080a00a75e77c40e91805cf788019c34ad93cb1d6752594b6d11
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways/Covalence.Incident.CrossAnchorFabric@v1.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways/Covalence.Incident.CrossAnchorFabric@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xf1ded47b3633446d3035b7eacc7cfaf5dc47197dee53b30b6f24b49fbf265681
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.BriefAndCopy@v1.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.BriefAndCopy@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xeb757a385eaaa585337c9f065286da567bd4525522683bd613bfa71cc34d25e9
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.ConsolidateNav@v1.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.ConsolidateNav@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x8a61c0d45d96eda0e64420df8bf2cc078d95a45b8d6e3fc13a52a5d6d2969173
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.CreditAuthors@v1.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.CreditAuthors@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xb8b502ce041007b8e5df2cff7d0262d980d233aa94b5bf3c3e21a57c983887b7
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.FabricContext@v1.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.FabricContext@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x703d530c10b6e3b206d47b3c6083decc02483ed31be515719acceca6a2dcfe5f
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.FramePathways@v1.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.FramePathways@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xae398746bd7adc238774787e33ddfb4df9d9c0fe4ab48aa4a806dd277b3b5400
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.GateAndDeploy@v1.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.GateAndDeploy@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0xd8ea5c4cd8ea5a79ff190ebe546db3fe852447faaa588e2ecdfca1f320e38829
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.PrizesFlow@v1.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways/Covalence.Portal.PrizesFlow@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x73f6a283bf554988fdab87d5b7102ae3d7b8635e2f3f4e651e975ae6f4dfd155
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways/Covalence.Release.PushPrivateOrg@v1.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways/Covalence.Release.PushPrivateOrg@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x64086eb5c9eccf03cdde8fac2360cddf177296aeaad1d1ee4def39eb7c8af15c
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"
+  - artifact: collaboration/20260812-session/session-pathways/pathways/Covalence.Session.DevelopPortal@v1.yaml
+    tree: collaboration/20260812-session/session-pathways/pathways/Covalence.Session.DevelopPortal@v1.yaml.aqua.json
+    revisions: 2
+    genesis_hash: 0x3c8b478623958b881490dbb1bbe69b9ba6e37599ecd41243b1c9e07f77f88f18
+    signer_did: "did:key:z6Mkh9VPhoaV1fKBAQQ59ct3xUtumTrUeiNHUmHPMTgpivRJ"

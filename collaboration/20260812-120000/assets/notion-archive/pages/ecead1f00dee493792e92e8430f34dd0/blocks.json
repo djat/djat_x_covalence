@@ -1,0 +1,1049 @@
+{
+  "blocks": [
+    {
+      "block_id": "ecead1f0-0dee-4937-92e9-2e8430f34dd0",
+      "text": "VCG auction",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9a0818a2-2dfa-457f-b738-dbecad322f99",
+      "text": "Cooperative AI",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6bff4156-25be-497a-847c-51dc12438368",
+      "text": "AI governance",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7f9b4097-9fd7-494a-8c04-df4cb1a826a5",
+      "text": "original position / veil of ignorance",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c73fffb5-5687-4198-bbfc-7e5db494e7c4",
+      "text": "AMMs",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ecead1f0-0dee-4937-92e9-2e8430f34dd0",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ecead1f0-0dee-4937-92e9-2e8430f34dd0",
+      "text": "VCG auction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "130ec095-f22f-4b3d-b637-4cd37c4fc9ca",
+      "text": "https://en.wikipedia.org/wiki/Vickrey–Clarke–Groves_auction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1d195a52-d6ff-4b4f-96f9-bcd97194291f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "25246033-facc-43eb-8d11-c1985b774bab",
+      "text": "If collusion is likely to occur among bidders, the VCG outperforms the generalized second-price auction for both revenues produced for the seller and allocative efficiency.[5]",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 300,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "25246033-facc-43eb-8d11-c1985b774bab",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 400,
+        "y": 356,
+        "width": 673,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d5611b37-54d0-4f8d-92ad-8d8625fdcb78",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 364,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8575a029-478c-4266-ba64-643b9b547ed9",
+      "text": "Every mechanism in the VCG family is a truthful mechanism, that is, a mechanism where bidding the true valuation is a dominant strategy.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 404,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "8575a029-478c-4266-ba64-643b9b547ed9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 400,
+        "y": 460,
+        "width": 673,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "edea40dd-77d6-486f-98ce-e91b35a3c491",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0f1e029b-3fff-4646-8631-0974d2f3f5a8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 508,
+        "width": 720,
+        "height": 297.46875
+      }
+    },
+    {
+      "block_id": "34d6a3ba-2ea4-4ed6-900f-0acf47e3eb86",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 805.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ef398cf0-6cd1-4721-97ff-c2fb2e74ae04",
+      "text": "Truthful Bidding: In a VCG auction, it is a dominant strategy for each bidder to bid truthfully, meaning their bid reflects their true valuation of the item.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 845.46875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "57913be8-2f77-489f-9083-acf8f548438a",
+      "text": "maximizing total social welfare",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 909.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8402996c-8e2c-4b7b-a633-14b639b6324a",
+      "text": "a winning bidder pays the difference between the total value that the other bidders could have achieved without the winner's presence and the total value that the remaining bidders achieve with the winner's allocation set aside. This payment reflects the external cost imposed on other bidders by the winner's participation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 949.46875,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "ae9c5e44-3236-4ba1-9ac7-b8e8afa866ec",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1061.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "41aec09b-17d8-4b3d-8519-659a8f1a3c93",
+      "text": "challenges: complexity of calculating payments and the potential for high payments (depending on the externalities their bid imposes on others) are notable challenges in practical implementations.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1101.46875,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "d30ad19d-a24d-45fc-91ce-49315a148492",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1189.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b3a43ea1-23ea-46e2-aeff-56687a5aa629",
+      "text": "2\n𝑛\n2\nn\n complexity?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1229.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f20a04d6-3ed4-4485-95ff-7722927a113c",
+      "text": "NP-HARD?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1269.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "96083093-53fd-41d7-9871-8ff5cb61df0d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1309.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "abf12d4a-f7ca-4636-a7cd-061e2c39157d",
+      "text": "what are VCG approximations?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1349.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "29ad781d-34c3-4380-ace1-a61e14e2ff24",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1389.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "abab3a2c-505e-45a3-bd92-7251aece2e72",
+      "text": "maximize social welfare?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1429.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "68e91067-166b-4bcd-aced-7c0d1056d9d5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1469.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0c8a8a2c-9f11-45bd-bacd-3c4382bcca6f",
+      "text": "bid functions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1509.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9944805a-b2d1-40d2-aa56-0fd27d8aea23",
+      "text": "allocation function aiming to maximize social welfare",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1549.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e4ecff0b-e084-4a7a-ba7f-4cd8da983f0f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1589.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "22bb09bf-d1af-4389-bd9d-b16a21748266",
+      "text": "for each buyer i,\ncompute total welfare with buyer i\ncompute optimal allocation A(B) including all bids\ncompute total welfare W(A(B)) from this allocation\ncompute total welfare without buyer i\n𝐵\n−\n1\n=\n𝐵\n \n𝑏\n𝑖\n𝑡\n𝑏\n𝑑\nB\n−\n\t​\n\n1=B b\ni\n\t​\n\ntbd​\ncompute optimal allocation A(\n𝐵\n−\n𝑖\nB\n−i\n\t​\n\n) including all bids except buyer i’s bid\ncompute total welfare W(A(\n𝐵\n−\n𝑖\nB\n−i\n\t​\n\n)) from this allocation\ndetermine payment for buyer i\n𝑃\n𝑖\n=\n𝑊\n(\n𝐴\n(\n𝐵\n−\n𝑖\n)\n)\n−\n(\n𝑊\n(\n𝐴\n(\n𝐵\n)\n)\n−\n𝑉\n𝑖\n)\nP\ni\n\t​\n\n=W(A(B\n−i\n\t​\n\n))−(W(A(B))−V\ni\n\t​\n\n) where \n𝑉\n𝑖\n=\n𝑞\n𝑖\nV\ni\n\t​\n\n=q\ni\n\t​\n\n unit price derived from \n𝑏\n𝑖\nb\ni\n\t​\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1629.46875,
+        "width": 720,
+        "height": 400
+      }
+    },
+    {
+      "block_id": "358bbb5c-ca23-4796-bf05-50d7ce3157a6",
+      "text": "compute total welfare with buyer i\ncompute optimal allocation A(B) including all bids\ncompute total welfare W(A(B)) from this allocation",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1663.46875,
+        "width": 684,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "5ab63517-4833-4522-87c5-7a0d0891019c",
+      "text": "compute optimal allocation A(B) including all bids",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 1697.46875,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "abf2a363-68cc-41a4-8b44-db5605a03938",
+      "text": "compute total welfare W(A(B)) from this allocation",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 1737.46875,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1d72a339-052f-4732-b280-942de22311f9",
+      "text": "compute total welfare without buyer i\n𝐵\n−\n1\n=\n𝐵\n \n𝑏\n𝑖\n𝑡\n𝑏\n𝑑\nB\n−\n\t​\n\n1=B b\ni\n\t​\n\ntbd​\ncompute optimal allocation A(\n𝐵\n−\n𝑖\nB\n−i\n\t​\n\n) including all bids except buyer i’s bid\ncompute total welfare W(A(\n𝐵\n−\n𝑖\nB\n−i\n\t​\n\n)) from this allocation",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1783.46875,
+        "width": 684,
+        "height": 160
+      }
+    },
+    {
+      "block_id": "24ae6d43-b3ff-4f44-8338-58476e71cb6d",
+      "text": "𝐵\n−\n1\n=\n𝐵\n \n𝑏\n𝑖\n𝑡\n𝑏\n𝑑\nB\n−\n\t​\n\n1=B b\ni\n\t​\n\ntbd​",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 1817.46875,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "575f9a3f-2de4-4109-af61-542a9728c26b",
+      "text": "compute optimal allocation A(\n𝐵\n−\n𝑖\nB\n−i\n\t​\n\n) including all bids except buyer i’s bid",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 1857.46875,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f85143e7-8cce-4337-93d7-da2936eef473",
+      "text": "compute total welfare W(A(\n𝐵\n−\n𝑖\nB\n−i\n\t​\n\n)) from this allocation",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 1897.46875,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d1867dcf-2fa4-4e04-923b-3bb30eecb03e",
+      "text": "determine payment for buyer i\n𝑃\n𝑖\n=\n𝑊\n(\n𝐴\n(\n𝐵\n−\n𝑖\n)\n)\n−\n(\n𝑊\n(\n𝐴\n(\n𝐵\n)\n)\n−\n𝑉\n𝑖\n)\nP\ni\n\t​\n\n=W(A(B\n−i\n\t​\n\n))−(W(A(B))−V\ni\n\t​\n\n) where \n𝑉\n𝑖\n=\n𝑞\n𝑖\nV\ni\n\t​\n\n=q\ni\n\t​\n\n unit price derived from \n𝑏\n𝑖\nb\ni\n\t​\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1943.46875,
+        "width": 684,
+        "height": 80
+      }
+    },
+    {
+      "block_id": "60cbdae4-6109-49f9-9f5e-450b75fc0fed",
+      "text": "𝑃\n𝑖\n=\n𝑊\n(\n𝐴\n(\n𝐵\n−\n𝑖\n)\n)\n−\n(\n𝑊\n(\n𝐴\n(\n𝐵\n)\n)\n−\n𝑉\n𝑖\n)\nP\ni\n\t​\n\n=W(A(B\n−i\n\t​\n\n))−(W(A(B))−V\ni\n\t​\n\n) where \n𝑉\n𝑖\n=\n𝑞\n𝑖\nV\ni\n\t​\n\n=q\ni\n\t​\n\n unit price derived from \n𝑏\n𝑖\nb\ni\n\t​\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 1977.46875,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "065f8879-e3d8-4fd3-a6dd-eacc1fca7f9f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2029.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e5a04c98-74b5-4fd8-8ede-9abf6b4f28db",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2069.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "80c02fb9-67ff-418e-8f60-b21311db6a5b",
+      "text": "The payment formula in VCG auctions, often referred to as the Clarke pivot rule, ensures that each bidder pays exactly the externality they impose on others.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2109.46875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "02004810-147c-4587-b741-e405dd967680",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2173.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "842f0e6a-9b51-4a58-83fc-65f60b1fceed",
+      "text": "The VCG auction mechanism leads to a dominant strategy equilibrium where bidding truthfully is the best strategy for all participants, regardless of the strategies chosen by others. This property is highly desirable in auction design because it simplifies the decision-making process for bidders and leads to predictable, stable outcomes.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2213.46875,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "830b1f03-4958-40fd-a450-246648ee5f43",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2325.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d99d56b5-b7a9-4c86-8058-3e74d7f25d8d",
+      "text": "determination of winners is essentially a knapsack problem",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2365.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ecb239d0-4281-44a4-a8de-9521abc02bf2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2405.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2a45b09c-ad7e-47b0-917d-feb2728c1009",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2445.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1c3768a5-1fe3-44ee-b182-676f2b5585b0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2485.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "320c403c-41f8-4357-ab39-51bff46a3166",
+      "text": "Assumptions in VCG Auctions:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2525.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7d021a20-bae8-4611-8183-102aac6283c8",
+      "text": "Individual Rationality: Assumes that all participants (buyers and sellers) aim to maximize their own utility. Each bidder is presumed to know their own valuation for the good and bids accordingly to maximize their surplus (the difference between their valuation and the price paid).",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2565.46875,
+        "width": 720,
+        "height": 107
+      }
+    },
+    {
+      "block_id": "7d021a20-bae8-4611-8183-102aac6283c8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2671.46875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "aec241d6-5250-4d93-b3b7-8b2d1232192c",
+      "text": "Valuation Accuracy: Assumes that bidders can accurately assess and express their valuations for the goods being auctioned.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2672.46875,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "aec241d6-5250-4d93-b3b7-8b2d1232192c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2725.46875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a2ce8e3a-a9b2-43a7-8d8f-da584a617ec4",
+      "text": "Sum Utility Maximization: The concept of welfare maximization is grounded in the principle of utility maximization, where social welfare is often considered as the sum of individual utilities.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2726.46875,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "a2ce8e3a-a9b2-43a7-8d8f-da584a617ec4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2803.46875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c7599252-d81d-41c4-86cf-f1ac0eb04c95",
+      "text": "Non-negative Externalities: Assumes that the presence of a bidder can only have a non-negative impact on the welfare of others. In a VCG auction, the payment a bidder makes is supposed to compensate for the externalities their allocation imposes on others.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2804.46875,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "c7599252-d81d-41c4-86cf-f1ac0eb04c95",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2881.46875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4e615ae8-08be-456e-866e-6ca1bc12cb82",
+      "text": "Quasi-linear Preferences: It is assumed that bidders have quasi-linear preferences, meaning that their utility is a linear function of money, with no diminishing return. This simplifies the computation of welfare and payments.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2882.46875,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "4e615ae8-08be-456e-866e-6ca1bc12cb82",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2959.46875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5dd81b13-6dfc-4222-badf-7d817d6f9962",
+      "text": "Perfect Competition: Assumes a level of competition among bidders that leads to an efficient market outcome. In reality, market imperfections can distort the welfare-maximizing outcome.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2960.46875,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "5dd81b13-6dfc-4222-badf-7d817d6f9962",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3037.46875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8dc6f3b4-1555-4b06-beb1-36c442ffa0ef",
+      "text": "No Budget Constraints: It is often assumed that bidders are not constrained by budgets in their bidding strategies. However, in real-world scenarios, budget constraints can significantly impact bidding behavior.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3038.46875,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "8dc6f3b4-1555-4b06-beb1-36c442ffa0ef",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3115.46875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5198ef93-a11d-44ec-96b8-d22e240710ea",
+      "text": "Single-mindedness: In combinatorial auctions, which can be extended from the VCG principle, it's often assumed that bidders are single-minded. However, in simpler contexts, this translates to a clear valuation of quantities without complex preferences.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3116.46875,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "5198ef93-a11d-44ec-96b8-d22e240710ea",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3193.46875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0cb19429-91fa-4b33-9424-93f4f4641425",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3199.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "455e60d9-3843-4e72-b593-21bf4ddf4496",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3239.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3eb971db-3d1b-4fed-bad1-7464314dde4e",
+      "text": "requiring staking to reduce manipulation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3279.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "88f414ec-b90a-4cde-8a6c-7aa35d127a93",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3319.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fd0cfb4a-8a32-4629-9fcf-fe9ac51614a1",
+      "text": "good to allocate usage rights of public goods",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3359.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a0f020cf-6519-41c4-a502-b6599650e203",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3399.46875,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/VCG-auction-ecead1f00dee493792e92e8430f34dd0?pvs=28",
+    "/p/covalenceteam/Cooperative-AI-9a0818a22dfa457fb738dbecad322f99?pvs=28",
+    "/p/covalenceteam/AI-governance-6bff415625be497a847c51dc12438368?pvs=28",
+    "/p/covalenceteam/original-position-veil-of-ignorance-7f9b40979fd7494a8c04df4cb1a826a5?pvs=28",
+    "/p/covalenceteam/AMMs-c73fffb556874198bbfc7e5db494e7c4?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "https://en.wikipedia.org/wiki/Vickrey%E2%80%93Clarke%E2%80%93Groves_auction",
+    "https://en.wikipedia.org/wiki/Generalized_second-price_auction",
+    "https://en.wikipedia.org/wiki/Vickrey%E2%80%93Clarke%E2%80%93Groves_auction#cite_note-5",
+    "https://en.wikipedia.org/wiki/Mechanism_design#Direct_truthful_mechanisms",
+    "https://en.wikipedia.org/wiki/Dominant_strategy"
+  ]
+}

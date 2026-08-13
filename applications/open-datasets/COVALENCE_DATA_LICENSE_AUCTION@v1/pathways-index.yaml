@@ -1,0 +1,11 @@
+package: COVALENCE_DATA_LICENSE_AUCTION@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- Data.Lot.List@v1
+- Data.Eligibility.Prove@v1
+- Data.Bid.Seal@v1
+- Data.Auction.FHE@v1
+- Data.License.Grant@v1
+- Data.Use.Attest@v1
+compose_external:
+- Ecosystem.Generation.ModelRoutingContract@v1

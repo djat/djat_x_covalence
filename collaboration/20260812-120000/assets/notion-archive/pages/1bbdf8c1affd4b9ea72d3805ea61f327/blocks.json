@@ -1,0 +1,902 @@
+{
+  "blocks": [
+    {
+      "block_id": "5996b673-8950-4aee-99d1-41ac9a8ed6d6",
+      "text": "Adjacent projects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9695d5ee-6d94-4a63-a3ad-eef0cd880e2b",
+      "text": "Covalence papers",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f6dd17ab-709d-4b37-886d-a88c2e4c3487",
+      "text": "Privacy-Preserving Smart Contract-Based Customer Feedback System",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1a453ba8-e54e-469c-901b-2f3acbe3b448",
+      "text": "Filecoin EVM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5c8e6215-2b09-4cd7-a999-7500b5c858a8",
+      "text": "Covalence product mini-draft",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1bbdf8c1-affd-4b9e-a72d-3805ea61f327",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1bbdf8c1-affd-4b9e-a72d-3805ea61f327",
+      "text": "Request for proposals",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "724365d8-5ea8-4544-bd2c-638435e19522",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "af6cc2f9-a596-4ae3-9ab8-946ffdfe6250",
+      "text": "https://prosal.io/whats-a-prosal",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "efd17cb7-d4f8-4214-90b5-0567077dbaa3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 300,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4c3cca7f-fa57-489f-8b80-126dd41aef44",
+      "text": "marketplace of RFPs, and consultants come to them",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 340,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "78885e27-3b4c-4ecf-a3d4-c0139a0720a5",
+      "text": "issuer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 380,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e2da8dd2-aba6-4e3e-908e-da662cdbd558",
+      "text": "summary card",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 420,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "febfec11-12f9-4b2b-8ea4-c3ad9c6fc510",
+      "text": "engagement data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 460,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ecb8c974-91eb-419f-996a-81aa7ba19b8c",
+      "text": "ask questions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 500,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cab321c7-609c-4a82-b95b-1d733059068b",
+      "text": "submit responses",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 540,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "610dc7fe-5ffd-46c8-a497-3280b9e643d6",
+      "text": "select a winner, give feedback",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 580,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d0ee7b0b-0f92-4b0e-8fa6-82652164ec21",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 620,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f715a4e1-7d31-4b60-b62c-d7dd09ac58d4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 660,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "127e5c8b-b387-41d4-9c86-a665046746ec",
+      "text": "request for collaboration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 700,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4f1a1212-2cda-4476-970c-33557dd02639",
+      "text": "RPF milestones are smart contracts, payments are transparent",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 740,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b2953e3c-aaa5-4e23-9edb-f629a1d535b0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 780,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "806bb0e5-036b-4e06-a1bf-5fa8241e1540",
+      "text": "process of getting RFPs on the platform, from ecosystems",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 820,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "53c94291-509f-449d-abf7-d5cbf8fee3d6",
+      "text": "then facilitating collaboration in the ecosystem",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 860,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7c2df18b-c9e7-4e8d-b298-355f7ca20e5c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 900,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c00de6e0-0b10-4463-8792-c5756d30a3fe",
+      "text": "community",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 940,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13ab72ac-c142-4ef8-9793-afedbef49baf",
+      "text": "processes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 980,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "beba53ed-4c9d-4793-a255-5c62f7621ad2",
+      "text": "budgets, timelines, scopes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1020,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ded27c37-e686-4554-9f87-86d04609af8c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1060,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "38bbd124-1a8a-454a-8362-7b3651526dc0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1100,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e3841f9f-15b5-42cf-8585-261050f55ae9",
+      "text": "A well-written RFP template will include sections on:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1140,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "076a4bc0-2d2e-460a-a459-c69a6eca42d7",
+      "text": "Write an introduction. Why are you going into this project and what do you hope to achieve with the project?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1180,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "076a4bc0-2d2e-460a-a459-c69a6eca42d7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1238,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "bffd3088-82ff-42f0-b5c6-a912b100f347",
+      "text": "Explain your company’s history and project’s background.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1239,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "bffd3088-82ff-42f0-b5c6-a912b100f347",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1268,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "cb551d3f-4f2e-4847-b310-987c01e2b90c",
+      "text": "Define high-level business and tech requirements.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1269,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "cb551d3f-4f2e-4847-b310-987c01e2b90c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1298,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a698f293-8b3e-4f24-80db-623c93a8c010",
+      "text": "Describe solution architecture with an understandable diagram (current setup, with desired changes) or in case of a completely new solution provide architecture on how the solution should be integrated with your other systems (CRM, Billing…)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1299,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "a698f293-8b3e-4f24-80db-623c93a8c010",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1376,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "06c40e31-da3f-4020-916e-b2be68b4f6eb",
+      "text": "List all detailed technical requirements in the format of a Statement of Compliance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1377,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "06c40e31-da3f-4020-916e-b2be68b4f6eb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1406,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "09d3ef46-300e-4ac0-a0f8-9ffe097aaea0",
+      "text": "Explain how vendors should respond. Write the structure you expect your vendors to follow when planning their response to your RFP. When all vendors follow the same format, responses are easier to evaluate.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1407,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "09d3ef46-300e-4ac0-a0f8-9ffe097aaea0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1484,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "61b819f9-b144-4ceb-a7ff-6ab3db0e0821",
+      "text": "Outline your selection criteria.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1485,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "61b819f9-b144-4ceb-a7ff-6ab3db0e0821",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1514,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "90636ebd-ded7-4c3f-b1e3-b47ae824ac47",
+      "text": "Note your timelines.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1515,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "90636ebd-ded7-4c3f-b1e3-b47ae824ac47",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1544,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "bacaeda8-06b8-4580-b8c1-eb6b2e2d68e2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1550,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "906cc54e-72e6-4f78-8360-590713f79aff",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1590,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ca4b2ec5-8eac-4ed9-b1b1-bf766953319f",
+      "text": "In principle, an RFP:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1630,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "473aca56-9da2-4603-a1c4-4b6342cceb81",
+      "text": "Informs suppliers that an organization is looking to procure and encourages them to make their best effort.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1670,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "473aca56-9da2-4603-a1c4-4b6342cceb81",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1728,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3b20e8e8-50f0-41a2-855f-5f9420809a80",
+      "text": "Requires the company to specify what it proposes to purchase. If the requirements analysis has been prepared properly, it can be incorporated quite easily into the Request document.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1729,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "3b20e8e8-50f0-41a2-855f-5f9420809a80",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1806,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "db2ee1a9-34bf-4c84-afce-65ef39141fcf",
+      "text": "Alerts suppliers that the selection process is competitive.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1807,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "db2ee1a9-34bf-4c84-afce-65ef39141fcf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1836,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e27b2d8a-89dd-45d7-b229-511ee65285c0",
+      "text": "Allows for wide distribution and response.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1837,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e27b2d8a-89dd-45d7-b229-511ee65285c0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1866,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1958c1f3-aad0-4561-95ff-abcd46242584",
+      "text": "Ensures that suppliers respond factually to the identified requirements.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1867,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1958c1f3-aad0-4561-95ff-abcd46242584",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1896,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d663066d-0c76-4696-b5ad-8f1cbef48ed4",
+      "text": "Is generally expected to follow a structured evaluation and selection procedure, so that an organization can demonstrate impartiality, a crucial factor in public sector procurement.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1897,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "d663066d-0c76-4696-b5ad-8f1cbef48ed4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1950,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "38911e6c-9605-4dc7-9ac0-413a47385c89",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1956,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Adjacent-projects-5996b67389504aee99d141ac9a8ed6d6?pvs=28",
+    "/p/covalenceteam/Covalence-papers-9695d5ee6d944a63a3adeef0cd880e2b?pvs=28",
+    "/p/covalenceteam/Privacy-Preserving-Smart-Contract-Based-Customer-Feedback-System-f6dd17ab709d4b37886da88c2e4c3487?pvs=28",
+    "/p/covalenceteam/Filecoin-EVM-1a453ba8e54e469c901b2f3acbe3b448?pvs=28",
+    "/p/covalenceteam/Covalence-product-mini-draft-5c8e62152b094cd7a9997500b5c858a8?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "https://prosal.io/whats-a-prosal",
+    "https://en.wikipedia.org/wiki/Procurement",
+    "https://en.wikipedia.org/wiki/Requirements_analysis"
+  ]
+}

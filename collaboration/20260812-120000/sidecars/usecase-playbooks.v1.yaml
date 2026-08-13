@@ -1,0 +1,21 @@
+pointer_version: "1.0"
+merge_policy: hash_linked_cross_reference_only
+
+source:
+  repo: djat_x_covalence
+  channel: djat-covalence-usecase-playbooks-20260812
+  bundle_id: djat-covalence-usecase-playbooks-20260812
+  path: collaboration/20260812-usecase-playbooks
+
+role: |
+  Sibling bundle of 18 use-case Application Playbooks plus Mechanism Institute
+  search/combinability index. Hash-linked to Novella instances 8 and 9, Ember,
+  CCDP, and Artlery DynamicMechanism. No MI prose; no Novella repo merge.
+
+key_artifacts:
+  - ../../applications/INDEX.yaml
+  - ../../applications/_shared/COVALENCE_APPLICATION_SUBSTRATE@v1.md
+  - interop/cross-bundle-anchor.yaml
+
+sdg_node: novella_media_bridge
+pathway: Covalence.Mechanism.Search@v1

@@ -1,0 +1,926 @@
+{
+  "blocks": [
+    {
+      "block_id": "4b36fc1c-81bf-4e18-b500-25786f19db56",
+      "text": "FHE Summit 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4a9fafb6-3d89-437e-9957-3a48df08b39e",
+      "text": "Web3 Grants initiative",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "723f1af4-acba-4ba2-b942-32635b303fb4",
+      "text": "Selection of smart contracts toolkit",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "648dfeea-f020-4f2b-9957-b82457647f69",
+      "text": "Systems of private equity",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9efeff39-3688-40d9-af14-d816280cf781",
+      "text": "Plural tech",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4b36fc1c-81bf-4e18-b500-25786f19db56",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4b36fc1c-81bf-4e18-b500-25786f19db56",
+      "text": "FHE Summit 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "bf3266f1-5303-4ca1-a6df-0ba853d67aba",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6b47c8d9-734f-4b01-8293-f8b3efe61d1a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "acc3998f-6b41-4918-880c-f7ecf379a79f",
+      "text": "#6 Rolling Out The Future: FHE Rollups & Coprocessors in Action by Guy Itzhaki from FHEnix",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 300,
+        "width": 720,
+        "height": 98.390625
+      }
+    },
+    {
+      "block_id": "00fd0b6e-3ac0-443a-9dd5-7ca5427c9655",
+      "text": "https://www.youtube.com/watch?v=dltm3Nd5gT4&list=PLeyFSoYRt-Wmp9w8THT64Bg3XOl1ZEw3O&index=7",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 398.390625,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "a53ad808-3526-44b3-bd0b-ccda5ed12bb7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 462.390625,
+        "width": 720,
+        "height": 221.9609375
+      }
+    },
+    {
+      "block_id": "27864745-b71b-4a3c-aaec-3ea1f94fcc14",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 684.3515625,
+        "width": 720,
+        "height": 280.7421875
+      }
+    },
+    {
+      "block_id": "e703df70-3ce6-4e9b-b8a9-6c690f50411d",
+      "text": "fhenix rollup approach: offlaod part of the computatoin in a stronger machine",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 965.09375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6c7e80f5-2b15-4541-9b67-2ad3c881ab56",
+      "text": "offload seequence and contract execution",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1005.09375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "99db785b-89b1-4ce9-bfd4-04ee99d27285",
+      "text": "benefit.: sequence and execution",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1045.09375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4d49e615-a6d9-4a31-abcc-2c8e9708bfd3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1085.09375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "381b66fd-f93d-4700-9901-ff695df5f822",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1125.09375,
+        "width": 720,
+        "height": 412.375
+      }
+    },
+    {
+      "block_id": "ba300005-89b0-46cf-838e-0b6cd31ea4a1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1537.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bbff28c2-13e2-4f2e-b8a5-d4d49296c0fe",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1577.46875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3c23004d-684f-4cbd-9030-4e9ada551a69",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1617.46875,
+        "width": 720,
+        "height": 359.359375
+      }
+    },
+    {
+      "block_id": "05a85126-fc55-4623-844d-a16a9b963983",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1976.828125,
+        "width": 720,
+        "height": 416.1796875
+      }
+    },
+    {
+      "block_id": "a98f9394-3069-4925-b244-5a12eb6355d1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2393.0078125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "dda91626-a42c-4199-83bf-f5203af88cad",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2433.0078125,
+        "width": 720,
+        "height": 403.8359375
+      }
+    },
+    {
+      "block_id": "5b46f4a6-c9dc-4e24-a738-ac495673abca",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2836.84375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "af9175b5-23ac-4e36-9f62-711fce8ad239",
+      "text": "cprocessors",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2876.84375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fbba7736-910f-42f9-9dec-19f5d9cd54b4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2916.84375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0054a18d-8cd1-4191-a29e-c8ece34fb241",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2956.84375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9dde065f-93f7-4d37-ac21-99197e4b01a4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2996.84375,
+        "width": 720,
+        "height": 373.421875
+      }
+    },
+    {
+      "block_id": "58befb59-7077-4c22-bc7f-ee60799099e8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3370.265625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "97177ac9-0bb0-49cc-b83d-50667dc2457a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3410.265625,
+        "width": 720,
+        "height": 367.6640625
+      }
+    },
+    {
+      "block_id": "d9fbf46d-cadb-4bac-8670-ffca6040eb03",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3777.9296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1f76c305-4927-4f45-a76e-ae1052111bb0",
+      "text": "eigeinlayer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3817.9296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1f4a0e13-4857-4594-80c4-94f2ad2c6cf1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3857.9296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "07f0e362-9536-4f3d-8ec1-5ca958b57f9b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3897.9296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "911cac5a-60f9-4637-a399-6e0f550dde49",
+      "text": "AI and FHE",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3937.9296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "639b35b0-b16d-4a66-84ae-5ad566887d04",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3977.9296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c5073204-86b1-489d-8a8a-35d9d9e31d5c",
+      "text": "payroll app",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4017.9296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f812ab37-696f-422b-a90d-c16dc9617fea",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4057.9296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a443000d-9e7f-4984-b501-ccb283b28c78",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4097.9296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4bb67af7-9f53-4389-b587-2343f8a2199c",
+      "text": "#11 Advanced FHE Protocols For The Blockchain, Nigel Smart from Zama",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4137.9296875,
+        "width": 720,
+        "height": 98.390625
+      }
+    },
+    {
+      "block_id": "da3d1010-5978-4961-b9f5-8c703bb595a9",
+      "text": "FHE Onchain#11 Advanced FHE Protocols For The Blockchain, Nigel Smart f…​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4236.3203125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d24179a0-07fe-46e1-b15d-6fb4c65c4a67",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4276.3203125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7e29a622-0d21-4f99-bf62-7b75fb78faac",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4316.3203125,
+        "width": 720,
+        "height": 370.9765625
+      }
+    },
+    {
+      "block_id": "efb02114-cc7d-4d26-91c9-eb21407e4e4d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4687.296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c8e834da-5607-49e7-915f-50de18494f59",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4727.296875,
+        "width": 720,
+        "height": 431.8515625
+      }
+    },
+    {
+      "block_id": "a8ad927d-f71d-4083-b5cd-5a061d6f2274",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5159.1484375,
+        "width": 720,
+        "height": 381.1796875
+      }
+    },
+    {
+      "block_id": "2a94881f-450a-4623-9e24-be21c7bcd05f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5540.328125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2d920f3a-97e5-4d9b-974e-ff4c5b564b79",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5580.328125,
+        "width": 720,
+        "height": 259.453125
+      }
+    },
+    {
+      "block_id": "1cf914fe-2f67-43e4-9e20-686be00dea96",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5839.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "027447a2-b96c-4504-a107-1039667f302a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5879.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "906107f4-ddd8-48cf-bfd9-c427aee0158b",
+      "text": "#14 The Synergies of Blockchains & FHE by Wei Dai from 1kx",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5919.78125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "ab51aea2-4e8a-4349-9ff4-68c86bdcc369",
+      "text": "FHE Onchain#14 The Synergies of Blockchains & FHE by Wei Dai from 1kx​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5986.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "149705a1-f14b-4f5b-88e2-129d2ae3d809",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6026.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "eb9c1daa-b6a7-4adb-afe1-09c706b2628c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6066.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "91434e1f-dcef-4958-a2ec-f0ec62c30682",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6106.9765625,
+        "width": 720,
+        "height": 441.6015625
+      }
+    },
+    {
+      "block_id": "8d95b1ec-d9b1-4a0a-8a7b-c7f6cee44d1a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6548.578125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5ea9f891-21ac-43e6-853d-0ff7e476702b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6588.578125,
+        "width": 720,
+        "height": 268.28125
+      }
+    },
+    {
+      "block_id": "e9de0e23-6d4e-4e05-b691-c7d226c442e9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6856.859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "73b3e164-77a2-4196-a765-778b0bd586d3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6896.859375,
+        "width": 720,
+        "height": 316.8203125
+      }
+    },
+    {
+      "block_id": "68965c8f-e130-4223-a100-c4aef6ccaf96",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7213.6796875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3d6f317b-f850-4654-81b2-aef89af9666e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7253.6796875,
+        "width": 720,
+        "height": 355.359375
+      }
+    },
+    {
+      "block_id": "411d13f6-42a9-425e-a6c1-653b953e58cd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7609.0390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b4f3ab06-6688-4fd5-8f83-bc964755b45a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7649.0390625,
+        "width": 720,
+        "height": 344.3203125
+      }
+    },
+    {
+      "block_id": "2e36d1c3-d64d-4d48-b818-a6807273b35a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7993.359375,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/FHE-Summit-2024-4b36fc1c81bf4e18b50025786f19db56?pvs=28",
+    "/p/covalenceteam/Web3-Grants-initiative-4a9fafb63d89437e99573a48df08b39e?pvs=28",
+    "/p/covalenceteam/723f1af4acba4ba2b94232635b303fb4?v=dc21eaa394b14e5881f546fb5b368c07&pvs=28",
+    "/p/covalenceteam/Systems-of-private-equity-648dfeeaf0204f2b9957b82457647f69?pvs=28",
+    "/p/covalenceteam/Plural-tech-9efeff39368840d9af14d816280cf781?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "https://www.youtube.com/watch?v=dltm3Nd5gT4&list=PLeyFSoYRt-Wmp9w8THT64Bg3XOl1ZEw3O&index=7",
+    "https://www.youtube.com/watch?v=ihl332QOhCo&list=PLeyFSoYRt-Wmp9w8THT64Bg3XOl1ZEw3O&index=11",
+    "https://www.youtube.com/watch?v=fuR6I3b6lW4&list=PLeyFSoYRt-Wmp9w8THT64Bg3XOl1ZEw3O&index=15"
+  ]
+}

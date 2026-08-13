@@ -1,0 +1,1141 @@
+{
+  "blocks": [
+    {
+      "block_id": "576734de-be0c-443c-911b-14bd104cb193",
+      "text": "🔄\nWeekly cycles 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "09cb1fcb-268b-4a18-8b0d-c56a4a9fa8b2",
+      "text": "on ETH Online 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a659b035-9221-4440-a072-f2c322db92bf",
+      "text": "Code snippets",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "edeeda3f-34d5-452c-8ac9-bb419b699e34",
+      "text": "on Artizen",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1f6c84a9-d758-485d-888b-0d2de8c5f024",
+      "text": "with 100 Builders",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "576734de-be0c-443c-911b-14bd104cb193",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "576734de-be0c-443c-911b-14bd104cb193",
+      "text": "Weekly cycles 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 258,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "951221f2-851c-4d3b-96e0-86f071c832bf",
+      "text": "2023W44\n2023W43\n2023W42",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 322,
+        "width": 720,
+        "height": 106.5859375
+      }
+    },
+    {
+      "block_id": "a99714fc-3746-4ea8-9c06-7feb77cfde8b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 428.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1e6bd2ad-1c82-4022-8e71-e7b1996fc03b",
+      "text": "2023W44",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468.5859375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "b31f2586-9b5b-4ec4-86bc-d8a2899a369b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 535.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0f2e1638-5ed9-4e58-93fe-bf79eb47c9da",
+      "text": "Holons",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 575.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "29b9d2f4-0eb5-4dec-bdab-71e73a3fcf57",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 615.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a6e8a6be-71f9-4906-a3c7-865863be5b95",
+      "text": "film3 workshop as reference asset (Tom’s Diner of ) for movie-",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 655.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fac74912-38a8-467f-9ac1-41cadfc10563",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 695.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "caaf0f17-130b-4e64-bf6f-4d924c17ca8b",
+      "text": "all songs or movies that have been produced",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 735.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1499db09-f10c-4365-a0c0-6263da9f6694",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 775.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5b0c15cb-39b4-40d0-90a5-5e88280a4f87",
+      "text": "process",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 815.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "689a7a7e-bd88-4012-b86a-58db5ec8bdef",
+      "text": "community pool of owners - survey fillers - governance board - stakeholders",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 855.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bd115f59-fd87-4e13-b9e0-94009085a9de",
+      "text": "authenticated survey or contributors or shareholders",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 895.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8b48d927-3fd8-4b97-9c93-64e03c240d8b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 935.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e9c2bcab-ed2e-45d8-ab81-3aacd3d1267d",
+      "text": "Questions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 975.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "83ff50c4-ef0b-449f-892d-03a80dfb6f3f",
+      "text": "Confirm timeline and goals of film3 POC",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1015.78125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "9dd793fd-4e0b-41b5-adf2-bb3143f81b10",
+      "text": "Confirm understanding of survey data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1050.78125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "76a84a39-1a03-40c6-90d6-b7fc2ecd007e",
+      "text": "let’s determine the data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1080.78125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0dc91444-3e3d-4c94-af11-8ea651e80f08",
+      "text": "Jukebox or something",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1110.78125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "33a9e74d-9277-47bf-8d7b-dfcc07a28970",
+      "text": "Miami event",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1140.78125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "4961442f-8148-47c9-be2b-4534ac53c4b7",
+      "text": "decide by fiat a valuation algorithm",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1175.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "81121283-3c53-42b4-ae5c-30d6065fbc68",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1215.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "abf2ec90-396f-43b0-9191-154d506ec97e",
+      "text": "note: some dimensions are imperfect - fix them using statistics?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1255.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "10c08a41-9c3c-43bd-86d1-b1d9bd9b0cf5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1295.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f30f2358-7204-4034-96dc-61bb03842f73",
+      "text": "2023W43",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1335.78125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "df83c29c-755b-450a-b302-6c33c683b86a",
+      "text": "film3 Covalence POC planning",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1402.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3939da1d-bc97-4d2d-9aa7-fe656bbc1b3f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1442.9765625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ee899e8b-e871-4190-ae20-92e51e9e1c90",
+      "text": "2023W42",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1482.9765625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "c1e40f50-c8b7-4af0-8588-0b0a181046b4",
+      "text": "Retrospective",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1550.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ebe3161a-0beb-4054-87e8-c52440b10f48",
+      "text": "Orpheus",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1590.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f009d26e-fe05-46a1-9867-ef32e785bbe9",
+      "text": "Covalence on Artizen - we raised about 50 USD - a Covalence DAO will hold funds to be distributed by using Covalence following monthly cycles of development",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1630.171875,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "f009d26e-fe05-46a1-9867-ef32e785bbe9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1688.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2ed98ff6-adb7-4923-b0d9-517857233a1b",
+      "text": "Starting a weekly cycle meeting (Luma events)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1689.171875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2ed98ff6-adb7-4923-b0d9-517857233a1b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1718.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "05c106c6-30be-459c-b863-ff0250b9ae61",
+      "text": "cleaned up a bit the Notion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1719.171875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "05c106c6-30be-459c-b863-ff0250b9ae61",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1748.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2f5ca447-14bf-4119-b7f6-1043c5aede6d",
+      "text": "More links in the Research, Theory document",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1749.171875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2f5ca447-14bf-4119-b7f6-1043c5aede6d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1778.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c03323b5-1760-4e7d-934e-766536035133",
+      "text": "A bit of work on the Vision document",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1779.171875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c03323b5-1760-4e7d-934e-766536035133",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1808.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "313c4290-2088-4338-9812-3ebecae86c7a",
+      "text": "update: zama released fhEVM update https://www.zama.ai/post/releasing-fhevm-v0-2-0",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1809.171875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "313c4290-2088-4338-9812-3ebecae86c7a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1838.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ff7be775-671b-4e71-8946-81244a62f4c9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1844.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f5c85ea5-a15a-487b-930d-0ed497dc54bc",
+      "text": "Towards October prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1884.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9d8c60ca-179b-4381-aeb6-229676c61298",
+      "text": "tech spec\nvaluation phase contracts - each member submit their personal rate and their time spent in the period, that creates a total period valuation\ndistribution phase contracts - leverage existing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1924.171875,
+        "width": 720,
+        "height": 119
+      }
+    },
+    {
+      "block_id": "4631f4c2-08f8-46b9-bc32-4fab37f3829e",
+      "text": "valuation phase contracts - each member submit their personal rate and their time spent in the period, that creates a total period valuation",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1958.171875,
+        "width": 682,
+        "height": 55
+      }
+    },
+    {
+      "block_id": "4631f4c2-08f8-46b9-bc32-4fab37f3829e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2012.171875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "21b38616-257a-4be5-aad7-727036950b83",
+      "text": "distribution phase contracts - leverage existing",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2013.171875,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "21b38616-257a-4be5-aad7-727036950b83",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2042.171875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "835d19e5-da20-4204-9cee-c5bf6a88eeda",
+      "text": "requirements for the film3 integration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2043.171875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "835d19e5-da20-4204-9cee-c5bf6a88eeda",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2072.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e6c771c1-ab49-4470-9c9b-333b03f08e4b",
+      "text": "maybe integration of Diamond pattern by Vi?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2073.171875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e6c771c1-ab49-4470-9c9b-333b03f08e4b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2102.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "58b752be-e194-4293-8bd7-96f709b39511",
+      "text": "conceptualization of minimal card-based UX",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2103.171875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "58b752be-e194-4293-8bd7-96f709b39511",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2132.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "965e6948-fa55-4ac4-b4f4-e56e9f481876",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2138.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8d5c1e00-2ab5-444c-b641-c43aac2bfeef",
+      "text": "Suggested action items",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2178.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7f8d5874-e54c-43df-af04-b399c5b1b9a3",
+      "text": "DJ\nupdate 🤝\nCRM \nupdate 🌀\nCovalence on Covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2218.171875,
+        "width": 720,
+        "height": 95
+      }
+    },
+    {
+      "block_id": "b86062e7-83e7-40c4-977b-fcd1fdb807b0",
+      "text": "update 🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2252.171875,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "b86062e7-83e7-40c4-977b-fcd1fdb807b0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2282.171875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "67490ec7-76b6-4e66-a9b7-fb9269c2633e",
+      "text": "update 🌀\nCovalence on Covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2283.171875,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "67490ec7-76b6-4e66-a9b7-fb9269c2633e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2312.171875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ec304c2c-8d7d-479e-88bd-31f9afdfe636",
+      "text": "Orpheus\nmore complete tech spec for POC\n#16ERC-2535 diamond standard\nOpen\n​\n#21time-based valuation contract\nOpen\n​\nminimal card-based UI",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2313.171875,
+        "width": 720,
+        "height": 201
+      }
+    },
+    {
+      "block_id": "2541693a-fafd-44a4-aeae-cb29d388f414",
+      "text": "more complete tech spec for POC",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2342.171875,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "2541693a-fafd-44a4-aeae-cb29d388f414",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2372.171875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "dd46f5db-050a-4b48-bfa1-112ea512e1c6",
+      "text": "#16ERC-2535 diamond standard\nOpen\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2373.171875,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "dd46f5db-050a-4b48-bfa1-112ea512e1c6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2402.171875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "63f277a9-a40f-45d2-952f-fc9ba79af1fa",
+      "text": "#21time-based valuation contract\nOpen\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2403.171875,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "63f277a9-a40f-45d2-952f-fc9ba79af1fa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2432.171875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1bad6b8d-39b1-4451-a744-10df9cea3c1c",
+      "text": "minimal card-based UI",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2433.171875,
+        "width": 682,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "1bad6b8d-39b1-4451-a744-10df9cea3c1c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2462.171875,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1680066e-4cf2-4900-82e5-f4f9f48920d0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2468.171875,
+        "width": 682,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3b88e397-45db-4f6f-bd82-e697f54daca5",
+      "text": "notes on meetings",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2514.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1601a379-ab03-43b9-85bc-4e9008f79fb9",
+      "text": "Cameron has some papers on relevant mechanism design to share, related to path finding, combinatorial auction, linear assessment",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2554.171875,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "1601a379-ab03-43b9-85bc-4e9008f79fb9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2612.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "fc1e5660-bb89-4bdb-aa47-2601067fe52f",
+      "text": "Heath’s USPTO work",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2613.171875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "fc1e5660-bb89-4bdb-aa47-2601067fe52f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2642.171875,
+        "width": 682,
+        "height": 0
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/Weekly-cycles-2023-576734debe0c443c911b14bd104cb193?pvs=28",
+    "/p/covalenceteam/on-ETH-Online-2023-09cb1fcb268b4a188b0dc56a4a9fa8b2?pvs=28",
+    "/p/covalenceteam/Code-snippets-a659b03592214440a072f2c322db92bf?pvs=28",
+    "/p/covalenceteam/on-Artizen-edeeda3f34d5452c8ac9bb419b699e34?pvs=28",
+    "/p/covalenceteam/with-100-Builders-1f6c84a9d758485d888b0d2de8c5f024?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=18",
+    "/p/covalenceteam/Weekly-cycles-2023-576734debe0c443c911b14bd104cb193?pvs=25#1e6bd2ad1c8240228e71e7b1996fc03b",
+    "/p/covalenceteam/Weekly-cycles-2023-576734debe0c443c911b14bd104cb193?pvs=25#f30f23587204403496dc61bb03842f73",
+    "/p/covalenceteam/Weekly-cycles-2023-576734debe0c443c911b14bd104cb193?pvs=25#ee899e8be8714190ae2092e51e9e1c90",
+    "/p/covalenceteam/film3-Covalence-POC-planning-df83c29c755b450ab3026c33c683b86a?pvs=25",
+    "https://www.zama.ai/post/releasing-fhevm-v0-2-0",
+    "/p/CRM-d933d118e20447468eb2acd9b78791a9?pvs=24",
+    "/p/Covalence-on-Covalence-7b31ade808dd41288ec04fa86d28945f?pvs=24",
+    "https://github.com/orpheuslummis/covalence/issues/16",
+    "https://github.com/orpheuslummis/covalence/issues/21"
+  ]
+}

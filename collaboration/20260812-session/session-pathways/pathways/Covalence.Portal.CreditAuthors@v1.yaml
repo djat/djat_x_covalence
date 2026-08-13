@@ -1,0 +1,25 @@
+domain: Covalence
+subdomain: Portal
+action: CreditAuthors
+version: 1
+channel: djat-covalence-20260812-session
+display_name: "CCDP equal-credit author order"
+autonomy_band: A0
+boundary_class: deterministic
+
+description: >
+  Equal-credit CCDP author order: Linc Gasking, David Thomson, Natalia
+  Velez, Orpheus Lummis. Source of truth is the CCDP playbook manifest
+  plus matching YAML and MD. Portal fallback in renderCCDPPane.
+
+steps:
+  - agent_id: ccdp_credit
+    order: 1
+    skill: set_equal_credit_order
+    config:
+      order: [Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis]
+
+output_contract:
+  authors_order: list
+
+tags: [covalence, ccdp, credit]

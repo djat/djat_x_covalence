@@ -1,0 +1,367 @@
+{
+  "blocks": [
+    {
+      "block_id": "4e0ddeff-0615-485a-b052-6e2226f452af",
+      "text": "ETH Denver 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b9ad62fb-caeb-44a4-b399-487e1b762218",
+      "text": "Hiring 2024Q1",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "09cb1fcb-268b-4a18-8b0d-c56a4a9fa8b2",
+      "text": "on ETH Online 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3a2fba42-7c65-4622-8a17-23c09cd72930",
+      "text": "Covalence Dec 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "576734de-be0c-443c-911b-14bd104cb193",
+      "text": "🔄\nWeekly cycles 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4e0ddeff-0615-485a-b052-6e2226f452af",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4e0ddeff-0615-485a-b052-6e2226f452af",
+      "text": "ETH Denver 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "e739dfff-27a2-4e01-aa39-e922821cb4ea",
+      "text": "Dates\n\t\nEvent\n\t\nOrpheus Status\n\t\nNotes\n\n\nFeb 28\n\t\nEncryption day\n\t\nIn\n\t\nFirst come First serve …\n\n\nFeb 29 - Mar 3\n\t\nETH Denver Main Event\n\t\nIn\n\t\n\n\nFeb 26 - 29\n\t\nSciOS\n\t\nIn\n\t\nsee email\n\n\n\t\nHacker House - Fhenix (Eth L2) Workshop Followed By VC Talk & Ideation Session\n\t\nIn\n\t\n\n\n\t\nGreenpill Governinit\n\t\nIn\n\t\n\n\nMarch 2nd\n\t\nDAOstar brunch\n\t\nIn",
+      "tag": "div",
+      "geometry": {
+        "x": 270,
+        "y": 220,
+        "width": 930,
+        "height": 374
+      }
+    },
+    {
+      "block_id": "e739dfff-27a2-4e01-aa39-e922821cb4ea",
+      "text": "Dates\n\t\nEvent\n\t\nOrpheus Status\n\t\nNotes\n\n\nFeb 28\n\t\nEncryption day\n\t\nIn\n\t\nFirst come First serve …\n\n\nFeb 29 - Mar 3\n\t\nETH Denver Main Event\n\t\nIn\n\t\n\n\nFeb 26 - 29\n\t\nSciOS\n\t\nIn\n\t\nsee email\n\n\n\t\nHacker House - Fhenix (Eth L2) Workshop Followed By VC Talk & Ideation Session\n\t\nIn\n\t\n\n\n\t\nGreenpill Governinit\n\t\nIn\n\t\n\n\nMarch 2nd\n\t\nDAOstar brunch\n\t\nIn",
+      "tag": "div",
+      "geometry": {
+        "x": 381,
+        "y": 228,
+        "width": 708,
+        "height": 358
+      }
+    },
+    {
+      "block_id": "e739dfff-27a2-4e01-aa39-e922821cb4ea",
+      "text": "Dates\n\t\nEvent\n\t\nOrpheus Status\n\t\nNotes\n\n\nFeb 28\n\t\nEncryption day\n\t\nIn\n\t\nFirst come First serve …\n\n\nFeb 29 - Mar 3\n\t\nETH Denver Main Event\n\t\nIn\n\t\n\n\nFeb 26 - 29\n\t\nSciOS\n\t\nIn\n\t\nsee email\n\n\n\t\nHacker House - Fhenix (Eth L2) Workshop Followed By VC Talk & Ideation Session\n\t\nIn\n\t\n\n\n\t\nGreenpill Governinit\n\t\nIn\n\t\n\n\nMarch 2nd\n\t\nDAOstar brunch\n\t\nIn",
+      "tag": "div",
+      "geometry": {
+        "x": 389,
+        "y": 236,
+        "width": 676,
+        "height": 326
+      }
+    },
+    {
+      "block_id": "234af20d-97fa-4ca8-97c4-73e72cbefdcf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 594,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "20717421-5f59-4552-9851-6f558724cdb8",
+      "text": "https://side-events.ethdenver.com/",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 634,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "f88d919c-d94e-4ee5-96cf-41136931fe0f",
+      "text": "https://walkin.events/event_preview_guest/1706127401569x149440812775003780",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 669,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "8f6178de-5681-4e08-b672-35d5bb8e3894",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 704,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/ETH-Denver-2024-4e0ddeff0615485ab0526e2226f452af?pvs=28",
+    "/p/covalenceteam/Hiring-2024Q1-b9ad62fbcaeb44a4b399487e1b762218?pvs=28",
+    "/p/covalenceteam/on-ETH-Online-2023-09cb1fcb268b4a188b0dc56a4a9fa8b2?pvs=28",
+    "/p/covalenceteam/Covalence-Dec-2023-3a2fba427c6546228a1723c09cd72930?pvs=28",
+    "/p/covalenceteam/Weekly-cycles-2023-576734debe0c443c911b14bd104cb193?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=18",
+    "https://v1.encryptionday.com/",
+    "https://www.ethdenver.com/",
+    "https://scios.desci.community/",
+    "https://lu.ma/ch6zxo41",
+    "https://lu.ma/daostar-brunch-denver-2024?pk=g-1K3Xi7ZqFsCxAtv",
+    "https://side-events.ethdenver.com/",
+    "https://walkin.events/event_preview_guest/1706127401569x149440812775003780"
+  ]
+}

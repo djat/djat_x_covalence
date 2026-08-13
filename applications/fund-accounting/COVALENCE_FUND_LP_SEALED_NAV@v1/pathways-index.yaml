@@ -1,0 +1,10 @@
+package: COVALENCE_FUND_LP_SEALED_NAV@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- Fund.LP.SealPosition@v1
+- Fund.NAV.Verify@v1
+- Fund.Fee.Check@v1
+- Fund.Call.Ack@v1
+- Fund.Statement.Serve@v1
+compose_external:
+- Ember.Ceremony.CosignRelease@v1

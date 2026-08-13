@@ -1,0 +1,4 @@
+fixture_id: NT-7
+asserts: Primary domain pathway failure case
+expect: pass
+inherited_by: all child books

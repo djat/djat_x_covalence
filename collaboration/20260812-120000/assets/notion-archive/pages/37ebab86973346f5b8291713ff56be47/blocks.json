@@ -1,0 +1,557 @@
+{
+  "blocks": [
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1946b8dd-67e5-4149-9a64-4bcd696c7ee9",
+      "text": "Covalence Product Scientific Hypotheses",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "355c98f4-51e0-4c04-a731-0db1f080e440",
+      "text": "gov4git",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "Projects",
+      "tag": "div",
+      "geometry": {
+        "x": 410,
+        "y": 80,
+        "width": 139.171875,
+        "height": 38.3984375
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "Table\nNew",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 126.3984375,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "Name\nActive\nCovalence Prizes demo\nActive\nTech demos\nSeed fundraises\nCovalence Forum\nCovalence GGWA\nCovalence as collaboration framework\nfhemechanisms\nCovalence collaboration system\nGrants\nEcosystem monitoring\nUsers monitoring\nCovalence DAO\ndata room\nCovalence software\nProject plan - structure, flows, ops\nCovalence Contracts (Backdrop Build)\nCovalence Labs fundraise and incorporation\n🏦\nCorporate management\nCovalence docs\nCovalence on Covalence\n🚢\nCovalence Film3 “Those Days”\n🌈\nBranding\nNew page",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 166.3984375,
+        "width": 738,
+        "height": 929
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 202.3984375,
+        "width": 738,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3febfd83-3340-4be2-9d91-de891d810ef5",
+      "text": "Covalence Prizes demo\nActive",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 202.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "5d9c2d98-023f-4f85-8537-1b5cc338d526",
+      "text": "Tech demos",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 240.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "cb18cf85-929b-4319-ac0a-e9f6832e5014",
+      "text": "Seed fundraises",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 278.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "ea6270d5-d00d-416a-897d-882af223d18b",
+      "text": "Covalence Forum",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 316.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "b1512d11-b50b-456c-b5e4-0bd6b15eeb23",
+      "text": "Covalence GGWA",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 354.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "7f21aecd-9036-4dae-ab3b-20078aeb5918",
+      "text": "Covalence as collaboration framework",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 392.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "8b1b8674-c580-497e-b8d0-b9faa5a5185c",
+      "text": "fhemechanisms",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 430.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "746fe5aa-b503-43ba-8615-c8d569d13754",
+      "text": "Covalence collaboration system",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 468.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "1bddce18-e229-4cf9-bbd7-e978e4640c92",
+      "text": "Grants",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 506.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "f6ee42e3-b953-4643-848e-2bb947f8104d",
+      "text": "Ecosystem monitoring",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 544.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "192c9bc6-f8ea-4b9f-afe9-e7506e41d59f",
+      "text": "Users monitoring",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 582.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "2d5000d8-4e9e-486e-bac4-1c482b5b9d74",
+      "text": "Covalence DAO",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 620.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "98d70d64-bb90-4366-9038-4a1bbc6fb702",
+      "text": "data room",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 658.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "55f11e32-f206-46ec-8c21-297c12096f7e",
+      "text": "Covalence software",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 696.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "4d9a5914-6cf9-4b66-a212-ad3041b11b46",
+      "text": "Project plan - structure, flows, ops",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 734.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "572196b2-2da8-436e-8c58-91d306527e12",
+      "text": "Covalence Contracts (Backdrop Build)",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 772.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "aa7044d0-12bf-4320-bf81-19c891b1b168",
+      "text": "Covalence Labs fundraise and incorporation",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 810.3984375,
+        "width": 738,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "d83888dc-0150-4ca0-b419-76ef3136714e",
+      "text": "🏦\nCorporate management",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 868.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "25b5dc40-ef3f-493d-b804-55b3ff45eb93",
+      "text": "Covalence docs",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 906.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "eda04782-8631-4471-86a3-8df3e93fe1f8",
+      "text": "Covalence on Covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 944.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "b391d330-b2c9-42ba-b9f8-44e1b802b114",
+      "text": "🚢\nCovalence Film3 “Those Days”",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 982.3984375,
+        "width": 738,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "dc2dc7cd-8b0c-4644-8589-e9e1355815b0",
+      "text": "🌈\nBranding",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1020.3984375,
+        "width": 738,
+        "height": 38
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=28",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=28",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=28",
+    "/p/covalenceteam/Covalence-Product-Scientific-Hypotheses-1946b8dd67e541499a644bcd696c7ee9?pvs=28",
+    "/p/covalenceteam/gov4git-355c98f451e04c04a7310db1f080e440?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196"
+  ]
+}

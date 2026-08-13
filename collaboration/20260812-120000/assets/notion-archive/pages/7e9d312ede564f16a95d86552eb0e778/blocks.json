@@ -1,0 +1,1396 @@
+{
+  "blocks": [
+    {
+      "block_id": "7e9d312e-de56-4f16-a95d-86552eb0e778",
+      "text": "2024W03 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "63e7af9b-9fae-41b7-a37e-8fc2bc9695a0",
+      "text": "2024W04 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a9e6d9e1-94dc-4287-943c-61ea21135e3b",
+      "text": "2024W04 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ae6ed537-9591-4991-ac7b-6e2fc47dd697",
+      "text": "2024W05 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0e7da305-000b-486d-8953-f027fa1d24bb",
+      "text": "2024W07 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7e9d312e-de56-4f16-a95d-86552eb0e778",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7e9d312e-de56-4f16-a95d-86552eb0e778",
+      "text": "2024W03 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "7e9d312e-de56-4f16-a95d-86552eb0e778",
+      "text": "David Thomson\nOrpheus Lummis",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 212,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "7e9d312e-de56-4f16-a95d-86552eb0e778",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 250,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "7e9d312e-de56-4f16-a95d-86552eb0e778",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 288,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "7e9d312e-de56-4f16-a95d-86552eb0e778",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 383,
+        "y": 412,
+        "width": 708,
+        "height": 27
+      }
+    },
+    {
+      "block_id": "fd7b483a-5cf1-4f3d-9d4b-6a91fb6a848c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9917fad9-393f-4a77-b418-1c5373f79771",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "677e4a89-ed6b-472c-9065-eee6525103d4",
+      "text": "Progress",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8dc57e74-4797-4031-81a0-93634af165d8",
+      "text": "DJ",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 588,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "105cc6ee-8b16-4ad8-9153-d534c0fb81fe",
+      "text": "Giovanni",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 628,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "037a617d-826a-4a0a-b44b-61280a78e988",
+      "text": "Orpheus",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 668,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "09cab5bf-5ec0-4d0d-b033-232bece71752",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 708,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cf290af7-160d-4c06-ba71-436eef46764e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 748,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b09b71cc-a63b-4b67-9dac-63e3e811593e",
+      "text": "Discussion points",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 788,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a6764622-9e7e-404d-a991-4d5125e2828c",
+      "text": "structuring\nbusiness status\nto share what is important and relevant\nup and coming\nmeeting that we’ve had\nbudgeting and resource allocation\nhiring\nprioritization\nstakeholders\nblockers, concerns\nchallenges\ntouching base, keep track of active projects\nvibe check, culture",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 828,
+        "width": 720,
+        "height": 520
+      }
+    },
+    {
+      "block_id": "bf101845-a809-40e2-bd82-acdadfa86527",
+      "text": "business status",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 862,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "390d94d2-8a48-401e-8cc3-50e2e172be01",
+      "text": "to share what is important and relevant\nup and coming\nmeeting that we’ve had",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 902,
+        "width": 684,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "48d3cb3a-1568-49cc-811f-b99e2b9b5bbb",
+      "text": "up and coming",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 936,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "42aa124f-bb75-402f-8ddc-1aabe5432fb1",
+      "text": "meeting that we’ve had",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 976,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e1135ea2-6a55-40cb-a8f4-32f99a029e4d",
+      "text": "budgeting and resource allocation",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1022,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "449e8de4-b5ef-4d23-8c3a-7ede4f651f3d",
+      "text": "hiring",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1062,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3e08bb38-f0b2-4d3c-a71d-ac468050936b",
+      "text": "prioritization",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1102,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "16a8e71d-8870-4752-82f7-4f851de6c686",
+      "text": "stakeholders",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1142,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f276ceea-47f7-46c2-9336-f8f1eb0fe9f5",
+      "text": "blockers, concerns",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1182,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4cd340b2-2a57-44be-9cc2-ba99747c13b2",
+      "text": "challenges",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1222,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0893c09f-6b47-40bb-a732-427d14e0f677",
+      "text": "touching base, keep track of active projects",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1262,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f8c44ce2-c5fe-4bc9-a5e0-aec887489795",
+      "text": "vibe check, culture",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1302,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "18e57d2b-8de7-445f-97fa-84a4ebf730be",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1348,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "03765957-506c-4f55-a2fa-7c91e61ce85e",
+      "text": "hiring\nGiovanni\nothers",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1388,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "d28da58f-7bcc-43db-a4eb-c2ce1f0aa002",
+      "text": "Giovanni",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1422,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0058ba2a-92b1-4654-951e-07876882e593",
+      "text": "others",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1462,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7a9981e9-82de-4c6b-840a-e7aa997a6352",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e9e49b65-3fb9-46c7-84c3-256d515da589",
+      "text": "conference",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "082818a5-fce9-44ef-8618-bc9b413de45a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1588,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "66a5d0e8-e985-4e79-8ed4-62156348418a",
+      "text": "Notes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1628,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "31d8eb81-2366-4d1b-bd56-b82607709f26",
+      "text": "change management",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1668,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "dbf510bb-fcd9-44a8-87db-80008305cba5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1708,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2b6df667-b9fb-405f-b496-d7de6b4de69d",
+      "text": "CEO of Mulesoft",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1748,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "31fa142b-1e00-4511-bad5-c7f47c18af9c",
+      "text": "fundraising",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1788,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "31fa142b-1e00-4511-bad5-c7f47c18af9c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1822,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "baeeab9a-a13f-40e3-b18e-a3dd443a2732",
+      "text": "hiring",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1823,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "baeeab9a-a13f-40e3-b18e-a3dd443a2732",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1852,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a6150554-e91a-4913-ad4d-b319a9cbbea9",
+      "text": "amazing delegation:\ngiving three reign to make mistakes, fully supportive even with errors, not pushing down members, as we’re all star players, vibe, we’re making mistakes because we’re trying hard to make new things.\nownership. proactive and clear with what they own and what they are accountable for.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1853,
+        "width": 720,
+        "height": 131
+      }
+    },
+    {
+      "block_id": "a6150554-e91a-4913-ad4d-b319a9cbbea9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1978,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "71cf5975-6897-4386-87dd-ce39a409950f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1984,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "991e0326-49fe-43a3-ab40-3ed83b600f00",
+      "text": "compassion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2024,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "316dfe0b-72a3-401b-8a1d-b686cefdd34e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2064,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4becbe02-31ae-43ad-8e83-6c4eba360d88",
+      "text": "people do leave. it’s a small world. ecosystems. leave in good terms. people still sing the praise of your org. golden handcuff / people keep shares of the company.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2104,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "d1e2c4de-d763-4ca4-9c63-c075d79660e4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2168,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0f8896a8-a4b1-4bbc-890a-6a3a337aee4b",
+      "text": "management by objectives",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2208,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "093d1805-8c48-49d7-9393-eb87c00433ad",
+      "text": "company retreats and meetups",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2248,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "542bae68-e403-4b4e-a4f1-0e0073536e5d",
+      "text": "distributed work but when people get together for fun and play",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2288,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9eb725a7-48f3-4fea-b4b8-9f69a654d054",
+      "text": "round robin - everybody writes down what they wanted to own in terms of a specific outcome. \nDJ - hardcoded link in Salesforce to this app that we’re building. 1st any third party customer product placement feature directly in the Salesforce interface. \n“what do you wanna to own?” “declaring your ownership to all”\ndelegating to specific domains - “people have their area”\n“each person is their own CEO of themselves - responsible for ourselves”",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2328,
+        "width": 720,
+        "height": 224
+      }
+    },
+    {
+      "block_id": "8a0ef2f7-7c44-4abf-bb0d-f874d7247005",
+      "text": "DJ - hardcoded link in Salesforce to this app that we’re building. 1st any third party customer product placement feature directly in the Salesforce interface.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2362,
+        "width": 684,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "af28a6bb-3f99-4ceb-8359-7c2d2f3c736e",
+      "text": "“what do you wanna to own?” “declaring your ownership to all”",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2426,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e9ee2643-bff5-4cc3-9a2e-cfe34f8c1d10",
+      "text": "delegating to specific domains - “people have their area”",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2466,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "978b8dbc-4691-4043-830a-efb026259245",
+      "text": "“each person is their own CEO of themselves - responsible for ourselves”",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2506,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e9e98b22-16f3-42ef-a6c0-3717bd782ec9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2552,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4bebff2f-e4e7-4adc-bda8-995b4a551797",
+      "text": "culture beats strategy\nempower people\nvibe check, good vibes is conducive\nnatural peer pressure, shine and do their best",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2592,
+        "width": 720,
+        "height": 240
+      }
+    },
+    {
+      "block_id": "5bc6597a-39f2-4cf2-ad0d-06c6b6857d87",
+      "text": "empower people",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2626,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3e818b6c-fc2e-41b5-ba6b-99d8134624cc",
+      "text": "vibe check, good vibes is conducive",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2666,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "655c65f5-3e8c-47fa-a882-23d15ac3108b",
+      "text": "natural peer pressure, shine and do their best",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2706,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "663dc682-8f79-4a62-93d8-d1e0ead154a4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2746,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "14d3daec-3556-453e-969b-4377d01608e0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2786,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e0264ed0-06b2-42d3-beff-afe78a98476a",
+      "text": "“elevator pitch”",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2832,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4a013994-97e6-4c46-bd91-0978c7a54941",
+      "text": "practice what you wanna say",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2872,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d7e7a7a9-dbd9-419a-a06f-3a5c9e3e453f",
+      "text": "who you are",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2912,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "17ea1555-39bb-40a8-a0ec-24f479f3464f",
+      "text": "prepared\nwhat you wanna say in different scenarios\ntypes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2952,
+        "width": 720,
+        "height": 160
+      }
+    },
+    {
+      "block_id": "8c221be2-bc59-444e-9c81-2c130441aae9",
+      "text": "what you wanna say in different scenarios",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2986,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bc7688ab-1d24-4703-83a7-3767b510a783",
+      "text": "types",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 3026,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f450ba31-6e00-4af2-91ea-26c4ff369867",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 3066,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5b003a1e-2642-4c42-96b5-49ea1bdd7522",
+      "text": "token funds",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3112,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "143347d7-af08-4832-b10e-0ef675fb76b0",
+      "text": "incubutor",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3152,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a420a3e1-8810-430a-98f8-42259ea299aa",
+      "text": "quarter million soft confirm",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3192,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "93c110e4-9c37-48ee-a0ed-1f8ea4d3571a",
+      "text": "token investment",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3232,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c1035279-7d2c-4eff-9a99-e1e8c801eb95",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3272,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0ecf293b-7110-42b3-8d91-f1ccfefc88d8",
+      "text": "devs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3312,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4709e5e7-02d2-441e-94fb-4b4697d951b6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3352,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "463f6645-d8d2-4a40-8d0b-a1de0ea2a175",
+      "text": "DAO",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3392,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "df942c67-2ccb-4751-90e2-85e8230b2d0d",
+      "text": "asking questions - what do you see the biggest challenges you’re facing?  where do you see the market going?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3432,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "efb63e87-1e99-40b3-8ba3-11975d436fa4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3496,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7665f8ef-20a1-4c55-824d-14f38e42bf16",
+      "text": "a/b test different versions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3536,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b7e63512-54bb-4eb8-86cb-579e1c9d2f6a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3576,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "64994869-27ac-464a-80d2-df23b81aa8cb",
+      "text": "what is Covalence?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3616,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bc42274c-70f5-4f8f-bc07-1335d3205bdc",
+      "text": "a way to allow multiple different types of projects to collab effectively",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3656,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a09bcfb1-8c1e-4b54-b1f8-7bdc6702b669",
+      "text": "stakeholders between participants",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3696,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9aabd54d-d77d-4208-baf6-b33be51476c9",
+      "text": "creating an index",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3736,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "18cad2bb-10db-46ad-880a-39095b4ab60d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3776,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "afb5c077-8a4c-40a1-a368-ffff2b5c84a4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3816,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4708a406-c20e-48c8-9f55-67017a7dfdb5",
+      "text": "token swaps",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3856,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3d4c689f-5deb-411f-82e2-62b11b973ecb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3896,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "88e517d2-b6e9-4ddd-a1ee-0e4e1918a393",
+      "text": "five party token swap",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3936,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b5dbf36b-241f-47b8-a77d-0386fb92b032",
+      "text": "atomic",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3976,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5e5d030d-6395-4fb9-a0cf-8a3f0f063d8c",
+      "text": "construct a single token out of",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4016,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c82cd76a-582c-4ddb-9841-06aa69de8492",
+      "text": "multi-party membership",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4056,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6a4ee910-0f71-43ad-95d1-527e48161bbd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4096,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2f4d7c4e-92d2-47a0-9906-dd442e7ccd5b",
+      "text": "research into token mechanisms , token treasuries",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4136,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "33c25640-7d65-4025-9a3c-be2e5d19a2b0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4176,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d8a8af8f-4844-45db-b6bb-270c2bffb153",
+      "text": "DJ\nrev tokens",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4216,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "9ff486a3-9f3f-475f-b742-97a1821fbed9",
+      "text": "rev tokens",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 4250,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a17fd2b2-019b-432d-ac2b-a0ec517165f7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 4290,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e33f086f-b0dc-426a-a653-4af74569a20c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4336,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/2024W03-Project-sync-7e9d312ede564f16a95d86552eb0e778?pvs=28",
+    "/p/covalenceteam/2024W04-R-D-sync-63e7af9b9fae41b7a37e8fc2bc9695a0?pvs=28",
+    "/p/covalenceteam/2024W04-Project-sync-a9e6d9e194dc4287943c61ea21135e3b?pvs=28",
+    "/p/covalenceteam/2024W05-Project-sync-ae6ed53795914991ac7b6e2fc47dd697?pvs=28",
+    "/p/covalenceteam/2024W07-R-D-sync-0e7da305000b486d8953f027fa1d24bb?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=18"
+  ]
+}

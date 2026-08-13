@@ -1,0 +1,23 @@
+domain: Covalence
+subdomain: Valuation
+action: CCDP.Baseline
+version: 1
+channel: djat-ccdp-20260812
+display_name: "CCDP: establish baseline contributions per role"
+playbook: application-playbooks/CCDP_APPLICATION_PLAYBOOK.md
+
+authors: [Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis]
+
+description: >
+  Define probability distributions over expected contribution levels for each
+  role R, initialized from industry benchmarks, historical data, or expert opinion.
+
+steps:
+  - agent_id: ccdp_valuation
+    order: 1
+    skill: derive_role_baselines
+    config:
+      sources: [industry_benchmark, historical_data, expert_opinion]
+      output: probability_distribution_per_role
+
+tags: [covalence, ccdp, baseline]

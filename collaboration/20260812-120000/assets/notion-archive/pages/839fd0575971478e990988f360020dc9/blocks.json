@@ -1,0 +1,1089 @@
+{
+  "blocks": [
+    {
+      "block_id": "839fd057-5971-478e-9909-88f360020dc9",
+      "text": "Covalence Soroban Grant",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "78c4ed85-afab-4813-aa88-19e04610a5e3",
+      "text": "open mutual credit system",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "839fd057-5971-478e-9909-88f360020dc9",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "839fd057-5971-478e-9909-88f360020dc9",
+      "text": "Covalence Soroban Grant",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "cb85d0ca-f8ea-4360-8764-8e8a2fc179ae",
+      "text": "Grant questions\nNotes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 76.390625
+      }
+    },
+    {
+      "block_id": "7ea75b10-fdc1-48fd-a592-dbf620707011",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 296.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b9059660-3e0a-4db0-813e-00e5b1f4acfc",
+      "text": "Grant questions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 336.390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "715051c9-ef6b-45c3-a595-d4aad7ea41ed",
+      "text": "Product & Architecture *",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 403.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8991911d-ce7c-4ed0-a637-c1009fd1dded",
+      "text": "For each product/service within your project, explain:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 443.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "65f66ac7-34e6-41ff-a877-929ef8112d7b",
+      "text": "What the product is;",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 483.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "65f66ac7-34e6-41ff-a877-929ef8112d7b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 517.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "144d0f9a-e4e8-4e5b-8c89-788642a04f4b",
+      "text": "What problems it solves, how it solves them, and what audience it solves them for (explain the benefits);",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 518.5859375,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "144d0f9a-e4e8-4e5b-8c89-788642a04f4b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 571.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8aa11866-d389-43aa-931d-4eb5c4bb57d8",
+      "text": "Most importantly, how it works and how it uses Stellar and/or Soroban.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 572.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "8aa11866-d389-43aa-931d-4eb5c4bb57d8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 601.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "85f6dd18-1974-4481-91f1-f6eae608ddcc",
+      "text": "This is meant to be a solid overview, and you can add the technical architecture in a separate doc below.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 607.5859375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "6de14415-bb51-4aab-bb9f-c1840e257945",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 671.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d24d9544-0f3f-42db-8b01-5145486bf9f5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 711.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b222a33c-9908-42c3-8ab0-7cdd88023e4a",
+      "text": "Technical Architecture Doc *",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 751.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f8dd332a-400c-49ae-9645-c6d592924ffc",
+      "text": "Insert the link to your technical architecture of the Stellar / Soroban integration, and make sure it's accessible to anyone with the link. This is required, as the technical architecture (amongst others) can provide vital insight to prove you're ready to build, which is a requirement for SCF. Be very detailed in how the integration will work on a technical level, and include any code and process maps accordingly.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 791.5859375,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "c6a13d67-316f-4b35-9f3b-af9c948558e1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 927.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "64abe12b-9688-4dc5-8004-82504430c96b",
+      "text": "Project URL *",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 967.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0e93100c-282b-44bf-a496-01e5ba364f26",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1007.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9f6394b2-018a-49b6-a915-56334aac8a11",
+      "text": "Code URL",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1047.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d35a0322-8b59-420c-8173-7435b307da82",
+      "text": "If available to the public, please add a url to your codebase on e.g. Github.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1087.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0ce51504-70ce-4c01-b0df-c58d0152fc15",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1127.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ccfd6ebc-5c5e-4d9e-94c9-4d7989e26a5e",
+      "text": "Video URL *",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1167.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f156d6bd-fbd6-4eff-a490-e6867d58e577",
+      "text": "This is your elevator pitch: keep it short (<3 min), powerful, and clearly demonstrate the project’s features and functionality. Upload your demo video on Youtube or Vimeo with a 16:9 aspect ratio (ideally 1920px by 1080px).",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1207.5859375,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "fb3e3ee4-7907-4b06-a786-c7bf7f8a8ce0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1295.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "538b1c0a-63b1-4c9c-852b-e582a6b3e4cf",
+      "text": "Pitch Deck URL",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1335.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b64363e1-01e7-441f-8217-4c0647554649",
+      "text": "Optionally, you can attach a pitch deck e.g. through Google Drive. Make sure that the access settings are set to \"Anyone with the link\".",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1375.5859375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "f62937da-d1a4-4ffc-bc6e-551922e4e3de",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1439.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6e97e1b5-1687-47e9-bb98-cf6a265efe2a",
+      "text": "Use Soroban? *",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1479.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "548bfdb5-fef9-4303-bdfe-575c7aed928c",
+      "text": "Do you plan to use Soroban, Stellar’s native smart contract platform, for this submission? Learn more about Soroban on soroban.stellar.org.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1519.5859375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "06be852c-5beb-4e3c-8aaa-904495fd4983",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1583.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "20eefd65-d13b-4505-8648-e6e22e299681",
+      "text": "Stage *",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1623.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b53e6be6-1754-42a1-8006-517886f32ad3",
+      "text": "What is the current stage of your project on Stellar and/or Soroban?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1663.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e8e4b45c-322e-463c-a39d-6d0e5428c1ff",
+      "text": "This does not refer to your company’s stage, but rather the stage of your project.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1703.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e7afa841-f3cf-4172-89d0-dace65cab69e",
+      "text": "Research: You’re researching your integration on Stellar and/or Soroban but haven’t started the development yet.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1743.5859375,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "e7afa841-f3cf-4172-89d0-dace65cab69e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1801.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c8b4bcc7-6ebf-4ab5-a0c8-271000354a17",
+      "text": "Development: You’re actively building out your integration on Stellar and/or Soroban but haven’t launched it to users yet.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1802.5859375,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "c8b4bcc7-6ebf-4ab5-a0c8-271000354a17",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1855.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b6a9134b-68a6-492f-927e-41762e0b8892",
+      "text": "Introduction: You’ve finished the development of your project on Stellar and/or Soroban and recently launched or introduced it to users",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1856.5859375,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "b6a9134b-68a6-492f-927e-41762e0b8892",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1909.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "85497a23-ba30-404b-85f7-a48c9f764d65",
+      "text": "Growth: You have a fully built-out product on Stellar and/or Soroban and an active user base and are looking to scale.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1910.5859375,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "85497a23-ba30-404b-85f7-a48c9f764d65",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1963.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "036b2bda-522b-4c95-b3c5-dc9befd70fb3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1969.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4395b2c0-0ba3-4081-8ba7-e7295e4badc1",
+      "text": "Total Expected Roadmap *",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2009.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "57163c18-3b46-4898-80dd-0ce2a9717738",
+      "text": "Please add an overview of the Total Expected Roadmap to complete the development of the project the above deliverables are a part of. E.g. how much total do you need, and for what? Make sure you think through your roadmap and add sufficient detail.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2049.5859375,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "069842a1-fac3-44e4-a963-4be8c88852fd",
+      "text": "As SCF Awards aren't meant to sustain projects, it's important to think about funding sources outside from SCF and add detail on this in the roadmap.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2137.5859375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "bfbd40a7-0682-4334-83dc-4c1d1e809720",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2201.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "63094ba3-b6c4-4137-b2b5-854aa8963d6f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2241.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a943b4a2-d831-4865-be77-ee0a8ee07f0c",
+      "text": "Team bio *",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2281.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4c5a3fa6-d00c-4c5a-bdfd-632ee7351e40",
+      "text": "Let the community know who you are! Highlight the core team and add your LinkedIn, Twitter, Discord so we can keep up with what you are doing. Also, please add any skills and prior experience you and your team members have that uniquely positions you to set this project up for success. Why are you and/or your team set up for success to build this project?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2321.5859375,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "bb9d35ed-1c81-4715-acb1-2269ccc54316",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2433.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9b271229-bd03-4469-ba53-f348e5f7bc16",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2473.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0ac8c777-8697-4edc-9d9d-a7fc2d3b2282",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2513.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0bf32e57-e407-4fcd-a300-d925f2f7a4f8",
+      "text": "Notes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2553.5859375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "308eabcc-1b8b-41ff-b9db-7575c685834c",
+      "text": "How do we provide value to the Stellar community? We bring users, we build on the technology, , we will work on extending it.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2620.78125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "82cf691e-a92a-4c4a-9ddb-e90f60c26823",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2684.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b98f9a30-d143-4046-b5c4-6df674305d3c",
+      "text": "We are starting",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2724.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b57ba84f-1d46-4b93-8899-7d9f987ef093",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2764.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a8abfb48-ca88-48fa-8167-23c86b0415a8",
+      "text": "Our vision",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2804.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1ca0ddb1-8582-4354-a53b-da31114d64c7",
+      "text": "We are tackling open problems in the DAO [science] space",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2844.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3c785b07-7473-4955-897b-e8e919458e42",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2884.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e7af0c11-f758-4495-96f6-20a28efabd15",
+      "text": "We have experience",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2924.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b13ed5bb-b7ac-41a7-8673-9f30c2de7ffe",
+      "text": "Our team",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2964.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "eadd69aa-b861-4d4a-bf27-78406d1ce7e2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3004.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1977bfe2-2cb1-4c40-a6f8-076b0fd86a55",
+      "text": "We have community",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3044.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2750eaa5-3f7a-43c1-8b12-aa22801e6558",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3084.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5e5d81ad-ad8a-40bf-92a4-347456f2e8c7",
+      "text": "We are looking for 10K.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3124.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "31e69b6f-eac6-4c6d-b3ac-2f00ee71a08e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3164.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e9e61605-4ab8-491e-ba05-b19f0e85a752",
+      "text": "We want to interoperate with a previous",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3204.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "21b4658f-a9ea-46cd-bd57-20652d6cbd58",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3244.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "119d3da2-8eea-4a48-8872-c287749e9a51",
+      "text": "We are building a company looking at our seed round. We are interested in investment matching",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3284.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "95b27fca-da44-4259-bb9d-162e3cb4ab60",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3324.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2ca66710-d4ac-49fe-af86-d0d7a87f44a5",
+      "text": "We envision a general Rust-based smart contract development toolkit, supporting many chains and capabilities like interchain communication, ZK and FHE. Specifically, we are interested in integrating opt-in FHE and ZK verification capabilities to Soroban.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3364.78125,
+        "width": 720,
+        "height": 88
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Covalence-Soroban-Grant-839fd0575971478e990988f360020dc9?pvs=28",
+    "/p/covalenceteam/open-mutual-credit-system-78c4ed85afab4813aa8819e04610a5e3?pvs=28",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=28",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=28",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "/p/covalenceteam/Covalence-Soroban-Grant-839fd0575971478e990988f360020dc9?pvs=25#b90596603e0a4db0813e00e5b1f4acfc",
+    "/p/covalenceteam/Covalence-Soroban-Grant-839fd0575971478e990988f360020dc9?pvs=25#0bf32e57e4074fcda300d925f2f7a4f8",
+    "http://soroban.stellar.org/"
+  ]
+}

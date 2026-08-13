@@ -1,0 +1,5 @@
+fixture_id: NT-10
+asserts: Build orchestration writes conformance JSON
+expect: pass
+inherited_by: all child books
+pathway: Covalence.Build.Orchestration.Root@v1

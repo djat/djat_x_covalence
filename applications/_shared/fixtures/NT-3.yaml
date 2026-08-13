@@ -1,0 +1,5 @@
+fixture_id: NT-3
+asserts: Mechanisms search returns bound slugs
+expect: pass
+inherited_by: all child books
+pathway: Covalence.Mechanism.Search@v1

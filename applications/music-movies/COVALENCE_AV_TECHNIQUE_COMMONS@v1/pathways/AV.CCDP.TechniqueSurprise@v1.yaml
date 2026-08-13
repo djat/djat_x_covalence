@@ -1,0 +1,32 @@
+# pathway: AV.CCDP.TechniqueSurprise@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: AV
+subdomain: CCDP
+action: TechniqueSurprise
+version: 1
+display_name: "AV CCDP TechniqueSurprise"
+description: |
+  Domain pathway for COVALENCE_AV_TECHNIQUE_COMMONS@v1: Editorial technique commons become a Covalence stakeholder class; music split sheets are a variation.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+compose:
+  - Editorial.Technique.Register@v1
+  - Editorial.MetaTechnique.Compose@v1
+  - Editorial.Commons.PromoteToCanon@v1
+  - Editorial.Dataset.ConsentAggregate@v1
+  - Audience.Analytics.FingerprintTechnique@v1
+steps:
+  - agent_id: application
+    order: 1
+    skill: techniquesurprise
+    config:
+      book_id: COVALENCE_AV_TECHNIQUE_COMMONS@v1
+    expected_output: "AV.CCDP.TechniqueSurprise@v1 completed"
+tags: ["covalence", "playbook"]

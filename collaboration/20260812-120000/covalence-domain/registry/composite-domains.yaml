@@ -1,0 +1,38 @@
+# Covalence SDG: emergent pullbacks (theses, not instantiated)
+
+registry_version: "1.0"
+sdg_domain: covalence
+
+composite_domains:
+  - id: attributed_fhe_ownership
+    label: "Attributed FHE\nOwnership"
+    cat: composite
+    r: 14
+    pullback: "collaborative_ownership ×_privacy fhe_valuation"
+    projections: [collaborative_ownership, fhe_valuation, stakeholder_roster]
+    emerges_from_request: co_measurement_request
+    desc: "CoTable schedule + FHE aggregate: crystallizes on honored co-measurement."
+
+  - id: prize_driven_allocation
+    label: "Prize-Driven\nAllocation"
+    cat: composite
+    r: 13
+    pullback: "prize_mechanisms ×_ownership waterfall_tranches"
+    projections: [prize_mechanisms, waterfall_tranches, allocation_strategies]
+    desc: "Prize contracts compose with tranche weights via StrategyRegistry."
+
+  - id: public_covalence_corpus
+    label: "Public Covalence\nCorpus"
+    cat: composite
+    r: 12
+    pullback: "public_website ×_corpus notion_knowledge_base"
+    projections: [public_website, notion_knowledge_base, prior_art_corpus, reference_catalog]
+    desc: "Website + Notion archive + CSV prior-art: catalogued, not yet cross-walked."
+
+  - id: playbook_mechanism_compose
+    label: "Playbook ×\nMechanism"
+    cat: composite
+    r: 12
+    pullback: "application_playbooks ×_mi mechanism_institute"
+    projections: [application_playbooks, mechanism_institute, artlery_compose, ccdp_protocol]
+    desc: "18 crystals search/compose 128 MI slugs; Artlery DynamicMechanism overlay."

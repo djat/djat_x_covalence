@@ -1,0 +1,100 @@
+manifest_version: "1.0"
+
+bundle:
+  name: "Covalence Shared Domain Graph collaboration"
+  bundle_id: djat-covalence-genesis-20260812
+  prepared_by: "DJ Thomson (Originator)"
+  prepared_for: "Covalence collaborators and Pathways mesh stewards"
+  date: 2026-08-12
+  channel: djat-covalence-20260812
+  purpose: |
+    Extract and encode all Covalence-related assets from the Pathways collaboration
+    mesh into a unique Covalence SDG namespace. Canonical standalone source tree at
+    /Users/djathomson/Projects/Covalence — especially covalence.info website and
+    covalence-prizes — hash-inventoried and cross-anchored to artlery, open_earth,
+    offering, ember, and PTP. Stakeholder table from CoTable PDF and Resources CSV.
+    Notion full-workspace archive pending respectful crawl. No extracted IP encoded
+    in hypergraph nodes in this phase.
+  disclosure_boundary: architecture-and-method
+  contains_code: false
+  collaboration_kind: open-invitation
+  reciprocation_required: false
+  focal_points: [attribution, privacy, ownership, corpus]
+  north_star: collaborative-ownership
+  status: "ASSEMBLED"
+
+conforms_to_spec: "1.2.0"
+merge_policy: hash_linked_cross_reference_only
+
+standalone_source:
+  path: /Users/djathomson/Projects/Covalence
+  sidecar: sidecars/covalence-standalone-source.v1.yaml
+  repos:
+    - name: covalence-prizes
+      remote: https://github.com/CovalenceNetwork/covalence-prizes
+      git_head: "24fe1451bc28cb4855d66ee37cc07255a2b06545"
+      inventory: assets/code-inventory/covalence-prizes.yaml
+    - name: covalence.info
+      remote: https://github.com/CovalenceNetwork/covalence.info
+      git_head: "f82e125fa8828a1189ae000fbb496efe5b3225ec"
+      inventory: assets/code-inventory/covalence-info.yaml
+      corpus_root_hash: "d3aa5f8d58a155c1877f7d5edb403c53e1fdd6f6873e4cab19ff75f631253781"
+
+template_lineage:
+  - repo: djat_x_artlery
+    channel: djat-artlery-20260717
+    role: "Primary FHE CoTable + prizes prior art encoding"
+  - repo: djat_x_open_earth
+    channel: djat-open-earth-20260727
+    role: "Institutional co-innovation topology (JDA→SPV)"
+  - repo: djat_x_offering
+    channel: djat-offering-20260724
+    role: "CoTable contribution registration pointer"
+  - repo: poc_shared_domain_hypergraph
+    channel: djat-poc-hypergraph-20260716
+    role: "SDG registry quartet + sealing tooling"
+  - repo: djat_x_lit
+    channel: djat-lit-20260704
+    role: "Sealed Accord for disputed ownership rows"
+  - repo: djat_x_ptp
+    channel: djat-ptp-genesis-20260803
+    role: "Cross-anchoring and anchor remerge substrate"
+  - repo: djat_x_ember
+    channel: djat-ember-20260807
+    role: "Sealed Emergence operational proof plane"
+
+technique_provenance:
+  prior_art:
+    - label: "Covalence standalone source tree"
+      path: /Users/djathomson/Projects/Covalence
+      artifacts:
+        - covalence-prizes
+        - covalence.info
+        - CoTable PDF
+        - experiment zips
+    - label: "Covalence Prizes (Orpheus)"
+      repo: https://github.com/CovalenceNetwork/covalence-prizes
+      note: "Primary technical credit to Orpheus for prizes system."
+    - label: "covalence.info website"
+      repo: https://github.com/CovalenceNetwork/covalence.info
+      note: "Astro 4 public site — 115 source files hash-inventoried."
+  defining_techniques:
+    - Covalence.FheOwnershipSubstrate@v1
+    - Covalence.DynamicCapTable@v1
+  defining_pathways:
+    - Covalence.Context.SeedCorpus@v1
+    - Covalence.Ownership.RegisterStakeholder@v1
+    - Covalence.Corpus.ArchiveNotion@v1
+    - Covalence.Code.InventoryPrizes@v1
+    - Covalence.Code.InventoryWebsite@v1
+
+read_order:
+  - companion-bundle-index.md
+  - collaboration-spine.md
+  - covalence-domain/STAKEHOLDER_TABLE.v1.yaml
+  - covalence-ownership/ATTRIBUTION_LEDGER.v1.md
+  - assets/code-inventory/SOURCE_INVENTORY.yaml
+  - assets/code-inventory/covalence-info.yaml
+  - assets/code-inventory/covalence-prizes.yaml
+  - covalence-domain/ANCHOR_LEDGER.yaml
+  - covalence-domain/registry/domains.yaml

@@ -1,0 +1,41 @@
+# Cross-SDG intersections: Covalence ↔ sister graphs
+
+registry_version: "1.0"
+
+intersections:
+  - id: xi_covalence_artlery_cap_table
+    label: "Covalence prizes ↔ Artlery dynamic cap"
+    nodes:
+      - covalence:prize_mechanisms
+      - artlery:dynamic_cap_table
+      - artlery:covalence_prior_art
+    desc: "Artlery scaffolded on Covalence FHE CoTable; hash-linked, not merged."
+
+  - id: xi_covalence_open_earth_governance
+    label: "Institutional topology ↔ OEF cooperative governance"
+    nodes:
+      - covalence:institutional_topology
+      - open_earth:cooperative_governance
+    desc: "JDA→SPV value streams bridge: narrative, not proved on Ember run."
+
+  - id: xi_covalence_offering_cotable
+    label: "CoTable ↔ Offering trust arbitrage"
+    nodes:
+      - covalence:collaborative_ownership
+      - offering:trust_arbitrage
+    desc: "Offering.CoTable.RegisterContribution@v1 economic substrate."
+
+  - id: xi_covalence_ember_emergence
+    label: "Sealed Emergence operational bridge"
+    nodes:
+      - covalence:sealed_emergence_bridge
+      - ember:sealed_emergence
+    desc: "Sovereign peer alignment proof plane from djat_x_ember."
+
+  - id: xi_covalence_website_corpus
+    label: "Public website ↔ Notion archive"
+    nodes:
+      - covalence:public_website
+      - covalence:notion_knowledge_base
+      - covalence:prior_art_corpus
+    desc: "Unified public knowledge surface: website live, Notion crawl pending."

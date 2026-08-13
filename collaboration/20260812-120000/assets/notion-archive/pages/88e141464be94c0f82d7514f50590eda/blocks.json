@@ -1,0 +1,503 @@
+{
+  "blocks": [
+    {
+      "block_id": "88e14146-4be9-4c0f-82d7-514f50590eda",
+      "text": "Collaborative Contribution Distribution Protocol (CCDP)",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "435788b6-74c6-4041-bf8e-3ce42b5fb6ce",
+      "text": "Measuring decentralization in DAOs: Lessons from nation-states",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a7822950-5d93-40c6-b21c-0f6d6e8049ee",
+      "text": "Beyond DAOs: Design Decisions for Internet Organizations",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d1bc4bb4-bafa-49f8-9018-c14c659bc219",
+      "text": "To What Degree Can We Design Society?",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "351c014e-2fb9-424f-93a9-e8d7d4abb4f2",
+      "text": "Pulley",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "88e14146-4be9-4c0f-82d7-514f50590eda",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "88e14146-4be9-4c0f-82d7-514f50590eda",
+      "text": "Collaborative Contribution Distribution Protocol (CCDP)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 96
+      }
+    },
+    {
+      "block_id": "d2b4b87a-3609-4b50-bc96-34c4688b37c7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 268,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2863de63-4018-4cb8-bbf4-0262c82199fe",
+      "text": "Collaborative Contribution Distribution Protocol\n\n\n(CCDP)\n\n\nAbstract:\n\n\nWe introduce a novel framework, the Collaborative Contribution Distribution Protocol (CCDP),\n\n\nwhich leverages principles of transfer pricing and information theory to equitably allocate\n\n\nremuneration to independent collaborators involved in shared creative projects. The CCDP\n\n\ncombines quantifiable measures of contribution based on Kullback-Leibler (KL) divergence or\n\n\nsurprise with a Bayesian approach to incorporate qualitative factors. We propose an adaptable\n\n\nmodel that commences with industry benchmarks and progressively refines towards a more\n\n\ntailored, project-specific allocation mechanism. This paper seeks to revolutionize the way we\n\n\nconsider and distribute rewards in collaborative environments by facilitating a transparent, fair,\n\n\nand rigorous system.",
+      "tag": "div",
+      "geometry": {
+        "x": 447,
+        "y": 308,
+        "width": 576,
+        "height": 336
+      }
+    },
+    {
+      "block_id": "4b84c664-6d05-4411-86e7-b11cf238b538",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 644,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d3a76b3d-06ae-4ed9-845e-cc0d93322a2e",
+      "text": "perhaps it is one approach for ‘valuation models’",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 684,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "597bbaf7-663b-47b4-8093-2fd6bc38551a",
+      "text": "authors of this?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 724,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f43666df-5d91-4053-a8b1-a0522a26d10c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 764,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "720580c7-58bd-405a-9d4c-60e938992d77",
+      "text": "transfer pricing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 804,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2e745fcd-e63d-447f-928f-80da6c706560",
+      "text": "KL divergence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 844,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5df1b09d-b230-40dc-b659-36cf27983278",
+      "text": "Through Bayesian analysis, we can adjust the KL divergence-based quantitative measures by incorporating qualitative aspects such as peer reviews, audience responses, and expert opinions.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 884,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "5df1b09d-b230-40dc-b659-36cf27983278",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 400,
+        "y": 964,
+        "width": 673,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "acb1c771-7341-4641-b047-387b73f4b947",
+      "text": "Practical Challenges in Quantifying Contributions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 972,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f0c63357-3659-44ce-85a7-1accac88f867",
+      "text": "Addressing Limitations in Qualitative Aspects",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1012,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4f2e8085-ba42-49de-9f74-9f8f3a035a0d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1052,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5ee59e11-3160-4b50-b5dd-1d2dfff1b357",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1092,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f07b4a0a-c167-4e08-ab9d-d85a96f837af",
+      "text": "prior on probability distribution of contribution value\nInitial baselines can be derived from industry benchmarks, historical data, or expert opinion.\nP_b(r), where r represents the role in the collaborative project.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1132,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "3f82c658-c33a-487e-99c9-84370bdee7b9",
+      "text": "Initial baselines can be derived from industry benchmarks, historical data, or expert opinion.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1166,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b6f279de-1238-475d-bc90-c7089fd3a2c8",
+      "text": "P_b(r), where r represents the role in the collaborative project.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1206,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "03c62980-af6d-4de5-b1a8-117922444b25",
+      "text": "if R is the set of all roles, and B is the set of baselines, each baseline b ∈ B is a function mapping from a role r ∈ R to a probability distribution b(r) = P_b(r).",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1252,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "d860b3cb-031b-4c67-b60a-60f3fde40fb1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1316,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "27788ef6-2f08-4ae1-ad3b-87b6a211ce8d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1356,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Collaborative-Contribution-Distribution-Protocol-CCDP-88e141464be94c0f82d7514f50590eda?pvs=28",
+    "/p/covalenceteam/Measuring-decentralization-in-DAOs-Lessons-from-nation-states-435788b674c64041bf8e3ce42b5fb6ce?pvs=28",
+    "/p/covalenceteam/Beyond-DAOs-Design-Decisions-for-Internet-Organizations-a78229505d9340c6b21c0f6d6e8049ee?pvs=28",
+    "/p/covalenceteam/To-What-Degree-Can-We-Design-Society-d1bc4bb4bafa49f89018c14c659bc219?pvs=28",
+    "/p/covalenceteam/Pulley-351c014e2fb9424f93a9e8d7d4abb4f2?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Readings-fad827f0773e49a1b29d4fbb7bf37f6b?pvs=18"
+  ]
+}

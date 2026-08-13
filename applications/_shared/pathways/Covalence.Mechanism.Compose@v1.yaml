@@ -1,0 +1,33 @@
+# pathway: Covalence.Mechanism.Compose@v1
+# bound_agents: [mechanism_palette, privacy]
+# requires_appendix_F: [mechanism_palette, privacy]
+# narrative_anchor: chapter:3
+
+domain: Covalence
+subdomain: Mechanism
+action: Compose
+version: 1
+display_name: "Compose a purpose-specific mechanism_set"
+description: |
+  Check compatibility, applicable_contexts, and anti_patterns; emit mechanism_set digest.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  recipe_id: string
+  mechanism_set: list
+  book_id: string
+output_contract:
+  mechanism_set_digest: string
+  refused: bool
+compose:
+  - Artlery.Ownership.DynamicMechanism@v1
+steps:
+  - agent_id: mechanism_palette
+    order: 1
+    skill: compose
+    config:
+      refuse_misapplication: true
+  - agent_id: privacy
+    order: 2
+    skill: assert_no_private_rates
+tags: ["covalence", "playbook"]

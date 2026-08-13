@@ -1,0 +1,502 @@
+{
+  "blocks": [
+    {
+      "block_id": "31693eb6-a92e-4d45-ad99-23e7617e424b",
+      "text": "Clerkly Handbooks",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0e41ec8c-fc82-4061-85d5-aca93d98664c",
+      "text": "High Level Design Goals and System Overview",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "40db2a1c-9d1b-4671-bc36-2a13868d5d0c",
+      "text": "Events tracker",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b8ea0a4d-a94a-412b-b86d-1153426169cf",
+      "text": "Magna",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4a9fafb6-3d89-437e-9957-3a48df08b39e",
+      "text": "Web3 Grants initiative",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7086a95d-29ed-4f7a-bb98-7f2eab7f9773",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7086a95d-29ed-4f7a-bb98-7f2eab7f9773",
+      "text": "mercury software stack study",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "f9ba0d85-39e0-4235-acd0-fa1adc56af0a",
+      "text": "carta (captable)\npulley (captable)\nquickbooks (accounting)\nxero(accounting)\npilot(accounting)\ngusto (payroll)\nrippling (payroll)\ndeel (payroll)\nUntitled",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 287.7578125
+      }
+    },
+    {
+      "block_id": "e1632c1d-9a9e-4e37-8fae-0fed39ec0a2a",
+      "text": "carta (captable)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 507.7578125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "5f321112-6785-4d0c-8c44-fdb2ed00549c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 574.953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c9d5ee22-3732-4410-af6e-f844f01a3688",
+      "text": "pulley (captable)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 614.953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "351c014e-2fb9-424f-93a9-e8d7d4abb4f2",
+      "text": "Pulley",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 682.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "88ae8135-94ec-41b2-bf56-8ea001df5e22",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 722.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9f4d7111-62fd-41b5-ad1a-8c364913b2c0",
+      "text": "quickbooks (accounting)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 762.1484375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "c25e2f54-e5b7-44a2-975b-b9d676a3f1a8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 829.34375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a08ed5d1-a475-4511-9a38-bbb4e14ad133",
+      "text": "xero(accounting)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 869.34375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "cd2ab6d7-4c56-4072-8bd5-d1227c52c0fa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 936.5390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6603fbc4-40bd-4aa1-910a-c106c8c2024f",
+      "text": "pilot(accounting)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 976.5390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "e66bf859-8ba1-4852-876b-d301b6ec655c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1043.734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7f8de740-2029-48cd-ace0-36447df02dfe",
+      "text": "gusto (payroll)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1083.734375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "4a97daf0-74b4-4825-971e-6d0dbe934846",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1150.9296875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3618ec0a-5b8a-4c67-ad9a-733fd9d3aa8e",
+      "text": "rippling (payroll)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1190.9296875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "51bed8ff-9bec-4538-982b-5593e7219558",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1258.125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "93330fb7-29d2-4312-9211-6db8847a0b24",
+      "text": "deel (payroll)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1298.125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "09c77ddc-7f17-4a5c-9cc3-c1f4cf2f3f1a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1365.3203125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f50176ed-0112-4968-bb32-51c8ddf4e462",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1405.3203125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Clerkly-Handbooks-31693eb6a92e4d45ad9923e7617e424b?pvs=28",
+    "/p/covalenceteam/High-Level-Design-Goals-and-System-Overview-0e41ec8cfc82406185d5aca93d98664c?pvs=28",
+    "/p/covalenceteam/Events-tracker-40db2a1c9d1b4671bc362a13868d5d0c?pvs=28",
+    "/p/covalenceteam/Magna-b8ea0a4da94a412bb86d1153426169cf?pvs=28",
+    "/p/covalenceteam/Web3-Grants-initiative-4a9fafb63d89437e99573a48df08b39e?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "/p/covalenceteam/mercury-software-stack-study-7086a95d29ed4f7abb987f2eab7f9773?pvs=25#e1632c1d9a9e4e378fae0fed39ec0a2a",
+    "/p/covalenceteam/mercury-software-stack-study-7086a95d29ed4f7abb987f2eab7f9773?pvs=25#c9d5ee2237324410af6ef844f01a3688",
+    "/p/covalenceteam/mercury-software-stack-study-7086a95d29ed4f7abb987f2eab7f9773?pvs=25#9f4d711162fd41b5ad1a8c364913b2c0",
+    "/p/covalenceteam/mercury-software-stack-study-7086a95d29ed4f7abb987f2eab7f9773?pvs=25#a08ed5d1a47545119a38bbb4e14ad133",
+    "/p/covalenceteam/mercury-software-stack-study-7086a95d29ed4f7abb987f2eab7f9773?pvs=25#6603fbc440bd4aa1910ac106c8c2024f",
+    "/p/covalenceteam/mercury-software-stack-study-7086a95d29ed4f7abb987f2eab7f9773?pvs=25#7f8de740202948cdace036447df02dfe",
+    "/p/covalenceteam/mercury-software-stack-study-7086a95d29ed4f7abb987f2eab7f9773?pvs=25#3618ec0a5b8a4c67ad9a733fd9d3aa8e",
+    "/p/covalenceteam/mercury-software-stack-study-7086a95d29ed4f7abb987f2eab7f9773?pvs=25#93330fb729d2431292116db8847a0b24",
+    "/p/covalenceteam/mercury-software-stack-study-7086a95d29ed4f7abb987f2eab7f9773?pvs=25#f50176ed01124968bb3251c8ddf4e462",
+    "/p/covalenceteam/Pulley-351c014e2fb9424f93a9e8d7d4abb4f2?pvs=25"
+  ]
+}

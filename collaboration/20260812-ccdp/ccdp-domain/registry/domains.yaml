@@ -1,0 +1,62 @@
+registry_version: "1.0"
+category: CCDP
+sdg_domain: ccdp
+description: >
+  CCDP Shared Domain Graph: structural encoding of the Collaborative
+  Contribution Distribution Protocol pipeline. Authors: Linc Gasking, David
+  Thomson, Natalia Velez, Orpheus Lummis (equal credit).
+
+authors:
+  credit: equal
+  order: [Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis]
+
+categories:
+  root:       { label: "Root",              color: "#1e293b" }
+  methodology: { label: "Methodology",       color: "#2563eb" }
+  pipeline:   { label: "Pipeline Stage",    color: "#7c3aed" }
+  evidence:   { label: "Evidence & Cases",  color: "#0d9488" }
+  appendix:   { label: "Appendix",          color: "#78716c" }
+
+domains:
+  - id: ccdp
+    label: "CCDP"
+    cat: root
+    r: 20
+    anchor_ref: tm:ccdp-protocol
+    desc: "Root of the CCDP SDG: valuation protocol for collaborative projects."
+
+  - id: baseline_contributions
+    label: "Baseline\nContributions"
+    cat: pipeline
+    r: 14
+    desc: "Role baselines as probability distributions from industry benchmarks."
+
+  - id: kl_surprise
+    label: "KL\nSurprise"
+    cat: pipeline
+    r: 14
+    desc: "Quantitative divergence from baseline: information-theoretic measure."
+
+  - id: bayesian_adjustment
+    label: "Bayesian\nAdjustment"
+    cat: pipeline
+    r: 14
+    desc: "Qualitative evidence updates quantitative scores."
+
+  - id: ccdp_implementation
+    label: "CCDP\nImplementation"
+    cat: methodology
+    r: 16
+    desc: "Composed pipeline emitting allocation weights for CoTable / prizes."
+
+  - id: case_studies
+    label: "Case\nStudies"
+    cat: evidence
+    r: 12
+    desc: "Industry and GenAI/ML application examples (narrative reference)."
+
+  - id: python_architecture
+    label: "Python\nArchitecture"
+    cat: appendix
+    r: 10
+    desc: "Appendix reference: see reference/CCDP.pdf; not vendored as code."

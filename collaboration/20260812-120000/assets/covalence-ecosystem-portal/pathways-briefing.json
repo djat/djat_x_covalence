@@ -1,0 +1,267 @@
+{
+  "title": "Pathways",
+  "subtitle": "A cooperative human modeling tool for the world",
+  "inherit": "The agentic orchestration standard Covalence crystals inherit",
+  "catalogued": "2026-08-12",
+  "honesty": "This page encodes architecture and method. It does not claim Ember, Zama, Mechanism Institute, or AAIS endorsement. FHE primitives in covalence-prizes are prior art (Orpheus primary technical credit). Sealed Emergence on Ember closed H-EMB-VALIDATE for compose measurement, not foundation-model weights. Fine-tune on sealed peer corpora inside a TEE is not implemented. The 12-slot DSL typology and four surface syntaxes are the framing in PATHWAYS_AGENTIC_DSL_REPORT.md; this portal ships the YAML surface plus unified-form playbooks. Pathways is a cooperative modeling language for the collaboration-layer world, not a physics world model of how an AI affects the outside world.",
+  "framing": {
+    "title": "Cooperative human modeling of the world",
+    "lede": "Pathways is how people, together, name and govern the world they are actually operating in: typed domains, versioned procedures, and cryptographically anchored context. It is a cooperative human modeling tool. The DSL, the crystals, and the peering layer exist so that landscape can be leveraged without collapsing it into one vendor stack, one scrape, or one silent patch.",
+    "landscape": [
+      {
+        "name": "Technology",
+        "text": "Stacks, TEEs, FHE, bindings, and compose pins are first-class objects you can name, refuse, and DUPL. Governance rides on measurement and contracts, not on hoping the operator told the truth about the runtime."
+      },
+      {
+        "name": "Language",
+        "text": "The identity triple, YAML grammar, boundary classes, and autonomy bands are a shared language for multi-step work. Independent implementations are expected. Byte-identical apps across substrates are a stricter bar and usually false on purpose."
+      },
+      {
+        "name": "World models",
+        "text": "Categorical Shared Domain Graphs, pathway triples, and sealed bundles are an evolving, cryptographically anchored collaboration-layer world. New facts emerge by digest into the domain they came from. This does not replace a GSAI physics world model; it is the world of the run that those certificates would otherwise treat as social infrastructure."
+      }
+    ]
+  },
+  "standard": {
+    "lede": "Pathways is a cooperative human modeling tool for the world, and an agentic orchestration DSL: a way to name, version, fork, license, and audit multi-step work as one artifact. People use it to govern and leverage technology, language, and world models without merging private trees. A Pathway is not a chat message, not a single model call, and not a goal. It is the recipe. A PathwayRun is one attested execution of that recipe. Covalence Application Playbooks are how that DSL is applied to a use case: a narrative book that is also a deterministic build spec.",
+    "problem": "Most AI orchestration still buries multi-step work in ad-hoc services. The same method is hard to name, reuse, license, or audit as a single object. Pathways inverts that: each template is a versioned, addressable recipe. Executing it produces a run with step-level provenance, suitable for replay, compliance review, or promotion into a shared library. Run data stays private. What travels is the recipe, plus optional attestations that a run cited that recipe at that revision.",
+    "dsl": {
+      "claim": "The public-facing description of Pathways is that it is a language, not a product. Grammar, semantics, types, runtime, composition, and a canonical surface already exist. Independent implementations are expected and rewarded; byte-identical apps across substrates are a stricter bar and usually false on purpose.",
+      "properties": [
+        { "name": "Grammar", "text": "The pathway template schema: domain, subdomain, action, version, ordered steps, input_contract, output_contract, default_config, license_terms, affiliations." },
+        { "name": "Semantics", "text": "One execution engine: PathwayExecutor plus PathwayRunner, sub-pathway invocation, and Aqua attestations on template and run trees." },
+        { "name": "Type system", "text": "A domain registry for discovery (composite_domain, context_lens, abstract_capability, agent_role) plus typed contracts on inputs and outputs. Identity is not a tag." },
+        { "name": "Runtime", "text": "Linear steps with optional sub-pathways. Each step is an agent invocation with its own provenance. Structured artifacts pass between steps. Markdown is the human channel; JSON is the machine channel." },
+        { "name": "Composition", "text": "Sub-pathway invocation makes child runs first-class, with their own audit trail. Playbooks, patterns, and packages nest; they do not flatten into a script." },
+        { "name": "Canonical surface", "text": "YAML (and JSON) is the lossless form this portal emits. The DSL report also names structured-prompt, prose-narrative, and recorded-session surfaces that compile to the same internal template. Covalence crystals ship YAML plus the unified-form playbook." }
+      ]
+    },
+    "canon": [
+      { "doc": "PATHWAYS_ARCHITECTURE v1.2.0", "role": "Descriptive engine reference. Mental model, schema, APIs, catalog. Pointer to the RIS when it says how the canonical engine implements a clause." },
+      { "doc": "PATHWAYS_REFERENCE (RIS) v1.2.0", "role": "Normative spec: Governance and Boundary Classes. Independent implementers build from this, in any language, on any substrate. Covalence PACKAGE.yaml inherits it." },
+      { "doc": "PATHWAYS_AGENTIC_DSL_REPORT", "role": "Framing: the six DSL properties, typed slots, holonic nesting, surface syntaxes. Not a second spec. Use it to learn the language; use the RIS to implement." }
+    ],
+    "objects": [
+      { "name": "Pathway template", "id": "Domain.Subdomain.Action@version", "lives": "YAML in pathways/, row in pathways table (pw_<hex>)", "is": "The recipe: identity triple, ordered steps, contracts, license, fork lineage." },
+      { "name": "PathwayRun", "id": "pr_<hex>", "lives": "pathway_runs / job ledger", "is": "One execution against concrete inputs. Snapshots the step list. Autonomy band and gate profile travel on the run." },
+      { "name": "Step execution", "id": "UUID", "lives": "pathway_step_executions", "is": "One agent invocation: input, output, status, model, duration, provenance. The leaf ledger." },
+      { "name": "Application Playbook", "id": "BOOK_ID@vN", "lives": "APPLICATION_PLAYBOOK.md plus playbook-manifest.yaml", "is": "RIS §5 unified form: a narrative that is also the build spec. Pathways are the chapters' executable objects." }
+    ],
+    "identity": "Layer 1 is the identity triple: PascalCase Domain.Subdomain.Action plus an integer version. Example: Covalence.Mechanism.Compose@v1. The triple is the contract. Bumping version is the only way to evolve a step contract. Alignment in Sealed Emergence is on this triple, not on file paths or HTTP routes. Local routes are bindings.",
+    "registry": "Layer 2 is the domain registry: slugs that drive discovery (legal-practice, verify-claims, single-document-view). Adding a tag is metadata, not a contract change. The two layers must not be collapsed. English overloads 'domain'; the triple is orchestration taxonomy, registry slugs are discovery, subject matter lives elsewhere.",
+    "yaml_fields": [
+      { "field": "domain / subdomain / action / version", "role": "Identity triple. Unique per template." },
+      { "field": "steps[]", "role": "Ordered agent invocations: agent_id, order, skill, config. 1-based order." },
+      { "field": "input_contract / output_contract", "role": "Governed shape. Catalog interop is shared names plus matching contracts." },
+      { "field": "autonomy_band", "role": "A0 named person must act (non_delegable) through A3. Launch refuses under-gated runs." },
+      { "field": "boundary_class", "role": "deterministic (replayable arithmetic), synthesis (model judgment, advisory until a human adopts it), or boundary-crossing (leaves the process: LLM, chain, TEE)." },
+      { "field": "compose / tags", "role": "Hash-linked peer templates and search hints. No Mechanism Institute prose is copied." }
+    ],
+    "example_yaml": "domain: Covalence\nsubdomain: Mechanism\naction: Compose\nversion: 1\ndisplay_name: Compose a purpose-specific mechanism_set\nautonomy_band: A2\nboundary_class: deterministic\ninput_contract:\n  recipe_id: string\n  mechanism_set: list\n  book_id: string\noutput_contract:\n  mechanism_set_digest: string\n  refused: bool\nsteps:\n  - agent_id: mechanism_palette\n    order: 1\n    skill: compose\n    config:\n      refuse_misapplication: true",
+    "governance": "RIS 1.1.0 shipped autonomy bands, gate profiles, ToolGateway, HandoffBus, and non-delegable human gates. RIS 1.2.0 added boundary classes, the Z-rules registration audit, staged prompts, blessings with forward-only withdrawal, self_only revocation, and the Sovereignty Invariant: no remote off-switch on someone else's fork. MikeOSS provoked bands into 1.1.0; AAIS and Lit provoked boundary classes into 1.2.0.",
+    "conformance": "Levels are M (minimum, local), S (standard), F (full, peering-eligible), R (reference). Covalence crystals target S, with Level-F stretch via PTP, FHE, and Ember ceremony. Ember studio profiles are bindings, not the only stacks.",
+    "playbook_link": "RIS §5 is the Application Playbook format: one narrative book that documents the UX and serves as the build spec, with domain-bounded pointers ([pathway:…], [agent:…], [book:…]) that resolve to YAML and code. COVALENCE_APPLICATION_SUBSTRATE@v1 is that book for this portal. The eighteen crystals inherit it. How those books are generated is the next subtab. Trusted Peering is how two private implementations of the same book stay in sync without merging corpora."
+  },
+  "fit": "An Application Playbook is a versioned, hash-linked crystal: who lives with the split, which Mechanism Institute recipe may be composed, which anti-patterns must be refused, and which Pathway templates an Ember (or local) build must implement. Pathways Trusted Peering is how two such crystals stay in sync without merging private corpora. A TEE is how the one computation that needs both corpora can run as nobody's agent. Covalence Prizes FHE is how allocation can run on encrypted rates. Sealed Emergence and FHE are complementary: the enclave proves what procedure compared which sealed trees; the chain proves which encrypted evaluation produced which payout, without either primitive pretending to be the other.",
+  "playbooks": {
+    "who": "Six Covalence.info use cases, three user types each: the person who has to live with the split, not a generic admin. Eighteen crystals inherit one parent book.",
+    "how": "Open a category, pick a crystal, compose its recipe against the Mechanism Institute palette. Each book is Ember-deployable and hash-linked, not merged. Generator: tools/playbooks/generate_usecase_playbooks.py reading applications/INDEX.yaml.",
+    "why": "Combinability. Shapley / CCDP / FHE thought becomes a recipe you can search, preview, and refuse. Silent misapplication is a defect, not a feature.",
+    "construction": [
+      "INDEX.yaml is the machine entry. It lists six categories, eighteen books, eighteen compose recipes, Mechanism Institute search/compose/evaluate pathway ids, CCDP-inherited slugs (peer-review, fair-ranking, schelling-game), and Novella peer hashes. Regenerating crystals is a deterministic function of this file plus the parent substrate.",
+      "COVALENCE_APPLICATION_SUBSTRATE@v1 is the inherited parent. Child books override Parts 1-2 and Appendix D (domain pathways). They inherit identity, CoTable, Mechanisms tab, tests, and Ember sibling-bundle members by pointer. Peer books (hash-linked, not inlined): PERSONAL_NOTES@v1, DECISION_INTELLIGENCE@v2, SEALED_EMERGENCE@v1, Covalence.Valuation.CCDP@v1, Artlery.Ownership.DynamicMechanism@v1.",
+      "Each crystal is a unified-form playbook: §0 identity (book_id, user_type, mechanism_slugs, compose_recipe, sdg_nodes), §0.2 substrates (pick ONE; record in VARIATIONS.md), Part 1 surface (Home, Workbench, Mechanisms, Run viewer), Part 2 cross-cutting (identity, CoTable/CCDP, privacy floor, tests as pathways), Part 3 pathway catalog, Part 5 conformance (MT-1..MT-6 always).",
+      "A compose recipe is a named purpose with a mechanism_set, applicable_contexts, and anti_patterns. Covalence.Mechanism.Compose@v1 MUST refuse listed anti-patterns. Evaluation composes Artlery.Ownership.DynamicMechanism@v1. Bindings are recorded by Covalence.Mechanism.BindPlaybook@v1. No Mechanism Institute library prose is copied; slugs are hash-linked through the Artlery mirror.",
+      "Ember deployability is a contract, not a slogan. Sibling-build members match SEALED_EMERGENCE@v1 §6: RESULT.md, VARIATIONS.md, BUILD_LOG.md, build-manifest.yaml, genesis-attestation.json, artifacts/conformance-test-results.json, artifacts/pathway-binding-map.json, pathways/*.yaml. book_id can be sealed-submitted to EmergenceCompare. That is why two implementations of the same crystal, on different stacks, can prove catalog and contract alignment without merging source.",
+      "Conformance target is S, with Level-F stretch via peering / FHE / Ember ceremony. Ember studio profiles (python-fastapi-react-sqlite, typescript-fetch-rest, javascript-fetch-rest, typescript-websocket, html-inline-minimal) are bindings, not the only stacks. Child books add fhEVM, Safe, Snapshot, novella_hybrid, openreel_mit, mediabunny_client. Experimental stacks are invited variations, logged, not silent forks.",
+      "CrossBundleAnchor (Novella schema 1.0) pins Covalence genesis, PTP, Ember, Novella instances 8 and 9, CCDP, and the Artlery MI mirror. Hash-linked only: no repo merge, no vendor of Novella guarded core, Mediabunny, or ArtCraft source."
+    ],
+    "pipeline": [
+      { "step": "1 Index", "text": "Edit applications/INDEX.yaml: category, user_type, thesis, mechanism_slugs, compose_recipe, pathways, stacks." },
+      { "step": "2 Generate", "text": "Run generate_usecase_playbooks.py. Emits parent pathways under applications/_shared/pathways/ and eighteen crystals with APPLICATION_PLAYBOOK.md, playbook-manifest.yaml, domain pathway YAML." },
+      { "step": "3 Compose", "text": "Mechanisms tab searches slugs; Compose previews CoTable/CCDP effect; anti_patterns fail closed." },
+      { "step": "4 Bind", "text": "Pick ONE substrate. Mutations only through the executor. Appendix I invocation: seed registry, implement surface, run Covalence.Build.Orchestration.Root@v1." },
+      { "step": "5 Attest", "text": "Emit Ember §6 sibling-bundle members plus Aqua trees. Optional: seal-submit to a Sealed Emergence ceremony." },
+      { "step": "6 Peer", "text": "PTP captures the nine-facet vector. Remerge is Pattern.Peering.AnchorRemerge, not git merge of private trees." }
+    ],
+    "categories": [
+      { "id": "cap-table", "use": "Cap table management", "purpose": "Dynamic cap table from waterfall + vesting + peer-review" },
+      { "id": "music-movies", "use": "Music and movies", "purpose": "Royalty + usage-share + TCR of techniques; sealed auctions for windows" },
+      { "id": "open-source", "use": "Open source", "purpose": "Quadratic / osmotic / bounty funding of interdependent modules" },
+      { "id": "fund-accounting", "use": "Fund accounting", "purpose": "Waterfall NAV + mutual-credit + vesting/lockup" },
+      { "id": "open-datasets", "use": "Open datasets", "purpose": "Research-object provenance + sealed auction + royalty" },
+      { "id": "daos", "use": "DAOs", "purpose": "Multi-chamber intersect + issuance lockup + rage-quit" }
+    ]
+  },
+  "pathways": {
+    "what": "A Pathway is a versioned, forkable, license-carrying template for a multi-step process: who (agent_id), what skill, in what order, under which autonomy band and boundary class, with typed input/output contracts. A PathwayRun is one attested execution of that template: timestamps, outputs, lineage. Pathways Architecture 1.2.0 (Governance and Boundary Classes) is the inherited canon. The Covalence generator emits YAML that an Ember Notes build or a local executor can implement without reading the prose twice.",
+    "invariants": [
+      { "name": "Identity triple", "text": "domain.subdomain.action@version. Example: CapTable.FHE.Dilution@v1. Alignment in Sealed Emergence is on this triple, not on file paths or HTTP routes." },
+      { "name": "boundary_class", "text": "deterministic (replayable arithmetic), synthesis (model judgment, advisory until a human adopts it), or boundary-crossing (leaves the process: LLM, chain, TEE). Lit compilation makes the split a property of the CID. Ember EmergenceCompare has no synthesis slots at all." },
+      { "name": "autonomy_band", "text": "A0 (a named person must act; non_delegable), A2 (unattended inside a measured enclave). CosignRelease is A0. EmergenceCompare is A2 inside the CVM." },
+      { "name": "gate_profile", "text": "privacy_gate and non_delegable flags travel with merge plans and ceremony steps. An agent key may propose an Ember release; only the org owner security key commits. That is the same non-delegable idea as PTP merge execute refusing to apply inbound schema silently." },
+      { "name": "contracts vs bindings", "text": "input_contract / output_contract are the governed shape. Local HTTP, WebSocket, or FastAPI routes are bindings. Catalog interop is shared names plus matching contracts. Byte-identical apps are a stricter bar and usually false across substrates, on purpose." }
+    ],
+    "shared_catalog": "The parent substrate ships twenty-four Covalence.* templates: identity (Register, Login, Logout, DidBind), CoTable (Roster.Upsert, Tranche.Configure, Waterfall.Project, Holder.View), interface pages, mechanism search/compose/bind/explain, tests, and Build.Orchestration.Root. Each child Appendix D adds domain pathways (CapTable.FHE.Dilution, Data.Auction.FHE, DAO.FHE.Aggregate, AV.FHE.RateAggregate, and the rest listed in INDEX.yaml).",
+    "run_vs_template": "The playbook is the template. A studio build produces a private tree plus a job ledger of PathwayRuns (plan digest, token counts, no plan prose on the shared facet). A Sealed Emergence ceremony consumes two or three such trees and emits one derived report. PTP then captures that report as an analysis-facet digest, not as the trees themselves."
+  },
+  "ptp": {
+    "problem": "Two people extend the same application from two machines. Each runs a private instance over a corpus the other is not entitled to read. Git can tell you that pathway_runner.py changed. It cannot tell you that the change assumes a column the other peer has not migrated, that it dispatches to a pathway the other peer does not have, that the UX for launching it is missing, and that the analysis which motivated it lives behind a privacy floor. Merging the code alone produces a peer who is simultaneously ahead on code, behind on schema, and unaware that either is true.",
+    "answer": "PTP treats a peer's position as a vector across nine facets, compares those vectors, and produces one ordered merge that moves every dimension together, while refusing, mechanically, to move dimensions the agreement does not yet authorise. Normative home: djat_x_ptp. Harness: tools/peering/ptp.py. Zero third-party dependencies. Verification is python3 plus openssl Ed25519 pkeyutl -rawin over digest hex, matching collaboration-bundle sealing.",
+    "facets": [
+      { "facet": "agreement", "order": 0, "kind": "repo", "contents": "Agreement, privacy floor, peering manifest, trust store", "visibility": "shareable" },
+      { "facet": "schema", "order": 1, "kind": "repo", "contents": "Models, idempotent migrations, JSON Schemas", "visibility": "shareable" },
+      { "facet": "code", "order": 2, "kind": "repo", "contents": "Backend, client, tooling", "visibility": "shareable" },
+      { "facet": "pathway", "order": 3, "kind": "repo", "contents": "Pathway templates, patterns, seeds", "visibility": "shareable" },
+      { "facet": "ux", "order": 4, "kind": "repo", "contents": "Pages, components, portal surfaces", "visibility": "shareable" },
+      { "facet": "document", "order": 5, "kind": "repo", "contents": "Prose, manifests, indices", "visibility": "shareable" },
+      { "facet": "corpus", "order": 6, "kind": "runtime", "contents": "Documents in the instance", "visibility": "ref_digest" },
+      { "facet": "analysis", "order": 7, "kind": "runtime", "contents": "Sessions, syntheses, derivatives", "visibility": "digest_only, then ref_digest after entry co-sign" },
+      { "facet": "goal", "order": 8, "kind": "runtime", "contents": "Goal record and activity stream", "visibility": "ref_digest" }
+    ],
+    "facet_rules": [
+      "Disjointness: every repository file belongs to exactly one facet. Precedence chain: agreement, schema, pathway, ux, document, code. selftest asserts this so a change is not counted three times.",
+      "Merge order is a dependency chain, not a preference. Agreement authorises the exchange. Schema must exist before code that reads it. Code before pathway templates that dispatch into it. Pathways before UX that launches them. Runtime last, because an analysis session means something different once the schema and pathways that produced it have changed.",
+      "Runtime facets are capped at ref_digest permanently for sync. Corpus and analysis content leaves an instance only through an explicit HonorInSitu-class act, never as a side effect of synchronising state.",
+      "Document filenames are never emitted at any visibility level. A name can disclose posture as effectively as the document."
+    ],
+    "ladder": [
+      { "level": "digest_only", "meaning": "Aggregate digest and item count. Nothing else." },
+      { "level": "ref_digest", "meaning": "Opaque identifiers and per-item digests. No names, no content. This is the privacy floor's hash_linked_document_refs class." },
+      { "level": "shareable", "meaning": "Refs, digests, and content may cross the channel." }
+    ],
+    "redaction": "Redaction is enforced twice. redact_psv reduces a vector to its permitted form. assert_publishable re-reads the result looking for oversized strings and content-bearing keys, refusing the write if it finds any. The second pass exists because the first can be wrong through a bug; the audit makes that bug loud instead of silent. Visibility is a function of agreement state: before entry co-sign, analysis stays digest_only.",
+    "artifacts": [
+      { "name": "Peer state vector", "file": "peering/state/<peer>/psv-latest.yaml", "role": "Signed digest of all nine facets, anchored to genesis bundle hash, git commit, and instance/goal. capture_kind is self_reported or observed. Observed lets a peer be merged from a pushed git ref before they have run ptp.py. Runtime facets marked unavailable; signature attests observation, not testimony." },
+      { "name": "Divergence matrix", "file": "divergence-matrix.yaml", "role": "Fact, reproducible by either peer. Per facet: aligned, ahead, behind, forked, diverged_opaque, incomparable. diverged_opaque is the honest report that analysis differs without disclosing how." },
+      { "name": "Merge plan", "file": "merge-plan.yaml", "role": "Proposal derived from the matrix. Per facet: action (no_op, fast_forward_inbound, publish_outbound, reconcile, request_release, blocked_pending_agreement), boundary_class, privacy_gate, non_delegable, depends_on. Matrix is fact; plan is what gets argued and countersigned." },
+      { "name": "Exchange envelope", "file": "peering/exchanges/cx_<id>/EXCHANGE.yaml", "role": "Binds matrix digest to plan digest to two identities. Set of signatures. REVIEW.md is a rendering, not an attestation. exchange_digest covers matrix and plan, not the prose. Receiving peer recomputes rather than agreeing to a summary." },
+      { "name": "Emergence report", "file": "peering/emergence-reports/er_<id>/EMERGENCE_REPORT.yaml", "role": "Context-neutral, digest-bound, actionable. comparison (fact) plus proposal plus verdict (actionable_now, blocked, forked, non_delegable, out_of_scope) plus per-facet runbook. Apply is a separate pathway (domain_anchor, peer_exchange, goal_context, reporting_chain)." }
+    ],
+    "loop": [
+      "trust init / keygen. Public keys committed; private keys git-ignored.",
+      "state capture. Digest and sign local nine facets.",
+      "diff --against <peer>. See all nine dimensions.",
+      "exchange open. Propose an ordered merge. PR carries INTAKE.md as its own processing instruction.",
+      "Receiving peer: exchange verify (recompute), state capture, countersign.",
+      "merge execute is A0. It asserts acceptance, refuses unmet gates, does not silently apply inbound schema. Recapture confirms convergence rather than assuming it. A plan freezes the gates that applied when it was signed; later entry co-sign does not widen an old countersignature."
+    ],
+    "trust": [
+      "A published key is not yet an identity. Whoever first pushes peering/trust/keys/<peer>.public.pem would otherwise become that peer, and a countersignature in the same commit would certify itself. Onboarding confirms the fingerprint out of band (Signal, etc.). verify_signature refuses a mismatched pin (fail closed). A missing pin is unfinished onboarding, reported rather than failed, so adoption can be incremental.",
+      "DID and signing key are distinct. An agreement DID is never overwritten by a key-derived DID except for PENDING_ONBOARD placeholders.",
+      "Entry co-sign is a different signature from an exchange countersignature. It binds agreement text, terms index, privacy floor, and every party's DID and pinned fingerprint together. It is what the entry_gate requires before sealed-corpus access and before runtime facets unlock."
+    ],
+    "selftest": "ptp.py selftest (and CI) check: facet membership disjoint; distinct merge order with agreement first; digest_only removes items; ref_digest strips keys outside the allow-list; privacy audit rejects content-bearing export; ahead/behind/aligned antisymmetric; merge plan deterministic (same matrix, same plan_digest); operations in merge order; every pathway-declared harness resolves to a real subcommand."
+  },
+  "tee": {
+    "problem": "The visibility ladder caps runtime facets at ref_digest: peers learn that they diverge, never how. Some questions both genuinely want answered (where do our playbook builds agree? who introduced what?) require computing over both corpora at once. Any party that performs that computation sees both corpora. Every candidate host (either peer, a vendor, a mediator) breaks the trust symmetry PTP exists to preserve.",
+    "pattern": "Pattern.Peering.SovereignSubprocessor. Delegate the single computation to an attested enclave that is nobody's agent. Like a GDPR subprocessor it acts only on documented instructions, for a bounded purpose, with no onward transfer. Unlike a legal subprocessor, instruction-following is mechanically proven rather than contractually promised.",
+    "six_properties": [
+      { "name": "Mutually verified", "text": "Both peers independently verify quote to measurement to governance approval before submitting. Trust rests on key arithmetic, not on the operator." },
+      { "name": "Query-pinned", "text": "The pre-approved analysis pathway's content hash (ANALYSIS_ID) is inside the measured configuration. Running a different question is a measurably different subprocessor, which is a new release, which is DUPL." },
+      { "name": "Party-pinned", "text": "Both peer verification keys are inside the measurement. Re-targeting the ceremony is a new governance ceremony." },
+      { "name": "Exit-free", "text": "Strongest instantiation: empty egress manifest. Exfiltration is a topology error, not a policy violation. Ember Sovereign Mode compare-only compose is exactly this." },
+      { "name": "Commit-then-reveal, dual-release", "text": "Result digest and ceremony ledger root are published to both peers before either can read content. Identical bytes release simultaneously only after both co-sign (non_delegable CosignRelease, A0). Triple co-sign is the N=3 extension." },
+      { "name": "Floor-audited", "text": "Privacy floor enforced inside the enclave, fail-closed. A report that would leak content refuses the ceremony (ET-8) rather than serving a redacted-best-effort blob." }
+    ],
+    "layers": [
+      { "layer": "A Execution boundary", "text": "Pathway steps that are boundary-crossing or that invoke external models run only in Sovereign Mode. Inputs: sealed sibling builds, not vendor-visible storage. Outputs: derived-only fields allowed by PRIVACY_FLOOR." },
+      { "layer": "B Attestation binding", "text": "Optional sovereign_execution block on the PSV: provider, policy_id, enclave_measurement, attestation_quote_digest, binds_to analysis_facet_digest. Verification is two-legged: ptp.py exchange verify, then Ember quote verifier. Signatures cover hashed attestation material, not UI summaries. Remerged 2026-08-11 as an extension block (schema/psv-sovereign-execution.fragment.json). Capture/gates in the harness remain future work." },
+      { "layer": "C Merge policy", "text": "Existing gates: cosign_required, bilateral_consent. Proposed: sovereign_mode_required (ops touching runtime facets must cite valid enclave attestation), vendor_observable_false. non_delegable remains for acts that move content toward shareable visibility." },
+      { "layer": "D Vendor as processor, not peer", "text": "Peer A and Peer B are full PTP channel members. Vendor AI is an ephemeral processor inside a peer's enclave (studio profile, allowlisted egress). PSV records attestation plus derived digest, not a third corpus-bearing PSV." }
+    ],
+    "ceremony": {
+      "machine": "awaiting-submissions to analyzing to committed to dual-release to served. Privacy audit finding: refused (terminal).",
+      "vault": "PSEC1. Peers seal to the enclave's boot-generated X25519 key: ephemeral ECDH, HKDF-SHA256, HMAC-SHA256-CTR keystream plus HMAC-SHA256 tag (encrypt-then-MAC). Stdlib only, so the cryptographic surface is inside the measured image. Submissions signed by the pinned peer Ed25519 key over the sealed blob digest. Trust chain: quote, measurement, on-chain approval, these keys, report signature.",
+      "ledger": "Every transition is a PathwayRun on a hash-chained ledger: entry_hash = sha256(prev_hash || canonical(entry)). Ledger root co-published with the report digest at commit. What ran is fixed before either peer decides to release. Served package embeds the full ledger (CALM EXP-CALM-2 isomorphism input).",
+      "engine": "Ember.Analysis.EmergenceCompare@v1 (version 1.0.1 after DUPL). Steps, all deterministic: verify_attestations, align_triples, detect_identical_instantiation, compare_conformance, classify_variance, attribute_ownership, assemble_emergence_report. Then Ember.Privacy.AssertPublishable@v1. Verdicts: interoperable (shared catalog names), contract_aligned (matching I/O contracts), identical (stricter; usually false across substrates on purpose).",
+      "two_composes": "Compare-only: egress []. Pure subprocessor. Studio: allowlisted api.anthropic.com:443, /data, password gate, Notes build, Reporting Chain. Two measurements, not one profile with a toggle. LLM plan prose never reaches the PTP facet; only plan_digest and token counts."
+    },
+    "how_to_use": [
+      "Local proof first (LOCAL_TRIPLE_PTP.md): three Notes builds on distinct substrates, ceremony against a host-mirror enclave. Expect interoperable true, contract_aligned true, identical false, api_surface_digest_equal false across encoding poles.",
+      "TEE full cycle (TEE_TSJS_TRIPLE_PTP.md): same image on a Phala CVM. Builds stay under /data/builds/{job_id} inside the TEE. Convergence uses in-enclave /ceremony/seal-job/. Prefer peer-side sovereign_execution from ember verify plus compose hash. Do not claim full TEE closure for hybrid local-build plus remote-convergence without shared /data.",
+      "Playbook crystals: after a sibling build, tar.gz the §6 members and submit. The enclave answers where two implementations of COVALENCE_*@v1 agree on triples and contracts, without either party seeing the other's tree. That is the PTP analysis facet becoming an attested derived report instead of diverged_opaque with no further signal.",
+      "PTP report apply: Peering.Context.ApplyEmergenceReport@v1 with target_context domain_anchor (remerge), peer_exchange, goal_context, or reporting_chain. The Ember emergence report is not a git merge. Runtime stays downstream of shareable facets."
+    ],
+    "limits": [
+      "A TEE proves execution environment, not agreement quality or analysis correctness.",
+      "Vendor-blind is not peer-blind on shareable facets.",
+      "Adds another pin (policy/measurement) alongside ptp_normative commits.",
+      "Fine-tune on sealed peer corpora inside TEE without disclosure is not implemented. Class C training on emerged context is an architectural invitation, not a claim."
+    ]
+  },
+  "fhe": {
+    "complement": "FHE and a TEE answer different questions. FHE (covalence-prizes on fhEVM / Zama): compute on encrypted values so individual rates, bids, or votes never appear in plaintext on chain or to the operator. TEE / Sealed Emergence: compute a derived compare over sealed trees so neither peer, nor Ember, nor the operator sees the other peer's content, and so the procedure itself is measurement-pinned. Use FHE when the object is a number that must stay encrypted through evaluation. Use Sealed Emergence when the object is a procedure, a catalog, or a tree that must be compared without disclosure. Use both when a prize allocation needs private inputs and the parties also need a jointly verified statement that they implemented the same allocation pathway.",
+    "prizes": {
+      "credit": "Orpheus: prizes system development, primary technical credit. Inventory: Covalence/covalence-prizes, dual hash-linked with Artlery vendored copy (any_diverged: false as of 2026-08-12).",
+      "contracts": [
+        { "name": "PrizeManager.sol", "role": "Creates and administers prizes; plugs allocation in as a mechanism rather than a one-off split." },
+        { "name": "PrizeContract.sol / PrizeContractFHE.sol", "role": "Per-prize instance. FHE variant holds encrypted submissions and evaluations." },
+        { "name": "StrategyRegistry.sol", "role": "Plugin point for allocation strategies. CCDP scores can select a strategy without copying MI prose." },
+        { "name": "LinearAllocationStrategy.sol / LinearAllocationStrategyFHE.sol", "role": "Reference strategy; FHE variant evaluates encrypted weights." },
+        { "name": "IAllocationStrategyFHE.sol", "role": "Interface so new strategies remain composable under the same encrypted input shape." }
+      ],
+      "constraint": "Covalence.FheOwnershipSubstrate@v1: encrypted inputs MUST NOT be decrypted without party consent or Sealed Accord scope. Live deployment is optional; this portal encodes structure."
+    },
+    "compositions": [
+      {
+        "name": "1. Sealed sibling builds, FHE payout",
+        "playbooks": "COVALENCE_DAO_CONTRIBUTION_ISSUE@v1, COVALENCE_CAPTABLE_PRICED_ROUND@v1 (experimental fhevm-prize-safe)",
+        "how": "Two working groups implement the same issuance crystal on different stacks. They seal-submit to EmergenceCompare. The derived report shows they share DAO.FHE.Aggregate@v1 and matching contracts. Only then does PrizeManager mint via StrategyRegistry, with CCDP scores as encrypted inputs. The TEE proves procedure alignment. FHE proves individual worklogs and peer-review scores stayed sealed through aggregation. Neither proof substitutes for the other.",
+        "why": "Issuance without 'unattested-worklog-mint' (the recipe anti-pattern) and without one party seeing another party's scores."
+      },
+      {
+        "name": "2. Holder dilution query as FHE, ceremony as TEE",
+        "playbooks": "COVALENCE_CAPTABLE_HOLDER_VERIFY@v1",
+        "how": "CapTable.FHE.Dilution@v1 evaluates a holder's percent against an encrypted cap table (python-tfhe-local or covalence-prizes fhEVM). The holder never sees other grants (anti-pattern: plaintext-cap-table-export). If counsel and the company also need to prove they implemented the same dilution pathway, they submit sibling builds to Sealed Emergence. The report can attest catalog plus contract alignment; FHE still holds the numbers.",
+        "why": "Selective disclosure of a derived percent is an FHE job. Proving two implementations compute that percent the same way is a TEE job."
+      },
+      {
+        "name": "3. Training-lot auction: FHE bids, TEE eligibility compare",
+        "playbooks": "COVALENCE_DATA_LICENSE_AUCTION@v1",
+        "how": "Data.Bid.Seal@v1 and Data.Auction.FHE@v1 run a Vickrey/blind/batch auction on encrypted bids (covalence-fheauction lineage). consent_scope is fail-closed. Experimental stack phala-zama-hybrid: Phala CVM plus Zama FHE. Use the TEE to compare two labs' eligibility proofs and license-grant pathways without sharing rows or bid amounts. Use FHE to pick a winner without decrypting losing bids. Ember ceremony around the auction digest (ember-auction-digest stack) binds the public outcome to a measured procedure.",
+        "why": "Bids are numbers (FHE). Whether both sides implemented consent_scope the same way is a procedure (TEE)."
+      },
+      {
+        "name": "4. Territory rate cards: FHE aggregate, TEE partner attestations",
+        "playbooks": "COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1",
+        "how": "AV.RateCard.Seal@v1 plus AV.FHE.RateAggregate@v1 keep distributor rates encrypted (fhevm-sealed-bids). Media essence stays lockbox. Sealed Emergence (ember-sovereign-media-bundle, experimental triple-ptp-catalog-only) compares partner pathway catalogs (Mediabunny, ArtCraft attested boundaries) without merging engines. Dual-release report is catalog/contract, not the picture and not the rates.",
+        "why": "OTIO is cuts. Pathways are policy. CoTable is who is paid. Lockbox/FHE is essence and private rates. TEE is the compare that does not become a merge."
+      },
+      {
+        "name": "5. Cohort royalties: FHE balances, TEE privacy-floor audit",
+        "playbooks": "COVALENCE_DATA_SUBJECT_ROYALTY@v1",
+        "how": "Data.FHE.Royalty@v1 pays a cohort without revealing who contributed which records (anti-pattern: per-record-attribution-public). Stacks: fhevm-subject-balances and ember-ptp-privacy-floor. The enclave's AssertPublishable is the same allow-list discipline as PTP: derived statements only. Experimental: threshold FHE plus legal hold as non_delegable A0. TEE does not decrypt FHE ciphertexts; it certifies that the royalty pathway and privacy floor of two stewards match before an epoch pays out.",
+        "why": "k-anonymous payout is encryption. Matching privacy floors across stewards is peering plus a subprocessor."
+      },
+      {
+        "name": "6. LP NAV: FHE balances, TEE dual-release of the fee engine",
+        "playbooks": "COVALENCE_FUND_LP_SEALED_NAV@v1",
+        "how": "Fund.NAV.Verify@v1 and Fund.Fee.Check@v1 with fhEVM private balances so an LP does not see other commitments. compose_external: Ember.Ceremony.CosignRelease@v1. GP and LP (or GP and auditor) co-sign a derived NAV/fee report from sealed sibling implementations of the fee engine. FHE keeps positions sealed; the ceremony keeps the engine's identity pinned (DUPL if the fee pathway changes).",
+        "why": "A NAV number can be FHE-evaluated. A fee-engine change is a governed model update."
+      },
+      {
+        "name": "7. Prize strategy selection as CCDP, compare as emergence",
+        "playbooks": "COVALENCE_DAO_TREASURY_ISSUANCE@v1 (governor-prize-manager), CCDP sibling",
+        "how": "CCDP produces scores (baseline, KL surprise, Bayesian adjustment) with sealed individual inputs. StrategyRegistry selects LinearAllocationStrategyFHE or a sibling. Two prize operators who will not share contributor notes can still EmergenceCompare their playbook builds to prove they bound the same CCDP pathway and the same registry interface. Experimental ember-pause-review-enclave: empty-egress review before a guardian pause signature.",
+        "why": "CCDP is valuation. StrategyRegistry is mechanism plug-in. TEE is the jointly verified 'we plugged in the same thing' without opening notes."
+      },
+      {
+        "name": "8. Multi-entity CoTable without merger",
+        "playbooks": "COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1",
+        "how": "This crystal is already PTP-native: stacks ptp-cotable-yaml and ember-sovereign-empty-egress; compose_external Ember.Ceremony.Create@v1 and Ecosystem.Peering.CrossBundleLink@v1; experimental n-party EmergenceCompare with diverged_opaque substrate_stack. FHE is optional here (no requirement that JV rates be on fhEVM). The composition is: shareable facets (schema, pathway, CoTable YAML shape) merge via PTP; runtime roster contents stay ref_digest; when the JV needs a joint statement of tranche alignment, Sealed Emergence is the subprocessor; if they later add encrypted contribution rates, PrizeContractFHE sits under the same CoTable without forcing entity merger (anti-pattern: entity-merger-required).",
+        "why": "The JV problem is peering first. FHE is an additive privacy floor on numbers once the table exists."
+      }
+    ],
+    "anti_confusion": [
+      "Do not say the TEE decrypts FHE ciphertexts. It does not, unless a future measured pathway explicitly names a decrypt-with-consent step (Sealed Accord scope), which would be A0 and non_delegable.",
+      "Do not say FHE proves two playbooks are the same. Homomorphic evaluation does not compare pathway YAML. EmergenceCompare does.",
+      "Do not say a PrizeManager event is a PTP PSV. On-chain events are a different evidence surface. Bind them with hashes (auction digest, report digest, compose hash) rather than conflating ledgers.",
+      "Do not claim Phala plus Zama hybrid as shipped. INDEX.yaml marks it experimental on the data-license crystal."
+    ]
+  },
+  "opening": [
+    "The Pathways tab is the standard first, then the construction and proof surface. Pathways is a cooperative human modeling tool for the world: Architecture 1.2.0 and RIS 1.2.0 define the language that lets people govern and leverage technology, language, and world models together. The Application Playbooks tab is the product surface: eighteen crystals a person can live with. This page then shows how those crystals are generated, how two private implementations stay in conversation without merging corpora, how a TEE becomes a sovereign subprocessor for the one question both sides want answered, and how Covalence Prizes FHE takes the numbers that still must not appear in that report.",
+    "If you only remember one composition: FHE keeps rates encrypted through evaluation; Sealed Emergence keeps procedures comparable without disclosure; PTP keeps the nine facets moving in dependency order; DUPL is what happens when the pinned procedure itself must change."
+  ]
+}

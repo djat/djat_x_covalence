@@ -1,0 +1,6 @@
+fixture_id: NT-8
+book_id: COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+asserts: Waterfall or allocation digest is deterministic
+expect: pass
+inherits: applications/_shared/fixtures/NT-8.yaml
+pathway: Covalence.CoTable.Waterfall.Project@v1

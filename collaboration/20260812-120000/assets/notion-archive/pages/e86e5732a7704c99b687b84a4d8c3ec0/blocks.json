@@ -1,0 +1,839 @@
+{
+  "blocks": [
+    {
+      "block_id": "e86e5732-a770-4c99-b687-b84a4d8c3ec0",
+      "text": "2024W06 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f917c920-4293-42b0-a74d-7d78db4fdd37",
+      "text": "2024W07 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0e7da305-000b-486d-8953-f027fa1d24bb",
+      "text": "2024W07 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1381eb71-1576-43fc-bf0f-cd7406e5e1cc",
+      "text": "2024W08 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "36af9f36-6e16-4257-bb16-e637d6eb57a7",
+      "text": "2024W13 ragtag",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e86e5732-a770-4c99-b687-b84a4d8c3ec0",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e86e5732-a770-4c99-b687-b84a4d8c3ec0",
+      "text": "2024W06 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "e86e5732-a770-4c99-b687-b84a4d8c3ec0",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 212,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "e86e5732-a770-4c99-b687-b84a4d8c3ec0",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 250,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "e86e5732-a770-4c99-b687-b84a4d8c3ec0",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 288,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "e86e5732-a770-4c99-b687-b84a4d8c3ec0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 383,
+        "y": 412,
+        "width": 708,
+        "height": 27
+      }
+    },
+    {
+      "block_id": "10e0a088-4f33-4135-b984-440565fee0d7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "39c94449-7042-41b7-9ec7-db1168ca61a1",
+      "text": "updates",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 508,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "29d69c99-6b11-466b-aa21-1e0282cebbc1",
+      "text": "Orpheus",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 575.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "abd50318-87f3-4ad1-a5f2-0b243e49870d",
+      "text": "some progress on the auction system, fhe survey, tech strategy document",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 615.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "abd50318-87f3-4ad1-a5f2-0b243e49870d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 649.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "86b86f0a-03f1-46a0-861f-737b3049f3d0",
+      "text": "Covalence documentation, usign docusaurus -- empty for now\npublished at https://docs.covalence.info/ using Vercel\nrepo https://github.com/CovalenceNetwork/docs.covalence.info (for now private)\nside note: we can use an external blog system like Paragraph, Mirror, Substack for simplicity, instead of the docusaurus blog\nside note: maybe later switch to gitbook",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 650.1953125,
+        "width": 720,
+        "height": 174
+      }
+    },
+    {
+      "block_id": "9b28f441-93c1-4691-9126-7553670b7aeb",
+      "text": "published at https://docs.covalence.info/ using Vercel",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 679.1953125,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "9b28f441-93c1-4691-9126-7553670b7aeb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 709.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "83bd89ac-d9fd-4005-9c7e-db6fa77b9b73",
+      "text": "repo https://github.com/CovalenceNetwork/docs.covalence.info (for now private)",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 710.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "83bd89ac-d9fd-4005-9c7e-db6fa77b9b73",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 739.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7424ea67-25a0-4a9e-aeaa-06aaf99e1a03",
+      "text": "side note: we can use an external blog system like Paragraph, Mirror, Substack for simplicity, instead of the docusaurus blog",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 740.1953125,
+        "width": 682,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "7424ea67-25a0-4a9e-aeaa-06aaf99e1a03",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 793.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a461677d-0b76-4d5b-a15c-f872a3cae3a5",
+      "text": "side note: maybe later switch to gitbook",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 794.1953125,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "a461677d-0b76-4d5b-a15c-f872a3cae3a5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 823.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2585bb0a-1dad-49a4-b67f-bed9f467cfbf",
+      "text": "created ‘alpha’ repository alpha where we can create https://alpha.covalence.info which can be the building ground for a ‘general’ alpha Covalence application",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 824.1953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "2585bb0a-1dad-49a4-b67f-bed9f467cfbf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 877.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "06dddb86-f795-44be-abc0-2bfd7929f744",
+      "text": "learnings: zk, frontend",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 878.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "06dddb86-f795-44be-abc0-2bfd7929f744",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 907.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "230ba5af-104f-4abc-a547-41ac6e55f47a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 913.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a8ae5321-12a9-47a6-a181-1a78ddb0455e",
+      "text": "Gio",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 953.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4233a8ea-2878-46c6-a275-eaee06c2ca17",
+      "text": "market ux/ui research: highlight arc mobile",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 993.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "4233a8ea-2878-46c6-a275-eaee06c2ca17",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1027.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3d6c91ed-6196-4f27-9c5d-68607d65d4a3",
+      "text": "learnings: mobile developments",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1028.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "3d6c91ed-6196-4f27-9c5d-68607d65d4a3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1057.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c92c93c8-36ce-4fc6-bd89-5acb3c8897ab",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1063.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8de39365-6b9e-471f-88bd-ee5d8808ef8b",
+      "text": "DJ",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1103.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f67a99cd-3c5c-4396-9f02-c089b0fc5337",
+      "text": "User focus group conversations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1143.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "f67a99cd-3c5c-4396-9f02-c089b0fc5337",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1177.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6b822d22-ec09-45d0-84f3-0c483a337d91",
+      "text": "Scheduling for fundraise event March 14th, 15th",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1178.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6b822d22-ec09-45d0-84f3-0c483a337d91",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1207.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b129c681-d189-499d-9fe1-d80131e8a5a4",
+      "text": "Conversations around ofr.ai",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1208.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "b129c681-d189-499d-9fe1-d80131e8a5a4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1237.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d0602e4a-515e-4a25-b917-e306724d299b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1243.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fdadd5ef-d0c4-4d8a-8820-e9760126bee8",
+      "text": "discussion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1283.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "32678add-9c11-4c5c-bac2-2c33a5396f9f",
+      "text": "dashboard and project charters",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1350.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "32678add-9c11-4c5c-bac2-2c33a5396f9f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1384.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "cb98063a-8e0d-4eed-952c-526568fb22d1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1390.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "15e33d2b-b26d-4c49-ae71-0c6c93ed8611",
+      "text": "notes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1430.390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "f705fdfc-be4f-49dd-b682-8df446e5e0b4",
+      "text": "conversation with potential UX designer Michelle",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1497.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "f705fdfc-be4f-49dd-b682-8df446e5e0b4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1531.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5b5bb3da-d382-4a2d-8e12-c8fe791b42ef",
+      "text": "how is film3 interesting?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1532.5859375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5b5bb3da-d382-4a2d-8e12-c8fe791b42ef",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1561.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "73514046-0baf-4a79-977c-e12d7ee3959e",
+      "text": "novella’s credit builder",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1562.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "73514046-0baf-4a79-977c-e12d7ee3959e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1591.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "febee223-f650-4c11-94ef-e9049b7d5711",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1597.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7637e940-c943-4a37-b8d9-609d7b01a497",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1637.5859375,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/2024W06-R-D-sync-e86e5732a7704c99b687b84a4d8c3ec0?pvs=28",
+    "/p/covalenceteam/2024W07-Project-sync-f917c920429342b0a74d7d78db4fdd37?pvs=28",
+    "/p/covalenceteam/2024W07-R-D-sync-0e7da305000b486d8953f027fa1d24bb?pvs=28",
+    "/p/covalenceteam/2024W08-R-D-sync-1381eb71157643fcbf0fcd7406e5e1cc?pvs=28",
+    "/p/covalenceteam/2024W13-ragtag-36af9f366e164257bb16e637d6eb57a7?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=18",
+    "https://docs.covalence.info/",
+    "https://github.com/CovalenceNetwork/docs.covalence.info",
+    "https://github.com/CovalenceNetwork/alpha",
+    "https://alpha.covalence.info/"
+  ]
+}

@@ -1,0 +1,32 @@
+domain: Covalence
+subdomain: GSAI
+action: InviteCooperativeTraining
+version: 1
+channel: djat-covalence-20260812-session
+display_name: "Invite GSAI to cooperative model training on Ember"
+autonomy_band: A2
+boundary_class: synthesis
+
+description: >
+  Analyze GSAI project connections, then draft an Orpheus-forwardable
+  invitation for the GSAI community to help develop cooperative model
+  training on Ember, provenanced with Pathways. Train.* stubs, class C
+  allowlist, non-claims ledger. Portal GSAI tab carries the ask.
+
+honesty:
+  - "Not class A/B training. Not deployed ANALYSIS_ID. Not FHE-in-TEE."
+  - "Invitation is a letter, not an accepted collaboration."
+
+steps:
+  - agent_id: gsai_outreach
+    order: 1
+    skill: map_gsai_connections
+  - agent_id: gsai_outreach
+    order: 2
+    skill: draft_invitation_and_train_stubs
+
+output_contract:
+  invitation_md: string
+  train_stubs: list
+
+tags: [covalence, gsai, ember, training, invitation]

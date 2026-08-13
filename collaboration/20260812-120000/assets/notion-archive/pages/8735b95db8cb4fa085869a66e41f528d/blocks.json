@@ -1,0 +1,564 @@
+{
+  "blocks": [
+    {
+      "block_id": "8735b95d-b8cb-4fa0-8586-9a66e41f528d",
+      "text": "Related projects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7269b407-767f-4684-8722-a71cd5169113",
+      "text": "a game of Nash bargaining for creative collaboration",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "863a51de-4c15-482c-a6b8-ab6e147b9180",
+      "text": "Mutual credit",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "987d1cad-a936-4aa7-bce2-ca3648c4a220",
+      "text": "Market Design Lessons for ‘Safety First’ Institutional Engineering",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b7513bd7-35b6-4567-b40d-baa0398b20b1",
+      "text": "Valence",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8735b95d-b8cb-4fa0-8586-9a66e41f528d",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8735b95d-b8cb-4fa0-8586-9a66e41f528d",
+      "text": "Related projects",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 80,
+        "width": 259.296875,
+        "height": 38.3984375
+      }
+    },
+    {
+      "block_id": "8735b95d-b8cb-4fa0-8586-9a66e41f528d",
+      "text": "Table\nNew",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 126.3984375,
+        "width": 738,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8735b95d-b8cb-4fa0-8586-9a66e41f528d",
+      "text": "Name\nNotes\nLink\nPolicyKit\nAstral Computing\nTalent Network\nTea Protocol\nWeb3 Grant Standard\nhttps://github.com/metagov/daostar/blob/main/DAOIPs/daoip-5.md\nawsm\nhttps://www.awsm.com/\nEconomic Space Agency\nhttps://economicspace.agency/\nCrypto Commons Association\nhttps://crypto-commons.org/\nToken Engineering Commons\nhttps://tecommons.org/\nBreadchain Cooperative\nhttps://breadchain.mirror.xyz/\nNeighborhoods\nhttps://neighbourhoods.network/\nCommunity Currency Alliance\nhttps://currency.community/\nSikoba\nSikoba is a blockchain-based IOU system\nhttps://sikoba.com/\nMutual Credit Services\nhttps://www.mutualcredit.services/\nStable Credit\nhttps://www.stablecredit.io/\nCredit Commons\nA protocol for recursive mutual credit accounting\nhttps://creditcommons.net/\nCommons Stack\nhttps://www.commonsstack.org/\nCommons Economy Roadmap\nhttps://www.commonseconomy.org/\nMechanism Institute\nhttps://www.mechanism.institute/\nCommons Hub\ncoliving in Austria\nhttps://commons-hub.com/\nSovereign Nature\nhttps://sovereignnature.com/\nNew page",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 166.3984375,
+        "width": 1045,
+        "height": 1522
+      }
+    },
+    {
+      "block_id": "8735b95d-b8cb-4fa0-8586-9a66e41f528d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 202.3984375,
+        "width": 1045,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e8677ecd-3fa0-43c0-83ff-63a170f9ea7e",
+      "text": "PolicyKit",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 202.3984375,
+        "width": 1045,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "c5eaf5df-51d6-4f2c-9289-571a4a64717a",
+      "text": "Astral Computing",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 240.3984375,
+        "width": 1045,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "e57e7adf-1a55-4bb7-9945-d4422fda0f94",
+      "text": "Talent Network",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 278.3984375,
+        "width": 1045,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "97a54ec0-6492-4a04-82ac-e0d9e51fcda6",
+      "text": "Tea Protocol",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 316.3984375,
+        "width": 1045,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "11e59efb-21e4-454c-a466-74630e359fcf",
+      "text": "Web3 Grant Standard\nhttps://github.com/metagov/daostar/blob/main/DAOIPs/daoip-5.md",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 354.3984375,
+        "width": 1045,
+        "height": 79
+      }
+    },
+    {
+      "block_id": "cba75b45-26bf-43bc-aacc-fefe35c24529",
+      "text": "awsm\nhttps://www.awsm.com/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 433.3984375,
+        "width": 1045,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "7e7e1cdb-3835-4964-bc77-7e7fad87b92e",
+      "text": "Economic Space Agency\nhttps://economicspace.agency/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 471.3984375,
+        "width": 1045,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "79d6b357-8102-474c-be0d-c7ac0de2b464",
+      "text": "Crypto Commons Association\nhttps://crypto-commons.org/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 529.3984375,
+        "width": 1045,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "711dba8d-1dfe-4c02-90f3-5d2143d417f5",
+      "text": "Token Engineering Commons\nhttps://tecommons.org/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 587.3984375,
+        "width": 1045,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "2b35cb7b-7a25-4f99-afa9-acb158725fb2",
+      "text": "Breadchain Cooperative\nhttps://breadchain.mirror.xyz/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 625.3984375,
+        "width": 1045,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "3697545f-88d4-49d3-8797-e74b95003c9c",
+      "text": "Neighborhoods\nhttps://neighbourhoods.network/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 683.3984375,
+        "width": 1045,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "69176052-f6e5-499f-b40f-5c4c58747288",
+      "text": "Community Currency Alliance\nhttps://currency.community/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 741.3984375,
+        "width": 1045,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "fd71cb4c-152b-4a65-9937-3b40b0319dd6",
+      "text": "Sikoba\nSikoba is a blockchain-based IOU system\nhttps://sikoba.com/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 779.3984375,
+        "width": 1045,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "2ab816ce-3270-46e0-b438-1a6bff5444e4",
+      "text": "Mutual Credit Services\nhttps://www.mutualcredit.services/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 817.3984375,
+        "width": 1045,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "3b645bdf-07e9-4140-9de7-0a6d5280158b",
+      "text": "Stable Credit\nhttps://www.stablecredit.io/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 875.3984375,
+        "width": 1045,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "f12b8d0e-c1e7-4d29-b052-f07398f83feb",
+      "text": "Credit Commons\nA protocol for recursive mutual credit accounting\nhttps://creditcommons.net/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 913.3984375,
+        "width": 1045,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "c67510d4-1b56-4759-8d72-47dae3d5caac",
+      "text": "Commons Stack\nhttps://www.commonsstack.org/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 951.3984375,
+        "width": 1045,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "8cff3b85-5bf2-4837-a382-11fd888524f6",
+      "text": "Commons Economy Roadmap\nhttps://www.commonseconomy.org/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1009.3984375,
+        "width": 1045,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "ce7a9bb0-ce03-45da-910c-1cc63dc4476c",
+      "text": "Mechanism Institute\nhttps://www.mechanism.institute/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1067.3984375,
+        "width": 1045,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "d79430f3-8492-4f33-a913-657c6591272f",
+      "text": "Commons Hub\ncoliving in Austria\nhttps://commons-hub.com/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1125.3984375,
+        "width": 1045,
+        "height": 38
+      }
+    },
+    {
+      "block_id": "117b9a79-f103-481d-bdde-f9790693265a",
+      "text": "Sovereign Nature\nhttps://sovereignnature.com/",
+      "tag": "div",
+      "geometry": {
+        "x": 366,
+        "y": 1163.3984375,
+        "width": 1045,
+        "height": 58
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/8735b95db8cb4fa085869a66e41f528d?v=a5dbebbec18a4bb480b646d351318d55&pvs=28",
+    "/p/covalenceteam/a-game-of-Nash-bargaining-for-creative-collaboration-7269b407767f46848722a71cd5169113?pvs=28",
+    "/p/covalenceteam/Mutual-credit-863a51de4c15482ca6b8ab6e147b9180?pvs=28",
+    "/p/covalenceteam/Market-Design-Lessons-for-Safety-First-Institutional-Engineering-987d1cada9364aa7bce2ca3648c4a220?pvs=28",
+    "/p/covalenceteam/Valence-b7513bd735b64567b40dbaa0398b20b1?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "https://github.com/metagov/daostar/blob/main/DAOIPs/daoip-5.md",
+    "https://www.awsm.com/",
+    "https://economicspace.agency/",
+    "https://crypto-commons.org/",
+    "https://tecommons.org/",
+    "https://breadchain.mirror.xyz/",
+    "https://neighbourhoods.network/",
+    "https://currency.community/",
+    "https://sikoba.com/",
+    "https://www.mutualcredit.services/",
+    "https://www.stablecredit.io/",
+    "https://creditcommons.net/",
+    "https://www.commonsstack.org/",
+    "https://www.commonseconomy.org/",
+    "https://www.mechanism.institute/",
+    "https://commons-hub.com/",
+    "https://sovereignnature.com/"
+  ]
+}

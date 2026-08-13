@@ -1,0 +1,37 @@
+{
+  "schema": "pathway-run/1.0",
+  "pathway_run_id": "pr_incident_fabric_20260812_212800",
+  "pathway_id": "Covalence.Incident.CrossAnchorFabric@v1",
+  "status": "completed",
+  "parent_run": "pr_session_20260812_210400",
+  "started_at": "2026-08-13T03:28:00Z",
+  "completed_at": "2026-08-13T04:07:00Z",
+  "inputs": {
+    "asks": [
+      "cross-anchored incident response fabric with CALM encodings",
+      "incidents reported into the context in which they emerged",
+      "implement incident_fabric_ember_tabletop plan",
+      "UX tab next to GSAI"
+    ],
+    "plan": "incident_fabric_ember_tabletop",
+    "constraints": [
+      "do not mutate sealed Ember 20260807",
+      "do not mutate sealed hypergraph 20260716"
+    ]
+  },
+  "outputs": {
+    "exp_calm_2": "PASS",
+    "artifacts": [
+      "collaboration/20260812-120000/covalence-domain/ANCHOR_LEDGER.yaml",
+      "collaboration/20260812-120000/sidecars/incident-fabric-tabletop.v1.yaml",
+      "collaboration/20260812-120000/assets/covalence-ecosystem-portal/incident-fabric.json"
+    ],
+    "sister_sidecars": [
+      "djat_x_ember Ember.Analysis.IncidentHonor@v1",
+      "poc_shared_domain_hypergraph 20260812 sidecar"
+    ]
+  },
+  "honesty": [
+    "Not live TEE. Not live CAIM API. Synthetic CAIM-shaped stub only."
+  ]
+}

@@ -1,0 +1,22 @@
+channel: djat-covalence-20260812
+bundle_id: djat-covalence-genesis-20260812
+bundle_root: collaboration/20260812-120000
+status: assembled
+
+role: |
+  Downstream PTP channel for Covalence SDG. Cross-anchors to artlery, open_earth,
+  offering, ember via ANCHOR_LEDGER. Anchor remerge opportunities documented in
+  collaboration-spine.md.
+
+remerge_targets:
+  - source: djat_x_artlery
+    facet: document
+    trigger: "FHE substrate or appreciation corpus update"
+  - source: Covalence/covalence.info
+    facet: code
+    trigger: "Website git HEAD change — re-run inventory_sources.py"
+  - source: Covalence/covalence-prizes
+    facet: code
+    trigger: "Contract file divergence from artlery vendored copy"
+
+pattern: Pattern.Peering.AnchorRemerge

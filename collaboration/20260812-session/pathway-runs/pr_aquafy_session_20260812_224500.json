@@ -1,0 +1,20 @@
+{
+  "schema": "pathway-run/1.0",
+  "pathway_run_id": "pr_aquafy_session_20260812_224500",
+  "pathway_id": "Covalence.Attestation.AquafySession@v1",
+  "status": "completed",
+  "parent_run": "pr_session_20260812_210400",
+  "started_at": "2026-08-13T04:45:00Z",
+  "completed_at": "2026-08-13T04:52:00Z",
+  "inputs": {
+    "sdk": "aqua-js-sdk@3.2.1-45",
+    "aqua_protocol_version": "3.2",
+    "sign_type": "did_key"
+  },
+  "outputs": {
+    "index": "collaboration/20260812-session/aqua-trees-index.yaml"
+  },
+  "honesty": [
+    "Local did:key genesis plus signature. Not TSA-witnessed. Not on-chain."
+  ]
+}

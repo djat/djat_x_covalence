@@ -1,0 +1,31 @@
+# pathway: AV.Lockbox.CommitDigest@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: AV
+subdomain: Lockbox
+action: CommitDigest
+version: 1
+display_name: "AV Lockbox CommitDigest"
+description: |
+  Domain pathway for COVALENCE_AV_STUDIO_WATERFALL@v1: Attested Novella Studio edits feed CoTable/CCDP; unreleased picture stays in a GASPER-style lockbox.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+compose:
+  - Editorial.Attestation.RecordEdit@v1
+  - Editorial.Timeline.AnchorPathwayRun@v1
+  - Experience.Novella.SealEditingSession@v1
+  - Covalence.Valuation.CCDP@v1
+steps:
+  - agent_id: application
+    order: 1
+    skill: commitdigest
+    config:
+      book_id: COVALENCE_AV_STUDIO_WATERFALL@v1
+    expected_output: "AV.Lockbox.CommitDigest@v1 completed"
+tags: ["covalence", "playbook"]

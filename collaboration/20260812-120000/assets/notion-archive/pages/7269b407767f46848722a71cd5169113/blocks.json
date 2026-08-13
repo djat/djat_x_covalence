@@ -1,0 +1,2032 @@
+{
+  "blocks": [
+    {
+      "block_id": "7269b407-767f-4684-8722-a71cd5169113",
+      "text": "a game of Nash bargaining for creative collaboration",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fa130a1d-6a33-4823-a50e-07f7c8740fcb",
+      "text": "Collaborative finance",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "863a51de-4c15-482c-a6b8-ab6e147b9180",
+      "text": "Mutual credit",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "987d1cad-a936-4aa7-bce2-ca3648c4a220",
+      "text": "Market Design Lessons for ‘Safety First’ Institutional Engineering",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b7513bd7-35b6-4567-b40d-baa0398b20b1",
+      "text": "Valence",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7269b407-767f-4684-8722-a71cd5169113",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7269b407-767f-4684-8722-a71cd5169113",
+      "text": "a game of Nash bargaining for creative collaboration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 96
+      }
+    },
+    {
+      "block_id": "ff9b3251-138b-437a-8324-34d3a9e4e799",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 268,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "482a81ae-46ae-48ef-bdb5-8fd9b5045dbe",
+      "text": "agreements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 308,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8e8526bb-4f25-4070-8af8-9417b92c5f1c",
+      "text": "Negotiate roles and contributions with other players, form preliminary agreements.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 348,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6e85ee00-bc6b-47b8-b9a1-d7e1d5bea14a",
+      "text": "Each player defines a utility function that reflects their preferences and what they value from the project's outcome.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 388,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "cef3b74f-ac75-45bb-9ca5-0829b8d4d309",
+      "text": "Players and facilitator collaboratively identify all feasible combinations of contributions that could realistically achieve the project goals.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 452,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "7bcddb59-8cf6-42fd-9cfb-280c5da0b86c",
+      "text": "Discuss and agree on feasible project plans that incorporate different contributions.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 516,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6527c4f0-e713-41fa-ae7b-0e02af072de5",
+      "text": "Utilize an algorithm or negotiation facilitated by the facilitator to find the combination of contributions that maximizes the Nash product, ensuring fairness and mutual benefit.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 556,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "da078ecb-31a8-497e-ac7d-b8a886c0ac32",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 620,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8a1ec658-16af-4b89-ba86-03db6c25b68a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 660,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "7dcefa07-1aa8-4de8-a789-4d52b7531101",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 673,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "48a8f31c-0464-4539-9aa2-3ee1e98bc2b6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 713,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ad6fd1d1-d359-4d77-8118-e78281c7b3c8",
+      "text": "Status Quo Establishment: Each firm in the open system would have a status quo point that represents their utility in the absence of a cooperative agreement. This could be akin to the \"random dictator\" lottery, where each firm's best outcome has an equal probability in case negotiations fail.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 753,
+        "width": 720,
+        "height": 107
+      }
+    },
+    {
+      "block_id": "ad6fd1d1-d359-4d77-8118-e78281c7b3c8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 859,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13da0dd6-e7eb-4c5f-b7d1-1b8e36adb211",
+      "text": "Bargaining Set Identification: Firms would identify the bargaining set 'C', which would include all possible utility combinations that each firm could achieve through collaboration.\nIdentify Possible Contributions: List all resources, capabilities, and assets each firm is willing to contribute to the collaboration. This includes technology, expertise, market access, capital, etc.\nDetermine Potential Collaborative Outcomes: Based on the contributions, identify what outcomes are possible through the collaboration. This could include new products, market expansions, cost reductions, innovation breakthroughs, etc.\nAssess Feasibility and Compatibility: Evaluate whether the identified outcomes are feasible (can be realistically achieved given the resources and constraints) and compatible (align with the strategic objectives and operational models of the firms).\nQuantify Outcomes: Attempt to quantify the potential outcomes in terms of utility or value to the firms. This could involve financial projections, market share gains, strategic positioning improvements, etc.\nDefine the Set 'C': The set of all feasible, quantified outcomes forms the bargaining set 'C'. It represents the universe of possible agreements that the firms can negotiate over.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 860,
+        "width": 720,
+        "height": 420
+      }
+    },
+    {
+      "block_id": "79d951ac-26e8-4ea3-b842-e0b59bceedc9",
+      "text": "Identify Possible Contributions: List all resources, capabilities, and assets each firm is willing to contribute to the collaboration. This includes technology, expertise, market access, capital, etc.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 913,
+        "width": 682,
+        "height": 79
+      }
+    },
+    {
+      "block_id": "79d951ac-26e8-4ea3-b842-e0b59bceedc9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 991,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d51dd8cf-7122-4be4-9547-7f8e410746c8",
+      "text": "Determine Potential Collaborative Outcomes: Based on the contributions, identify what outcomes are possible through the collaboration. This could include new products, market expansions, cost reductions, innovation breakthroughs, etc.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 992,
+        "width": 682,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "d51dd8cf-7122-4be4-9547-7f8e410746c8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1069,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ddcd3be6-c42b-4d73-b683-e50c47815905",
+      "text": "Assess Feasibility and Compatibility: Evaluate whether the identified outcomes are feasible (can be realistically achieved given the resources and constraints) and compatible (align with the strategic objectives and operational models of the firms).",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1070,
+        "width": 682,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "ddcd3be6-c42b-4d73-b683-e50c47815905",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1147,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "06e8eba5-c165-4984-b412-5dca5ba40b46",
+      "text": "Quantify Outcomes: Attempt to quantify the potential outcomes in terms of utility or value to the firms. This could involve financial projections, market share gains, strategic positioning improvements, etc.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1148,
+        "width": 682,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "06e8eba5-c165-4984-b412-5dca5ba40b46",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1225,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "84658469-6f61-4b3e-9e4c-e12544435f80",
+      "text": "Define the Set 'C': The set of all feasible, quantified outcomes forms the bargaining set 'C'. It represents the universe of possible agreements that the firms can negotiate over.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1226,
+        "width": 682,
+        "height": 53
+      }
+    },
+    {
+      "block_id": "84658469-6f61-4b3e-9e4c-e12544435f80",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1279,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8b0f6f1b-6164-4690-a294-cd2ff038b6be",
+      "text": "Utility Function Mapping: Each firm would need to map their preferences over possible outcomes using a utility function, likely one that adheres to the von Neumann-Morgenstern axioms to facilitate comparison and aggregation of utilities.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1280,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "8b0f6f1b-6164-4690-a294-cd2ff038b6be",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1357,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4787077d-2d58-44ab-8cc9-96ed1e038163",
+      "text": "Solution Search: The Nash bargaining solution would be searched within the set 'C' such that it maximizes the product of the firms' utilities over the status quo point, leading to a Pareto efficient outcome.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1358,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "4787077d-2d58-44ab-8cc9-96ed1e038163",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1435,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b1cb4bc5-de3a-4602-9983-b76bd0ee8e58",
+      "text": "Implementation of Solution: Once the Nash bargaining solution is identified, it would be implemented through collaborative contracts that reflect the agreed-upon utilities. The contracts would be designed to ensure adherence to the solution and resolve potential disputes.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1436,
+        "width": 720,
+        "height": 102
+      }
+    },
+    {
+      "block_id": "b1cb4bc5-de3a-4602-9983-b76bd0ee8e58",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1537,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "36edabea-8021-4fb6-967c-eb179133e72c",
+      "text": "Iterative Negotiation and Game Form: In practice, the negotiation could be set up as a game form, as described in Howard's paper, where each firm sequentially proposes solutions, challenges, or counters until an equilibrium is found that satisfies the Nash bargaining solution criteria.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1538,
+        "width": 720,
+        "height": 102
+      }
+    },
+    {
+      "block_id": "36edabea-8021-4fb6-967c-eb179133e72c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1639,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5c5d1ef1-fbb1-4593-90e0-a0d22de1eeba",
+      "text": "Dynamic Adaptation: The system would need to dynamically adapt to new information, changing preferences, or the entrance of new firms. This would entail recalculating the Nash bargaining solution as the status quo and preference profiles evolve.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1640,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "5c5d1ef1-fbb1-4593-90e0-a0d22de1eeba",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1717,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e60ecce7-db8b-47b3-99e0-d342e16d8ad2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1723,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "043c2d1c-9210-4dd7-845e-8741b7a22476",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1763,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cf27cfaf-5fc6-4624-80e1-ab4eb110a01a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1803,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "97eb542e-8757-45c1-8ce4-e6088524357f",
+      "text": "flows",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1843,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "32dc5c64-fd32-4e07-b433-76f5db830492",
+      "text": "Joint Workshops: Organize workshops or meetings with representatives from each firm to work through these steps collaboratively. This fosters transparency and mutual understanding.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1910.1953125,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "32dc5c64-fd32-4e07-b433-76f5db830492",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1992.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b28de905-5129-413b-8e42-57b3c1e73108",
+      "text": "Expert Consultation: Consider involving economists, strategists, or consultants who specialize in utility theory and collaborative negotiations to guide the process.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1993.1953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "b28de905-5129-413b-8e42-57b3c1e73108",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2046.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "79d38460-245f-4f05-85c4-0bd755144d61",
+      "text": "Iterative Refinement: Recognize that the initial set 'C' and utility mappings might need refinement as negotiations proceed and more information becomes available.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2047.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "79d38460-245f-4f05-85c4-0bd755144d61",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2100.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "715b40ee-4eb4-4dc5-9caa-bb1899219551",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2106.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "527fe6b1-c98b-4ee2-a03f-58594d4ec708",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2146.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "8f686bd1-542e-4c9c-9cbe-9af75b2f51fd",
+      "text": "collective intelligent or what",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2186.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a5828950-19ac-436d-a884-9c080536eaf4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2226.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "578a6a6c-ea00-46c4-a824-f918602c3641",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2266.1953125,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "40782521-7ac9-4d9f-890f-d1e4864b0703",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2279.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3ece01fa-db9d-49bb-a539-7ae5d5dee23c",
+      "text": "To walk through a potential negotiation based on the Nash Bargaining Solution (NBS) for the collaborative movie production scenario involving a Director, Screenwriter, and Producer, we'll break down the negotiation into key steps, focusing on how the NBS principles guide the process towards an equitable agreement.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2319.1953125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "7f85f7ca-d399-46d1-b473-d01f32c565ca",
+      "text": "Setting the Stage",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2431.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "5c205b0f-5c33-4dff-8b49-d6de44b30752",
+      "text": "Project: An independent film with a compelling narrative, aiming for both critical acclaim and commercial success.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2489.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "5c205b0f-5c33-4dff-8b49-d6de44b30752",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2547.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "afb9ce7f-7b45-49ba-97ab-2c1f69665a3e",
+      "text": "Participants: Director, Screenwriter, Producer.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2548.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "afb9ce7f-7b45-49ba-97ab-2c1f69665a3e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2577.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5e59f5aa-df98-45b0-bba5-89af76d6921a",
+      "text": "Goal: To negotiate a contract that fairly distributes financial returns and credits based on contributions and ensures mutual benefit.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2578.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "5e59f5aa-df98-45b0-bba5-89af76d6921a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2631.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "105ed773-e834-4741-bc06-1e5a9b508472",
+      "text": "Step 1: Establishing Status Quo Point",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2637.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "04bd5b4d-7bdd-4be4-95df-4d90f63d3d84",
+      "text": "Each party articulates their fallback position if the negotiation fails:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2695.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0e8ac53d-3524-496c-ac33-d6c950c31d50",
+      "text": "Director: Might direct a less promising film for a guaranteed but lower fee.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2735.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "0e8ac53d-3524-496c-ac33-d6c950c31d50",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2769.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3f372fcb-b456-4612-99c1-f5d957fb1064",
+      "text": "Screenwriter: Could sell the screenplay elsewhere, but possibly for less money and recognition.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2770.1953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "3f372fcb-b456-4612-99c1-f5d957fb1064",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2823.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4d372164-3a10-4d7e-90fb-18507a5ef394",
+      "text": "Producer: Has alternative investment opportunities with a similar expected return but possibly less prestige.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2824.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "4d372164-3a10-4d7e-90fb-18507a5ef394",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2877.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "dea039ba-7185-45fb-9b82-cea20768921c",
+      "text": "Step 2: Defining Contributions and Expectations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2883.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "bcb05254-965c-4856-9aa1-01e90a926462",
+      "text": "Director: Brings unique vision and expertise, expecting creative control and a share of profits.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2941.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "bcb05254-965c-4856-9aa1-01e90a926462",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2999.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6006393d-5724-4401-a801-5bc22b73df56",
+      "text": "Screenwriter: Offers the screenplay, seeking an upfront payment, backend points, and credit.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3000.1953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "6006393d-5724-4401-a801-5bc22b73df56",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3053.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "eb9b4274-79fb-470f-b16b-f37dab198f2c",
+      "text": "Producer: Provides funding, distribution, and marketing, aiming for a return on investment and a percentage of profits.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3054.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "eb9b4274-79fb-470f-b16b-f37dab198f2c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3107.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9db546c6-d160-4771-afdb-b653a2fc8135",
+      "text": "Step 3: Modeling Utility Functions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3113.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "a95146a7-a612-4a39-9989-c08474d9c2dc",
+      "text": "Each party's utility function reflects their valuation of the project outcomes. The utility includes tangible benefits (financial rewards) and intangible benefits (recognition, creative satisfaction).",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3171.1953125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "a95146a7-a612-4a39-9989-c08474d9c2dc",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3253.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5ebcb117-d2a1-49ca-917b-8f2a82d99017",
+      "text": "Step 4: Exploring the Feasible Set 'C'",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3259.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "04ee1099-f17c-4d80-9cff-459ad2b1323c",
+      "text": "Discuss various collaboration scenarios, each with different revenue and credit distributions. Scenarios consider market predictions, budget constraints, and creative visions.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3317.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "04ee1099-f17c-4d80-9cff-459ad2b1323c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3375.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4c1e4c20-5d34-4968-be0d-92688aab02ac",
+      "text": "Step 5: Applying the NBS Principles",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3381.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "85aefa5a-bc7a-45d1-a1a6-d2b6f94e4124",
+      "text": "Objective: Maximize the product of the participants' utility gains over their disagreement points. This involves calculating the Nash product for various scenarios within the feasible set 'C' and identifying the scenario that maximizes this product.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3439.1953125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "85aefa5a-bc7a-45d1-a1a6-d2b6f94e4124",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3521.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5dd8a98a-24dd-4e70-8d5e-d4100238c978",
+      "text": "Step 6: Negotiating Initial Terms",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3527.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "be2b1e90-85bc-4dd4-8b68-71af6e511fa9",
+      "text": "Based on the NBS calculation, propose initial terms that align with the maximized Nash product. This might include:\nDirector: A fixed fee plus a percentage of gross profits after recouping the budget.\nScreenwriter: An upfront payment and a lower percentage of net profits.\nProducer: The largest share of profits, considering the financial risk undertaken.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3585.1953125,
+        "width": 720,
+        "height": 154
+      }
+    },
+    {
+      "block_id": "6c1f35e3-84de-4647-8040-cae088cc4976",
+      "text": "Director: A fixed fee plus a percentage of gross profits after recouping the budget.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3643.1953125,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "6c1f35e3-84de-4647-8040-cae088cc4976",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3673.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1626311d-9b31-40fb-a8e1-ecf675907f98",
+      "text": "Screenwriter: An upfront payment and a lower percentage of net profits.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3674.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1626311d-9b31-40fb-a8e1-ecf675907f98",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3703.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "dc1b3288-ad31-4501-82f4-67e959c0cbb3",
+      "text": "Producer: The largest share of profits, considering the financial risk undertaken.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3704.1953125,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "dc1b3288-ad31-4501-82f4-67e959c0cbb3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3733.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e7307980-1202-4fff-ad75-614d0adc6a7d",
+      "text": "Step 7: Dynamic Adjustments and Contingencies",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3739.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "bd76d8b9-2b06-4e28-ba23-384bc132a68e",
+      "text": "Agree on mechanisms for adjusting terms based on actual outcomes (e.g., if the film significantly overperforms or underperforms expectations), ensuring the agreement remains fair and aligned with NBS principles.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3797.1953125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "bd76d8b9-2b06-4e28-ba23-384bc132a68e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3879.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e634c80b-1aca-4731-ba08-a79aaf97f1db",
+      "text": "Step 8: Finalizing the Agreement",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3885.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "c5a0507b-646b-4290-b9bb-5bf1ccb3b92b",
+      "text": "Document the agreed terms, including the dynamic adjustment mechanisms and the process for periodic evaluations and renegotiations if needed.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3943.1953125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "c5a0507b-646b-4290-b9bb-5bf1ccb3b92b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4001.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6e2110fb-f6d6-4a8d-8471-b2fd48609866",
+      "text": "Outcome",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4007.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "90c25106-7db9-4079-a6f5-664e15d0d45f",
+      "text": "This negotiation ensures that:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4065.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0c9bd188-3b58-4899-99b8-3cdddd2c3f5a",
+      "text": "Each party's contributions and risks are recognized and rewarded fairly.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4105.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "0c9bd188-3b58-4899-99b8-3cdddd2c3f5a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4139.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ef06029a-972b-42d1-8c57-ed889d032884",
+      "text": "The agreement is dynamic, capable of adjusting to unforeseen circumstances while maintaining fairness.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4140.1953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "ef06029a-972b-42d1-8c57-ed889d032884",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4193.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ad69af73-d862-4911-ba1c-51f20a8865d2",
+      "text": "The collaborative effort is structured to maximize mutual benefit, encouraging investment and participation from all sides.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4194.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "ad69af73-d862-4911-ba1c-51f20a8865d2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4247.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2bf08ebc-212c-4532-91a9-0b8b7d354511",
+      "text": "By adhering to the NBS framework, the negotiation fosters a cooperative atmosphere, reduces the potential for conflict, and increases the project's chances of success, ensuring that all parties are motivated to contribute their best to the movie's production.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4253.1953125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "10c1103d-cafa-461c-b9a4-4a4d8b2d3e0b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4341.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "341b7657-5d61-4682-9b02-cd887dbfccae",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4381.1953125,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "2dc0f07f-3e22-4fad-ad9a-c088dda53800",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4394.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ba57bd95-da69-4f54-8316-ca1df37079e4",
+      "text": "1. Framework for Utility and Contribution Assessment",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4434.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "ec25fabc-ff66-462c-ab86-fe27cb3f9c31",
+      "text": "Develop standardized methods for quantifying both tangible (e.g., financial investment) and intangible (e.g., creative input) contributions to create a baseline for negotiations.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4492.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "ec25fabc-ff66-462c-ab86-fe27cb3f9c31",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4550.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1c00632c-2547-440b-968b-39b88d239986",
+      "text": "Utilize a mix of qualitative assessments and quantitative metrics, possibly supported by industry benchmarks, to evaluate contributions and expectations.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4551.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "1c00632c-2547-440b-968b-39b88d239986",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4604.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d327d95b-776c-4025-91c5-2e545fdb0527",
+      "text": "2. Dynamic Contract Structures",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4610.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "31ffcebc-fa16-435c-abab-21598728ceb0",
+      "text": "Design contracts with built-in mechanisms for dynamic adjustments based on predefined performance indicators, such as box office sales or revenue milestones.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4668.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "31ffcebc-fa16-435c-abab-21598728ceb0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4726.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8ee0e471-5b0a-4c30-8919-73cc40e0d696",
+      "text": "Include clauses for periodic review and adjustment of terms to reflect actual performance and market conditions, ensuring the agreement remains fair over time.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4727.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "8ee0e471-5b0a-4c30-8919-73cc40e0d696",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4780.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1d5b75e1-ddf6-45a9-b4aa-ae4e1b3458bf",
+      "text": "3. Disagreement Point Clarification Mechanisms",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4786.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "0105b12a-1c35-40a2-8975-d3e045c41a22",
+      "text": "Implement pre-negotiation agreements that clearly define each party's fallback position or disagreement point, possibly through third-party mediation or arbitration to ensure objectivity.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4844.1953125,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "0105b12a-1c35-40a2-8975-d3e045c41a22",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4926.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c648a733-e3b8-40d9-8faf-b1d4472e46fa",
+      "text": "These mechanisms help establish a transparent and mutually agreed-upon baseline for negotiations.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4927.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "c648a733-e3b8-40d9-8faf-b1d4472e46fa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4980.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "495ea99c-c5db-432b-8c4d-de1b5ebe376b",
+      "text": "4. Legal and Governance Framework",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4986.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "f378b982-5043-4139-bdf2-27677b998668",
+      "text": "Create a comprehensive legal framework that encompasses the entirety of the negotiation, execution, and adjustment phases of the contract.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5044.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "f378b982-5043-4139-bdf2-27677b998668",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5102.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f41cfb27-2c7d-45df-a376-a5a4e396962a",
+      "text": "Set up governance structures, such as a joint management committee, to oversee the implementation of the agreement, manage disputes, and enforce compliance.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5103.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "f41cfb27-2c7d-45df-a376-a5a4e396962a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5156.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "cab8c203-0f89-4119-a471-908f3143df70",
+      "text": "5. Technology-Enabled Transparency and Compliance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5162.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "f47a5345-137a-4a21-9136-e91b63229bc3",
+      "text": "Leverage blockchain technology to create smart contracts that automatically execute certain terms of the agreement, such as royalty payments, based on predefined conditions.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5220.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "f47a5345-137a-4a21-9136-e91b63229bc3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5278.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "66e3c6fe-47b0-4ae2-b3be-f931f3076c0d",
+      "text": "Use data analytics and machine learning to monitor market conditions and project performance, informing dynamic adjustments to the contract.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5279.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "66e3c6fe-47b0-4ae2-b3be-f931f3076c0d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5332.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e6eb5f29-2417-4fc5-b968-eb7e69c2298d",
+      "text": "6. Risk Management Provisions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5338.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "761cbdce-8b53-4e45-9cf8-9a1ab903b34b",
+      "text": "Incorporate detailed risk management provisions that account for market volatility, project delays, and other unforeseen events, including insurance policies or contingency funds.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5396.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "761cbdce-8b53-4e45-9cf8-9a1ab903b34b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5454.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "119caeda-8bef-47b7-ab4a-d8fa5c6f05df",
+      "text": "Establish clear guidelines for renegotiation or exit strategies in case of significant deviations from expected outcomes.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5455.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "119caeda-8bef-47b7-ab4a-d8fa5c6f05df",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5508.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3bbaf34a-d97d-4f17-bcc2-cea642c6a8b9",
+      "text": "7. Stakeholder Communication and Engagement",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5514.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "bf5fbc1f-696a-47d4-bf6f-6aed8642dde1",
+      "text": "Facilitate ongoing communication among stakeholders to ensure all parties remain informed about project progress, financial performance, and any impending adjustments to the agreement.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5572.1953125,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "bf5fbc1f-696a-47d4-bf6f-6aed8642dde1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5654.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "94c75119-66de-4a3b-9846-1ee1f882a2fd",
+      "text": "Engage stakeholders in decision-making processes, especially when adjustments or renegotiations are necessary.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5655.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "94c75119-66de-4a3b-9846-1ee1f882a2fd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5708.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c1b5bc3e-73b3-4c50-bfe4-b732363e4396",
+      "text": "Implementation Steps:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5714.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "e5cdbd26-26fc-4736-ae76-2bc09aa06f2d",
+      "text": "Pre-negotiation Assessment: Conduct detailed assessments of each party's contributions and establish disagreement points.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5772.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "e5cdbd26-26fc-4736-ae76-2bc09aa06f2d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5830.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "94423c03-9f97-4aa9-b5c2-b6af9272dbc5",
+      "text": "Contract Drafting: Draft the initial contract incorporating dynamic clauses and governance frameworks.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5831.1953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "94423c03-9f97-4aa9-b5c2-b6af9272dbc5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5884.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "524b5470-b10c-45e4-ab8a-fc8fc3ffbe36",
+      "text": "Technology Integration: Develop and integrate smart contract functionalities and monitoring tools.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5885.1953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "524b5470-b10c-45e4-ab8a-fc8fc3ffbe36",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5938.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9b15ab8d-229c-4206-864e-4a24b9183571",
+      "text": "Execution and Monitoring: Execute the contract with provisions for ongoing monitoring and adjustment.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5939.1953125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "9b15ab8d-229c-4206-864e-4a24b9183571",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5992.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c4d03e67-34da-46e3-b5d7-9cd72c4a619a",
+      "text": "Governance and Compliance: Implement governance structures to oversee contract execution and enforce compliance.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5993.1953125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "c4d03e67-34da-46e3-b5d7-9cd72c4a619a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6046.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6c18c4e0-2228-406f-bb6c-1e521f92be46",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6052.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ed15a178-eb46-42d5-bed1-b736a5f65c0c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6092.1953125,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "f4d6df57-c2fd-40ef-9904-71459653f2e8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6105.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "29bcf7d7-3861-409f-b3ae-5c98ace983f8",
+      "text": "can this become a video game?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6145.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a800c194-e257-430a-9d15-6e6e5ca17f09",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6185.1953125,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/a-game-of-Nash-bargaining-for-creative-collaboration-7269b407767f46848722a71cd5169113?pvs=28",
+    "/p/covalenceteam/Collaborative-finance-fa130a1d6a334823a50e07f7c8740fcb?pvs=28",
+    "/p/covalenceteam/Mutual-credit-863a51de4c15482ca6b8ab6e147b9180?pvs=28",
+    "/p/covalenceteam/Market-Design-Lessons-for-Safety-First-Institutional-Engineering-987d1cada9364aa7bce2ca3648c4a220?pvs=28",
+    "/p/covalenceteam/Valence-b7513bd735b64567b40dbaa0398b20b1?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18"
+  ]
+}

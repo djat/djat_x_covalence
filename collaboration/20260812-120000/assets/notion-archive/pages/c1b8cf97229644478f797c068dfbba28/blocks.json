@@ -1,0 +1,679 @@
+{
+  "blocks": [
+    {
+      "block_id": "c1b8cf97-2296-4447-8f79-7c068dfbba28",
+      "text": "Cooperative game theory",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "beb36e97-33af-4ad0-837a-44a840c132cf",
+      "text": "Pulley",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b33af09a-0156-4990-9184-9cfad25e69b9",
+      "text": "Carbon black",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0229a39f-221a-4ca8-8b7b-3d116784e985",
+      "text": "🔀\nService dependencies",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1c42478f-3099-4bc5-959a-c005a05f340c",
+      "text": "LEGALBENCH: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c1b8cf97-2296-4447-8f79-7c068dfbba28",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c1b8cf97-2296-4447-8f79-7c068dfbba28",
+      "text": "Cooperative game theory",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "45660d68-9440-4161-8eb1-b71fcb794332",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9b6a72e4-3ae2-40db-8f45-5d020407ca51",
+      "text": "Shapley value",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "84c97f4a-3b97-47b0-99c8-d0a5d199e476",
+      "text": "Harsanyi dividend",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 295,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "dc6aabff-2e8f-49c2-89fa-3a8c46a315f6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 330,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e49ccbec-63b8-43f9-b118-c5db9549f7df",
+      "text": "NTU games",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 370,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "81058e75-de7c-4cfb-a378-4a95cce17b1d",
+      "text": "Nakamura number\nIn particular, a computable simple game without a veto player has a Nakamura number greater than 3 only if it is a proper and non-strong game.\nhttps://mpra.ub.uni-muenchen.de/29000/1/MPRA_paper_29000.pdf",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 410,
+        "width": 720,
+        "height": 184
+      }
+    },
+    {
+      "block_id": "8e6acacb-3c3c-4a83-a646-e70488634c06",
+      "text": "In particular, a computable simple game without a veto player has a Nakamura number greater than 3 only if it is a proper and non-strong game.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 444,
+        "width": 684,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "55b8d9d5-ad51-4b2d-b377-ba56a282983a",
+      "text": "https://mpra.ub.uni-muenchen.de/29000/1/MPRA_paper_29000.pdf",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 508,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a85b6197-fcb4-42c4-b216-6502fb5c313c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 548,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "56fac711-3868-462b-b693-0a55f35374c9",
+      "text": "Rice theorem\nThis result has been applied to foundational problems in computational social choice (more broadly, algorithmic game theory). For instance, Kumabe and Mihara[5][6] apply this result to an investigation of the Nakamura numbers for simple games in cooperative game theory and social choice theory.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 594,
+        "width": 720,
+        "height": 152
+      }
+    },
+    {
+      "block_id": "f52d3b42-66d4-45f2-86a0-901351474b49",
+      "text": "This result has been applied to foundational problems in computational social choice (more broadly, algorithmic game theory). For instance, Kumabe and Mihara[5][6] apply this result to an investigation of the Nakamura numbers for simple games in cooperative game theory and social choice theory.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 628,
+        "width": 684,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "f52d3b42-66d4-45f2-86a0-901351474b49",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 430,
+        "y": 732,
+        "width": 637,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "664e1d87-ee67-49af-847e-91c146964b2c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 746,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "87d2ade7-25f3-4590-a908-6a1106f8593b",
+      "text": "Solution concepts",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 786,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c98f75ee-d7a9-4b36-a9ae-fbeba5a52385",
+      "text": "The main assumption in cooperative game theory is that the grand coalition \n𝑁\nN will form.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 826,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5fd757ca-5194-41ab-8966-56e52c634319",
+      "text": "The challenge is then to allocate the payoff \n𝑣\n(\n𝑁\n)\nv(N) among the players in some fair way",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 866,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e63771f9-bae1-4e7f-84f5-19517bfd3001",
+      "text": "A solution concept is a vector \n𝑥\n∈\n𝑅\n𝑁\nx∈R\nN\n that represents the allocation to each player.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 906,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ca106ec1-8f68-4481-a6c7-904524dfe9f1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 946,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d9258b55-9730-4cc7-b5e4-3ccdc42579ae",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 986,
+        "width": 720,
+        "height": 525.578125
+      }
+    },
+    {
+      "block_id": "6fd13df9-e793-4ac8-8753-6475da590e33",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1511.578125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "24bf8fc2-b982-493f-aced-3a74848abaf7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1551.578125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "eb63cfdb-a65a-4987-a9e9-81b8aba3448f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1591.578125,
+        "width": 720,
+        "height": 490.34375
+      }
+    },
+    {
+      "block_id": "aa5e004a-c722-40f6-9592-2a1b888b8df0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2081.921875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f1cbdf67-0be2-4ab1-8eef-509a10f3c8b1",
+      "text": "the Core\nit represents a stability criterion\nIf the core is non-empty, the game has at least one stable payoff distribution where no group of players has an incentive to deviate from the grand coalition. However, if the core is empty, it indicates that no such stable distribution exists and the grand coalition may not form in practice.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2121.921875,
+        "width": 720,
+        "height": 192
+      }
+    },
+    {
+      "block_id": "7784c1ee-e897-499e-bbef-2cae2fef5fed",
+      "text": "it represents a stability criterion",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2155.921875,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e78b79f4-df44-4508-9770-c9a3f1f509e4",
+      "text": "If the core is non-empty, the game has at least one stable payoff distribution where no group of players has an incentive to deviate from the grand coalition. However, if the core is empty, it indicates that no such stable distribution exists and the grand coalition may not form in practice.",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2195.921875,
+        "width": 684,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "fc51d635-9d95-4845-be89-82b7713e4fa3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2313.921875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0f0191cd-ee85-4daa-a811-4554874179f0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2353.921875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "decc3f76-91ad-48ff-86f0-dad9acbc4644",
+      "text": "further references",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2393.921875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "4b1783d6-bc68-4303-816b-e7f0c6f0305c",
+      "text": "Using cooperative game theory to contribute to strategy research",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2461.1171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "60c29ab0-f7e8-4243-b48c-116109e839aa",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2501.1171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b3eff507-e9c6-46ba-a1ba-486baab4492d",
+      "text": "\"A Value for n-Person Games\" by Lloyd S. Shapley (1953)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2541.1171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e1df8c00-e323-4341-97aa-8c9ef99b57f0",
+      "text": "\"Solutions of Cooperative Games: Concepts and Evidence\" by R. J. Aumann and M. Maschler (1964)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2581.1171875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "934574db-ff41-47b3-8c4c-a52d5bc8fa36",
+      "text": "\"The Core of a Cooperative Game without Side Payments\" by Martin Shubik (1962)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2645.1171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9d1929ca-444d-4f5d-a06b-1ef6002bb4e3",
+      "text": "\"Coalition Formation in Non-Democracies\" by Daron Acemoglu, Georgy Egorov, and Konstantin Sonin (2008)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2685.1171875,
+        "width": 720,
+        "height": 64
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Cooperative-game-theory-c1b8cf97229644478f797c068dfbba28?pvs=28",
+    "/p/covalenceteam/Pulley-beb36e9733af4ad0837a44a840c132cf?pvs=28",
+    "/p/covalenceteam/Carbon-black-b33af09a0156499091849cfad25e69b9?pvs=28",
+    "/p/covalenceteam/Service-dependencies-0229a39f221a4ca88b7b3d116784e985?pvs=28",
+    "/p/covalenceteam/LEGALBENCH-A-Collaboratively-Built-Benchmark-for-Measuring-Legal-Reasoning-in-Large-Language-Models-1c42478f30994bc5959ac005a05f340c?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "/p/covalenceteam/Shapley-value-9b6a72e43ae240db8f455d020407ca51?pvs=25",
+    "/p/covalenceteam/Harsanyi-dividend-84c97f4a3b9747b099c8d0a5d199e476?pvs=25",
+    "https://en.wikipedia.org/wiki/Nakamura_number",
+    "https://mpra.ub.uni-muenchen.de/29000/1/MPRA_paper_29000.pdf",
+    "https://en.wikipedia.org/wiki/Computational_social_choice",
+    "https://en.wikipedia.org/wiki/Algorithmic_game_theory",
+    "https://en.wikipedia.org/wiki/Rice%27s_theorem#cite_note-kumabe-m08jme-5",
+    "https://en.wikipedia.org/wiki/Rice%27s_theorem#cite_note-6",
+    "https://en.wikipedia.org/wiki/Cooperative_game_theory",
+    "https://en.wikipedia.org/wiki/Social_choice_theory",
+    "https://onlinelibrary.wiley.com/doi/10.1002/smj.2936"
+  ]
+}

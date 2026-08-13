@@ -1,0 +1,528 @@
+{
+  "blocks": [
+    {
+      "block_id": "a525bf0d-7fda-4755-9f3a-c9273cd90a73",
+      "text": "Potential use cases",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1a453ba8-e54e-469c-901b-2f3acbe3b448",
+      "text": "Filecoin EVM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5c8e6215-2b09-4cd7-a999-7500b5c858a8",
+      "text": "Covalence product mini-draft",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a05a85e1-168d-4a2f-a9b6-44a6cda32694",
+      "text": "Gaia",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "19b31d2a-f24e-4efc-ab44-75331de95085",
+      "text": "smart contract formal verification",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a525bf0d-7fda-4755-9f3a-c9273cd90a73",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a525bf0d-7fda-4755-9f3a-c9273cd90a73",
+      "text": "Potential use cases",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "e63318f1-de6a-43ee-8dcc-5578e4e0b8f0",
+      "text": "Horizon Omega",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "e93a49c2-331a-4025-a83f-b152095e20bd",
+      "text": "ndao",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 255,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "bc7501c0-e8ef-4436-b970-24c6f08f6bab",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 290,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "dbca10b3-2bdf-47af-af9a-5a195485313e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 330,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5adb1314-42a0-4795-a5d5-2f0a38e5ed3a",
+      "text": "Yohan’s",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 370,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b82efd6b-bbc0-4d7e-9571-2292b9a71cef",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 410,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d2d7df1f-dc27-45d7-b70f-801f4675a803",
+      "text": "Software consultancy",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 450,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "87c34646-30c3-4d2a-8eee-c8a2157f03da",
+      "text": "Real estate",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 490,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7ee43d6d-2611-4ebb-8ca9-93da1cc64e35",
+      "text": "A share of an asset type (with a different DAO interface for each type)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 530,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1bc4ffc1-74c9-4a40-a866-837ac363cc79",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 570,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "15612505-a9ad-451d-a9b1-d0fd1009feea",
+      "text": "100% capacity project discovery",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 610,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1ba283b5-f36e-43fb-b959-caa581b9ae31",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 650,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c7403033-4f09-4c42-afe2-3b41c2f05e1e",
+      "text": "Within IARPA programs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 690,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "846004cf-966c-4da2-8f18-910adf7f03d4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 730,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c7827065-720a-436f-a443-f56f489923a3",
+      "text": "Sharing real estate",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 770,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "02f1c30d-641c-4721-a5be-eb932edfa228",
+      "text": "DAO offices, DAO spaces",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 810,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b8c6e4b0-3337-4afd-9147-a21f1f14aa7d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 850,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e995c6c9-a567-462a-b3a3-0b8cfa33a1ac",
+      "text": "Events",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 890,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f99d634e-8a33-425e-9373-8f931765d027",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 930,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a6cbc5bb-7b98-4b4a-b52a-efdec1eb364b",
+      "text": "https://eco-c.notion.site/Welcome-to-Eco-Chamber-bb880cd3c3f44e0fbb585b0919d6e772",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 970,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "12c7d795-5fec-4cbd-81bc-32acfb63a5ab",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1010,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bfad1d85-4858-4c0e-9201-b549ac287f0e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1050,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Potential-use-cases-a525bf0d7fda47559f3ac9273cd90a73?pvs=28",
+    "/p/covalenceteam/Filecoin-EVM-1a453ba8e54e469c901b2f3acbe3b448?pvs=28",
+    "/p/covalenceteam/Covalence-product-mini-draft-5c8e62152b094cd7a9997500b5c858a8?pvs=28",
+    "/p/covalenceteam/Gaia-a05a85e1168d4a2fa9b644a6cda32694?pvs=28",
+    "/p/covalenceteam/smart-contract-formal-verification-19b31d2af24e4efcab4475331de95085?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "/p/covalenceteam/Horizon-Omega-e63318f1de6a43ee8dcc5578e4e0b8f0?pvs=25",
+    "/p/covalenceteam/ndao-e93a49c2331a4025a83fb152095e20bd?pvs=25",
+    "https://eco-c.notion.site/Welcome-to-Eco-Chamber-bb880cd3c3f44e0fbb585b0919d6e772"
+  ]
+}

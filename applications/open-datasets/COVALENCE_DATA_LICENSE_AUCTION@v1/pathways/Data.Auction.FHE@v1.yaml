@@ -1,0 +1,28 @@
+# pathway: Data.Auction.FHE@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: Data
+subdomain: Auction
+action: FHE
+version: 1
+display_name: "Data Auction FHE"
+description: |
+  Domain pathway for COVALENCE_DATA_LICENSE_AUCTION@v1: FHE auction for training rights; provenance-gated eligibility; consent_scope fail-closed.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+compose:
+  - Ecosystem.Generation.ModelRoutingContract@v1
+steps:
+  - agent_id: application
+    order: 1
+    skill: fhe
+    config:
+      book_id: COVALENCE_DATA_LICENSE_AUCTION@v1
+    expected_output: "Data.Auction.FHE@v1 completed"
+tags: ["covalence", "playbook"]

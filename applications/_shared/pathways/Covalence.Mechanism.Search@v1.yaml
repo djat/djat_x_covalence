@@ -1,0 +1,28 @@
+# pathway: Covalence.Mechanism.Search@v1
+# bound_agents: [mechanism_palette]
+# requires_appendix_F: [mechanism_palette]
+# narrative_anchor: chapter:3
+
+domain: Covalence
+subdomain: Mechanism
+action: Search
+version: 1
+display_name: "Search Mechanism Institute palette"
+description: |
+  Match slug, name, alias, MI function, Artlery pillar, CoTable tranche, and bound book_ids. No MI prose copied.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  query: string
+  filters: object
+  book_id: string
+output_contract:
+  hits: list
+  total: int
+steps:
+  - agent_id: mechanism_palette
+    order: 1
+    skill: search
+    config:
+      index: applications/INDEX.yaml
+tags: ["covalence", "playbook"]

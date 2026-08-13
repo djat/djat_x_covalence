@@ -1,0 +1,86 @@
+manifest_version: "1.0"
+
+bundle:
+  name: "Collaborative Contribution Distribution Protocol: Application Playbook"
+  bundle_id: djat-ccdp-genesis-20260812
+  prepared_by: "DJ Thomson (Pathways encoding)"
+  prepared_for: "Covalence collaborators and Pathways mesh stewards"
+  date: 2026-08-12
+  channel: djat-ccdp-20260812
+  purpose: |
+    Synthesize and encode the Collaborative Contribution Distribution Protocol (CCDP)
+    as a sibling Application Playbook Pathways bundle. Structural SDG encoding and
+    playbook chapters only: full paper text remains in reference/CCDP.pdf.
+    Hash-linked to the Covalence genesis bundle and Notion archive page.
+  disclosure_boundary: architecture-and-method
+  contains_code: false
+  collaboration_kind: open-invitation
+  reciprocation_required: false
+  focal_points: [valuation, attribution, information-theory, collaborative-ownership]
+  north_star: fair-contribution-assessment
+  status: "ASSEMBLED"
+
+authors:
+  credit: equal
+  order:
+    - name: Linc Gasking
+      role: "CCDP co-author"
+    - name: David Thomson
+      role: "CCDP co-author"
+    - name: Natalia Velez
+      role: "CCDP co-author"
+    - name: Orpheus Lummis
+      role: "CCDP co-author"
+
+conforms_to_spec: "1.2.0"
+merge_policy: hash_linked_cross_reference_only
+
+template_lineage:
+  - repo: djat_x_covalence
+    channel: djat-covalence-20260812
+    bundle: collaboration/20260812-120000
+    role: "Genesis SDG: CoTable, FHE valuation, allocation strategies"
+  - repo: djat_x_open_earth
+    channel: djat-open-earth-20260727
+    role: "Institutional Co-Innovation Ch.3 collaborative valuation (conceptual neighbor)"
+  - repo: poc_shared_domain_hypergraph
+    channel: djat-poc-hypergraph-20260716
+    role: "SDG registry quartet + sealing tooling"
+
+technique_provenance:
+  technique: Covalence.Valuation.CCDP@v1
+  technique_version: "1.0"
+  domain: covalence
+  defining_pathways:
+    - Covalence.Valuation.CCDP@v1
+    - Covalence.Valuation.CCDP.Baseline@v1
+    - Covalence.Valuation.CCDP.KLSurprise@v1
+    - Covalence.Valuation.CCDP.BayesianAdjust@v1
+  source_document:
+    path: reference/CCDP.pdf
+    sha256: "4bd48bd16fae2e0be264bc067b6c53e99e64b71a9aa7147561eb3d3472a56123"
+    pages: 15
+  notion_archive:
+    page_id: "88e141464be94c0f82d7514f50590eda"
+    url: "https://app.notion.com/p/covalenceteam/Collaborative-Contribution-Distribution-Protocol-CCDP-88e141464be94c0f82d7514f50590eda"
+
+read_order:
+  - collaboration-spine.md
+  - application-playbooks/CCDP_APPLICATION_PLAYBOOK.md
+  - application-playbooks/playbook-manifest.yaml
+  - ccdp-pathways/pathways-index.yaml
+  - ccdp-domain/registry/domains.yaml
+  - ccdp-domain/ANCHOR_LEDGER.yaml
+  - reference/CCDP.pdf
+
+files:
+  - path: reference/CCDP.pdf
+    role: canonical_source
+    sha256: "4bd48bd16fae2e0be264bc067b6c53e99e64b71a9aa7147561eb3d3472a56123"
+    disclosure: full
+  - path: application-playbooks/CCDP_APPLICATION_PLAYBOOK.md
+    role: application_playbook
+    disclosure: architecture-and-method
+  - path: application-playbooks/playbook-manifest.yaml
+    role: machine_index
+    disclosure: architecture-and-method

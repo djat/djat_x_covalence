@@ -1,0 +1,835 @@
+{
+  "blocks": [
+    {
+      "block_id": "6fdf12bf-3dbe-4123-96a5-97a0913f14e5",
+      "text": "Decentralized social infrastructure in AISU 2025",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11ffae22-1b67-4a0d-86c8-4cc9c0957c25",
+      "text": "Related users",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13d218a9-dad5-4014-86f8-10b5b04124e5",
+      "text": "Ragtag Ecosystem",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "33405bd5-45f4-495b-8e20-e3494ee35b74",
+      "text": "User CRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d559fadb-c41f-4418-8a4f-5e9a8e476786",
+      "text": "with Octant",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6fdf12bf-3dbe-4123-96a5-97a0913f14e5",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6fdf12bf-3dbe-4123-96a5-97a0913f14e5",
+      "text": "Decentralized social infrastructure in AISU 2025",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 96
+      }
+    },
+    {
+      "block_id": "e5611504-87d3-4acd-8364-f9d8d0325df9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 268,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "82a4251f-e03c-4ee9-ab6e-cf1f362e2d1f",
+      "text": "blockchain FHE",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 308,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "60d8521c-8598-4d82-a671-460ac5145345",
+      "text": "matchmaking",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 348,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b8b73383-aebf-44ce-8258-2e252c9c18ba",
+      "text": "voting",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 388,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "075520d6-1274-4a1d-b87e-14a7b8481663",
+      "text": "…",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 428,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9149a3f6-ba5a-4d32-b456-4299dd29518d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "12237fa8-db84-4fc4-8fed-ad26c9c7f426",
+      "text": "along with simulations for these systems",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ba4c2300-2791-48ee-b5be-24da6271c3a2",
+      "text": "using petri nets ??",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c03e070c-8a6c-4b09-b0e7-e0ad9fcd820d",
+      "text": "using cadcad?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 588,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c955bf0d-e1cd-4bb9-bdf2-cbd3fc11a376",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 628,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "ac5523e7-d2eb-43ad-bf67-9588424cb6b0",
+      "text": "CADCAD: Best for simulating social system dynamics, agent-based modeling, and scenario analysis.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 686,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "ac5523e7-d2eb-43ad-bf67-9588424cb6b0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 744,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "149d600c-a9db-45e1-bb95-c04f50d56eb2",
+      "text": "PyMC4: Best for Bayesian inference, probabilistic modeling, and handling uncertainty.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 745,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "149d600c-a9db-45e1-bb95-c04f50d56eb2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 774,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b2e9b547-2d8d-446c-8cc0-b937ba6690ec",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 780,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4648fcbc-7515-47fb-b072-7211fda005c5",
+      "text": "example of blending cadcad and pymc3/4 for",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 820,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c02e5bae-65d3-475c-9d79-c613ce5006f3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 860,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0ecbbb7b-171a-42cf-b2ab-449d6fb635cc",
+      "text": "CADCAD for Dynamic Simulations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 900,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "6c48585f-8674-4151-8fd9-61b6ea451edb",
+      "text": "CADCAD is highly suitable for simulating social systems and smart contracts due to its ability to model complex adaptive systems and dynamic interactions. Here’s why:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 958,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "9079663b-4e05-469f-9adc-71c322cea470",
+      "text": "System Dynamics and Agent-Based Modeling: CADCAD is designed to handle the interactions and behaviors of multiple agents within a system, making it ideal for simulating decentralized social systems.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1022,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "9079663b-4e05-469f-9adc-71c322cea470",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1104,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4d96c432-6131-4dad-a5d7-1780560d596f",
+      "text": "Discrete and Continuous Time Dynamics: It can model both discrete events (like smart contract executions) and continuous processes, providing a comprehensive simulation environment.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1105,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "4d96c432-6131-4dad-a5d7-1780560d596f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1182,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5b90aab5-133c-49e5-9c1e-3926e1d068d9",
+      "text": "Scenario Analysis and Policy Testing: CADCAD allows you to test various scenarios and policies, essential for understanding the impact of different governance mechanisms in social systems.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1183,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "5b90aab5-133c-49e5-9c1e-3926e1d068d9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1260,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "71242772-f51c-43b0-8931-e4f963c76612",
+      "text": "Blockchain Integration: It is often used in the blockchain space, making it easier to simulate cryptoeconomic systems involving smart contracts.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1261,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "71242772-f51c-43b0-8931-e4f963c76612",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1314,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e62d1a1d-2e21-4ba8-a488-85f840ea44f0",
+      "text": "PyMC4 for Probabilistic Modeling and Inference",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1320,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "c56f40dd-30c5-4865-8a03-4a01900b2f6d",
+      "text": "PyMC4 can complement CADCAD by providing powerful tools for Bayesian inference and probabilistic modeling:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1378,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "0a04b354-a7d7-4c55-bc5d-715cf1090c54",
+      "text": "Bayesian Inference: PyMC4 allows you to incorporate uncertainty into your models and update beliefs based on new data, which is crucial for making informed decisions in social systems.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1442,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "0a04b354-a7d7-4c55-bc5d-715cf1090c54",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1524,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "26e17a19-5345-4ade-af44-963119728e36",
+      "text": "Probabilistic Programming: It provides a flexible syntax for defining complex probabilistic models, enabling you to capture uncertainties and variabilities in your system parameters.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1525,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "26e17a19-5345-4ade-af44-963119728e36",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1578,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6ba26ebf-8077-434d-bf6d-891ecdfe6688",
+      "text": "Data Integration: PyMC4 integrates well with the Python ecosystem, allowing you to leverage data from various sources to inform and refine your models.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1579,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "6ba26ebf-8077-434d-bf6d-891ecdfe6688",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1632,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d2022498-cd3e-4598-9f5a-8056a6078d10",
+      "text": "Integrating CADCAD and PyMC4",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1638,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "3da9c49c-0cca-408d-bdc2-119e59d32849",
+      "text": "By integrating CADCAD and PyMC4, you can leverage the strengths of both tools to build a comprehensive model for social systems with smart contracts:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1696,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "9fdcaa78-113b-4955-8621-9332af71830a",
+      "text": "Simulate System Dynamics with CADCAD: Use CADCAD to simulate the interactions and behaviors of agents within your social system. This includes modeling the execution and impact of smart contracts, governance mechanisms, and policy changes.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1760,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "9fdcaa78-113b-4955-8621-9332af71830a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1842,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8fa703b3-170d-4fd1-a54e-62945e3f685f",
+      "text": "Perform Probabilistic Inference with PyMC4: Use PyMC4 to handle the probabilistic aspects of your model. For instance, you can model uncertainties in agent behaviors, transaction outcomes, or external factors influencing the system.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1843,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "8fa703b3-170d-4fd1-a54e-62945e3f685f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1920,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4cbadcd6-9c17-4de1-a9ed-3a45e5ed756b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1926,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "20308f38-fd67-4dcc-a6f2-77f689e6a91f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1966,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c44f6531-7e9d-4850-9be1-8d4fd01719b5",
+      "text": "https://www.pymc-labs.com/blog-posts/the-quickest-migration-guide-ever-from-pymc3-to-pymc-v40/",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2006,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "2588fd98-54c1-4399-9ac6-55b61c9b4e66",
+      "text": "ArviZ",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2070,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e4bbbd49-289f-4af9-a9c1-13c39f5e938c",
+      "text": "https://python.arviz.org/en/v0.18.0/index.html",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2110,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "16e9ab69-55b8-49bb-8b8a-7e9d2c74a42e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2150,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7aaa3bc6-a9aa-4c9b-943a-f070c361c392",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2190,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f49a6687-383b-4734-a950-d01b1f083036",
+      "text": "blending pymc and cadcad??",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2230,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e4936577-97c8-4a83-8384-279b16a8ea06",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2270,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Decentralized-social-infrastructure-in-AISU-2025-6fdf12bf3dbe412396a597a0913f14e5?pvs=28",
+    "/p/covalenceteam/Related-users-11ffae221b674a0d86c84cc9c0957c25?pvs=28",
+    "/p/covalenceteam/Ragtag-Ecosystem-13d218a9dad5401486f810b5b04124e5?pvs=28",
+    "/p/covalenceteam/33405bd545f4495b8e20e3494ee35b74?v=72a9935308be4549a8c73dfb785768c8&pvs=28",
+    "/p/covalenceteam/with-Octant-d559fadbc41f44188a4f5e9a8e476786?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=18",
+    "https://www.pymc-labs.com/blog-posts/the-quickest-migration-guide-ever-from-pymc3-to-pymc-v40/",
+    "https://python.arviz.org/en/v0.18.0/index.html"
+  ]
+}

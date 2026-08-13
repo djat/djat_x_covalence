@@ -1,0 +1,17 @@
+{
+  "schema": "pathway-run/1.0",
+  "pathway_run_id": "pr_push_private_org_20260812_224500",
+  "pathway_id": "Covalence.Release.PushPrivateOrg@v1",
+  "status": "completed",
+  "parent_run": "pr_session_20260812_210400",
+  "started_at": "2026-08-13T04:50:00Z",
+  "completed_at": "2026-08-13T04:55:00Z",
+  "inputs": {
+    "org": "CovalenceNetwork",
+    "repo": "covalence-collaboration",
+    "visibility": "private"
+  },
+  "outputs": {
+    "remote_url": "https://github.com/CovalenceNetwork/covalence-collaboration"
+  }
+}

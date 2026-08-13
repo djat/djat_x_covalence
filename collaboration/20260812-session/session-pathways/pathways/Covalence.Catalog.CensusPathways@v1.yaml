@@ -1,0 +1,26 @@
+domain: Covalence
+subdomain: Catalog
+action: CensusPathways
+version: 1
+channel: djat-covalence-20260812-session
+display_name: "Census every Pathway template in this workbench"
+autonomy_band: A2
+boundary_class: deterministic
+
+description: >
+  Walk applications/, collaboration/ CCDP and session packages, and
+  covalence-pathways. Emit pathways-census.yaml. Encoding the catalog
+  as named triples, not inventing new recipes for crystals that already
+  exist.
+
+steps:
+  - agent_id: catalog
+    order: 1
+    skill: walk_yaml_templates
+    boundary_class: deterministic
+
+output_contract:
+  census_yaml: string
+  template_count: integer
+
+tags: [covalence, catalog, census]

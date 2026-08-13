@@ -1,0 +1,15 @@
+package_version: '1.0'
+package_id: covalence_captable_priced_round-v1
+book_id: COVALENCE_CAPTABLE_PRICED_ROUND@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+channel: djat-covalence-usecase-playbooks-20260812
+conformance_target_default: S
+playbook: APPLICATION_PLAYBOOK.md
+pathways_index: pathways-index.yaml
+mechanism_slugs:
+- waterfall
+- vesting
+- option
+- peer-review
+- lottery
+compose_recipe: priced-round-advisor-ip

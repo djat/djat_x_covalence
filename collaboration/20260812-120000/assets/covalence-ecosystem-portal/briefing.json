@@ -1,0 +1,474 @@
+{
+  "title": "Guarantees for the collaboration layer",
+  "audience": "Orpheus Lummis, HΩ founder, GSAI seminar steward, and Covalence core collaborator",
+  "catalogued": "2026-08-12",
+  "fit": "GSAI asks for quantitative certificates that an AI satisfies a safety spec relative to a world model. This stack asks for quantitative certificates that humans and AIs collaborated under a pinned procedure, a privacy floor, and a governed update, and that those certificates survive the next change. The Pathways categorical domain substrate is how the collaboration-layer world model stays typed and evolvable: Shared Domain Graphs, pathway triples, and sealed bundles as cryptographic context, grown by hash-linked emergence rather than by merging trees. Same family of ambition; different object of proof.",
+  "theme": "Safe, secure human collaboration with and around AI. This is not a substitute for guaranteeing that a model is safe. Covalence FHE prizes prove that a private payout was computed correctly; they do not prove that a conversation with an AI cannot go catastrophically wrong. A starting research program for the layer GSAI currently treats as social infrastructure rather than as a proof object.",
+  "honesty": "This briefing does not claim HΩ, AAIS, FINOS, Lit, or Ember endorsement. DUPL on Ember closed H-EMB-VALIDATE for analysis/deployment compose measurement, not foundation-model weight updates. CAIM is a public observatory; the incident fabric is a private technique-sharing design. Architecture-and-method disclosure only.",
+  "sources": [
+    "https://horizonomega.org/",
+    "https://horizonomega.org/seminars/gsai",
+    "https://caim.horizonomega.org/",
+    "https://orpheuslummis.info",
+    "https://arxiv.org/abs/2405.06624"
+  ],
+  "stats": [
+    { "value": "17", "label": "GSAI talks (Apr 2024 to May 2026)" },
+    { "value": "6", "label": "Current HΩ projects" },
+    { "value": "6", "label": "PoC Shared Domain Graphs" },
+    { "value": "6", "label": "DUPL steps closed on Ember" }
+  ],
+  "orpheus": [
+    "Orpheus Lummis founded Horizon Omega (HΩ), a Québec-incorporated Canadian not-for-profit (1584536-0). His public line is convenings, coordination, and software toward reducing AI risk. Inside Covalence he is a named core collaborator: covalence-prizes author, CoTable prior-art origin (circuitbreaker-auction, MediaStakeholdr, Collaptz, zktables-poc), and a vertex of the Feb 2024 DJ / Natalia / Orpheus triangle that later becomes CCDP authorship and CoTable attribution.",
+    "HΩ is the public research-and-field-building surface of that same person: GSAI seminars accelerating Dalrymple et al.'s Towards Guaranteed Safe AI agenda; AI Welfare seminars (Jeff Sebo inaugural); the Unconference (ex-VAISU); AI Safety Montréal (1,600+ members, Mila reading group co-run); Ω Labs at 3813 Saint-Denis; and the Canadian AI Incident Monitor in pilot. Funders named: Long-Term Future Fund, Survival and Flourishing Fund, Future of Life Institute, Effective Altruism Foundation."
+  ],
+  "projects": [
+    {
+      "name": "Guaranteed Safe AI Seminars",
+      "since": "2024",
+      "scale": "275+ / ~289 subs",
+      "what": "Technical talks on quantitative safety guarantees; Luma calendar",
+      "analog": "Seminar slot: guarantees for procedures, updates, and sealed multi-party work"
+    },
+    {
+      "name": "AI Welfare Seminars",
+      "since": "2026",
+      "scale": "Inaugural: Jeff Sebo",
+      "what": "Consciousness, welfare, moral status across philosophy, neuroscience, AI, law",
+      "analog": "Sealed Accord / CCDP: human judgment stays non-delegable; model slots are advisory"
+    },
+    {
+      "name": "AI Safety Unconference",
+      "since": "2024",
+      "scale": "Hybrid 2026 planned",
+      "what": "Participant-driven talks, discussions, 1:1s (ex-VAISU; NeurIPS 2018-2022 archive)",
+      "analog": "Ω Labs ceremony: a sealed-emergence workshop as an unconference session"
+    },
+    {
+      "name": "AI Safety Montréal",
+      "since": "2025",
+      "scale": "1,600+ members",
+      "what": "Local hub; 18 talks + hackathon in 2025; bilingual programming",
+      "analog": "Field-building audience for Covalence × safety infrastructure"
+    },
+    {
+      "name": "Ω Labs",
+      "since": "May 2026",
+      "scale": "8-10 cowork / 20 events",
+      "what": "Member-governed coworking at 3813 Saint-Denis; Schelling point",
+      "analog": "Physical venue for a DUPL or incident-fabric tabletop"
+    },
+    {
+      "name": "Canadian AI Incident Monitor",
+      "since": "2026 pilot",
+      "scale": "35 incidents / 36 hazards",
+      "what": "Bilingual public observatory; Reported / Corroborated / Confirmed; OECD/AIID aligned",
+      "analog": "Public layer; private incident fabric is the confidential near-miss complement"
+    }
+  ],
+  "past": [
+    {
+      "name": "Limits to Control workshop",
+      "when": "Jun 2025 · Louisville",
+      "notes": "Roman Yampolskiy, Anders Sandberg, Forrest Landry: controllability thresholds; public statement on loss of human self-determination"
+    },
+    {
+      "name": "AI Safety Events & Training newsletter",
+      "when": "2023-2025",
+      "notes": "1,000+ subscribers; stewardship moved to Alignment Ecosystem Development"
+    },
+    {
+      "name": "AI Safety Unconference @ NeurIPS",
+      "when": "2018-2022",
+      "notes": "185+ researchers; original series"
+    },
+    {
+      "name": "AI Control Hackathon 2026",
+      "when": "Jun 2026 · Ω Labs + online",
+      "notes": "~50 people, 8 teams; HΩ + HackOS; Redwood, NVIDIA, Rootly, Rubric Labs. Blue/red/white tracks on untrusted-model control"
+    }
+  ],
+  "gs_triad": [
+    {
+      "name": "World model",
+      "text": "Mathematical description of how the AI affects the outside world, handling Bayesian and Knightian uncertainty."
+    },
+    {
+      "name": "Safety specification",
+      "text": "Mathematical description of which effects are acceptable."
+    },
+    {
+      "name": "Verifier",
+      "text": "Auditable proof certificate that the AI satisfies the spec relative to the world model."
+    }
+  ],
+  "gs_note": "Most GSAI talks instantiate that triad on models, controllers, or generated code. The work here instantiates a parallel triad on collaboration itself: the world of the run (who submitted what, under which egress and measurement), the spec of the procedure (a versioned Pathway with boundary classes), and a verifier that is offline-checkable (Aqua trees, bundle seals, Ember silicon quotes, Lit CID-as-key). DUPL is what happens when any of those three must change without silently voiding the last certificate.",
+  "world_model_substrate": {
+    "title": "Categorical domain substrate as evolving world model",
+    "lede": "GSAI's world model is a mathematical description of how the AI affects the outside world. Pathways does not replace that physics model. It supplies the missing categorical domain substrate for the collaboration around the AI: typed Shared Domain Graphs, named pathway triples, and sealed collaboration bundles used as cryptographic context anchors.",
+    "body": "Because the substrate is categorical, a new fact does not overwrite the last world. An incident, an honor, a playbook digest, or a Train.* mix pin is a hash-linked emergence into the domain it came from. The world model of the run can grow (new PathwayRun, new CrossBundleAnchor, DUPL on a changed pin) without merging private trees or silently voiding prior certificates. The incident-honor tabletop is the worked slice: report into the bundle digest it emerged from; all parties to that bundle see the same derived remediation; nobody sees raw logs. Class C training context is an allowlisted slice of that same evolving world, not a scrape of it.",
+    "not_claimed": "Not a complete world model of physics, not Knightian uncertainty calculus, not a substitute for Dalrymple-style model-level GS AI."
+  },
+  "theme_counts": {
+    "categories": ["Formal proofs", "Safe learning", "Cooperation", "Constructability", "Risk bounds", "Systemic"],
+    "data": [10, 3, 2, 1, 1, 1]
+  },
+  "theme_labels": {
+    "formal": "Formal verification & proofs",
+    "safe-learn": "Safe learning & gatekeepers",
+    "coop": "Cooperation & human power",
+    "construct": "Constructability",
+    "risk": "Risk bounds & oracles",
+    "systemic": "Systemic / planetary"
+  },
+  "seminars": [
+    {
+      "when": "2026-05",
+      "title": "Formal Guarantees for Frontier AI",
+      "speaker": "Gagandeep Singh",
+      "org": "UIUC",
+      "theme": "formal",
+      "subject": "Certify secure code generation and catastrophic conversational risk on LLMs, VLMs, agents",
+      "hook": "Lit boundary-class + DUPL: proofs must stay bound when the generator or policy pin changes"
+    },
+    {
+      "when": "2026-04",
+      "title": "Provably Safe Neural Network Controllers via Differential Dynamic Logic",
+      "speaker": "Samuel Teuber",
+      "org": "KIT",
+      "theme": "formal",
+      "subject": "VerSAILLE / Mosaic: NN specs from dL envelopes; infinite-horizon closed-loop safety",
+      "hook": "Ember compose MSI is a sibling idea: the governed object is the closed loop, not a self-reported model id"
+    },
+    {
+      "when": "2026-03",
+      "title": "Benchmarks for AI-assisted Formal Verification",
+      "speaker": "Theodore Ehrenborg",
+      "org": "Beneficial AI Foundation / PIBBSS",
+      "theme": "formal",
+      "subject": "Lean / Verus / Dafny suites; curve25519-dalek production crypto specs",
+      "hook": "Sealed PathwayRuns as provenance for who ran which prover on which spec pin"
+    },
+    {
+      "when": "2025-12",
+      "title": "Safe Learning Under Irreversible Dynamics via Asking for Help",
+      "speaker": "Benjamin Plaut",
+      "org": "CHAI (Berkeley)",
+      "theme": "safe-learn",
+      "subject": "Mentor queries + transfer across similar states; no try-all exploration",
+      "hook": "HonorResponse in the incident fabric is the same shape: ask in-network, do not leak raw state"
+    },
+    {
+      "when": "2025-11",
+      "title": "When AI met AR",
+      "speaker": "Clark Barrett",
+      "org": "Stanford CARS / CAIS",
+      "theme": "formal",
+      "subject": "Verifiable code generation; learning-enhanced automated reasoning (Clover)",
+      "hook": "Pathways + Lit: the compiled CID makes the declared split between arithmetic and judgment inspectable"
+    },
+    {
+      "when": "2025-10",
+      "title": "Model-Based Soft Maximization of Long-Term Human Power",
+      "speaker": "Jobst Heitzig",
+      "org": "Independent (AI safety designer)",
+      "theme": "coop",
+      "subject": "Objective functions that force agents to empower humans over long horizons",
+      "hook": "Covalence CoTable / CCDP / FHE private aggregation as an empowerment substrate, not a slogan"
+    },
+    {
+      "when": "2025-09",
+      "title": "Towards Safe and Hallucination-Free Coding AIs",
+      "speaker": "GasStationManager",
+      "org": "Independent",
+      "theme": "formal",
+      "subject": "LLM-generated code must ship with machine-checkable proofs",
+      "hook": "Closest GSAI neighbor to Pathways/Lit/Aqua: procedure identity is the signing key"
+    },
+    {
+      "when": "2025-07",
+      "title": "Engineering Rational Cooperative AI via Inverse Planning",
+      "speaker": "Tan Zhi Xuan",
+      "org": "National University of Singapore",
+      "theme": "coop",
+      "subject": "SIPS: infer human goals faster than real time (planners + SMC)",
+      "hook": "Sealed Accord: joint feasibility without revealing reservation values"
+    },
+    {
+      "when": "2025-01",
+      "title": "Using PDDL Planning to Ensure Safety in LLM-based Agents",
+      "speaker": "Agustín Martinez Suñé",
+      "org": "University of Oxford (OXCAV)",
+      "theme": "safe-learn",
+      "subject": "Symbolic planners as runtime safety constraints under adversarial perturbation",
+      "hook": "Gate profiles + non-delegable publish: the planner/spec pin cannot silently swap"
+    },
+    {
+      "when": "2024-12",
+      "title": "Compact Proofs of Model Performance via Mechanistic Interpretability",
+      "speaker": "Louis Jaburi",
+      "org": "Independent",
+      "theme": "formal",
+      "subject": "Rigorous compact proofs of NN behavior; scaling formal verification",
+      "hook": "Trust Key deep-links: follow a proof artifact across substrates without a live portal"
+    },
+    {
+      "when": "2024-11",
+      "title": "Bayesian oracles and safety bounds",
+      "speaker": "Yoshua Bengio",
+      "org": "Mila / Université de Montréal",
+      "theme": "risk",
+      "subject": "P(answer | question, data) as conservative catastrophic-risk bounds",
+      "hook": "CAIM public corpus + private fabric: evidence for bounds without raw-incident leakage"
+    },
+    {
+      "when": "2024-08",
+      "title": "Constructability: Designing plain-coded AI systems",
+      "speaker": "Charbel-Raphaël Ségerie & Épiphanie Gédéon",
+      "org": "CeSIA",
+      "theme": "construct",
+      "subject": "Systems interpretable and reviewable by design",
+      "hook": "Pathways as inspectable procedures; constructability for the collaboration layer"
+    },
+    {
+      "when": "2024-07",
+      "title": "Proving safety for narrow AI outputs",
+      "speaker": "Evan Miyazono",
+      "org": "Atlas Computing",
+      "theme": "formal",
+      "subject": "Domains where AI can ship with quantitative guarantees vs objective criteria",
+      "hook": "DUPL's honest scope today: narrow governed objects (compose/analysis pins), not AGI weights"
+    },
+    {
+      "when": "2024-06",
+      "title": "Gaia: Distributed planetary-scale AI safety",
+      "speaker": "Rafael Kaufmann",
+      "org": "Gaia",
+      "theme": "systemic",
+      "subject": "Crowdsourced model-based safety oracle; cascading systemic risk",
+      "hook": "Hypergraph SDGs + Trust Keys as a federated oracle that shares techniques, not payloads"
+    },
+    {
+      "when": "2024-05",
+      "title": "Provable AI Safety",
+      "speaker": "Steve Omohundro",
+      "org": "Independent (GS AI co-author)",
+      "theme": "formal",
+      "subject": "Physics + mathematical proof as the only guaranteed AGI constraints",
+      "hook": "Non-delegable acts as physics, not policy: Lit key arithmetic and Ember owner SCA"
+    },
+    {
+      "when": "2024-04",
+      "title": "Synthesizing Gatekeepers for Safe Reinforcement Learning",
+      "speaker": "Justice Sefas",
+      "org": "Independent",
+      "theme": "safe-learn",
+      "subject": "Model checking + neural control barrier functions that block unsafe actions",
+      "hook": "Ember empty-egress / allowlist + fail-closed privacy floor as a deployed gatekeeper"
+    },
+    {
+      "when": "2024-04",
+      "title": "Verifying Global Properties of Neural Networks",
+      "speaker": "Roman Soletskyi",
+      "org": "Independent",
+      "theme": "formal",
+      "subject": "Verifiable RL; verification-complexity scaling",
+      "hook": "CALM isomorphism experiments: architecture-as-said vs ledger-as-ran"
+    }
+  ],
+  "parties": [
+    { "party": "Orpheus Lummis", "role": "Founder; o@horizonomega.org; Ω Labs note signed as Orpheus / Orphée" },
+    { "party": "Yoshua Bengio / Mila", "role": "GSAI speaker; Montréal research gravity; deceptive-model hazard cited in CAIM" },
+    { "party": "Clark Barrett / Stanford CARS", "role": "GSAI speaker; GS AI paper co-author" },
+    { "party": "Steve Omohundro", "role": "GSAI speaker; GS AI paper co-author" },
+    { "party": "CHAI, Stanford CAIS, OXCAV, KIT, UIUC, NUS, CeSIA, Atlas, Gaia, PIBBSS / BAIF", "role": "Speaker homes" },
+    { "party": "Jeff Sebo (NYU)", "role": "Inaugural AI Welfare seminar" },
+    { "party": "Roman Yampolskiy, Anders Sandberg, Forrest Landry", "role": "Limits to Control workshop" },
+    { "party": "HackOS, Redwood Research, NVIDIA, Rootly, Rubric Labs", "role": "Control Hackathon 2026" },
+    { "party": "LTFF, SFF, FLI, EAF", "role": "Named grant funders" },
+    { "party": "OECD AIM, AIID, AIAAIC", "role": "International incident-monitor layer CAIM complements" }
+  ],
+  "innovations": [
+    {
+      "id": "poc",
+      "title": "PoC (djat_x_poc): yes/no control evidence",
+      "body": "Structured feedback on the AAIS Proof-of-Control Cryptographic Verification Standard: independent evidence that an AI deployment stayed inside declared boundaries. Six domains (Security, Privacy, Portability, Authorization, Identity, Provenance) with Pathways 1.2.0 governance descriptors and boundary classes. DUPL designed here (H-POC-VALIDATE, still design_pending in that bundle's own terms): Anchor, Apply, Prove, Confirm, Re-seal.",
+      "for_orpheus": "This is the verifier for deployments that change after ship: the GSAI gap Miyazono and GasStationManager name when they ask for proofs on outputs, and that Singh names when frontier systems cannot be frozen."
+    },
+    {
+      "id": "fabric",
+      "title": "Hypergraph: private incident fabric as flagship",
+      "body": "Six Shared Domain Graphs plus a cross-domain layer of intersections, conflicts, and emergence. Flagship loop: SealIncident to PrivateReport to HonorResponse to EmergeIntersection. Raw logs and exploit payloads never leave the boundary; derived response patterns and attribution splits do. Trust Keys make every honor followable offline. CALM encodes identify to report to honor to remediate to evidence to underwrite to attest.",
+      "for_orpheus": "Designed conflict resolved: collective defense wants disclosure; the privacy floor forbids raw leakage. Share the technique, not the incident. That is the aviation pattern CAIM's own about page cites (TSB investigation plus confidential ASRS-style reporting)."
+    },
+    {
+      "id": "lit",
+      "title": "Lit (djat_x_lit): procedure identity as key",
+      "body": "Compile a Pathway to a Lit Action: the content hash is the signing key. ProvableBoundaryClass makes deterministic vs synthesis a property of the CID, not a manifesto promise. Non-delegable by key arithmetic. Sealed Accord: multi-party settlement mechanics with human judgment remaining the only act that can bind money or rights.",
+      "for_orpheus": "Direct conversation with Barrett, GasStationManager, Miyazono, Ehrenborg: machine-checkable artifacts for AI-assisted work, with the human remaining in the loop as physics rather than policy."
+    },
+    {
+      "id": "ember",
+      "title": "Ember (djat_x_ember): sealed emergence + DUPL closed",
+      "body": "Two or three peers who never show each other their trees still receive the same enclave-signed derived report. Empty egress on the compare-only compose; allowlisted egress on studio. Triple run (2026-08-11): TypeScript WebSocket, JS REST, Python FastAPI. Catalog-interoperable and contract-aligned; bindings allowed to differ. H-EMB-VALIDATE closed DUPL on a live Ember release: before compose f1f80abc committed; after 23c7c158 held at pending-approval by the owner security key. Agent keys may propose; they cannot silently ship.",
+      "for_orpheus": "Model State Identity here is compose measurement (image + env including ANALYSIS_ID + egress topology), not LLM weights. That honesty is the feature when presenting to a GSAI audience."
+    }
+  ],
+  "mapping": [
+    {
+      "cluster": "Formal verification (Singh, Teuber, Barrett, Ehrenborg, Jaburi, Soletskyi, Miyazono, GSM, Omohundro)",
+      "their_object": "Model / controller / generated code vs spec",
+      "our_object": "Pinned procedure + boundary class + offline seal",
+      "fit": "Complementary. Do not claim NN certificates. Claim process certificates that those researchers need when the artifact moves."
+    },
+    {
+      "cluster": "Safe learning & gatekeepers (Plaut, Sefas, Martinez Suñé)",
+      "their_object": "No irreversible unsafe explore; block unsafe actions",
+      "our_object": "Ask-for-help as HonorResponse; Ember gate + empty egress; non-delegable publish",
+      "fit": "Same shape. Fabric and DUPL are operational gatekeepers for collaboration, not for the plant."
+    },
+    {
+      "cluster": "Cooperation & human power (Tan Zhi Xuan, Heitzig)",
+      "their_object": "Infer human goals; maximize long-term human power",
+      "our_object": "Sealed Accord; Covalence CoTable / CCDP / FHE private aggregation",
+      "fit": "Covalence is the empowerment substrate Orpheus already co-built. GSAI gives it a safety reading."
+    },
+    {
+      "cluster": "Constructability (Ségerie & Gédéon / CeSIA)",
+      "their_object": "Plain-coded, reviewable-by-design AI",
+      "our_object": "Pathways as inspectable, versioned, forkable procedures",
+      "fit": "Closest philosophical cousin. Present as constructability for multi-party process."
+    },
+    {
+      "cluster": "Bayesian oracles & risk bounds (Bengio)",
+      "their_object": "Conservative P(harm | evidence)",
+      "our_object": "CAIM structured public evidence + private fabric for technique accretion",
+      "fit": "Evidence plumbing, not a new oracle. Montréal/Mila adjacency is real."
+    },
+    {
+      "cluster": "Planetary / systemic (Kaufmann / Gaia)",
+      "their_object": "Crowdsourced safety oracle at scale",
+      "our_object": "Hypergraph SDGs, Trust Keys, attributed playbooks",
+      "fit": "A groundable slice of Gaia: federated technique-sharing with a privacy floor."
+    }
+  ],
+  "caim": {
+    "intro": "This is the cleanest HΩ product-to-stack join. CAIM (caim.horizonomega.org) is in pilot: 35 incidents, 36 hazards, 85 entities, 20 systems. It separates incidents from hazards, tracks governance responses, uses verification status Reported / Corroborated / Confirmed, refuses victim PII, and argues Canada needs both a future statutory reporter and a permanent civil-society layer, citing aviation's TSB plus confidential near-miss systems.",
+    "public": "Public sources, bilingual, Canada nexus, LLM-assisted triage with mandatory human review. Does not regulate, adjudicate, or assign liability. Designed to inform a future statutory function without dissolving into it.",
+    "private": "In-network, attributed, technique-only. Seal to private report to honor to emerged playbook. Underwritable posture for insurers who embrace AI rather than exclude it. Level-3 evidence without privileged access to raw logs.",
+    "joint": "Tabletop exists (2026-08-13): two synthetic peers honored a Covalence-channel contribution-valuation near-miss on a local Ember ledger. EXP-CALM-2 PASS against incident-honor-ceremony.flow.calm.json. Evidence package is offline-verifiable. This is not a CAIM API, not a copy of the 35-incident corpus, and not a live ANALYSIS_ID deployment. The public stub on the chain is CAIM-shaped (hazard class, Reported) with query_policy open_derived; sealed evidence stays consent_required."
+  },
+  "covalence": "Covalence is not a GSAI competitor. It is the collaborative-ownership graph Orpheus already helped author: FHEVM prizes, CoTable waterfall, CCDP (Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis) for contribution valuation with sealed individual inputs, and an application substrate that now inherits Sealed Emergence as a sibling book. Heitzig's force-agents-to-empower-humans and Tan Zhi Xuan's cooperative machines land here as product, not metaphor: private aggregation of contribution, non-delegable human acts, mechanisms as first-class searchable objects.",
+  "dupl_intro": "Every GS certificate is dated. When the spec, the verifier, the tool policy, or the human gate changes, the last proof is stale. GSAI talks largely assume a frozen artifact. Production systems, and seminar-adjacent coding AIs, do not freeze. DUPL is the smallest research object that makes guaranteed survive time.",
+  "dupl_warn": "Say this first in any GSAI room: MSI in the Ember run is analysis/deployment compose identity, not foundation-model weights. H-POC-VALIDATE in the AAIS bundle remains open; Ember offers reference evidence via sidecar. That honesty is what makes the work usable as a seminar-grade research starting point rather than an overclaim.",
+  "dupl_steps": [
+    {
+      "step": "1 Anchor",
+      "ember": "Sealed bundle djat-ember-20260807 as cryptographic context",
+      "gsai": "The collaboration context is part of the world model of the run"
+    },
+    {
+      "step": "2 Update",
+      "ember": "EmergenceCompare 1.0.0 to 1.0.1; ANALYSIS_ID pin changed; changelog embeds prior root hash",
+      "gsai": "Spec/query update names the certificate that authorized it"
+    },
+    {
+      "step": "3 Prove",
+      "ember": "Before/after compose hashes; golden inputs yield different report digests; privacy floor holds",
+      "gsai": "Verifier evidence is platform measurement, not operator narrative"
+    },
+    {
+      "step": "4 Return",
+      "ember": "Proof JSON written back into the anchoring bundle",
+      "gsai": "Certificates live with the object they certify"
+    },
+    {
+      "step": "5 Confirm",
+      "ember": "Sole-signatory + owner SCA; v1.0.1 held at pending-approval",
+      "gsai": "Unauthorized state cannot become active: the gate holding is positive evidence"
+    },
+    {
+      "step": "6 Re-seal",
+      "ember": "Offline verify: OK on the enlarged package",
+      "gsai": "A stranger can check the loop without live access or trusting the authors"
+    }
+  ],
+  "vectors": [
+    {
+      "name": "1. GSAI talk: certificates for the collaboration layer",
+      "venue": "GSAI seminar (speak invitation already on the page)",
+      "run": "Present DUPL + boundary classes + sealed emergence as GS AI applied to multi-party process",
+      "why": "Fills the thin constructability / cooperation / systemic clusters without duplicating Singh-style NN verification"
+    },
+    {
+      "name": "2. CAIM × fabric tabletop",
+      "venue": "Local package now; Ω Labs session next",
+      "run": "Done locally: Seal to Honor to Emerge on Ember IncidentHonor. Next: walk the same synthetic through a CAIM-shaped public card without copying live rows",
+      "why": "The private pipe now has a ledger. The public observatory join remains a working-group script, not an API"
+    },
+    {
+      "name": "3. Control-hackathon sequel: updates under subversion",
+      "venue": "Next Ω Labs hackathon (Redwood-style control eval)",
+      "run": "Blue team must DUPL-bind monitor/protocol pins; red team tries to ship an unanchored update",
+      "why": "Control 2026 already treated untrusted models. The untrusted act in production is often the silent patch."
+    },
+    {
+      "name": "4. Sealed-emergence unconference session",
+      "venue": "AI Safety Unconference hybrid 2026",
+      "run": "Two labs submit sealed trees; co-sign a derived compare; nobody sees source",
+      "why": "Unconference is participant-driven 1:1s. This makes a 1:1 cryptographically real."
+    },
+    {
+      "name": "5. Covalence × human power reading",
+      "venue": "Mila / Montréal series, or a Welfare-adjacent session",
+      "run": "CCDP + FHE CoTable as Heitzig-style empowerment infrastructure; Lit non-delegable human acts",
+      "why": "Reconnects Orpheus's Covalence authorship to his current GSAI/welfare/convening focus without forcing a product pitch"
+    }
+  ],
+  "opening": [
+    "You already built two things that GSAI currently lacks as infrastructure: a Canadian public incident observatory, and a collaborative-ownership primitive that keeps individual inputs sealed. The work since Covalence has been to make the collaboration around AI itself carry proof: not that the model is safe in the Dalrymple sense, but that the humans and tools around it cannot silently rewrite the procedure, leak the incident, or ship an update the owner did not confirm.",
+    "DUPL is the smallest object to put on a GSAI whiteboard. The private incident fabric is the smallest object to put next to CAIM. Ember sealed emergence is the smallest object to put in Ω Labs as a workshop. Lit compiled boundary classes are the smallest object to hand Barrett / GasStationManager / Ehrenborg as a process-side counterpart to their artifact-side proofs. Covalence remains the ownership and empowerment plane that makes human power and non-delegable judgment into mechanisms rather than wishes."
+  ],
+  "tabletop_honesty": [
+    {
+      "row": "Wired",
+      "body": "CAIM-shaped public stub (open_derived). Plaut-shaped honor (ask-in-network, not try-all). Sefas-shaped empty egress inherited by IncidentHonor. Collaboration-bundle context_links with consent_required on sealed evidence. EXP-CALM-2 PASS on the local package. Honor record carries emerged_in.sdg_node, pathway_triple, and bundle_root_hash: the categorical domain substrate as the world the incident is reported into."
+    },
+    {
+      "row": "Designed, not wired",
+      "body": "Live CAIM API, OECD/AIID join, Gaia-scale federation, insurance underwriting pathway, a measured ANALYSIS_ID pin on the compare-only compose."
+    },
+    {
+      "row": "Not claimed",
+      "body": "Model-level guaranteed-safe AI. Conversational catastrophe proofs. Control Hackathon tracks. Welfare seminar topics. FHE decrypts in TEE. Training on CAIM victim data or unpublished GSAI notes. A physics world model of how an AI affects the outside world. The categorical domain substrate is the collaboration-layer world only."
+    }
+  ],
+  "invitation": {
+    "title": "Invitation: co-author Train.* under Pathways",
+    "to": "Orpheus Lummis as GSAI seminar steward, for the GSAI speaker community. Not a claim of HΩ endorsement until he sends it.",
+    "ask": "GSAI already knows how to ask for quantitative certificates that a model satisfies a spec relative to a world model. Ember and Pathways can already prove that heterogeneous parties implemented the same capability catalog without merging trees. The categorical domain substrate is why that proof can keep moving: Shared Domain Graphs and pathway triples give the collaboration a typed world; sealed bundles and Reporting Chain context_links give that world cryptographic anchors; DUPL lets the pin evolve without silently voiding the last certificate. What is missing is the next object: a cooperative training recipe that is itself a safety and security architecture, fully provenanced as Pathways, whose first specialist models are trained in those architectures rather than on an unreproducible scrape. We invite GSAI labs to co-author the Train.* pathway family (consent, mix, plan, schedule, provision, step, eval, release) with boundary classes, gate profiles, and a non-claims ledger; to contribute public eval suites and architecture corpora as class D; and to help enumerate exactly which emerged-digest fields (class C) may enter a trainer. Class C is an allowlisted slice of that evolving world model, not a dump of it. The first job is not a frontier pretrain. It is a small, co-signed adapter whose curriculum is safety and security architectures.",
+    "split": "Ember hosts the measured compose. Pathways owns the catalog. GSAI owns the safety spec of the training process and the eval claims. No lab is asked to dump weights, private eval text, or sealed shards.",
+    "source": "Catalog Interop in Tesseract OAL §7. Proven today: 11 August 2026 three-stack catalog/contract compare. Not implemented: fine-tune on sealed peer corpora inside a TEE; DUPL on LLM weights; a completed cooperative training run.",
+    "triad": [
+      { "gsai": "World model", "train": "Pathways categorical domain substrate (SDGs, triples, sealed bundles as cryptographic context) plus the training slice: mix policy, corpus classes A-D, metric envelope. Evolves by digest, not by scrape." },
+      { "gsai": "Safety spec", "train": "Train.* I/O contracts, privacy floor, CBA/energy caps, non-delegable Train.Model.Release" },
+      { "gsai": "Verifier", "train": "PathwayRun ledgers, sealed compare of recipe catalogs, co-signed model_digest / eval_digest" }
+    ],
+    "phases": [
+      { "phase": "0 Invitation pack", "what": "This delivery. Train.* stubs, class C allowlist, non-claims ledger, GSAI tab. Synthetic only. No GPUs." },
+      { "phase": "1 Ω Labs / GSAI session", "what": "One Train.Job.Plan with energy/water envelope and class D pins only. List allowed class C fields using the incident-honor package as first emerged context." },
+      { "phase": "2 Class D adapter", "what": "Small public model or adapter. Recipe and mix are Pathways. Release is N-party Train.Model.Release. Still no sealed peer corpora." },
+      { "phase": "3 Class C adaptation", "what": "Fine-tune primarily on emerged honor/compare digests. Requires Phase 1 allowlist enforced in privacy.assert_publishable." },
+      { "phase": "4 Not scheduled", "what": "Class A/B TEE training; federated update aggregation; DUPL on published weights. Specify, do not deliver." }
+    ],
+    "non_claims": [
+      "Not a finished cooperative training run.",
+      "Not training on GSAI speakers unpublished notes or CAIM victim data.",
+      "Not Ember-as-GSAI-product; Ember is the host, Pathways is the catalog, GSAI is asked to specify safety of the process.",
+      "Not Tesseract tokenomics, OAL invoke mesh, or multi-campus GPU scheduler as a shipping claim.",
+      "Not a substitute for model-level guaranteed-safe AI.",
+      "Not a physics world model. The categorical domain substrate is the collaboration-layer world: typed, hash-linked, evolvable. It does not replace Dalrymple-style world models of how an AI affects the outside world."
+    ],
+    "letter": "collaboration/20260812-120000/outreach/INVITE_GSAI_COOPERATIVE_TRAINING.md"
+  }
+}

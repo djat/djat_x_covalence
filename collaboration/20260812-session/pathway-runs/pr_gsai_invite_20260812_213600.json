@@ -1,0 +1,24 @@
+{
+  "schema": "pathway-run/1.0",
+  "pathway_run_id": "pr_gsai_invite_20260812_213600",
+  "pathway_id": "Covalence.GSAI.InviteCooperativeTraining@v1",
+  "status": "completed",
+  "parent_run": "pr_session_20260812_210400",
+  "started_at": "2026-08-13T03:36:00Z",
+  "completed_at": "2026-08-13T03:51:00Z",
+  "inputs": {
+    "asks": [
+      "analyze whether any GSAI projects can be connected",
+      "invitation to GSAI for cooperative model training on Ember, Pathways-provenanced"
+    ],
+    "source_pdf": "Catalog_Interop_in_Tesseract_OAL"
+  },
+  "outputs": {
+    "artifacts": [
+      "collaboration/20260812-120000/outreach/INVITE_GSAI_COOPERATIVE_TRAINING.md"
+    ]
+  },
+  "honesty": [
+    "Not class A/B training. Not deployed ANALYSIS_ID. Invitation is a letter, not an accepted collaboration."
+  ]
+}

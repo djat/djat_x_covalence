@@ -1,0 +1,21 @@
+# pathway: Covalence.Interface.Page.Picker@v1
+# bound_agents: [session, application, pathway]
+# requires_appendix_F: [session, application, pathway]
+# narrative_anchor: chapter:4
+
+domain: Covalence
+subdomain: Interface.Page
+action: Picker
+version: 1
+display_name: "Pathway picker"
+description: |
+  Discover pathways beyond the suggested list.
+autonomy_band: A2
+boundary_class: deterministic
+steps:
+  - agent_id: application
+    order: 1
+    skill: render_page
+    config:
+      route: /picker
+tags: ["covalence", "playbook"]

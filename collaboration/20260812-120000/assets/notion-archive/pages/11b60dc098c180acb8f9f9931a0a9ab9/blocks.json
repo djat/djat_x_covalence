@@ -1,0 +1,1701 @@
+{
+  "blocks": [
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8066-ace6-d2dd3f9a0d0e",
+      "text": "Introduction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80cc-a28d-f28f120553bc",
+      "text": "Covalence Labs is developing a prototype for constructing Causal Bayesian Networks (CBNs) through AI-facilitated dialogue. The system enables users to iteratively refine, clarify, and decompose complex claims into a structured causal framework. As users articulate and discuss claims with the AI chatbot, a comprehensive visual representation of the causal structure emerges, embodying the essence of a CBN.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 287.1953125,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8002-9b42-eff3db056aa0",
+      "text": "This document serves as a detailed guide for the development team and as a conceptual reference for stakeholders, outlining the objectives, expected user interactions, and core functionalities of the prototype.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 423.1953125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-806f-87f9-e80653378d9a",
+      "text": "Purpose",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 511.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80fa-8bf4-ff866b335746",
+      "text": "The principal objective of this prototype is to facilitate conversational exploration and iterative refinement of complex claims. Through a dynamic interaction with an AI system, users can submit high-level assertions, deconstruct them into constituent subclaims, and establish causal linkages. As these discussions advance, the AI autonomously constructs a Causal Bayesian Network (CBN) to represent the user's system of claims in a formalized manner.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 578.390625,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8037-91be-ce5fd8573657",
+      "text": "The system empowers stakeholders to systematically organize and formalize intricate ideas, employing an intuitive conversational interface that does not necessitate specialized technical knowledge.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 714.390625,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-802d-a8fa-f5aedea6a942",
+      "text": "Objectives",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 802.390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8095-935d-e76a50672ba8",
+      "text": "Claim Clarification: Enable users to engage with the AI to clarify, refine, and decompose submitted claims into constituent components.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 869.5859375,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8095-935d-e76a50672ba8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 927.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8087-a221-e257dcc86691",
+      "text": "Emergent Causal Modeling: Allow the CBN to evolve organically based on the iterative clarification and refinement of claims.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 928.5859375,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8087-a221-e257dcc86691",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 981.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80d6-9e99-d4d4abe339b3",
+      "text": "User Guidance: Provide context-sensitive prompts for guidance and reflection, ensuring that the relationships between claims are explicit and logically consistent.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 982.5859375,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80d6-9e99-d4d4abe339b3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1035.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8025-832c-dbc3cb902b98",
+      "text": "Simple User Interface: Offer a streamlined conversational UI coupled with a dynamic visual representation of the evolving causal model.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1036.5859375,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8025-832c-dbc3cb902b98",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1089.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8007-89dd-d2153fb22ddf",
+      "text": "Error Handling: Integrate mechanisms for automatic error detection, clarification prompts, and tentative AI-generated suggestions for incomplete relationships.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1090.5859375,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8007-89dd-d2153fb22ddf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1143.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8009-be96-d488a7808c84",
+      "text": "Scope of Functionality",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1149.5859375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8003-9207-d01658fd7d6b",
+      "text": "Conversational Interaction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1216.78125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8084-8184-d4c53fb892ff",
+      "text": "The core interaction entails an ongoing dialogue between the user and the AI, focused on exploring claims and elucidating their causal relationships. The chatbot will facilitate the following activities:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1274.78125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-804f-b49c-c3e544c91ebb",
+      "text": "Submit Claims: Users can articulate claims, which may include statements, hypotheses, or causal assertions. Example: \"AI robustness affects system failure risk.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1362.78125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-804f-b49c-c3e544c91ebb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1420.78125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8006-8d5c-c862f8213fdf",
+      "text": "Refine Claims: The AI assists in disambiguating claims, breaking down complex concepts, and ensuring the clarity and precision of submitted assertions. Example: \"What precisely do you mean by 'robustness'?\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1421.78125,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8006-8d5c-c862f8213fdf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1498.78125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-801d-ad41-c5f755a32fe3",
+      "text": "Facilitate Reflection: The AI prompts users to reflect on the interdependencies among claims, encouraging exploration of broader causal influences. Example: \"Should 'data integrity' also influence 'AI robustness'?\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1499.78125,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-801d-ad41-c5f755a32fe3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1576.78125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80c8-946f-c405c59cf153",
+      "text": "Handle Tentative Details: The AI proposes provisional relationships or missing elements, marking these for subsequent user confirmation or refinement.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1577.78125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80c8-946f-c405c59cf153",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1630.78125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80f9-98bf-f94aa85b3563",
+      "text": "Causal Bayesian Network Construction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1636.78125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8050-bec2-d572bef30c96",
+      "text": "The Causal Bayesian Network (CBN) evolves based on the claims and their inferred relationships discussed in the conversation:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1694.78125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8055-a46d-dc4590224869",
+      "text": "Nodes: Each primary claim or subclaim is represented as a node within the CBN. For example, \"AI robustness\" is depicted as a node connected to other relevant nodes.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1758.78125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8055-a46d-dc4590224869",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1816.78125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8065-b763-f9cf19947eab",
+      "text": "Edges: Directed edges represent causal linkages, showing how one claim influences another. Example: A directed edge from \"Goal Misalignment\" to \"System Failure Risk\" indicates a direct causal influence.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1817.78125,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8065-b763-f9cf19947eab",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1894.78125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80fb-9946-c4b747466a03",
+      "text": "Subclaims: Complex claims are deconstructed into subclaims, with their respective relationships represented as interconnected nodes and edges.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1895.78125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80fb-9946-c4b747466a03",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1948.78125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8083-97de-e1c66e758edb",
+      "text": "Graphical Visualization",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1954.78125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8045-b677-d6448eb60ef2",
+      "text": "Real-Time Visualization: The evolving CBN is depicted in a dynamic graph adjacent to the chatbot, providing a comprehensive visual overview of the system of claims.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2012.78125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8045-b677-d6448eb60ef2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2070.78125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8004-aaff-cd71fff6a191",
+      "text": "Interactive Elements: Users can interact with the graphical representation by:\nClicking on Nodes: Viewing or modifying specific details related to a claim.\nClicking on Edges: Adjusting or clarifying the causal relationships between nodes.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2071.78125,
+        "width": 720,
+        "height": 90
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80d4-8efc-f492372e4962",
+      "text": "Clicking on Nodes: Viewing or modifying specific details related to a claim.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2100.78125,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80d4-8efc-f492372e4962",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2130.78125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8050-a839-c804095f5f0f",
+      "text": "Clicking on Edges: Adjusting or clarifying the causal relationships between nodes.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2131.78125,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8050-a839-c804095f5f0f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2160.78125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8049-9bb2-f0378e42b249",
+      "text": "Responsive Layout: The layout of the network dynamically adapts as new claims are added or existing ones are modified, ensuring continuous legibility and logical coherence.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2161.78125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8049-9bb2-f0378e42b249",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2214.78125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80fc-a723-da53a1b481d7",
+      "text": "Error Handling and AI Autonomy",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2220.78125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8041-a777-d8118890fde2",
+      "text": "Error Handling: The AI aids in identifying and resolving inconsistencies or ambiguities within the claim system, such as circular logic or vague relationships.\nExample: \"There appears to be a circular dependency between 'Transport Issues' and 'Supplier Risk.' Could you clarify this relationship?\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2278.78125,
+        "width": 720,
+        "height": 113
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8073-b78a-d3338f8e1de5",
+      "text": "Example: \"There appears to be a circular dependency between 'Transport Issues' and 'Supplier Risk.' Could you clarify this relationship?\"",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2336.78125,
+        "width": 682,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8073-b78a-d3338f8e1de5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2390.78125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8000-a0d8-cdb67de583e6",
+      "text": "Autonomous Suggestions: The AI provides tentative suggestions to complete partially defined relationships, which are flagged for user review and confirmation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2391.78125,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8000-a0d8-cdb67de583e6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2444.78125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8020-bfc6-c4d7b35931c2",
+      "text": "Reflection Prompts: The AI actively engages users to reflect on underdefined aspects of their claims, promoting completeness and consistency within the model.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2445.78125,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8020-bfc6-c4d7b35931c2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2498.78125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80cd-83e6-dd2cfd7d6701",
+      "text": "User Journeys",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2504.78125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80d5-b7dd-d27ab1afe17d",
+      "text": "General User Journey: Claim Refinement and CBN Construction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2571.9765625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80e6-95b2-dcba61837102",
+      "text": "Initial Claim Submission\nUser Action: Submit one or multiple initial claims (e.g., \"AI robustness affects system failure risk\").\nSystem Response: The AI acknowledges the submission and incorporates the claim as a node in the emerging CBN.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2629.9765625,
+        "width": 720,
+        "height": 143
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-805c-8acc-cbeca798daf6",
+      "text": "User Action: Submit one or multiple initial claims (e.g., \"AI robustness affects system failure risk\").",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2663.9765625,
+        "width": 682,
+        "height": 55
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-805c-8acc-cbeca798daf6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2717.9765625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ee-a0fd-f5783bc29548",
+      "text": "System Response: The AI acknowledges the submission and incorporates the claim as a node in the emerging CBN.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2718.9765625,
+        "width": 682,
+        "height": 53
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ee-a0fd-f5783bc29548",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2771.9765625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80b3-a1e4-f930b94b0249",
+      "text": "Refinement and Clarification\nUser Action: Users are prompted to provide additional context or clarify ambiguous claims.\nSystem Response: The AI disaggregates the claim into subclaims or poses targeted questions, subsequently adding nodes and edges to the CBN.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2772.9765625,
+        "width": 720,
+        "height": 138
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8006-9d86-c25403b84ff4",
+      "text": "User Action: Users are prompted to provide additional context or clarify ambiguous claims.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2801.9765625,
+        "width": 682,
+        "height": 55
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8006-9d86-c25403b84ff4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2855.9765625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-804c-ba90-db4abfe7dc26",
+      "text": "System Response: The AI disaggregates the claim into subclaims or poses targeted questions, subsequently adding nodes and edges to the CBN.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2856.9765625,
+        "width": 682,
+        "height": 53
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-804c-ba90-db4abfe7dc26",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2909.9765625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80bd-b390-d70b71c3e507",
+      "text": "Exploring Causal Relationships\nUser Action: Users explore relationships among claims, identifying new connections or refining existing ones.\nSystem Response: The AI updates the visual graph and generates reflection prompts to ensure coherence in the model.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2910.9765625,
+        "width": 720,
+        "height": 138
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8061-8c05-f6c2fdd5b132",
+      "text": "User Action: Users explore relationships among claims, identifying new connections or refining existing ones.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2939.9765625,
+        "width": 682,
+        "height": 55
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8061-8c05-f6c2fdd5b132",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 2993.9765625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80f9-931f-d65821618972",
+      "text": "System Response: The AI updates the visual graph and generates reflection prompts to ensure coherence in the model.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2994.9765625,
+        "width": 682,
+        "height": 53
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80f9-931f-d65821618972",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3047.9765625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80a2-919b-e84fceab2902",
+      "text": "Tentative Suggestions\nUser Action: Users may leave certain relationships unspecified.\nSystem Response: The AI provides tentative causal suggestions, marking them as pending user confirmation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3048.9765625,
+        "width": 720,
+        "height": 114
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80d6-b64b-ca43fc48151b",
+      "text": "User Action: Users may leave certain relationships unspecified.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3077.9765625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80d6-b64b-ca43fc48151b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3107.9765625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8039-8b18-c448d493aa63",
+      "text": "System Response: The AI provides tentative causal suggestions, marking them as pending user confirmation.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3108.9765625,
+        "width": 682,
+        "height": 53
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8039-8b18-c448d493aa63",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3161.9765625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8088-ab9b-ec50b69b582e",
+      "text": "Review and Finalization\nUser Action: Users review the entire claim network, confirming tentative relationships.\nSystem Response: The AI assists in finalizing the CBN, highlighting gaps or inconsistencies for further user examination.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3162.9765625,
+        "width": 720,
+        "height": 119
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80fa-9c7a-fa4935b32aad",
+      "text": "User Action: Users review the entire claim network, confirming tentative relationships.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3191.9765625,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80fa-9c7a-fa4935b32aad",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3221.9765625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8077-9438-c94bdfc23192",
+      "text": "System Response: The AI assists in finalizing the CBN, highlighting gaps or inconsistencies for further user examination.",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3222.9765625,
+        "width": 682,
+        "height": 53
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8077-9438-c94bdfc23192",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3275.9765625,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-800e-b746-c0c95d35c509",
+      "text": "Use Case: Collective Reflection on the RIZ Supply Chain",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3281.9765625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8055-a5d1-e4a97fb46f18",
+      "text": "Objective: To collaboratively refine the RIZ Causal Bayesian Network, modeling the supply chain from biomass sourcing to carbon black production.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3339.9765625,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-805a-98e6-ff71dbf49a33",
+      "text": "Submit Initial Claims: Users provide broad claims, such as \"Biomass supply affects carbon black production.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3403.9765625,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-805a-98e6-ff71dbf49a33",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3461.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80a7-a332-f0da3caebcb4",
+      "text": "Clarify and Refine: The AI prompts for more specific subclaims or clarifications (e.g., \"Does transport efficiency affect production directly?\").",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3462.9765625,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80a7-a332-f0da3caebcb4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3515.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8088-869d-f6cabccd556b",
+      "text": "Break Down Subclaims: Complex claims are decomposed into manageable subclaims, such as \"Biomass availability impacts transport costs.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3516.9765625,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8088-869d-f6cabccd556b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3569.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8089-a763-c9075fb50862",
+      "text": "Reflect on the Network: The team collaboratively reviews the evolving network, identifying key dependencies, bottlenecks, and leverage points.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3570.9765625,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8089-a763-c9075fb50862",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3623.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8000-8cef-c5291d29fb08",
+      "text": "Tentative Relationships: The AI suggests additional relationships, marking them as tentative until confirmed.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3624.9765625,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8000-8cef-c5291d29fb08",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3677.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80c1-822d-d4b52d0c663f",
+      "text": "Outcome: A refined CBN that elucidates the relationships within the RIZ supply chain, facilitating enhanced understanding and decision-making.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3683.9765625,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80f0-be08-fd3031e8eb8b",
+      "text": "Use Case: Modeling AI Safety Claims",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3747.9765625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8065-9643-d959c50c3145",
+      "text": "Objective: To refine claims regarding AI safety risks, with a particular focus on robustness, data integrity, and failure mitigation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3805.9765625,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80e9-9176-fda030168009",
+      "text": "Initial Claim Submission: Users submit overarching claims, such as \"AI robustness influences failure risk.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3869.9765625,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80e9-9176-fda030168009",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3927.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-805c-b1fc-ed7e0396bb5c",
+      "text": "Clarification and Decomposition: The AI dissects the claim into subclaims, such as \"Data integrity affects robustness.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3928.9765625,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-805c-b1fc-ed7e0396bb5c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3981.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-806e-aa85-c855a75213be",
+      "text": "Define Relationships: Users and the AI collaboratively establish causal relationships between claims, such as \"Goal alignment impacts system safety.\"",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3982.9765625,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-806e-aa85-c855a75213be",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4035.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8054-b4a1-f344799c304c",
+      "text": "Review and Improve: The network is examined to identify areas requiring further exploration or additional causal relationships.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4036.9765625,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8054-b4a1-f344799c304c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4089.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8078-a3f7-fd7ba711eaee",
+      "text": "Outcome: A coherent, structured causal model that clarifies the relationships between various AI safety concerns, facilitating targeted mitigation strategies.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4095.9765625,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8014-97f9-f1777373ddda",
+      "text": "Non-Functional Requirements",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4159.9765625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80d3-9fd6-ceab72a339e4",
+      "text": "Performance: The system must handle networks comprising up to 1000 nodes and edges efficiently.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4227.171875,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80d3-9fd6-ceab72a339e4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4285.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8049-8bad-dc1bc66a3635",
+      "text": "Error Handling: The AI should proactively identify and resolve inconsistencies, providing prompts for clarification and auto-correcting minor issues.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4286.171875,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8049-8bad-dc1bc66a3635",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4339.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80f0-a03e-dcaa2a1e755a",
+      "text": "Maintainability: The system must be modular, allowing for straightforward updates and enhancements.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4340.171875,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80f0-a03e-dcaa2a1e755a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4393.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80f0-aa34-ddc6af2ab832",
+      "text": "Security: Security measures will prioritize basic data integrity and privacy, given the non-sensitive nature of the prototype.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4394.171875,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80f0-aa34-ddc6af2ab832",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4447.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8071-bf45-ff39ef7d47b1",
+      "text": "Conclusion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4453.171875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-805e-8b21-eec534efaf5c",
+      "text": "This specification delineates a conversational framework where users engage with an AI to iteratively refine and clarify complex systems of claims. Through the conversational process, the AI incrementally constructs a Causal Bayesian Network (CBN), translating the claims into a structured, visual causal model. This approach facilitates comprehensive reflection, understanding, and collaboration among stakeholders, ultimately advancing collective intelligence. The emphasis is placed on maintaining simplicity, fostering intuitive interaction, and enabling the emergent modeling of intricate relationships.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4520.3671875,
+        "width": 720,
+        "height": 184
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8034-9313-e6610a9efbe3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4704.3671875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ef-9f9c-ea3b70904d95",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4744.3671875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8087-9712-c4c47bec8b8c",
+      "text": "Appendix: Why CBNs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4784.3671875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-803f-a0c6-efce8c6cb554",
+      "text": "We chose Causal Bayesian Networks (CBNs) for this prototype because of their unique ability to represent causal relationships between variables while accounting for uncertainty—an essential feature for capturing the complex, interdependent claims our system will handle. Unlike other formalisms such as First-order Logic or Argumentation Frameworks, which focus on strict logical relations or structured debate, CBNs provide a framework that integrates both probabilistic reasoning and causal inference. This enables our system to model not only whether one claim influences another but also how likely such influence is, given the inherent uncertainty in the data or assertions being made.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4851.5625,
+        "width": 720,
+        "height": 208
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8038-ad6a-df757276ce69",
+      "text": "A primary reason we selected CBNs over alternatives is their capacity for handling probabilistic dependencies. Other methods like First-order Logic excel at representing strict logical rules but struggle with scenarios where claims involve degrees of certainty or probabilistic outcomes. CBNs, in contrast, excel in contexts where claims are not binary but are likely to occur based on certain conditions. For example, when a user suggests that \"AI robustness reduces the risk of system failure,\" a CBN can represent this relationship probabilistically, capturing how strongly AI robustness influences failure risks in different contexts, something that would be cumbersome or impossible in a deterministic logic-based system.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5059.5625,
+        "width": 720,
+        "height": 208
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80e7-8eca-c6f8da39ff6e",
+      "text": "Additionally, CBNs provide more intuitive and scalable modeling of complex systems compared to purely argumentative approaches like Argumentation Frameworks. While argumentation theory is well-suited for debating conflicting claims and counterclaims, it lacks the precision needed to model causal mechanisms or assess the outcomes of interventions. CBNs, through do-calculus and related tools, allow users to explore \"what-if\" scenarios, such as determining how modifying one variable (like increasing AI robustness) might causally affect another variable (like reducing failure risk). This makes CBNs more practical and efficient for modeling systems with both causal dynamics and uncertainties, which are central to the kinds of claims we expect users to refine in this system.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5267.5625,
+        "width": 720,
+        "height": 232
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80e3-a599-e13c29975a5d",
+      "text": "Lastly, CBNs are well-supported by a range of probabilistic tools and libraries, such as pgmpy and CausalNex, which will simplify the process of building, visualizing, and validating the models generated by the system. This level of support, combined with the flexibility to extend CBNs into Dynamic Bayesian Networks (DBNs) for handling time-based dependencies, further reinforces our decision to prioritize CBNs as the core formalism for the prototype. Other frameworks, while useful for specialized tasks, do not offer the same combination of expressiveness, scalability, and tool support needed for this project.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5499.5625,
+        "width": 720,
+        "height": 184
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8099-bccc-d278ab8e3e1b",
+      "text": "Appendix: Tentative user journey",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5683.5625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8095-8251-d4a240fb7bc4",
+      "text": "graph TD\n    A[Start] --> B[User submits initial claim]\n    B --> C[AI acknowledges and adds node to CBN]\n    C --> D{Need clarification?}\n    D -->|Yes| E[AI prompts for clarification]\n    E --> F[User provides clarification]\n    F --> G[AI updates CBN]\n    D -->|No| H{Explore relationships?}\n    G --> H\n    H -->|Yes| I[User explores relationships]\n    I --> J[AI updates CBN and generates prompts]\n    H -->|No| K{AI suggests relationships?}\n    J --> K\n    K -->|Yes| L[AI provides tentative suggestions]\n    L --> M[User reviews suggestions]\n    K -->|No| N{Review and finalize?}\n    M --> N\n    N -->|Yes| O[User reviews entire network]\n    O --> P[AI assists in finalizing CBN]\n    P --> Q[End]\n    N -->|No| H\n\n\nStart\n\nUser submits initial claim\n\nAI acknowledges and adds node to CBN\n\nNeed clarification?\n\nAI prompts for clarification\n\nUser provides clarification\n\nAI updates CBN\n\nExplore relationships?\n\nUser explores relationships\n\nAI updates CBN and generates prompts\n\nAI suggests relationships?\n\nAI provides tentative suggestions\n\nUser reviews suggestions\n\nReview and finalize?\n\nUser reviews entire network\n\nAI assists in finalizing CBN\n\nEnd\n\nYes\n\nNo\n\nYes\n\nNo\n\nYes\n\nNo\n\nYes\n\nNo\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5750.7578125,
+        "width": 720,
+        "height": 2970.2421875
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8028-9d25-c2faf49ca5dd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8721,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-8097-ac1a-fe7d91384eff",
+      "text": "Appendix: CBN JSON Schema",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8761,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-808a-840a-c0d5e11366ff",
+      "text": "{\n  \"$schema\": \"http://json-schema.org/draft-07/schema#\",\n  \"title\": \"Causal Bayesian Network\",\n  \"description\": \"A simple JSON schema for defining Causal Bayesian Networks (CBNs) for a prototype.\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"nodes\": {\n      \"description\": \"List of variables (nodes) in the network\",\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"name\": {\n            \"description\": \"The unique name of the node (variable)\",\n            \"type\": \"string\"\n          },\n          \"states\": {\n            \"description\": \"Possible states (values) the node can take\",\n            \"type\": \"array\",\n            \"items\": {\n              \"type\": \"string\"\n            }\n          },\n          \"observable\": {\n            \"description\": \"Indicates if the variable is observable or latent\",\n            \"type\": \"boolean\",\n            \"default\": true\n          }\n        },\n        \"required\": [\"name\", \"states\"]\n      }\n    },\n    \"edges\": {\n      \"description\": \"Causal relationships between nodes\",\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"from\": {\n            \"description\": \"The parent (cause) node\",\n            \"type\": \"string\"\n          },\n          \"to\": {\n            \"description\": \"The child (effect) node\",\n            \"type\": \"string\"\n          }\n        },\n        \"required\": [\"from\", \"to\"]\n      }\n    },\n    \"cpds\": {\n      \"description\": \"Conditional Probability Tables (CPTs) for each node\",\n      \"type\": \"object\",\n      \"additionalProperties\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"parents\": {\n            \"description\": \"List of parent nodes\",\n            \"type\": \"array\",\n            \"items\": {\n              \"type\": \"string\"\n            },\n            \"default\": []\n          },\n          \"probabilities\": {\n            \"description\": \"Conditional probabilities for each state given the parents' states\",\n            \"type\": \"object\",\n            \"additionalProperties\": {\n              \"type\": \"array\",\n              \"items\": {\n                \"type\": \"number\"\n              }\n            }\n          }\n        },\n        \"required\": [\"probabilities\"]\n      }\n    }\n  },\n  \"required\": [\"nodes\", \"edges\", \"cpds\"]\n}\n\n\n​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 8828.1953125,
+        "width": 720,
+        "height": 1760.671875
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80b9-b6eb-ff7b55e6c3e0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 10588.8671875,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=28",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=28",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=28",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196"
+  ]
+}

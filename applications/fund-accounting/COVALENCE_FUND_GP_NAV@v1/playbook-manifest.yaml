@@ -1,0 +1,52 @@
+manifest_version: '1.0'
+playbook_id: COVALENCE_FUND_GP_NAV@v1
+display_name: COVALENCE_FUND_GP_NAV@v1
+user_type: GP / fund administrator
+category: fund-accounting
+conformance_target: S
+thesis: Venture fund commitments, management fee, carry waterfall, SPV stack, ecosystem-index
+  overlay.
+mechanism_slugs:
+- waterfall
+- vesting
+- token-lockup
+- capped-returns
+- yield-delegation
+compose_recipe: gp-nav-carry
+sdg_nodes:
+- collaborative_ownership
+- waterfall_tranches
+- institutional_topology
+stacks:
+- name: python-fastapi-postgres
+  note: FastAPI + Postgres for books
+- name: python-fastapi-react-sqlite
+  note: Python + SQLite for studio proof
+- name: fund-admin-csv
+  note: Fund-admin CSV/Excel ingest
+experimental_stack:
+  name: open-earth-spv-lp-register
+  note: Open Earth SPV topology + CoTable as LP register
+chapters:
+- id: home
+  title: Home
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Home@v1
+- id: workbench
+  title: Workbench
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Workbench@v1
+- id: mechanisms
+  title: Mechanisms
+  mode: NORMATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Mechanisms@v1
+  - Covalence.Mechanism.Search@v1
+  - Covalence.Mechanism.Compose@v1
+- id: runs
+  title: Run viewer
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.RunViewer@v1

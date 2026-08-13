@@ -1,0 +1,1318 @@
+{
+  "blocks": [
+    {
+      "block_id": "1a453ba8-e54e-469c-901b-2f3acbe3b448",
+      "text": "Filecoin EVM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "19b31d2a-f24e-4efc-ab44-75331de95085",
+      "text": "smart contract formal verification",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3d6e0ffb-ab3a-4c9c-ab37-54605e093f86",
+      "text": "Reflexive Mutual Series-LLC",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7e5e0e46-a217-44d9-9122-4f361c43b08b",
+      "text": "Theory of change",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8735b95d-b8cb-4fa0-8586-9a66e41f528d",
+      "text": "Related projects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5c8e6215-2b09-4cd7-a999-7500b5c858a8",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5c8e6215-2b09-4cd7-a999-7500b5c858a8",
+      "text": "Covalence product mini-draft",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "f182aedd-4231-4cf5-bf51-8fe3484ca14d",
+      "text": "comments by Orpheus",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0eff73af-5a2d-447b-a5b3-a50a73b9feb5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5d1b1d33-6c4c-4cce-9fc8-0d787ec95fac",
+      "text": "I’m hoping to start this role by going into two phases and hopefully spiraling onto a clear product roadmap to execute and iterate around.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 300,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "6e1a3325-2ef2-44f6-8be3-6ddfef4138bb",
+      "text": "Here’s a quick draft of phase 1 & 2. Hoping for Phase 1 to be weeks, possibly till end of summer, while phase 2 will take till one product is out and sold (at which point product management will start happening in parallel).",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 364,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "8ad245f8-933c-4e70-a86a-55d2696d97f8",
+      "text": "Some of the steps here are to be done not necessarily by me but need to happen.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 452,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b567427e-fdf2-4d0e-aba7-396abd38d65b",
+      "text": "Feedback welcome @David Thomson @Orpheus Lummis",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 492,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f51324ca-dd77-4628-ba8f-47c5326f47ee",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 532,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1750e226-5f42-4139-9f55-0929b195d773",
+      "text": "Phase 1 : Product vision definition",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 572,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "39cc9c06-22ab-4978-a0f0-f7193988982d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 639.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "94bfd1e8-f67d-4670-afbe-0d39935d975e",
+      "text": "Step 1: Define what covalence is and isn’t",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 679.1953125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "ddb5373e-b657-4041-ad40-c97b2d1b7b3b",
+      "text": "Why now and not before ? Write down the story of us",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 737.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ddb5373e-b657-4041-ad40-c97b2d1b7b3b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 771.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d130c11b-87bf-42cf-b7b3-d4a09de67dd0",
+      "text": "For whom ? Classify existing targets\nObvious users (those without substitutes and a mission critical need)\nConvenience users\nCost-effective users\nNetwork effect users",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 772.1953125,
+        "width": 720,
+        "height": 150
+      }
+    },
+    {
+      "block_id": "01e827c6-e9b3-418c-a23b-ed5b7cb55ee2",
+      "text": "Obvious users (those without substitutes and a mission critical need)",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 801.1953125,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "01e827c6-e9b3-418c-a23b-ed5b7cb55ee2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 831.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "53c86f66-4415-457a-9d83-c9a79df66072",
+      "text": "Convenience users",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 832.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "53c86f66-4415-457a-9d83-c9a79df66072",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 861.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d62ebdc2-e003-44ae-85f5-b3070ae00c69",
+      "text": "Cost-effective users",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 862.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d62ebdc2-e003-44ae-85f5-b3070ae00c69",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 891.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c7d977a7-3f23-43f9-8a68-bfc9a08c9f7b",
+      "text": "Network effect users",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 892.1953125,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "c7d977a7-3f23-43f9-8a68-bfc9a08c9f7b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 921.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7ff33576-c75d-428e-b266-75cb69de039e",
+      "text": "Why us ? Hard reflection on what we feel is our strength and identify possible missing friends",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 922.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7ff33576-c75d-428e-b266-75cb69de039e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 951.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e9067983-50c8-4973-9c98-7025784ee87c",
+      "text": "Write the mission of covalence",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 952.1953125,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e9067983-50c8-4973-9c98-7025784ee87c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 981.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "07205677-edad-4d35-ac79-b803e777f4d4",
+      "text": "Analyze potential overlap with missions of other existing / emerging actors",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 982.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "07205677-edad-4d35-ac79-b803e777f4d4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1011.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "19520cce-d740-491d-b73f-47bd249fef78",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1017.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6bf6f3ba-84b7-488c-acfc-53db7ad8eeee",
+      "text": "Step 2: Articulate the product in module by segmenting potential users into using some subparts of modules",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1057.1953125,
+        "width": 720,
+        "height": 84
+      }
+    },
+    {
+      "block_id": "36265a49-d71f-41ac-96fe-0093e6907038",
+      "text": "Modules (quick list but not exhaustive):\nBusiness model mapping\nMetric evaluations : financial and non-financial, through connectors, surveys, …\nFuture value estimation\nComplex value sharing modeling \nCap stack maintenance with enforceability\nAnalysis and visualization modules\nWisdom of crowd learning with data sovereignty\nRecursiveness of covalence structures as atoms of a covalence network\nLegal backend",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1141.1953125,
+        "width": 720,
+        "height": 305
+      }
+    },
+    {
+      "block_id": "93239d74-a6fc-4a29-ad3e-fed89c7ac299",
+      "text": "Business model mapping",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1175.1953125,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "93239d74-a6fc-4a29-ad3e-fed89c7ac299",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1205.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "bb4ecaf5-4022-4063-9e19-9f5305dc22a4",
+      "text": "Metric evaluations : financial and non-financial, through connectors, surveys, …",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1206.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "bb4ecaf5-4022-4063-9e19-9f5305dc22a4",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1235.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1397085d-ca07-4b88-b5bb-a2985cebfb37",
+      "text": "Future value estimation",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1236.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1397085d-ca07-4b88-b5bb-a2985cebfb37",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1265.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "138942d9-4a2c-482a-93b6-bf37ac23cbf8",
+      "text": "Complex value sharing modeling",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1266.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "138942d9-4a2c-482a-93b6-bf37ac23cbf8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1295.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8d51ae76-8855-4d20-ab51-5b71369d180f",
+      "text": "Cap stack maintenance with enforceability",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1296.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8d51ae76-8855-4d20-ab51-5b71369d180f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1325.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5b47494d-e85c-4ece-a1f3-5f54d21edcd0",
+      "text": "Analysis and visualization modules",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1326.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5b47494d-e85c-4ece-a1f3-5f54d21edcd0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1355.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2aeab35a-b4c8-404f-af03-9829dffbfd3e",
+      "text": "Wisdom of crowd learning with data sovereignty",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1356.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2aeab35a-b4c8-404f-af03-9829dffbfd3e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1385.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "681b653e-99d2-4bc8-a1f0-c29bc18738f1",
+      "text": "Recursiveness of covalence structures as atoms of a covalence network",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1386.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "681b653e-99d2-4bc8-a1f0-c29bc18738f1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1415.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f8d4cca3-7326-42f8-9651-1a8825700a12",
+      "text": "Legal backend",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1416.1953125,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "f8d4cca3-7326-42f8-9651-1a8825700a12",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1445.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7a9fa585-abc2-47dd-811c-ebd158ad8d58",
+      "text": "Users (very tentative):\nIdentify all users in synch with the vision\nNew cooperative networks of individuals / entities\nTransparency and regenerative finance / orgs\nDecentralized trust prize distribution\nAsset rights tracking with derivatives",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1446.1953125,
+        "width": 720,
+        "height": 180
+      }
+    },
+    {
+      "block_id": "784f4d14-e84d-4995-8d0b-3ce54ef2d200",
+      "text": "Identify all users in synch with the vision",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1475.1953125,
+        "width": 682,
+        "height": 31
+      }
+    },
+    {
+      "block_id": "784f4d14-e84d-4995-8d0b-3ce54ef2d200",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1505.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c070322e-276b-4d19-937c-21594377072d",
+      "text": "New cooperative networks of individuals / entities",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1506.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c070322e-276b-4d19-937c-21594377072d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1535.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b43b4782-bb4e-4acc-8e63-8d0673a3b0f7",
+      "text": "Transparency and regenerative finance / orgs",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1536.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b43b4782-bb4e-4acc-8e63-8d0673a3b0f7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1565.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d866643d-6c23-46a8-a11a-22c315f8c1d8",
+      "text": "Decentralized trust prize distribution",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1566.1953125,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d866643d-6c23-46a8-a11a-22c315f8c1d8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1595.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0ab4a79f-c08c-45c3-8cb0-ff1a0e9e4068",
+      "text": "Asset rights tracking with derivatives",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1596.1953125,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "0ab4a79f-c08c-45c3-8cb0-ff1a0e9e4068",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 1625.1953125,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "19b677cc-008e-4555-a949-2a374a4df53c",
+      "text": "Identify possible changes to the mission if modules need it to be reduced/enlarged/rephrased",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1626.1953125,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "19b677cc-008e-4555-a949-2a374a4df53c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1655.1953125,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "77284f3d-c2b0-4836-971e-4c9c67577008",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1661.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c5618357-7633-45d5-92cc-1ecfd5959667",
+      "text": "Phase 2: Product development and market fit",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1701.1953125,
+        "width": 720,
+        "height": 79
+      }
+    },
+    {
+      "block_id": "0f6b7e67-c2bd-482a-82d8-0c5da8499c5f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1780.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6013eab9-d145-40be-a04e-a88e56e17221",
+      "text": "Stream 1: product development",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1820.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "3b7b0203-6073-488c-b5ed-27a1c210e3c3",
+      "text": "Organize by modules identified above",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1887.390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "3b7b0203-6073-488c-b5ed-27a1c210e3c3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1921.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5221d474-378d-4e7a-a2d8-eb550adb3d8e",
+      "text": "Try to hone in on MVP for each module that is still very true to the vision of the module while focusing on fast iteration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1922.390625,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "5221d474-378d-4e7a-a2d8-eb550adb3d8e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1975.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "bd8497db-998c-456a-a4b3-baafee87566a",
+      "text": "Keep expectations and delivery in synch with all contributors",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1976.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "bd8497db-998c-456a-a4b3-baafee87566a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2005.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f10ab899-c62a-466c-bccb-aa9e71a21160",
+      "text": "Decide whether edge of covalence is positioning, execution or technology for each module",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2006.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f10ab899-c62a-466c-bccb-aa9e71a21160",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2035.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1e2c290e-5c58-43d6-96f2-e3c3d4f21c1f",
+      "text": "Define products by assembling modules in cohesive sets by users",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2036.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1e2c290e-5c58-43d6-96f2-e3c3d4f21c1f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2065.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0a5e75f1-c02a-468e-93b3-4bc36c8f49b0",
+      "text": "Estimate maintenance / upgrade costs/efforts as part of the design",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2066.390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "0a5e75f1-c02a-468e-93b3-4bc36c8f49b0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2095.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8f4a2eff-f04a-4a07-a689-43d1affaf3a6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2101.390625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "25ee4ebb-6e88-44e9-9b8d-5c89847c1c24",
+      "text": "Stream 2: market identification",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2141.390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "88297676-a881-4e85-9d88-6ca915bb0fe3",
+      "text": "Identify stakeholders and map to product",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2208.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "88297676-a881-4e85-9d88-6ca915bb0fe3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2242.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9e5fb885-dc9a-45c5-ad28-c49202f2bdf2",
+      "text": "Contributors, customers, investors. Use covalence to hybridize relationships",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2243.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "9e5fb885-dc9a-45c5-ad28-c49202f2bdf2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2272.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "090c0df6-863d-49b2-a4f3-9e035aebda9d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2278.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f751939c-0261-4648-8aef-b664837d1dec",
+      "text": "Stream 3: go-to-market path",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2318.5859375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "66d9b319-034a-406c-8f8f-3459f0845eb8",
+      "text": "Identify channels and decide on sales strategy",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2376.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "66d9b319-034a-406c-8f8f-3459f0845eb8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2410.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "3f8e1138-d41b-4cfc-8a19-3bd02a2848ad",
+      "text": "Decide on product identity[es] and incarnations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2411.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "3f8e1138-d41b-4cfc-8a19-3bd02a2848ad",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2440.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8f12e5e9-b776-47dd-ac74-9a05478554f9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2446.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a381215b-4136-4822-a227-7447d6bb80fb",
+      "text": "Phase 3: Introduce operations after user base emerges",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2486.5859375,
+        "width": 720,
+        "height": 118
+      }
+    },
+    {
+      "block_id": "850010ce-7d16-4bc1-9dbd-db352230df36",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2604.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cf402c5c-a673-4250-ad69-46e909f635a5",
+      "text": "To define later",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2644.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9884bc0d-3430-41a2-9cda-bea9601e44e5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2684.5859375,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Filecoin-EVM-1a453ba8e54e469c901b2f3acbe3b448?pvs=28",
+    "/p/covalenceteam/smart-contract-formal-verification-19b31d2af24e4efcab4475331de95085?pvs=28",
+    "/p/covalenceteam/Reflexive-Mutual-Series-LLC-3d6e0ffbab3a4c9cab3754605e093f86?pvs=28",
+    "/p/covalenceteam/Theory-of-change-7e5e0e46a21744d991224f361c43b08b?pvs=28",
+    "/p/covalenceteam/8735b95db8cb4fa085869a66e41f528d?v=a5dbebbec18a4bb480b646d351318d55&pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18",
+    "/p/covalenceteam/comments-by-Orpheus-f182aedd42314cf5bf518fe3484ca14d?pvs=25"
+  ]
+}

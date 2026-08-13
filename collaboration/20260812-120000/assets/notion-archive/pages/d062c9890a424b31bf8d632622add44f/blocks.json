@@ -1,0 +1,767 @@
+{
+  "blocks": [
+    {
+      "block_id": "d062c989-0a42-4b31-bf8d-632622add44f",
+      "text": "Weekly project sync methodology",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84c97f4a-3b97-47b0-99c8-d0a5d199e476",
+      "text": "Harsanyi dividend",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6520da4f-8fbd-404f-ba51-7e6f984c7fb3",
+      "text": "Service dependencies",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9b6a72e4-3ae2-40db-8f45-5d020407ca51",
+      "text": "Shapley value",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d062c989-0a42-4b31-bf8d-632622add44f",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d062c989-0a42-4b31-bf8d-632622add44f",
+      "text": "Weekly project sync methodology",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "fe573264-8b81-4899-8a18-14fd9c306826",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "29d9f344-0fe0-4390-ad2c-0afd0377637d",
+      "text": "Intro",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7bd87988-0f0e-4441-96f6-490cbb65e1d7",
+      "text": "Mission reminder",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 300,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "7bd87988-0f0e-4441-96f6-490cbb65e1d7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 334,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "093d5c7b-eef9-41b8-8378-5514c58cbfd6",
+      "text": "Week’s objectives from company’s current strategy",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 335,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "093d5c7b-eef9-41b8-8378-5514c58cbfd6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 364,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "efff87dc-4515-443c-8451-a43dff919bf0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 370,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "a61ca105-2cd3-492e-be13-501d9f77a8e9",
+      "text": "Performance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 410,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3f5a0f6d-0f29-418f-b380-cbdaea61a076",
+      "text": "Review KPIs and metrics (using dashboard)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 450,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "3f5a0f6d-0f29-418f-b380-cbdaea61a076",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 484,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2474e783-3e31-4667-841d-38ffab55a871",
+      "text": "Update project milestones — Highlight completed milestones, upcoming deadlines, and any shifts in priorities",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 485,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "2474e783-3e31-4667-841d-38ffab55a871",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 538,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9607c73d-8a2c-4fc0-9af7-566b69f6e8d5",
+      "text": "Financial health: Quick overview of cash flow, burn rate, and any major financial updates",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 539,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "9607c73d-8a2c-4fc0-9af7-566b69f6e8d5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 568,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "49dab209-6b08-4803-86da-58dd3e61ab93",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 574,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ceb0aeb0-67ba-48d8-b484-988442027e98",
+      "text": "Operational updates",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 614,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7d72d2c7-2edc-445d-9585-cb059264abf5",
+      "text": "Highlights from departments",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 654,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "7d72d2c7-2edc-445d-9585-cb059264abf5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 688,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "763e327a-7928-4cf9-9098-2cbe6fd6d26f",
+      "text": "Highlights from cross-functional initiatives",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 689,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "763e327a-7928-4cf9-9098-2cbe6fd6d26f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 718,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8a9cdcff-6a3e-4efe-b7c1-8eec72d79d42",
+      "text": "Resource re-allocation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 719,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "8a9cdcff-6a3e-4efe-b7c1-8eec72d79d42",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 748,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f241ab31-79d5-4902-b319-3f250d4da1c3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 754,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fe69fdd7-f50f-4936-964f-0d032c85b527",
+      "text": "Strategic discussions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 794,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3d3a6613-0014-4e4e-b5c0-ffcd143e332c",
+      "text": "Market and Competitive Landscape: Share insights on market trends, customer feedback, and competitive movements. Discuss implications for strategy and operations.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 834,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "3d3a6613-0014-4e4e-b5c0-ffcd143e332c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 892,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2e06f7ab-561f-4f94-a04d-c6b528b46ba1",
+      "text": "Innovation and Improvement: Slot for discussing new ideas, technologies, or processes that could benefit the startup. Encourage open innovation and experimentation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 893,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "2e06f7ab-561f-4f94-a04d-c6b528b46ba1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 946,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1abe079e-22a5-4d9f-8b45-b758d841b5d3",
+      "text": "Risk Management: Highlight any potential risks identified and discuss mitigation strategies. This includes operational, market, financial, or cybersecurity risks.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 947,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "1abe079e-22a5-4d9f-8b45-b758d841b5d3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1000,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6f30424f-5cff-4213-9ecf-30334bc92ea5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1006,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6cf6047b-700f-4afc-ad4e-eac063d2d5c5",
+      "text": "People",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1046,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bcffb28c-c868-4555-9650-37d968e3e8a1",
+      "text": "Recognition and Achievements: Acknowledge individual or team achievements, reinforcing a culture of recognition and appreciation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1086,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "bcffb28c-c868-4555-9650-37d968e3e8a1",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1144,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d32395e6-27d7-47a7-bb34-e62ac91a9610",
+      "text": "Learning and Development: Share opportunities for professional development, upcoming workshops, or learning sessions. Encourage knowledge sharing.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1145,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "d32395e6-27d7-47a7-bb34-e62ac91a9610",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1198,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0dbc8af6-e921-4a1c-bb05-ba4dcd4e1a37",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1204,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "92d9426e-c560-48a3-b7be-6f31af062d8a",
+      "text": "Feedback, Q&A",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1244,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4b8752d6-ac38-41d2-8e6a-a80745c61f95",
+      "text": "Open Floor: Allow team members to ask questions, provide feedback, or raise concerns. This fosters transparency and inclusivity.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1284,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "4b8752d6-ac38-41d2-8e6a-a80745c61f95",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1342,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "457ae263-62c3-4775-a7da-ebe852d2791a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1348,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "93ccf38a-940b-4834-a8a7-375bc76c4ac0",
+      "text": "Closing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1388,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6c5dd58b-59e4-4ce1-ad47-0bf891a98539",
+      "text": "Week's Focus: Recap the main focus areas for the coming week, ensuring everyone leaves aligned on priorities.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1428,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "6c5dd58b-59e4-4ce1-ad47-0bf891a98539",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1486,
+        "width": 682,
+        "height": 0
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Weekly-project-sync-methodology-d062c9890a424b31bf8d632622add44f?pvs=28",
+    "/p/covalenceteam/Harsanyi-dividend-84c97f4a3b9747b099c8d0a5d199e476?pvs=28",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=28",
+    "/p/covalenceteam/6520da4f8fbd404fba517e6f984c7fb3?v=967bc20df4b74f4b81032caacbf14b6c&pvs=28",
+    "/p/covalenceteam/Shapley-value-9b6a72e43ae240db8f455d020407ca51?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Methodology-16db3c8d1d8e41c4a77e2eac9ea98f47?pvs=18"
+  ]
+}

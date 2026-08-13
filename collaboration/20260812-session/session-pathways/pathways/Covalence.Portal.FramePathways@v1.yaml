@@ -1,0 +1,30 @@
+domain: Covalence
+subdomain: Portal
+action: FramePathways
+version: 1
+channel: djat-covalence-20260812-session
+display_name: "Frame Pathways as cooperative human modeling"
+autonomy_band: A2
+boundary_class: synthesis
+
+description: >
+  Pathways tab primer: DSL, identity triple, RIS, categorical domain
+  substrate as an evolving cryptographically anchored collaboration-layer
+  world model. Not a GSAI physics world model. Copy pass on prizes
+  slogans and tab order (Pathways before Playbooks).
+
+steps:
+  - agent_id: pathways_canon
+    order: 1
+    skill: write_dsl_primer
+  - agent_id: pathways_canon
+    order: 2
+    skill: frame_categorical_substrate
+  - agent_id: pathways_canon
+    order: 3
+    skill: frame_cooperative_world_modeling
+
+output_contract:
+  pathways_briefing_json: string
+
+tags: [covalence, pathways, portal, world-model]

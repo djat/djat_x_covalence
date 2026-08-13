@@ -1,0 +1,30 @@
+package: covalence-application-substrate
+version: 1.0.0
+book_id: COVALENCE_APPLICATION_SUBSTRATE@v1
+channel: djat-covalence-usecase-playbooks-20260812
+pathways:
+- Covalence.Identity.Register@v1
+- Covalence.Identity.Login@v1
+- Covalence.Identity.Logout@v1
+- Covalence.Identity.DidBind@v1
+- Covalence.CoTable.Roster.Upsert@v1
+- Covalence.CoTable.Tranche.Configure@v1
+- Covalence.CoTable.Waterfall.Project@v1
+- Covalence.CoTable.Holder.View@v1
+- Covalence.Interface.Page.Home@v1
+- Covalence.Interface.Page.Workbench@v1
+- Covalence.Interface.Page.Mechanisms@v1
+- Covalence.Interface.Page.RunViewer@v1
+- Covalence.Interface.Page.Picker@v1
+- Covalence.Interface.Page.Settings@v1
+- Covalence.Mechanism.Search@v1
+- Covalence.Mechanism.Compose@v1
+- Covalence.Mechanism.BindPlaybook@v1
+- Covalence.Mechanism.Explain@v1
+- Covalence.Test.Backend.Suite@v1
+- Covalence.Test.Frontend.Suite@v1
+- Covalence.Test.Conformance.Suite@v1
+- Covalence.Build.Orchestration.Root@v1
+compose:
+- Artlery.Ownership.DynamicMechanism@v1
+- Covalence.Valuation.CCDP@v1

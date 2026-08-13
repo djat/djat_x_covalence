@@ -1,0 +1,126 @@
+# Anchor ledger: Covalence SDG ↔ sister graphs (hash-linked only)
+
+ledger_version: "1.0"
+sdg_domain: covalence
+pathway: Hypergraph.AnchorAcross@v1
+merge_policy: hash_linked_cross_reference_only
+
+anchors:
+  - local_node: prize_mechanisms
+    remote_graph: Covalence/covalence-prizes
+    remote_path: /Users/djathomson/Projects/Covalence/covalence-prizes
+    remote_channel: covalence-network
+    git_head: "24fe1451bc28cb4855d66ee37cc07255a2b06545"
+    inventory: assets/code-inventory/covalence-prizes.yaml
+    relation: canonical_source
+    note: "Standalone repo preferred; artlery vendored mirror hash-linked."
+
+  - local_node: public_website
+    remote_graph: Covalence/covalence.info
+    remote_path: /Users/djathomson/Projects/Covalence/covalence.info
+    remote_channel: covalence-network
+    git_head: "f82e125fa8828a1189ae000fbb496efe5b3225ec"
+    inventory: assets/code-inventory/covalence-info.yaml
+    corpus_root_hash: "d3aa5f8d58a155c1877f7d5edb403c53e1fdd6f6873e4cab19ff75f631253781"
+    relation: canonical_public_corpus
+    sidecar: sidecars/covalence-info-website.v1.yaml
+
+  - local_node: prize_mechanisms
+    remote_graph: djat_x_artlery
+    remote_channel: djat-artlery-20260717
+    remote_ids: [covalence_prior_art, dynamic_cap_table]
+    relation: scaffolded_in_artlery
+    sidecar: sidecars/artlery-covalence-bridge.v1.yaml
+
+  - local_node: stakeholder_roster
+    remote_graph: djat_x_artlery
+    remote_channel: djat-artlery-20260717
+    remote_ids: [covalence_collaborators]
+    relation: same_roster
+
+  - local_node: institutional_topology
+    remote_graph: djat_x_open_earth
+    remote_channel: djat-open-earth-20260727
+    remote_ids: [Institutional_Co_Innovation@v1]
+    relation: attributed_topology
+    sidecar: sidecars/open-earth-topology.v1.yaml
+
+  - local_node: collaborative_ownership
+    remote_graph: djat_x_offering
+    remote_channel: djat-offering-20260724
+    remote_path: sidecars/covalence-pointer.v1.yaml
+    relation: economic_substrate
+
+  - local_node: sealed_emergence_bridge
+    remote_graph: djat_x_ember
+    remote_channel: djat-ember-20260807
+    remote_ids: [SEALED_EMERGENCE@v1]
+    relation: operational_proof_plane
+
+  - local_node: covalence
+    remote_graph: djat_x_ptp
+    remote_channel: djat-ptp-genesis-20260803
+    remote_ids: [Pattern.Peering.AnchorRemerge]
+    relation: remergence_substrate
+    local_pathway: Peering.EmergenceReport.Produce@v1
+
+  - local_node: experiment_archives
+    remote_graph: Covalence
+    remote_path: /Users/djathomson/Projects/Covalence
+    remote_ids:
+      - covalence-prizes-fhevm-main.zip
+      - fheauction-main.zip
+      - 2024april_experiment-main.zip
+    relation: packaged_prior_art
+    inventory: assets/code-inventory/SOURCE_INVENTORY.yaml
+
+  - local_node: ccdp_protocol
+    remote_graph: djat_x_covalence
+    remote_channel: djat-ccdp-20260812
+    remote_path: collaboration/20260812-ccdp
+    remote_ids: [ccdp, ccdp_implementation, Covalence.Valuation.CCDP@v1]
+    relation: sibling_playbook_bundle
+    sidecar: sidecars/ccdp-playbook.v1.yaml
+    source_sha256: "4bd48bd16fae2e0be264bc067b6c53e99e64b71a9aa7147561eb3d3472a56123"
+    authors: [Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis]
+
+  - local_node: novella_media_bridge
+    remote_graph: djat_x_novella
+    remote_channel: djat-novella-20260603
+    remote_path: collaboration/20260603-120000
+    bundle_root_hash: f451d8bcf9b60b24679249025e26175b5cb0089a80c6088b77021936523941fc
+    remote_ids: [Editorial.Technique.Frankenbits@v1, Experience.Novella.SealEditingSession@v1]
+    relation: editorial_spine
+    sidecar: ../20260812-usecase-playbooks/interop/cross-bundle-anchor.yaml
+    note: "Pending genesis remerge via Pattern.Peering.AnchorRemerge. Reciprocal Novella pointer is invitation-only."
+
+  - local_node: novella_media_bridge
+    remote_graph: djat_x_novella
+    remote_channel: djat-novella-ecosystem-20260803
+    remote_path: collaboration/20260803-ecosystem-portal
+    bundle_root_hash: 6e6f4d3ff40f7d4f56072fe6eed46502c5bb279043054d1c4613b6483e45a3ac
+    remote_ids: [APPLICATION_PLAYBOOK_NOVELLA_STUDIO, APPLICATION_PLAYBOOK_ELLA]
+    relation: media_bundle_document_facet
+    sidecar: ../20260812-usecase-playbooks/interop/cross-bundle-anchor.yaml
+
+  - local_node: incident_fabric
+    remote_graph: poc_shared_domain_hypergraph
+    remote_channel: djat-poc-hypergraph-20260716
+    remote_path: collaboration/20260716-150000
+    bundle_root_hash: 05d7de3f9aa1c3d71341fc9929b5e2e43834a09893c58b7deeff34a21b0e9067
+    remote_ids: [Hypergraph.PrivateIncidentFabric@v1]
+    relation: private_technique_sharing
+    sidecar: sidecars/incident-fabric-tabletop.v1.yaml
+    note: "Sealed July domain object. Sidecar 20260813 is ASSEMBLED; do not mutate 20260716."
+
+  - local_node: incident_fabric
+    remote_graph: djat_x_ember
+    remote_channel: djat-ember-incident-honor-20260813
+    remote_path: collaboration/20260813-incident-honor-tabletop
+    remote_ids: [Ember.Analysis.IncidentHonor@v1]
+    relation: operational_proof_plane
+    sidecar: sidecars/incident-fabric-tabletop.v1.yaml
+    report_digest: 4fa6ee954ec3f5480d72dae539a7cfd381cc96fcbb2df74974daa86a7f009feb
+    ledger_root: bb0659ce4be37b7c2b8042b68cb105d3a52bab80885cdb461ec409d4cfef93cb
+    exp_calm_2: PASS
+    note: "Local tabletop. Not a live ANALYSIS_ID deployment. Not a CAIM API."

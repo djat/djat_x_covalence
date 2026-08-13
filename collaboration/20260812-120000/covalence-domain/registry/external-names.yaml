@@ -1,0 +1,82 @@
+# Covalence SDG: external anchor registry (tm: namespace)
+
+registry_version: "1.0"
+
+anchors:
+  - id: tm:covalence-network
+    proper_name: "Covalence Network"
+    steward: "CovalenceNetwork"
+    engagement_url: "https://github.com/CovalenceNetwork"
+    poc_domains: [covalence]
+    stops_short: "No endorsement implied; hash-linked prior art only."
+
+  - id: tm:covalence-prizes
+    proper_name: "Covalence Prizes"
+    steward: "CovalenceNetwork"
+    engagement_url: "https://github.com/CovalenceNetwork/covalence-prizes"
+    poc_domains: [covalence:prize_mechanisms]
+    stops_short: "Prototype FHEVM contracts; not deployed or audited in this bundle."
+
+  - id: tm:covalence-info
+    proper_name: "covalence.info"
+    steward: "CovalenceNetwork"
+    engagement_url: "https://github.com/CovalenceNetwork/covalence.info"
+    poc_domains: [covalence:public_website]
+    stops_short: "Public marketing site; content hash-inventoried, not encoded."
+
+  - id: tm:covalence-cotable
+    proper_name: "Covalence Ownership Stakeholder CoTable"
+    steward: "Covalence collaborators"
+    engagement_url: null
+    poc_domains: [covalence:collaborative_ownership]
+    stops_short: "Stakeholder roster PDF; attribution required."
+
+  - id: tm:fhenixprotocol
+    proper_name: "Fhenix Protocol"
+    steward: "Fhenix"
+    engagement_url: "https://github.com/fhenixprotocol"
+    poc_domains: [covalence:fhe_valuation]
+    stops_short: "FHE substrate lineage for covalence-prizes fork base."
+
+  - id: tm:orpheus-prizes-author
+    proper_name: "Orpheus (covalence-prizes author)"
+    steward: null
+    engagement_url: "https://github.com/orpheuslummis"
+    poc_domains: [covalence:prize_mechanisms]
+    stops_short: "Primary technical credit for prizes system."
+
+  - id: tm:martin-wainstein
+    proper_name: "Dr. Martin Wainstein"
+    steward: null
+    engagement_url: null
+    poc_domains: [covalence:institutional_topology]
+    stops_short: "JDA→SPV diagram attributed; not endorsed."
+
+  - id: tm:sealed-emergence
+    proper_name: "Sealed Emergence"
+    steward: "djat"
+    engagement_url: "https://github.com/djat/djat_x_ember"
+    poc_domains: [covalence:sealed_emergence_bridge]
+    stops_short: "Operational proof plane; hash-linked from djat_x_ember."
+
+  - id: tm:notion-covalenceteam
+    proper_name: "Covalence Notion Workspace"
+    steward: "covalenceteam"
+    engagement_url: "https://app.notion.com/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1"
+    poc_domains: [covalence:notion_knowledge_base]
+    stops_short: "Full-workspace archive pending respectful crawl."
+
+  - id: tm:ccdp-protocol
+    proper_name: "Collaborative Contribution Distribution Protocol (CCDP)"
+    stewards: [Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis]
+    credit: equal
+    engagement_url: null
+    poc_domains: [covalence:ccdp_protocol, ccdp:ccdp]
+    stops_short: "Valuation methodology; full text in CCDP bundle reference PDF."
+
+  - id: tm:novella-media-bundle
+    proper_name: "Novella Media Bundle / Studio / Ella"
+    steward: "Novella / Gasper Chiaramonte"
+    engagement_url: "https://www.novella.io/"
+    poc_domains: [covalence:novella_media_bridge]
+    stops_short: "Hash-linked editorial spine; no repo merge, no guarded-core vendor."

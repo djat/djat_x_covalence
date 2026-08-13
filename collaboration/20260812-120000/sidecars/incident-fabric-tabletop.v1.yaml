@@ -1,0 +1,41 @@
+pointer_version: "1.0"
+merge_policy: hash_linked_cross_reference_only
+
+sdg_node: incident_fabric
+pathway: Ember.Analysis.IncidentHonor@v1
+
+role: |
+  Pins the private incident fabric (hypergraph technique) to the Ember
+  incident-honor tabletop (operational proof plane). Fixture emerged_in is
+  this Covalence genesis manifest digest. Synthetic CAIM-shaped public stub
+  only. Not a live CAIM API.
+
+hypergraph:
+  repo: poc_shared_domain_hypergraph
+  sealed_channel: djat-poc-hypergraph-20260716
+  bundle_root_hash: 05d7de3f9aa1c3d71341fc9929b5e2e43834a09893c58b7deeff34a21b0e9067
+  sidecar_channel: djat-poc-hypergraph-incident-ember-20260813
+  sidecar_path: collaboration/20260813-incident-ember-tabletop
+  relation: private_technique_sharing
+
+ember:
+  repo: djat_x_ember
+  channel: djat-ember-incident-honor-20260813
+  path: collaboration/20260813-incident-honor-tabletop
+  analysis_id: 22e86611483fdab4ee4034475e0e39e9d06876890c0ad04fb4c2a000be2d87f5
+  report_digest: 4fa6ee954ec3f5480d72dae539a7cfd381cc96fcbb2df74974daa86a7f009feb
+  ledger_root: bb0659ce4be37b7c2b8042b68cb105d3a52bab80885cdb461ec409d4cfef93cb
+  exp_calm_2: PASS
+  relation: operational_proof_plane
+  live_tee: false
+  analysis_id_deployed: false
+
+emerged_in:
+  repo: djat_x_covalence
+  channel: djat-covalence-20260812
+  manifest_sha256: f2497bfc05ec8c01362a2a38fe99a4c73abf855ff2dd39899e5dbc7fbf4022b4
+
+caim_stub:
+  stub_id: caim-stub-synthetic-001
+  query_policy: open_derived
+  live_api: false

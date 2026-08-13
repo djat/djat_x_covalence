@@ -1,0 +1,26 @@
+# pathway: DAO.Vest.Schedule@v1
+# bound_agents: [application, persist, cotable]
+# requires_appendix_F: [application, persist, cotable]
+# narrative_anchor: chapter:2
+
+domain: DAO
+subdomain: Vest
+action: Schedule
+version: 1
+display_name: "DAO Vest Schedule"
+description: |
+  Domain pathway for COVALENCE_DAO_TREASURY_ISSUANCE@v1: Issuance schedule, vesting, capture-risk across intersecting modules, guardian pause.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  book_id: string
+output_contract:
+  digest: string
+steps:
+  - agent_id: application
+    order: 1
+    skill: schedule
+    config:
+      book_id: COVALENCE_DAO_TREASURY_ISSUANCE@v1
+    expected_output: "DAO.Vest.Schedule@v1 completed"
+tags: ["covalence", "playbook"]

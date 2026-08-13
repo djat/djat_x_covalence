@@ -1,0 +1,14 @@
+package_version: '1.0'
+package_id: covalence_captable_holder_verify-v1
+book_id: COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+channel: djat-covalence-usecase-playbooks-20260812
+conformance_target_default: S
+playbook: APPLICATION_PLAYBOOK.md
+pathways_index: pathways-index.yaml
+mechanism_slugs:
+- selective-disclosure
+- verifiable-credential
+- hashed-data
+- role-based-access-control
+compose_recipe: sealed-holder-dilution-query

@@ -1,0 +1,51 @@
+manifest_version: '1.0'
+playbook_id: COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+display_name: COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+user_type: Token holder / voter
+category: daos
+conformance_target: S
+thesis: Token vote and contributor CoTable with explicit intersection-risk dashboard.
+mechanism_slugs:
+- one-token-one-vote
+- conviction-voting
+- quadratic-voting
+- multi-chamber-governance
+- veto
+compose_recipe: token-plus-cotable-intersect
+sdg_nodes:
+- collaborative_ownership
+- allocation_strategies
+- novella_media_bridge
+stacks:
+- name: snapshot-governor-cotable
+  note: Snapshot/Governor adapter + local CoTable
+- name: python-fastapi-react-sqlite
+  note: FastAPI + SQLite governance
+- name: ember-attested-tally
+  note: Ember attested tally report
+experimental_stack:
+  name: fhe-votes-public-intersect
+  note: FHE votes + public intersect risk (counts only)
+chapters:
+- id: home
+  title: Home
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Home@v1
+- id: workbench
+  title: Workbench
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Workbench@v1
+- id: mechanisms
+  title: Mechanisms
+  mode: NORMATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.Mechanisms@v1
+  - Covalence.Mechanism.Search@v1
+  - Covalence.Mechanism.Compose@v1
+- id: runs
+  title: Run viewer
+  mode: NARRATIVE
+  pathway_refs:
+  - Covalence.Interface.Page.RunViewer@v1

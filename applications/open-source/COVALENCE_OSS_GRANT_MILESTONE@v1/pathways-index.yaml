@@ -1,0 +1,13 @@
+package: COVALENCE_OSS_GRANT_MILESTONE@v1
+parent: COVALENCE_APPLICATION_SUBSTRATE@v1
+pathways:
+- OSS.Grant.RFP@v1
+- OSS.Proposal.Seal@v1
+- OSS.Review.Bayesian@v1
+- OSS.Milestone.Attest@v1
+- OSS.Clawback.Trigger@v1
+- OSS.Disburse.Tranche@v1
+- OSS.Partner.AttestedBoundary@v1
+compose_external:
+- Partnership.Mediabunny.AttestedBoundary@v1
+- Experience.Novella.OpenSourceStrategyReview@v1

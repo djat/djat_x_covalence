@@ -1,0 +1,26 @@
+domain: Covalence
+subdomain: Portal
+action: FabricContext
+version: 1
+channel: djat-covalence-20260812-session
+display_name: "Deep context for the incident fabric tab"
+autonomy_band: A2
+boundary_class: synthesis
+
+description: >
+  Why this is here: collaboration and curated community as part of an
+  incident response fabric. CAIM and GSAI context, what it is and what
+  it could be. Default Fabric subtab is why.
+
+honesty:
+  - "CAIM is cited as context, not as a live API binding."
+
+steps:
+  - agent_id: fabric_copy
+    order: 1
+    skill: write_why_community_caim_gsai
+
+output_contract:
+  incident_fabric_json: string
+
+tags: [covalence, fabric, caim, gsai]

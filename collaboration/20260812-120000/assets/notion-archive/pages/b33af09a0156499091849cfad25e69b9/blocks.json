@@ -1,0 +1,338 @@
+{
+  "blocks": [
+    {
+      "block_id": "b33af09a-0156-4990-9184-9cfad25e69b9",
+      "text": "Carbon black",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1c42478f-3099-4bc5-959a-c005a05f340c",
+      "text": "LEGALBENCH: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0229a39f-221a-4ca8-8b7b-3d116784e985",
+      "text": "🔀\nService dependencies",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "76743f2c-be46-42d7-a085-3149c216cd45",
+      "text": "IAP: Decentralized Society, Cooperation, and Plurality",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "93490b48-058c-4525-833d-1da1186fb7ff",
+      "text": "WeFunder",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b33af09a-0156-4990-9184-9cfad25e69b9",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b33af09a-0156-4990-9184-9cfad25e69b9",
+      "text": "Carbon black",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "8fdc4fa2-944a-4c7b-b985-e1f0c2dbd35c",
+      "text": "Qualities and measurement methods",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "af0d823c-20d1-4bbd-aeeb-5f36b331bf08",
+      "text": "Metric\n\t\nDescription\n\t\nMeasurement Method\n\n\nParticle Size (nm)\n\t\nAverage size of individual carbon black particles\n\t\nTransmission Electron Microscopy (TEM), Scanning Electron Microscopy (SEM)\n\n\nAggregate Size\n\t\nSize of clusters of primary particles\n\t\nDynamic Light Scattering (DLS), Electron Microscopy\n\n\nBET Surface Area (m²/g)\n\t\nTotal surface area per unit mass\n\t\nBrunauer-Emmett-Teller (BET) Method\n\n\nPorosity\n\t\nVolume and distribution of pores\n\t\nMercury Porosimetry, Nitrogen Adsorption\n\n\nDBP Absorption Number\n\t\nMeasure of carbon black structure by DBP absorption\n\t\nDibutyl Phthalate (DBP) Absorption Test\n\n\nCarbon Content (%)\n\t\nPercentage of elemental carbon\n\t\nElemental Analysis, Thermogravimetric Analysis (TGA)\n\n\nImpurities\n\t\nLevels of hydrogen, oxygen, sulfur, nitrogen, and ash\n\t\nElemental Analysis, X-ray Fluorescence (XRF)\n\n\nSurface Functional Groups\n\t\nPresence and types of functional groups on the surface\n\t\nFourier Transform Infrared Spectroscopy (FTIR), X-ray Photoelectron Spectroscopy (XPS)\n\n\npH Value\n\t\nSurface acidity or alkalinity\n\t\npH Meter\n\n\nTensile Strength Improvement (MPa)\n\t\nImprovement in tensile strength of a rubber compound\n\t\nTensile Testing Machine\n\n\nElastic Modulus (MPa)\n\t\nDegree of stiffness increase in a rubber compound\n\t\nDynamic Mechanical Analysis (DMA)\n\n\nAbrasion Resistance\n\t\nWear resistance of rubber compounds\n\t\nDIN Abrasion Test\n\n\nElectrical Conductivity (S/m)\n\t\nConductive performance\n\t\nFour-Point Probe Method, Conductivity Meter\n\n\nPercolation Threshold (%)\n\t\nConcentration needed for conductivity in composites\n\t\nElectrical Resistivity Testing\n\n\nTint Strength\n\t\nAbility to impart blackness compared to a standard\n\t\nTint Strength Test (ASTM D3265)\n\n\nUV Protection\n\t\nAbility to absorb ultraviolet light\n\t\nUV-Visible Spectroscopy\n\n\nDispersion Quality\n\t\nDegree of dispersion in a matrix\n\t\nHegman Gauge\n\n\nOil Absorption Number (OAN)\n\t\nVolume of oil absorbed related to structure and porosity\n\t\nOil Absorption Test\n\n\nPhotostability\n\t\nResistance to degradation under light exposure\n\t\nAccelerated Weathering Test (UV Exposure)\n\n\nThermal Stability\n\t\nWeight loss as a function of temperature\n\t\nThermogravimetric Analysis (TGA)\n\n\nRheological Properties\n\t\nEffect on viscosity and flow properties of composites\n\t\nRheometer, Viscometer\n\n\nEmission Levels\n\t\nAmount of CO2 and other pollutants emitted during production\n\t\nEmission Testing (EPA Methods)\n\n\nRespirable Dust Fraction\n\t\nAmount of fine particulate matter that can be inhaled\n\t\nGravimetric Analysis, Cascade Impactor",
+      "tag": "div",
+      "geometry": {
+        "x": 270,
+        "y": 260,
+        "width": 930,
+        "height": 1389
+      }
+    },
+    {
+      "block_id": "af0d823c-20d1-4bbd-aeeb-5f36b331bf08",
+      "text": "Metric\n\t\nDescription\n\t\nMeasurement Method\n\n\nParticle Size (nm)\n\t\nAverage size of individual carbon black particles\n\t\nTransmission Electron Microscopy (TEM), Scanning Electron Microscopy (SEM)\n\n\nAggregate Size\n\t\nSize of clusters of primary particles\n\t\nDynamic Light Scattering (DLS), Electron Microscopy\n\n\nBET Surface Area (m²/g)\n\t\nTotal surface area per unit mass\n\t\nBrunauer-Emmett-Teller (BET) Method\n\n\nPorosity\n\t\nVolume and distribution of pores\n\t\nMercury Porosimetry, Nitrogen Adsorption\n\n\nDBP Absorption Number\n\t\nMeasure of carbon black structure by DBP absorption\n\t\nDibutyl Phthalate (DBP) Absorption Test\n\n\nCarbon Content (%)\n\t\nPercentage of elemental carbon\n\t\nElemental Analysis, Thermogravimetric Analysis (TGA)\n\n\nImpurities\n\t\nLevels of hydrogen, oxygen, sulfur, nitrogen, and ash\n\t\nElemental Analysis, X-ray Fluorescence (XRF)\n\n\nSurface Functional Groups\n\t\nPresence and types of functional groups on the surface\n\t\nFourier Transform Infrared Spectroscopy (FTIR), X-ray Photoelectron Spectroscopy (XPS)\n\n\npH Value\n\t\nSurface acidity or alkalinity\n\t\npH Meter\n\n\nTensile Strength Improvement (MPa)\n\t\nImprovement in tensile strength of a rubber compound\n\t\nTensile Testing Machine\n\n\nElastic Modulus (MPa)\n\t\nDegree of stiffness increase in a rubber compound\n\t\nDynamic Mechanical Analysis (DMA)\n\n\nAbrasion Resistance\n\t\nWear resistance of rubber compounds\n\t\nDIN Abrasion Test\n\n\nElectrical Conductivity (S/m)\n\t\nConductive performance\n\t\nFour-Point Probe Method, Conductivity Meter\n\n\nPercolation Threshold (%)\n\t\nConcentration needed for conductivity in composites\n\t\nElectrical Resistivity Testing\n\n\nTint Strength\n\t\nAbility to impart blackness compared to a standard\n\t\nTint Strength Test (ASTM D3265)\n\n\nUV Protection\n\t\nAbility to absorb ultraviolet light\n\t\nUV-Visible Spectroscopy\n\n\nDispersion Quality\n\t\nDegree of dispersion in a matrix\n\t\nHegman Gauge\n\n\nOil Absorption Number (OAN)\n\t\nVolume of oil absorbed related to structure and porosity\n\t\nOil Absorption Test\n\n\nPhotostability\n\t\nResistance to degradation under light exposure\n\t\nAccelerated Weathering Test (UV Exposure)\n\n\nThermal Stability\n\t\nWeight loss as a function of temperature\n\t\nThermogravimetric Analysis (TGA)\n\n\nRheological Properties\n\t\nEffect on viscosity and flow properties of composites\n\t\nRheometer, Viscometer\n\n\nEmission Levels\n\t\nAmount of CO2 and other pollutants emitted during production\n\t\nEmission Testing (EPA Methods)\n\n\nRespirable Dust Fraction\n\t\nAmount of fine particulate matter that can be inhaled\n\t\nGravimetric Analysis, Cascade Impactor",
+      "tag": "div",
+      "geometry": {
+        "x": 381,
+        "y": 268,
+        "width": 708,
+        "height": 1373
+      }
+    },
+    {
+      "block_id": "af0d823c-20d1-4bbd-aeeb-5f36b331bf08",
+      "text": "Metric\n\t\nDescription\n\t\nMeasurement Method\n\n\nParticle Size (nm)\n\t\nAverage size of individual carbon black particles\n\t\nTransmission Electron Microscopy (TEM), Scanning Electron Microscopy (SEM)\n\n\nAggregate Size\n\t\nSize of clusters of primary particles\n\t\nDynamic Light Scattering (DLS), Electron Microscopy\n\n\nBET Surface Area (m²/g)\n\t\nTotal surface area per unit mass\n\t\nBrunauer-Emmett-Teller (BET) Method\n\n\nPorosity\n\t\nVolume and distribution of pores\n\t\nMercury Porosimetry, Nitrogen Adsorption\n\n\nDBP Absorption Number\n\t\nMeasure of carbon black structure by DBP absorption\n\t\nDibutyl Phthalate (DBP) Absorption Test\n\n\nCarbon Content (%)\n\t\nPercentage of elemental carbon\n\t\nElemental Analysis, Thermogravimetric Analysis (TGA)\n\n\nImpurities\n\t\nLevels of hydrogen, oxygen, sulfur, nitrogen, and ash\n\t\nElemental Analysis, X-ray Fluorescence (XRF)\n\n\nSurface Functional Groups\n\t\nPresence and types of functional groups on the surface\n\t\nFourier Transform Infrared Spectroscopy (FTIR), X-ray Photoelectron Spectroscopy (XPS)\n\n\npH Value\n\t\nSurface acidity or alkalinity\n\t\npH Meter\n\n\nTensile Strength Improvement (MPa)\n\t\nImprovement in tensile strength of a rubber compound\n\t\nTensile Testing Machine\n\n\nElastic Modulus (MPa)\n\t\nDegree of stiffness increase in a rubber compound\n\t\nDynamic Mechanical Analysis (DMA)\n\n\nAbrasion Resistance\n\t\nWear resistance of rubber compounds\n\t\nDIN Abrasion Test\n\n\nElectrical Conductivity (S/m)\n\t\nConductive performance\n\t\nFour-Point Probe Method, Conductivity Meter\n\n\nPercolation Threshold (%)\n\t\nConcentration needed for conductivity in composites\n\t\nElectrical Resistivity Testing\n\n\nTint Strength\n\t\nAbility to impart blackness compared to a standard\n\t\nTint Strength Test (ASTM D3265)\n\n\nUV Protection\n\t\nAbility to absorb ultraviolet light\n\t\nUV-Visible Spectroscopy\n\n\nDispersion Quality\n\t\nDegree of dispersion in a matrix\n\t\nHegman Gauge\n\n\nOil Absorption Number (OAN)\n\t\nVolume of oil absorbed related to structure and porosity\n\t\nOil Absorption Test\n\n\nPhotostability\n\t\nResistance to degradation under light exposure\n\t\nAccelerated Weathering Test (UV Exposure)\n\n\nThermal Stability\n\t\nWeight loss as a function of temperature\n\t\nThermogravimetric Analysis (TGA)\n\n\nRheological Properties\n\t\nEffect on viscosity and flow properties of composites\n\t\nRheometer, Viscometer\n\n\nEmission Levels\n\t\nAmount of CO2 and other pollutants emitted during production\n\t\nEmission Testing (EPA Methods)\n\n\nRespirable Dust Fraction\n\t\nAmount of fine particulate matter that can be inhaled\n\t\nGravimetric Analysis, Cascade Impactor",
+      "tag": "div",
+      "geometry": {
+        "x": 389,
+        "y": 276,
+        "width": 676,
+        "height": 1341
+      }
+    },
+    {
+      "block_id": "0b1dfbbe-e2b5-4344-a605-f3c86477e3ad",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1649,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Carbon-black-b33af09a0156499091849cfad25e69b9?pvs=28",
+    "/p/covalenceteam/LEGALBENCH-A-Collaboratively-Built-Benchmark-for-Measuring-Legal-Reasoning-in-Large-Language-Models-1c42478f30994bc5959ac005a05f340c?pvs=28",
+    "/p/covalenceteam/Service-dependencies-0229a39f221a4ca88b7b3d116784e985?pvs=28",
+    "/p/covalenceteam/IAP-Decentralized-Society-Cooperation-and-Plurality-76743f2cbe4642d7a0853149c216cd45?pvs=28",
+    "/p/covalenceteam/WeFunder-93490b48058c4525833d1da1186fb7ff?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18"
+  ]
+}

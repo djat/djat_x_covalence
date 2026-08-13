@@ -1,0 +1,25 @@
+# pathway: Covalence.CoTable.Tranche.Configure@v1
+# bound_agents: [cotable]
+# requires_appendix_F: [cotable]
+# narrative_anchor: chapter:6
+
+domain: Covalence
+subdomain: CoTable.Tranche
+action: Configure
+version: 1
+display_name: "Configure seven-tranche weights"
+description: |
+  Set CoTable tranche weights that MUST sum to 100%.
+autonomy_band: A0
+boundary_class: deterministic
+input_contract:
+  weights: object
+output_contract:
+  tranche_digest: string
+steps:
+  - agent_id: cotable
+    order: 1
+    skill: configure_tranches
+    config:
+      must_sum_pct: 100
+tags: ["covalence", "playbook"]

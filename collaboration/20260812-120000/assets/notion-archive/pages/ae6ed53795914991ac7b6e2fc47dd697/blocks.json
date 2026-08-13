@@ -1,0 +1,681 @@
+{
+  "blocks": [
+    {
+      "block_id": "ae6ed537-9591-4991-ac7b-6e2fc47dd697",
+      "text": "2024W05 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a75baf9d-887c-4277-9e14-202738401e36",
+      "text": "2024W05 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0e7da305-000b-486d-8953-f027fa1d24bb",
+      "text": "2024W07 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1381eb71-1576-43fc-bf0f-cd7406e5e1cc",
+      "text": "2024W08 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e86e5732-a770-4c99-b687-b84a4d8c3ec0",
+      "text": "2024W06 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ae6ed537-9591-4991-ac7b-6e2fc47dd697",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ae6ed537-9591-4991-ac7b-6e2fc47dd697",
+      "text": "2024W05 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "ae6ed537-9591-4991-ac7b-6e2fc47dd697",
+      "text": "David Thomson\nOrpheus Lummis",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 212,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "ae6ed537-9591-4991-ac7b-6e2fc47dd697",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 250,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "ae6ed537-9591-4991-ac7b-6e2fc47dd697",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 288,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "ae6ed537-9591-4991-ac7b-6e2fc47dd697",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 383,
+        "y": 412,
+        "width": 708,
+        "height": 27
+      }
+    },
+    {
+      "block_id": "384326b0-3897-467d-b38e-a90cf1f10bf3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c2320c0b-577f-48c0-8971-b004b7912800",
+      "text": "discussion points from Orpheus",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d95331b5-fcdb-48d7-a4bb-f3e0d5812c9d",
+      "text": "No access",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "30236b7d-3dc1-40af-be1b-747359265fd3",
+      "text": "task management with Asana",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 588,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "30236b7d-3dc1-40af-be1b-747359265fd3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 622,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d4df7fef-a5f4-47a7-9baa-eaf56e40d5af",
+      "text": "project and task prioritization",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 623,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d4df7fef-a5f4-47a7-9baa-eaf56e40d5af",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 652,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9b5a3191-033b-4c3b-9210-ae7369fb8b71",
+      "text": "org / info structure (notion)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 653,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "9b5a3191-033b-4c3b-9210-ae7369fb8b71",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 682,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f31b3a8e-6c0c-4b5b-bd58-7c4e4b824d5c",
+      "text": "product development monthly cycle",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 683,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f31b3a8e-6c0c-4b5b-bd58-7c4e4b824d5c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 712,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4745bed3-f7a3-48f1-8e32-5b75610172d8",
+      "text": "feedback on story deck https://whimsical.com/QVVSNRho2NJcmTsVpoDb7P​",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 713,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4745bed3-f7a3-48f1-8e32-5b75610172d8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 742,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "dd82233e-7cbd-4058-ba76-b7c9cb8104e2",
+      "text": "timelines",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 743,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "dd82233e-7cbd-4058-ba76-b7c9cb8104e2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 772,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2f75c100-a4ef-4913-b3e2-dcffad6fc784",
+      "text": "regular processes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 773,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "2f75c100-a4ef-4913-b3e2-dcffad6fc784",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 802,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f20d6723-a19b-4d38-8975-5fd17294cae6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 808,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "525bf9db-5197-403a-8e21-f89c9af30dc0",
+      "text": "discussion points from DJ",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 848,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "450d7b35-cff4-4fc6-a059-2727729b091e",
+      "text": "good feedback from quorum ceo",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 888,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "450d7b35-cff4-4fc6-a059-2727729b091e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 922,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "81da7fdd-826f-4367-8992-0d824ada348c",
+      "text": "quorum deck",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 923,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "81da7fdd-826f-4367-8992-0d824ada348c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 952,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8991ea65-85a2-4c53-bd82-f9882fb82c04",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 958,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7a70704d-7413-42a1-b434-65a86069cd7b",
+      "text": "notes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 998,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "af88a1f5-defe-4876-a2f1-17430dc96642",
+      "text": "offer or ask an offer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1065.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "298d5369-cbfb-4afe-99db-cfac24830c90",
+      "text": "timeline",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1105.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "89f2b825-5111-41da-ba37-8b151ae28aaa",
+      "text": "success criteria",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1145.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e6ea49f3-4cbc-4486-ab62-c7ffd3cd93bd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1185.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7a94874e-1e17-440d-94f0-34bfe0f2d4b2",
+      "text": "new language",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1225.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "831ec44e-8d21-4685-bd3c-e3aff919c5af",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1265.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "5c07f1c4-a453-4a08-8c1b-290e0f68fe47",
+      "text": "offers-based project management",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1305.1953125,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/2024W05-Project-sync-ae6ed53795914991ac7b6e2fc47dd697?pvs=28",
+    "/p/covalenceteam/2024W05-R-D-sync-a75baf9d887c42779e14202738401e36?pvs=28",
+    "/p/covalenceteam/2024W07-R-D-sync-0e7da305000b486d8953f027fa1d24bb?pvs=28",
+    "/p/covalenceteam/2024W08-R-D-sync-1381eb71157643fcbf0fcd7406e5e1cc?pvs=28",
+    "/p/covalenceteam/2024W06-R-D-sync-e86e5732a7704c99b687b84a4d8c3ec0?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=18",
+    "/p/c66fd23a5c39400f920346c694ebb585?pvs=24#c66fd23a5c39400f920346c694ebb585",
+    "https://whimsical.com/QVVSNRho2NJcmTsVpoDb7P"
+  ]
+}

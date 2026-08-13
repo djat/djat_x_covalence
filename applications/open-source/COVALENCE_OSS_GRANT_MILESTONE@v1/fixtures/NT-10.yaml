@@ -1,0 +1,6 @@
+fixture_id: NT-10
+book_id: COVALENCE_OSS_GRANT_MILESTONE@v1
+asserts: Build orchestration writes conformance JSON
+expect: pass
+inherits: applications/_shared/fixtures/NT-10.yaml
+pathway: Covalence.Build.Orchestration.Root@v1

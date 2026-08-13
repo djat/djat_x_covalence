@@ -1,0 +1,10 @@
+fixture_id: NT-4
+book_id: COVALENCE_AV_STUDIO_WATERFALL@v1
+asserts: Compose recipe succeeds in applicable_contexts
+expect: compose succeeds
+inherits: applications/_shared/fixtures/NT-4.yaml
+pathway: Covalence.Mechanism.Compose@v1
+compose_recipe: attested-edit-to-residual
+applicable_contexts:
+- feature-film
+- series-cut

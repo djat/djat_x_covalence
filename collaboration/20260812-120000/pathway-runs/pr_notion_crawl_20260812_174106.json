@@ -1,0 +1,17 @@
+{
+  "schema": "pathway-run/1.0",
+  "pathway_run_id": "pr_notion_crawl_20260812_174106",
+  "pathway_id": "Covalence.Corpus.ArchiveNotion@v1",
+  "status": "completed",
+  "completed_at": "2026-08-12T17:41:06Z",
+  "inputs": {
+    "entry_url": "https://app.notion.com/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1",
+    "max_pages": 500,
+    "delay_s": 1.5
+  },
+  "outputs": {
+    "corpus_path": "assets/notion-archive/site-corpus/1.0.json",
+    "corpus_root_hash": "ee8354834296d89868a9d01767d32665afcb2d05859f6eae254e93bdc3b04bb3",
+    "page_count": 44
+  }
+}

@@ -1,0 +1,26 @@
+# pathway: Covalence.CoTable.Holder.View@v1
+# bound_agents: [cotable, privacy]
+# requires_appendix_F: [cotable, privacy]
+# narrative_anchor: chapter:6
+
+domain: Covalence
+subdomain: CoTable.Holder
+action: View
+version: 1
+display_name: "Holder view of own position"
+description: |
+  Derived-only view of the caller's grants. MUST NOT leak other holders.
+autonomy_band: A2
+boundary_class: deterministic
+input_contract:
+  holder_id: string
+output_contract:
+  position: json
+steps:
+  - agent_id: cotable
+    order: 1
+    skill: holder_view
+  - agent_id: privacy
+    order: 2
+    skill: assert_derived_only
+tags: ["covalence", "playbook"]

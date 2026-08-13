@@ -1,0 +1,11 @@
+fixture_id: NT-3
+book_id: COVALENCE_OSS_DEPENDENCY_LEVY@v1
+asserts: Mechanisms search returns bound slugs
+expect: every bound slug is a hit
+inherits: applications/_shared/fixtures/NT-3.yaml
+pathway: Covalence.Mechanism.Search@v1
+bound_slugs:
+- usage-based-revenue-share
+- splitter
+- transaction-fee
+- allow-block-list

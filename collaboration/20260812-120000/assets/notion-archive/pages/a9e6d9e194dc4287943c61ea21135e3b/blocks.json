@@ -1,0 +1,1352 @@
+{
+  "blocks": [
+    {
+      "block_id": "a9e6d9e1-94dc-4287-943c-61ea21135e3b",
+      "text": "2024W04 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 278,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "63e7af9b-9fae-41b7-a37e-8fc2bc9695a0",
+      "text": "2024W04 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 309,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "ae6ed537-9591-4991-ac7b-6e2fc47dd697",
+      "text": "2024W05 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 340,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0e7da305-000b-486d-8953-f027fa1d24bb",
+      "text": "2024W07 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 371,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1381eb71-1576-43fc-bf0f-cd7406e5e1cc",
+      "text": "2024W08 R&D sync",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 402,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 587,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 618,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 649,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 680,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 711,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 742,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 773,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 804,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 835,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 866,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 897,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 928,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 959,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 990,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1021,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1099,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a9e6d9e1-94dc-4287-943c-61ea21135e3b",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1355,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a9e6d9e1-94dc-4287-943c-61ea21135e3b",
+      "text": "2024W04 Project sync",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "a9e6d9e1-94dc-4287-943c-61ea21135e3b",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 212,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "a9e6d9e1-94dc-4287-943c-61ea21135e3b",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 250,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "a9e6d9e1-94dc-4287-943c-61ea21135e3b",
+      "text": "Empty",
+      "tag": "div",
+      "geometry": {
+        "x": 541,
+        "y": 288,
+        "width": 554,
+        "height": 34
+      }
+    },
+    {
+      "block_id": "a9e6d9e1-94dc-4287-943c-61ea21135e3b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 383,
+        "y": 412,
+        "width": 708,
+        "height": 27
+      }
+    },
+    {
+      "block_id": "72d899ee-5ea8-47df-941f-75fcf40852ff",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 468,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7ce1881d-9b86-4340-817b-204d4a8fda44",
+      "text": "Orpheus",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 508,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3fa63418-fb66-48db-b74f-d3af05ff9e04",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 548,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3fa63418-fb66-48db-b74f-d3af05ff9e04",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 582,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4e34e03f-4297-4556-afd7-d21b0a78998d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 588,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13a4a66f-a62b-4b46-82c4-1c3d8978f362",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 628,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6f3199fa-62dc-44ef-be58-d407ec3b65be",
+      "text": "—",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 668,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7e6b332c-4f53-4563-810a-6f5251ced839",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 708,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ff69997a-249e-4c9f-a655-69e1928b2c55",
+      "text": "disrupt3rs raising 10M valuation now\nreveal some info about this but not, via",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 748,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "70d82d86-8e90-485f-b186-13955b7f0992",
+      "text": "“value token”\ntokenization of their valuation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 812,
+        "width": 720,
+        "height": 80
+      }
+    },
+    {
+      "block_id": "ac415c2d-7e81-4b5d-8cde-b2fd9bddfb14",
+      "text": "tokenization of their valuation",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 846,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "185d83a1-fcc7-4f3c-a692-68d98b08bc61",
+      "text": "governance process\nthey can stake their value tokens and define their conditions\ncollaborating system entities",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 892,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "4bbf0185-a39c-478d-bab9-7cfa23e6c84d",
+      "text": "they can stake their value tokens and define their conditions\ncollaborating system entities",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 926,
+        "width": 684,
+        "height": 80
+      }
+    },
+    {
+      "block_id": "7a6557a0-6667-49ac-9e41-fefe49c7db41",
+      "text": "collaborating system entities",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 960,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "30b96edf-3030-4a9e-a3d7-06bf7c0d8b16",
+      "text": "those days token value token trust",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1012,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0de2a4e0-65f5-494b-8e2d-3bb0cb12d8d7",
+      "text": "they contribute some of their tokens / value to the film production",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1052,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9d77415a-7f8e-4f85-a2bb-39cd278a40c6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1092,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3353661a-8fc1-4574-97d0-37b77d7c93a6",
+      "text": "sell tickets to a screening",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1132,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9ee738aa-7445-4638-b24a-430a73a2faa0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1172,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "34975622-6dc9-47e2-80b8-cc0a11601501",
+      "text": "face value of the tickets can be sold for cash",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1212,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0f5ae7dc-aa8e-4cf2-a30f-b7ea5f6ee5be",
+      "text": "value token → unit of measurement (cash)\nfor each purchaser\nownership\nexponentional disproportationate",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1252,
+        "width": 720,
+        "height": 160
+      }
+    },
+    {
+      "block_id": "a6c7a135-d6af-47a5-b0d1-38d7d74da605",
+      "text": "for each purchaser\nownership\nexponentional disproportationate",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1286,
+        "width": 684,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "cb948855-380e-4f50-857b-4087f95e2740",
+      "text": "ownership",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 1320,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b5b99219-e171-4c14-84a3-fcb8f0ffd737",
+      "text": "exponentional disproportationate",
+      "tag": "div",
+      "geometry": {
+        "x": 435,
+        "y": 1360,
+        "width": 648,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9c94f9ab-a826-4684-ac2c-1fd1f02cb50b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1412,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ef3af3b6-2753-4d8a-9338-70a5a7115670",
+      "text": "ragtag incentive structures",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1452,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b956249b-ea5c-48db-8345-25b5ca084064",
+      "text": "dollar-weighted",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1492,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "eaf6c752-2bcb-47c5-91f5-4f96904d0cac",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1526,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0d556ff6-bc4f-479c-b8b0-0f4676e0996b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 1566,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ec4ab43a-48f6-41cf-bdd1-85d9d35fba8d",
+      "text": "incentive",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1612,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "10018a1e-dcb0-49fb-b0d4-192ce2725a4c",
+      "text": "value is 1000$",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1652,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "965c14dd-7dc4-47a6-ac9e-5d9942e265fa",
+      "text": "they get the ticket 200$ of value",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1692,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "655afbad-7a7a-4d50-8330-2e0f0e19354f",
+      "text": "but it’s worth",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1732,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "687a5c00-5a33-4404-932d-f2e1b4d069d6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1772,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b0800dc4-818e-4ca7-9b99-d1a2108d3684",
+      "text": "goal",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1812,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ef228a23-aa33-4478-8fed-630330ff488b",
+      "text": "accessible, inclusive",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1852,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ef228a23-aa33-4478-8fed-630330ff488b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1886,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0f5f44a7-a43e-4932-846e-855c1de4ac59",
+      "text": "nobody knows how much you pay",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1887,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0f5f44a7-a43e-4932-846e-855c1de4ac59",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1916,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9e056e50-d06e-4c2a-8706-3ae3fc3dffdf",
+      "text": "incentive to pay more get full value, you win anyway",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1917,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "9e056e50-d06e-4c2a-8706-3ae3fc3dffdf",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1946,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8c64fc54-eb6f-41d8-9402-3f73a82efad0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1952,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "805c1f53-cdb7-4e70-b550-2ca98bbf484a",
+      "text": "auction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1992,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ca633b2c-be69-4fd3-bbc6-51fad4ec07c3",
+      "text": "everyone puts their bid",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2032,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7e77615e-c6d4-4b89-bcca-4cd4072d0aaa",
+      "text": "then compute",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2072,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7093befb-a719-4ac5-91a4-366509c6c9c3",
+      "text": "resulting share is private - you see your share at the end",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2112,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "95472e54-2a33-4dca-a973-adc0f68c709d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2152,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9eddd0c8-f342-414b-912e-008099baad03",
+      "text": "different tier of tickets",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2192,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "436f7ae7-1cc0-4dd1-91da-1022f624a512",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2232,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9b82445c-4408-4333-8701-9a13d8f09576",
+      "text": "corresponding consent \ntheir weighted of value is determined by these 13",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2272,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "23324568-726f-47d8-9c60-778af8ba2976",
+      "text": "their weighted of value is determined by these 13",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2306,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "74e7cc9e-c77e-4a8c-97d2-072936ff933d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 2346,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9d0c01dc-b32a-42e7-b5f4-5802fd201890",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2392,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ffd2b987-c5bc-4c8f-8678-4024366f6822",
+      "text": "portion of the value that is weighted according to their investment",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2432,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "69f1af38-d240-4381-990c-8c9235b827e1",
+      "text": "portion of value weighted according to the result of the community",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2472,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6f2ba2c3-aa69-428a-bfd1-7cfd4155278f",
+      "text": "community determines the salary",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2512,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2545be5d-4f77-4563-9fe5-dc3498569fa7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2552,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "6c586c36-31ec-4c28-8a5b-67ab7da4abbf",
+      "text": "valuation form is from the community!!!",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2592,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "60ff037b-a287-416f-a5f3-268245af59f8",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2632,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "ee804f35-3136-4e0f-99ba-dec2763994d0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2672,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fba26d71-49b1-441e-a8e7-cdc03a370fb6",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2712,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "678fcb1f-5af8-43df-8707-b7dfda462440",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2725,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "359ab4b6-2d47-4ed3-b048-4e4671bd2572",
+      "text": "survey what those weightings should be",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2765,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "4c1cd54b-a237-47ac-a665-16a2cd5073ea",
+      "text": "what % of the funding . how should that be weighted? avg of percentages",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2805,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "376dc834-90e9-4c77-b6a7-205548d44c45",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2845,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "38ef50c1-cee5-420d-921b-024bc1730360",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2885,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "2813b18e-13e3-4a6b-9d2d-53105daeb973",
+      "text": "there is no pressure to invest??",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2925,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "0e3537c1-3021-4eaf-a194-f0acbe7e5a7f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2965,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d6aa6fe4-5e71-4597-94ce-f4a698a43a56",
+      "text": "500$ minimum",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3005,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fc1b2966-45fe-49ac-b844-2b23ce73a143",
+      "text": "10K of that weighted evenly distributed amongst 5 first time",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3045,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "178dc426-ba9e-42c8-b388-9f2ee7ae0e00",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3085,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "b9775fae-dfbb-45de-80c6-855505e6691b",
+      "text": "tranches\nallocate 100K of value \ndiscount of how much is raised",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3125,
+        "width": 720,
+        "height": 120
+      }
+    },
+    {
+      "block_id": "3080f35b-2d4e-4f22-8b46-84e7aadde9a7",
+      "text": "allocate 100K of value",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 3159,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "28d93166-0ff4-42fe-9002-fc56860ed478",
+      "text": "discount of how much is raised",
+      "tag": "div",
+      "geometry": {
+        "x": 405,
+        "y": 3199,
+        "width": 684,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "109ed4c7-f1ca-4cd1-a2df-b1a3bfa74a19",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3245,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7df266cb-0a4e-4b4c-9258-6eb43c8e8988",
+      "text": "methodology to demonstrate the value (pre-money valuation)\nsocial choice over valuation imodels",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3285,
+        "width": 720,
+        "height": 65
+      }
+    },
+    {
+      "block_id": "57d0024d-bd25-4a9c-be1a-ea62e0000a83",
+      "text": "social choice over valuation imodels",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3319,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "57d0024d-bd25-4a9c-be1a-ea62e0000a83",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3349,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "81df31a7-27ab-4d43-b25b-1d7ada577f98",
+      "text": "auction 100K\nall of the 100K is given away in any case\ndiluting potentially everyone that came before\npost money valuation\nSAFE note deadline",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3350,
+        "width": 720,
+        "height": 155
+      }
+    },
+    {
+      "block_id": "7e52a00c-7208-4ff8-b601-59c7ced79826",
+      "text": "all of the 100K is given away in any case\ndiluting potentially everyone that came before",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3379,
+        "width": 682,
+        "height": 61
+      }
+    },
+    {
+      "block_id": "0ddf490c-d99c-454d-bb83-402d0c2501ce",
+      "text": "diluting potentially everyone that came before",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3409,
+        "width": 644,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "0ddf490c-d99c-454d-bb83-402d0c2501ce",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 471,
+        "y": 3439,
+        "width": 606,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "efc02573-b31d-48e4-9ab4-dbb01f1390a5",
+      "text": "post money valuation",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3440,
+        "width": 682,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "efc02573-b31d-48e4-9ab4-dbb01f1390a5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3469,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b4d505d7-c1e3-4a3d-a018-b5bbb1d5adae",
+      "text": "SAFE note deadline",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3470,
+        "width": 682,
+        "height": 29
+      }
+    },
+    {
+      "block_id": "b4d505d7-c1e3-4a3d-a018-b5bbb1d5adae",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 439,
+        "y": 3499,
+        "width": 644,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d4efa626-aaf3-44a4-b289-fa094b73b2e2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3505,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "e2aed1ee-9309-4112-921b-2834d8bc8b1a",
+      "text": "expert in transfer pricing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3545,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7805f4a3-54b7-4f74-b18b-cd681188408d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3585,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "d09e319d-d2dd-4b5e-ba81-03db62e0c646",
+      "text": "formalization and validation of auction mechanism",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "85cd4192-5b6a-49c5-a3be-27a43779df64",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3665,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "69f442d5-c433-4580-9432-8eb849bc6932",
+      "text": "cognitive",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3705,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "7b03c4d0-55f9-40a6-8535-c52e9ace9b59",
+      "text": "action mechanism induces some category of outcomes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3745,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/9f3cef826cc24af894f3331335738874?pvs=16",
+    "/meet",
+    "/ai",
+    "/p/covalenceteam/2024W04-Project-sync-a9e6d9e194dc4287943c61ea21135e3b?pvs=28",
+    "/p/covalenceteam/2024W04-R-D-sync-63e7af9b9fae41b7a37e8fc2bc9695a0?pvs=28",
+    "/p/covalenceteam/2024W05-Project-sync-ae6ed53795914991ac7b6e2fc47dd697?pvs=28",
+    "/p/covalenceteam/2024W07-R-D-sync-0e7da305000b486d8953f027fa1d24bb?pvs=28",
+    "/p/covalenceteam/2024W08-R-D-sync-1381eb71157643fcbf0fcd7406e5e1cc?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=18"
+  ]
+}

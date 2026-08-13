@@ -1,0 +1,5 @@
+fixture_id: NT-9
+asserts: 'Privacy floor: no private rates in export'
+expect: pass
+inherited_by: all child books
+pathway: Covalence.CoTable.Holder.View@v1

@@ -1,0 +1,597 @@
+{
+  "blocks": [
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 258,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "13660dc0-98c1-8094-bbe7-d578c8ca5133",
+      "text": "Covalence Lens Data Pipeline Specification",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 322,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-8016-b522-d749a2d27dae",
+      "text": "specific proposals",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 357,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-8096-a20e-e66fee6e9f3a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 392,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-808f-8ce1-c4d731b78b36",
+      "text": "The problems of the governance processes of DAOs on Snapshot.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 432,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-808b-9cef-f62ba720a98f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 472,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-806e-bc58-ffeae99290b9",
+      "text": "Which DAOs are interesting to us?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 512,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80de-8d6f-cc2524119a9f",
+      "text": "VitaDAO",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 552,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ab-ab76-c4cdad7f818f",
+      "text": "Arbitrum",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 592,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-8087-af1b-f9f474903b21",
+      "text": "UMA",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 632,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80c9-9210-fff478d1083d",
+      "text": "JuiceboxDAO",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 672,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-8072-987c-ce373c2784d9",
+      "text": "Curve Finance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 712,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-809e-bbbd-f91b2373f93f",
+      "text": "Morpho",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 752,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-8016-a861-cb0382967fe1",
+      "text": "Gitcoin",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 792,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-8056-9efc-e69ffcda9c50",
+      "text": "Optimism",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 832,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-807b-b6d0-e0b5867bf98c",
+      "text": "BIO",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 920,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-8049-b301-f60238640785",
+      "text": "CityDAO",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 960,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80c2-b0a0-e796f648ffea",
+      "text": "Render Network",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1000,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80e7-a30d-e57a81b781b8",
+      "text": "POKT Network",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1040,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ed-ba06-f8978696b243",
+      "text": "Frax",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1080,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-8088-a920-f1bc745cc11d",
+      "text": "Rocket Pool",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1120,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80e4-ba7d-cb3703ef3bda",
+      "text": "Octant",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1160,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-8058-929c-f9f5e3d1cbab",
+      "text": "Reserve",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1195,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80bd-8225-ec47afc90270",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1230,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-801e-9741-e0824e6b9786",
+      "text": "Also interesting but out of scope ?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1270,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-802c-b653-f28dbfd7ff78",
+      "text": "https://protocol-guild.readthedocs.io/en/latest/index.html",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1310,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-802c-b653-f28dbfd7ff78",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1344,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-806c-a7a7-c1e4a764eda9",
+      "text": "https://www.valleydao.bio/",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1345,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-806c-a7a7-c1e4a764eda9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1374,
+        "width": 682,
+        "height": 0
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=28",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=28",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=28",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Covalence-Lens-Data-Pipeline-Specification-13660dc098c18094bbe7d578c8ca5133?pvs=25",
+    "/p/covalenceteam/13460dc098c18016b522d749a2d27dae?v=5b724fcb1c0c4f01a8f6e6b4e901f791&pvs=25",
+    "https://snapshot.box/#/s:poktdao.eth",
+    "https://snapshot.box/#/s:octantapp.eth",
+    "https://snapshot.box/#/s:reserveprotocol.eth",
+    "https://protocol-guild.readthedocs.io/en/latest/index.html",
+    "https://www.valleydao.bio/"
+  ]
+}

@@ -1,0 +1,577 @@
+index_version: "1.0"
+channel: djat-covalence-usecase-playbooks-20260812
+parent_book: COVALENCE_APPLICATION_SUBSTRATE@v1
+conformance_target: S
+mechanism_institute:
+  library_url: https://mechanism.institute/library/
+  mirror: /Users/djathomson/Projects/djat_x_artlery/collaboration/20260717-164500/assets/mechanism-institute-mirror/mechanisms-index.yaml
+  compose_pathway: Covalence.Mechanism.Compose@v1
+  evaluate_pathway: Artlery.Ownership.DynamicMechanism@v1
+  search_pathway: Covalence.Mechanism.Search@v1
+  slug_aliases:
+    option: participation-option
+ccdp_inherited_mechanisms: [peer-review, fair-ranking, schelling-game]
+novella_peers:
+  instance_8:
+    channel: djat-novella-20260603
+    snapshot: /Users/djathomson/Projects/djat_x_novella/collaboration/20260603-120000
+    bundle_root_hash: f451d8bcf9b60b24679249025e26175b5cb0089a80c6088b77021936523941fc
+  instance_9:
+    channel: djat-novella-ecosystem-20260803
+    snapshot: /Users/djathomson/Projects/djat_x_novella/collaboration/20260803-ecosystem-portal
+    bundle_root_hash: 6e6f4d3ff40f7d4f56072fe6eed46502c5bb279043054d1c4613b6483e45a3ac
+
+categories:
+  - id: cap-table
+    use_case: Cap table management
+    mi_functions: [Allocation, Fundraising, Governance]
+    compose_purpose: Dynamic cap table from waterfall + vesting + peer-review
+    dir: applications/cap-table
+  - id: music-movies
+    use_case: Music and movies
+    mi_functions: [Value Capture, Data, Exchange]
+    compose_purpose: Royalty + usage-share + TCR of techniques; sealed auctions for windows
+    dir: applications/music-movies
+  - id: open-source
+    use_case: Open source
+    mi_functions: [Allocation, Rewards and Penalties, Fundraising]
+    compose_purpose: Quadratic / osmotic / bounty funding of interdependent modules
+    dir: applications/open-source
+  - id: fund-accounting
+    use_case: Fund accounting
+    mi_functions: [Allocation, Exchange, Fundraising]
+    compose_purpose: Waterfall NAV + mutual-credit + vesting/lockup
+    dir: applications/fund-accounting
+  - id: open-datasets
+    use_case: Open datasets
+    mi_functions: [Data, Exchange, Value Capture]
+    compose_purpose: Research-object provenance + sealed auction + royalty
+    dir: applications/open-datasets
+  - id: daos
+    use_case: DAOs
+    mi_functions: [Governance, Allocation, Rewards and Penalties]
+    compose_purpose: Multi-chamber intersect + issuance lockup + rage-quit
+    dir: applications/daos
+
+compose_recipes:
+  - id: priced-round-advisor-ip
+    purpose: Series A SAFE conversion plus CCDP overlay for advisor IP
+    mechanism_set: [waterfall, vesting, option, peer-review, lottery]
+    binds_playbook: COVALENCE_CAPTABLE_PRICED_ROUND@v1
+    applicable_contexts: [priced-equity-round, safe-conversion]
+    anti_patterns: [one-token-one-vote-as-sole-split]
+  - id: multi-entity-table-no-merge
+    purpose: Multi-party CoTable without merging legal entities
+    mechanism_set: [splitter, multi-chamber-governance, quorum, web-of-trust, hashed-data]
+    binds_playbook: COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+    applicable_contexts: [ecosystem-jv, alliance]
+    anti_patterns: [entity-merger-required]
+  - id: sealed-holder-dilution-query
+    purpose: Holder verifies dilution without seeing other grants
+    mechanism_set: [selective-disclosure, verifiable-credential, hashed-data, role-based-access-control]
+    binds_playbook: COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+    applicable_contexts: [option-holder, employee-grant]
+    anti_patterns: [plaintext-cap-table-export]
+  - id: attested-edit-to-residual
+    purpose: Attested Novella edits map onto residual waterfall
+    mechanism_set: [waterfall, royalty, usage-based-revenue-share, peer-review, work-token]
+    binds_playbook: COVALENCE_AV_STUDIO_WATERFALL@v1
+    applicable_contexts: [feature-film, series-cut]
+    anti_patterns: [unattested-timeline-as-contribution]
+  - id: frankenbits-canon-plus-influence
+    purpose: Technique commons plus audience fingerprint as stakeholder class
+    mechanism_set: [token-curated-registry, peer-review, impact-certificate, quadratic-attention-payments, soulbound-token]
+    binds_playbook: COVALENCE_AV_TECHNIQUE_COMMONS@v1
+    applicable_contexts: [editorial-commons, catalog-splits]
+    anti_patterns: [call-sheet-only-allocation]
+  - id: sealed-territory-rate-cards
+    purpose: Territory deals over a Media Bundle with sealed rates
+    mechanism_set: [vickrey-auction, blind-auction, access-token, hashed-data, escrow]
+    binds_playbook: COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+    applicable_contexts: [territory-window, distributor-deal]
+    anti_patterns: [plaintext-rate-card-broadcast]
+  - id: bus-factor-endowment
+    purpose: Maintainer endowment weighted by support and patch surprise
+    mechanism_set: [work-token, bounty, quest, slashing, peer-review]
+    binds_playbook: COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1
+    applicable_contexts: [critical-library, bus-factor]
+    anti_patterns: [stars-as-sole-metric]
+  - id: sbom-levy
+    purpose: Downstream levy across transitive dependencies
+    mechanism_set: [usage-based-revenue-share, splitter, transaction-fee, allow-block-list]
+    binds_playbook: COVALENCE_OSS_DEPENDENCY_LEVY@v1
+    applicable_contexts: [sbom-levy, product-company]
+    anti_patterns: [direct-deps-only]
+  - id: attested-boundary-grant
+    purpose: Milestone grants without relicensing or monorepo merge
+    mechanism_set: [grant, quadratic-funding, osmotic-funding, assurance-contract, quest]
+    binds_playbook: COVALENCE_OSS_GRANT_MILESTONE@v1
+    applicable_contexts: [foundation-grant, attested-boundary]
+    anti_patterns: [relicense-as-condition]
+  - id: gp-nav-carry
+    purpose: GP NAV, fees, and carry waterfall
+    mechanism_set: [waterfall, vesting, token-lockup, capped-returns, yield-delegation]
+    binds_playbook: COVALENCE_FUND_GP_NAV@v1
+    applicable_contexts: [venture-fund, gp-admin]
+    anti_patterns: [nav-without-fee-engine]
+  - id: lp-sealed-nav-ack
+    purpose: LP verifies NAV without seeing other commitments
+    mechanism_set: [selective-disclosure, hashed-data, receipt-token, timelock]
+    binds_playbook: COVALENCE_FUND_LP_SEALED_NAV@v1
+    applicable_contexts: [lp-statement, capital-call]
+    anti_patterns: [shared-lp-register-plaintext]
+  - id: portco-early-fungibility
+    purpose: Mutual credit among portfolio companies before exit
+    mechanism_set: [mutual-credit, automated-market-maker, demurrage, swapper]
+    binds_playbook: COVALENCE_FUND_MUTUAL_CREDIT@v1
+    applicable_contexts: [portco-mesh, early-fungibility]
+    anti_patterns: [exit-only-liquidity]
+  - id: retroactive-dataset-royalty
+    purpose: Provenance-anchored retroactive dataset royalties
+    mechanism_set: [research-object, hashed-data, verifiable-credential, impact-certificate, royalty]
+    binds_playbook: COVALENCE_DATA_PROVENANCE_PRICE@v1
+    applicable_contexts: [dataset-publish, retroactive-valuation]
+    anti_patterns: [row-level-identity-leak]
+  - id: consent-gated-training-lot
+    purpose: FHE auction for training rights with consent_scope gate
+    mechanism_set: [vickrey-auction, blind-auction, batch-auction, allow-block-list]
+    binds_playbook: COVALENCE_DATA_LICENSE_AUCTION@v1
+    applicable_contexts: [training-lot, model-buyer]
+    anti_patterns: [train-without-consent-scope]
+  - id: cohort-k-anonymous-royalty
+    purpose: Cohort royalties without revealing who contributed which records
+    mechanism_set: [selective-disclosure, splitter, royalty, soulbound-token]
+    binds_playbook: COVALENCE_DATA_SUBJECT_ROYALTY@v1
+    applicable_contexts: [medical-cohort, civic-dataset]
+    anti_patterns: [per-record-attribution-public]
+  - id: token-plus-cotable-intersect
+    purpose: Token vote and contributor CoTable with intersect risk
+    mechanism_set: [one-token-one-vote, conviction-voting, quadratic-voting, multi-chamber-governance, veto]
+    binds_playbook: COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+    applicable_contexts: [dao-proposal, dual-tally]
+    anti_patterns: [token-vote-as-sole-chamber]
+  - id: ccdp-epoch-issuance
+    purpose: CCDP-scored contribution issuance per epoch
+    mechanism_set: [work-token, peer-review, airdrop, points, staking-gauges]
+    binds_playbook: COVALENCE_DAO_CONTRIBUTION_ISSUE@v1
+    applicable_contexts: [working-group, epoch-mint]
+    anti_patterns: [unattested-worklog-mint]
+  - id: treasury-issuance-pause
+    purpose: Treasury issuance, vesting, and guardian pause
+    mechanism_set: [vesting, token-lockup, timelock, rage-quit, optimistic-governance]
+    binds_playbook: COVALENCE_DAO_TREASURY_ISSUANCE@v1
+    applicable_contexts: [treasury-policy, issuance-schedule]
+    anti_patterns: [unguarded-mint]
+
+books:
+  - book_id: COVALENCE_CAPTABLE_PRICED_ROUND@v1
+    category: cap-table
+    user_type: Founder / CFO
+    thesis: Series A SAFE conversion, option-pool refresh, pro-rata, plus CCDP overlay for advisor IP.
+    dir: applications/cap-table/COVALENCE_CAPTABLE_PRICED_ROUND@v1
+    mechanism_slugs: [waterfall, vesting, option, peer-review, lottery]
+    compose_recipe: priced-round-advisor-ip
+    sdg_nodes: [collaborative_ownership, waterfall_tranches, ccdp_protocol, allocation_strategies]
+    pathways:
+      - CapTable.Round.Configure@v1
+      - CapTable.Instrument.ConvertSAFE@v1
+      - CapTable.Pool.Refresh@v1
+      - CapTable.Waterfall.PricedRound@v1
+      - CapTable.CCDP.AdvisorIP@v1
+      - CapTable.Export.CounselPack@v1
+    stacks:
+      - { name: python-fastapi-react-sqlite, note: "FastAPI + React + SQLite CoTable" }
+      - { name: ember-studio-cvm, note: "Ember Studio CVM + AquaTree attested build" }
+      - { name: carta-csv-local, note: "Carta-class CSV ingest + local waterfall (no chain)" }
+    experimental_stack: { name: fhevm-prize-safe, note: "fhEVM PrizeManager minting converted SAFEs as sealed rate inputs" }
+    surface: [round wizard, waterfall preview, CCDP surprise board, Mechanisms tab, counsel export]
+  - book_id: COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+    category: cap-table
+    user_type: Alliance / JV operator
+    thesis: Three companies + two labs share one CoTable without merging entities.
+    dir: applications/cap-table/COVALENCE_CAPTABLE_ECOSYSTEM_JV@v1
+    mechanism_slugs: [splitter, multi-chamber-governance, quorum, web-of-trust, hashed-data]
+    compose_recipe: multi-entity-table-no-merge
+    sdg_nodes: [collaborative_ownership, sealed_emergence_bridge, institutional_topology]
+    pathways:
+      - CapTable.JV.Create@v1
+      - CapTable.Party.Pin@v1
+      - CapTable.Roster.SealSubmit@v1
+      - CapTable.Align.Tranches@v1
+      - CapTable.Risk.EntityIntersect@v1
+    compose_external: [Ember.Ceremony.Create@v1, Ecosystem.Peering.CrossBundleLink@v1]
+    stacks:
+      - { name: ptp-cotable-yaml, note: "PTP + local CoTable YAML" }
+      - { name: ember-sovereign-empty-egress, note: "Ember Sovereign Mode egress [] dual-release" }
+      - { name: open-earth-jda-spv, note: "Open Earth JDA to SPV topology + CoTable" }
+    experimental_stack: { name: n-party-emergence-simplex, note: "N-party EmergenceCompare with diverged_opaque substrate_stack" }
+    surface: [party pins, joint roster, intersection-risk, dual-release report, Mechanisms tab]
+  - book_id: COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+    category: cap-table
+    user_type: Employee / option holder
+    thesis: Holder verifies diluted percent and vest without seeing anyone else's grants.
+    dir: applications/cap-table/COVALENCE_CAPTABLE_HOLDER_VERIFY@v1
+    mechanism_slugs: [selective-disclosure, verifiable-credential, hashed-data, role-based-access-control]
+    compose_recipe: sealed-holder-dilution-query
+    sdg_nodes: [collaborative_ownership, fhe_valuation, waterfall_tranches]
+    pathways:
+      - CapTable.Grant.Import@v1
+      - CapTable.Holder.SealQuery@v1
+      - CapTable.FHE.Dilution@v1
+      - CapTable.Privacy.AssertDerived@v1
+      - CapTable.WhatIf.Round@v1
+    stacks:
+      - { name: python-tfhe-local, note: "Python + Zama TFHE-rs local" }
+      - { name: covalence-prizes-fhevm, note: "covalence-prizes fhEVM" }
+      - { name: ember-psec1-vault, note: "Ember empty-egress + PSEC1 vault" }
+    experimental_stack: { name: html-inline-fhe-gateway, note: "html-inline-minimal talking to FHE gateway" }
+    surface: [grant import, sealed query, what-if dilution slider, Mechanisms tab]
+  - book_id: COVALENCE_AV_STUDIO_WATERFALL@v1
+    category: music-movies
+    user_type: Showrunner / producer on Novella Studio
+    thesis: Attested Novella Studio edits feed CoTable/CCDP; unreleased picture stays in a GASPER-style lockbox.
+    dir: applications/music-movies/COVALENCE_AV_STUDIO_WATERFALL@v1
+    mechanism_slugs: [waterfall, royalty, usage-based-revenue-share, peer-review, work-token]
+    compose_recipe: attested-edit-to-residual
+    sdg_nodes: [collaborative_ownership, ccdp_protocol, novella_media_bridge, sealed_emergence_bridge]
+    novella_peers: [APPLICATION_PLAYBOOK_NOVELLA_STUDIO, APPLICATION_PLAYBOOK_ELLA, novella-pathways]
+    pathways:
+      - AV.Studio.SessionBind@v1
+      - AV.Otio.IngestMarkers@v1
+      - AV.Role.Baseline@v1
+      - AV.Residual.Guild@v1
+      - AV.Waterfall.Project@v1
+      - AV.Lockbox.CommitDigest@v1
+    compose_external:
+      - Editorial.Attestation.RecordEdit@v1
+      - Editorial.Timeline.AnchorPathwayRun@v1
+      - Experience.Novella.SealEditingSession@v1
+      - Covalence.Valuation.CCDP@v1
+    stacks:
+      - { name: python-fastapi-otio-ingest, note: "FastAPI + React + SQLite CoTable + OTIO file ingest" }
+      - { name: ember-studio-cvm, note: "Ember Studio CVM attested sibling build" }
+      - { name: novella_hybrid, note: "Ecosystem.Media.Substrate.Declare novella_hybrid; ProjectStore/Render private" }
+    experimental_stack: { name: h-nov-seal-ember-dual-release, note: "H-NOV-SEAL lockbox + Ember empty-egress dual-release of allocation digest" }
+    surface: [Studio session pin, OTIO marker inspector, waterfall preview, CCDP surprise, lockbox status, Mechanisms tab]
+  - book_id: COVALENCE_AV_TECHNIQUE_COMMONS@v1
+    category: music-movies
+    user_type: Editor / technique author
+    thesis: Editorial technique commons become a Covalence stakeholder class; music split sheets are a variation.
+    dir: applications/music-movies/COVALENCE_AV_TECHNIQUE_COMMONS@v1
+    mechanism_slugs: [token-curated-registry, peer-review, impact-certificate, quadratic-attention-payments, soulbound-token]
+    compose_recipe: frankenbits-canon-plus-influence
+    sdg_nodes: [collaborative_ownership, ccdp_protocol, novella_media_bridge, appreciation_peer_review]
+    novella_peers: [novella-pathways]
+    pathways:
+      - AV.Technique.Register@v1
+      - AV.Technique.ComposeMeta@v1
+      - AV.Commons.Promote@v1
+      - AV.Audience.Fingerprint@v1
+      - AV.Consent.ExportTier@v1
+      - AV.CCDP.TechniqueSurprise@v1
+      - AV.Split.Sheet@v1
+      - AV.Payout.Project@v1
+    compose_external:
+      - Editorial.Technique.Register@v1
+      - Editorial.MetaTechnique.Compose@v1
+      - Editorial.Commons.PromoteToCanon@v1
+      - Editorial.Dataset.ConsentAggregate@v1
+      - Audience.Analytics.FingerprintTechnique@v1
+    stacks:
+      - { name: node-sqlite-technique-ledger, note: "Node + SQLite technique ledger + OTIO markers" }
+      - { name: ember-studio-cvm, note: "Ember Studio attested commons builds" }
+      - { name: python-oracle-csv, note: "FastAPI + streaming/oracle CSV for music activity tranche" }
+    experimental_stack: { name: ptp-technique-recipes-openreel, note: "PTP selective import of technique_recipes; OpenReel MIT without Novella binaries" }
+    surface: [technique registry, canon-promotion ballot, audience fingerprint, export tiers, Mechanisms tab]
+  - book_id: COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+    category: music-movies
+    user_type: Distributor / streamer / partner-engine steward
+    thesis: Territory deals over a Media Bundle; Mediabunny and ArtCraft sit on the CoTable via attested boundaries.
+    dir: applications/music-movies/COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+    mechanism_slugs: [vickrey-auction, blind-auction, access-token, hashed-data, escrow]
+    compose_recipe: sealed-territory-rate-cards
+    sdg_nodes: [collaborative_ownership, fhe_valuation, novella_media_bridge, prize_mechanisms]
+    novella_peers: [APPLICATION_PLAYBOOK_NOVELLA_STUDIO, APPLICATION_PLAYBOOK_ELLA]
+    pathways:
+      - AV.Bundle.ExtendMedia@v1
+      - AV.Otio.InventoryClosure@v1
+      - AV.Territory.Define@v1
+      - AV.RateCard.Seal@v1
+      - AV.FHE.RateAggregate@v1
+      - AV.Partner.MediabunnyBind@v1
+      - AV.Partner.ArtCraftRoute@v1
+      - AV.Ceremony.CommitTerms@v1
+    compose_external:
+      - Ecosystem.Media.Bundle.ExtendCollaboration@v1
+      - Ecosystem.Media.Timeline.AnchorAllPathways@v1
+      - Ecosystem.Media.SegmentUrlContract@v1
+      - Partnership.Mediabunny.AttestedBoundary@v1
+      - Ecosystem.Generation.ModelRoutingContract@v1
+      - Ecosystem.Peering.CrossBundleLink@v1
+    stacks:
+      - { name: ember-sovereign-media-bundle, note: "Ember Sovereign dual-release + Media Bundle verify" }
+      - { name: fhevm-sealed-bids, note: "fhEVM sealed bids + CoTable" }
+      - { name: mediabunny_client, note: "mediabunny_client + FastAPI rights registry" }
+    experimental_stack: { name: triple-ptp-catalog-only, note: "Three-peer PTP EmergenceCompare on catalog triples; engines never merge" }
+    surface: [Media Bundle verify, territory map, sealed rate card, partner attestations, Mechanisms tab]
+  - book_id: COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1
+    category: open-source
+    user_type: Core maintainer
+    thesis: Critical library endowment weighted by bus-factor, patch KL surprise, and support risk.
+    dir: applications/open-source/COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1
+    mechanism_slugs: [work-token, bounty, quest, slashing, peer-review]
+    compose_recipe: bus-factor-endowment
+    sdg_nodes: [collaborative_ownership, ccdp_protocol, allocation_strategies]
+    pathways:
+      - OSS.Repo.Ingest@v1
+      - OSS.BusFactor.Score@v1
+      - OSS.Patch.KLSurprise@v1
+      - OSS.SupportRisk.Model@v1
+      - OSS.Endowment.Draw@v1
+      - OSS.Waterfall.Maintainers@v1
+    stacks:
+      - { name: python-fastapi-git-ingest, note: "FastAPI + git/GitHub ingest + SQLite" }
+      - { name: ember-studio-cvm, note: "Ember Studio attested reports" }
+      - { name: opencollective-gitcoin, note: "OpenCollective/Gitcoin payout adapter" }
+    experimental_stack: { name: sealed-fork-compare, note: "Sealed compare of two forks without merging git history" }
+    surface: [repo graph, on-call load, CCDP vs baseline, endowment draw, Mechanisms tab]
+  - book_id: COVALENCE_OSS_DEPENDENCY_LEVY@v1
+    category: open-source
+    user_type: Downstream product company
+    thesis: SaaS pays a levy across the transitive graph weighted by usage and support risk.
+    dir: applications/open-source/COVALENCE_OSS_DEPENDENCY_LEVY@v1
+    mechanism_slugs: [usage-based-revenue-share, splitter, transaction-fee, allow-block-list]
+    compose_recipe: sbom-levy
+    sdg_nodes: [collaborative_ownership, fhe_valuation, allocation_strategies]
+    pathways:
+      - OSS.SBOM.Ingest@v1
+      - OSS.Usage.Derive@v1
+      - OSS.Levy.Allocate@v1
+      - OSS.Risk.Support@v1
+      - OSS.Exception.Vendor@v1
+      - OSS.Payout.Disburse@v1
+    stacks:
+      - { name: python-cyclonedx, note: "Python + CycloneDX SBOM" }
+      - { name: node-spdx-cotable, note: "Node + SPDX + CoTable" }
+      - { name: fhe-usage-telemetry, note: "FHE so usage telemetry stays sealed while levy weights publish" }
+    experimental_stack: { name: in-toto-slsa-aqua, note: "in-toto / SLSA attestations as AquaTree leaves" }
+    surface: [SBOM, usage telemetry derived, levy split, vendor exceptions, Mechanisms tab]
+  - book_id: COVALENCE_OSS_GRANT_MILESTONE@v1
+    category: open-source
+    user_type: Foundation grant officer
+    thesis: Milestone grants with delivery/support risk and attested-boundary funding without relicensing.
+    dir: applications/open-source/COVALENCE_OSS_GRANT_MILESTONE@v1
+    mechanism_slugs: [grant, quadratic-funding, osmotic-funding, assurance-contract, quest]
+    compose_recipe: attested-boundary-grant
+    sdg_nodes: [collaborative_ownership, ccdp_protocol, prize_mechanisms]
+    pathways:
+      - OSS.Grant.RFP@v1
+      - OSS.Proposal.Seal@v1
+      - OSS.Review.Bayesian@v1
+      - OSS.Milestone.Attest@v1
+      - OSS.Clawback.Trigger@v1
+      - OSS.Disburse.Tranche@v1
+      - OSS.Partner.AttestedBoundary@v1
+    compose_external:
+      - Partnership.Mediabunny.AttestedBoundary@v1
+      - Experience.Novella.OpenSourceStrategyReview@v1
+    stacks:
+      - { name: ember-empty-egress-review, note: "Ember empty-egress review enclave" }
+      - { name: python-aqua-milestones, note: "FastAPI + AquaTree milestones" }
+      - { name: safe-multisig, note: "Safe/multisig payout adapter" }
+    experimental_stack: { name: quadratic-ccdp-hybrid, note: "Quadratic + CCDP hybrid (Mechanism Institute palette on Covalence)" }
+    surface: [RFP, sealed reviews, milestone CCDP, clawback, Mechanisms tab]
+  - book_id: COVALENCE_FUND_GP_NAV@v1
+    category: fund-accounting
+    user_type: GP / fund administrator
+    thesis: Venture fund commitments, management fee, carry waterfall, SPV stack, ecosystem-index overlay.
+    dir: applications/fund-accounting/COVALENCE_FUND_GP_NAV@v1
+    mechanism_slugs: [waterfall, vesting, token-lockup, capped-returns, yield-delegation]
+    compose_recipe: gp-nav-carry
+    sdg_nodes: [collaborative_ownership, waterfall_tranches, institutional_topology]
+    pathways:
+      - Fund.Close.Commitments@v1
+      - Fund.Fee.Management@v1
+      - Fund.Carry.Waterfall@v1
+      - Fund.SPV.Stack@v1
+      - Fund.NAV.Compute@v1
+      - Fund.Index.Overlay@v1
+    stacks:
+      - { name: python-fastapi-postgres, note: "FastAPI + Postgres for books" }
+      - { name: python-fastapi-react-sqlite, note: "Python + SQLite for studio proof" }
+      - { name: fund-admin-csv, note: "Fund-admin CSV/Excel ingest" }
+    experimental_stack: { name: open-earth-spv-lp-register, note: "Open Earth SPV topology + CoTable as LP register" }
+    surface: [NAV workbook, fee engine, carry preview, LP portal stub, Mechanisms tab]
+  - book_id: COVALENCE_FUND_LP_SEALED_NAV@v1
+    category: fund-accounting
+    user_type: Limited partner
+    thesis: LP verifies NAV and fees without seeing other LPs' commitments.
+    dir: applications/fund-accounting/COVALENCE_FUND_LP_SEALED_NAV@v1
+    mechanism_slugs: [selective-disclosure, hashed-data, receipt-token, timelock]
+    compose_recipe: lp-sealed-nav-ack
+    sdg_nodes: [collaborative_ownership, fhe_valuation, sealed_emergence_bridge]
+    pathways:
+      - Fund.LP.SealPosition@v1
+      - Fund.NAV.Verify@v1
+      - Fund.Fee.Check@v1
+      - Fund.Call.Ack@v1
+      - Fund.Statement.Serve@v1
+    compose_external: [Ember.Ceremony.CosignRelease@v1]
+    stacks:
+      - { name: ember-sovereign-empty-egress, note: "Ember Sovereign egress []" }
+      - { name: fhevm-private-balances, note: "fhEVM private balances" }
+      - { name: ptp-gp-cotable, note: "PTP + GP-hosted CoTable" }
+    experimental_stack: { name: passkey-capital-call, note: "Hardware passkey as non_delegable capital-call" }
+    surface: [sealed position, fee check, capital-call ack, Mechanisms tab]
+  - book_id: COVALENCE_FUND_MUTUAL_CREDIT@v1
+    category: fund-accounting
+    user_type: Portfolio company in the mesh
+    thesis: Early fungibility via mutual credit between portcos before exits.
+    dir: applications/fund-accounting/COVALENCE_FUND_MUTUAL_CREDIT@v1
+    mechanism_slugs: [mutual-credit, automated-market-maker, demurrage, swapper]
+    compose_recipe: portco-early-fungibility
+    sdg_nodes: [collaborative_ownership, allocation_strategies]
+    pathways:
+      - Fund.Credit.Open@v1
+      - Fund.Credit.Limit@v1
+      - Fund.Net.Settle@v1
+      - Fund.Index.Join@v1
+      - Fund.Convert.OnExit@v1
+      - Fund.Risk.Reflective@v1
+    stacks:
+      - { name: python-fastapi-react-sqlite, note: "FastAPI + SQLite credit ledger" }
+      - { name: node-crdt-credit, note: "Node + mutual-credit CRDT" }
+      - { name: cotable-collateral, note: "CoTable tranche as credit collateral" }
+    experimental_stack: { name: fhe-netting, note: "FHE netting so bilateral positions stay sealed until net" }
+    surface: [credit line, counterparty limits, netting, conversion-on-exit, Mechanisms tab]
+  - book_id: COVALENCE_DATA_PROVENANCE_PRICE@v1
+    category: open-datasets
+    user_type: Dataset originator / lab
+    thesis: Publish with provenance; retroactive CCDP as downstream models succeed.
+    dir: applications/open-datasets/COVALENCE_DATA_PROVENANCE_PRICE@v1
+    mechanism_slugs: [research-object, hashed-data, verifiable-credential, impact-certificate, royalty]
+    compose_recipe: retroactive-dataset-royalty
+    sdg_nodes: [collaborative_ownership, ccdp_protocol, novella_media_bridge]
+    pathways:
+      - Data.Card.Publish@v1
+      - Data.Provenance.Anchor@v1
+      - Data.Downstream.Attest@v1
+      - Data.CCDP.Retroactive@v1
+      - Data.Royalty.Project@v1
+      - Data.License.Offer@v1
+      - Data.Consent.Aggregate@v1
+    compose_external: [Editorial.Dataset.ConsentAggregate@v1]
+    stacks:
+      - { name: python-object-store-aqua, note: "FastAPI + object store + AquaTree" }
+      - { name: ember-studio-cvm, note: "Ember Studio attested cards" }
+      - { name: huggingface-dvc-binding, note: "HuggingFace/DVC adapter as private binding" }
+    experimental_stack: { name: sealed-same-dataset-compare, note: "Ember sealed compare of two labs' same-dataset claims without sharing rows" }
+    surface: [dataset card, AquaTree lineage, downstream attestations, retroactive royalty, Mechanisms tab]
+  - book_id: COVALENCE_DATA_LICENSE_AUCTION@v1
+    category: open-datasets
+    user_type: Model trainer / buyer
+    thesis: FHE auction for training rights; provenance-gated eligibility; consent_scope fail-closed.
+    dir: applications/open-datasets/COVALENCE_DATA_LICENSE_AUCTION@v1
+    mechanism_slugs: [vickrey-auction, blind-auction, batch-auction, allow-block-list]
+    compose_recipe: consent-gated-training-lot
+    sdg_nodes: [fhe_valuation, prize_mechanisms, novella_media_bridge]
+    pathways:
+      - Data.Lot.List@v1
+      - Data.Eligibility.Prove@v1
+      - Data.Bid.Seal@v1
+      - Data.Auction.FHE@v1
+      - Data.License.Grant@v1
+      - Data.Use.Attest@v1
+    compose_external: [Ecosystem.Generation.ModelRoutingContract@v1]
+    stacks:
+      - { name: covalence-fheauction, note: "covalence-prizes / fheauction lineage" }
+      - { name: ember-auction-digest, note: "Ember ceremony around auction digest" }
+      - { name: python-commit-reveal, note: "FastAPI + commit-reveal (no FHE)" }
+    experimental_stack: { name: phala-zama-hybrid, note: "Phala CVM + Zama FHE hybrid" }
+    surface: [lot, sealed bid, eligibility proof, license grant, Mechanisms tab]
+  - book_id: COVALENCE_DATA_SUBJECT_ROYALTY@v1
+    category: open-datasets
+    user_type: Data-subject / cohort steward
+    thesis: Cohort royalties without revealing who contributed which records.
+    dir: applications/open-datasets/COVALENCE_DATA_SUBJECT_ROYALTY@v1
+    mechanism_slugs: [selective-disclosure, splitter, royalty, soulbound-token]
+    compose_recipe: cohort-k-anonymous-royalty
+    sdg_nodes: [fhe_valuation, collaborative_ownership, novella_media_bridge]
+    pathways:
+      - Data.Cohort.Join@v1
+      - Data.Subject.SealContribute@v1
+      - Data.FHE.Royalty@v1
+      - Data.Privacy.Floor@v1
+      - Data.Statement.Serve@v1
+      - Data.Exit.Forget@v1
+    compose_external: [Editorial.Dataset.ConsentAggregate@v1]
+    stacks:
+      - { name: ember-ptp-privacy-floor, note: "Ember + PTP privacy floor" }
+      - { name: fhevm-subject-balances, note: "fhEVM subject balances" }
+      - { name: python-k-anonymity, note: "FastAPI + k-anonymity fallback" }
+    experimental_stack: { name: threshold-fhe-legal-hold, note: "Threshold FHE + legal hold as non_delegable A0" }
+    surface: [cohort join, sealed contribution, royalty statement, Mechanisms tab]
+  - book_id: COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+    category: daos
+    user_type: Token holder / voter
+    thesis: Token vote and contributor CoTable with explicit intersection-risk dashboard.
+    dir: applications/daos/COVALENCE_DAO_GOVERNANCE_INTERSECT@v1
+    mechanism_slugs: [one-token-one-vote, conviction-voting, quadratic-voting, multi-chamber-governance, veto]
+    compose_recipe: token-plus-cotable-intersect
+    sdg_nodes: [collaborative_ownership, allocation_strategies, novella_media_bridge]
+    pathways:
+      - DAO.Proposal.Draft@v1
+      - DAO.Vote.Token@v1
+      - DAO.Vote.CoTable@v1
+      - DAO.Intersect.Risk@v1
+      - DAO.Tally.Compose@v1
+      - DAO.Execute.Queue@v1
+    compose_external: [Editorial.Commons.PromoteToCanon@v1]
+    stacks:
+      - { name: snapshot-governor-cotable, note: "Snapshot/Governor adapter + local CoTable" }
+      - { name: python-fastapi-react-sqlite, note: "FastAPI + SQLite governance" }
+      - { name: ember-attested-tally, note: "Ember attested tally report" }
+    experimental_stack: { name: fhe-votes-public-intersect, note: "FHE votes + public intersect risk (counts only)" }
+    surface: [proposal, dual tally, intersect heatmap, vote A0, Mechanisms tab]
+  - book_id: COVALENCE_DAO_CONTRIBUTION_ISSUE@v1
+    category: daos
+    user_type: Working-group contributor
+    thesis: Issuance via CCDP against role baselines; mint after sealed aggregation.
+    dir: applications/daos/COVALENCE_DAO_CONTRIBUTION_ISSUE@v1
+    mechanism_slugs: [work-token, peer-review, airdrop, points, staking-gauges]
+    compose_recipe: ccdp-epoch-issuance
+    sdg_nodes: [ccdp_protocol, prize_mechanisms, allocation_strategies]
+    pathways:
+      - DAO.Worklog.Submit@v1
+      - DAO.Role.Baseline@v1
+      - DAO.Issue.Preview@v1
+      - DAO.FHE.Aggregate@v1
+      - DAO.Token.Claim@v1
+    compose_external: [Covalence.Valuation.CCDP@v1]
+    stacks:
+      - { name: python-coordinape-ux, note: "FastAPI + Coordinape-like UX" }
+      - { name: fhevm-strategy-registry, note: "fhEVM mint via StrategyRegistry" }
+      - { name: ember-studio-cvm, note: "Ember Studio for attested worklogs" }
+    experimental_stack: { name: artlery-epoch-palette, note: "Artlery dynamic mechanism palette selecting issuance strategy per epoch" }
+    surface: [worklog, baseline, KL surprise, issuance preview, claim, Mechanisms tab]
+  - book_id: COVALENCE_DAO_TREASURY_ISSUANCE@v1
+    category: daos
+    user_type: Treasury / issuance steward
+    thesis: Issuance schedule, vesting, capture-risk across intersecting modules, guardian pause.
+    dir: applications/daos/COVALENCE_DAO_TREASURY_ISSUANCE@v1
+    mechanism_slugs: [vesting, token-lockup, timelock, rage-quit, optimistic-governance]
+    compose_recipe: treasury-issuance-pause
+    sdg_nodes: [collaborative_ownership, prize_mechanisms, allocation_strategies]
+    pathways:
+      - DAO.Policy.Issuance@v1
+      - DAO.Vest.Schedule@v1
+      - DAO.Module.Risk@v1
+      - DAO.Treasury.Disburse@v1
+      - DAO.Pause.Guardian@v1
+      - DAO.Report.Transparency@v1
+    stacks:
+      - { name: safe-cotable, note: "Safe + CoTable" }
+      - { name: governor-prize-manager, note: "Governor + PrizeManager" }
+      - { name: python-policy-engine, note: "FastAPI policy engine" }
+    experimental_stack: { name: ember-pause-review-enclave, note: "Ember empty-egress pause review enclave before guardian signature" }
+    surface: [policy, vest, module risk, pause A0, Mechanisms tab]

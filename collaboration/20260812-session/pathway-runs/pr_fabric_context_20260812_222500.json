@@ -1,0 +1,23 @@
+{
+  "schema": "pathway-run/1.0",
+  "pathway_run_id": "pr_fabric_context_20260812_222500",
+  "pathway_id": "Covalence.Portal.FabricContext@v1",
+  "status": "completed",
+  "parent_run": "pr_session_20260812_210400",
+  "started_at": "2026-08-13T04:25:00Z",
+  "completed_at": "2026-08-13T04:31:00Z",
+  "inputs": {
+    "asks": [
+      "why this is here",
+      "collaboration and curated community as part of an incident response fabric",
+      "contextualize for CAIM and GSAI"
+    ]
+  },
+  "outputs": {
+    "default_subtab": "why",
+    "context_keys": ["why_here", "community", "caim", "gsai"],
+    "artifacts": [
+      "collaboration/20260812-120000/assets/covalence-ecosystem-portal/incident-fabric.json"
+    ]
+  }
+}

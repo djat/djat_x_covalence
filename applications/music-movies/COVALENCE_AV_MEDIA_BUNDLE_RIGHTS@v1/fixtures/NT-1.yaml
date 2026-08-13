@@ -1,0 +1,6 @@
+fixture_id: NT-1
+book_id: COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1
+asserts: Login / session
+expect: pass
+inherits: applications/_shared/fixtures/NT-1.yaml
+pathway: Covalence.Identity.Login@v1

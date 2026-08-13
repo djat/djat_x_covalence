@@ -1,0 +1,2120 @@
+{
+  "blocks": [
+    {
+      "block_id": "e64f3af8-f08f-4ac9-b650-a2c65a91a811",
+      "text": "Covalence Prizes blog post (DRAFT)",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "839fd057-5971-478e-9909-88f360020dc9",
+      "text": "Covalence Soroban Grant",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "78c4ed85-afab-4813-aa88-19e04610a5e3",
+      "text": "open mutual credit system",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e64f3af8-f08f-4ac9-b650-a2c65a91a811",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e64f3af8-f08f-4ac9-b650-a2c65a91a811",
+      "text": "Covalence Prizes blog post (DRAFT)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "2662413a-42ce-4525-a724-5f41c8a91f61",
+      "text": "Comprehensive Overview of Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 79
+      }
+    },
+    {
+      "block_id": "f9f191ab-e940-404f-b991-a47a70ea855e",
+      "text": "1. Introduction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 299,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "5e48dc3e-a4a0-4fd0-970f-c7b197cdefd8",
+      "text": "Covalence Prizes is an innovative module within the broader Covalence DAO framework, designed to revolutionize the way decentralized organizations manage prize allocations, incentive structures, and resource distribution. At its core, Covalence Prizes leverages fully homomorphic encryption (FHE) and blockchain technology to create a secure, transparent, and efficient system for prize-based incentives.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 366.1953125,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "841b23f1-fc47-4204-9d24-f907076cbe37",
+      "text": "2. Purpose and Vision",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 502.1953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "d2b428ab-453e-4092-80a5-05313e6f1a4a",
+      "text": "The primary goal of Covalence Prizes is to address key challenges in existing prize and incentive systems, particularly in decentralized contexts. These challenges include:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 569.390625,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "9badb688-bbef-4baa-9e43-6e7676fd6dc9",
+      "text": "Maintaining privacy of evaluations and submissions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 633.390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "9badb688-bbef-4baa-9e43-6e7676fd6dc9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 667.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "65f61756-ca42-4883-a122-eaf37730e93e",
+      "text": "Ensuring fairness and reducing bias in judging processes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 668.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "65f61756-ca42-4883-a122-eaf37730e93e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 697.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7f4c5fc5-a74a-4620-b989-077c723e316e",
+      "text": "Preventing strategic manipulation of the system",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 698.390625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7f4c5fc5-a74a-4620-b989-077c723e316e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 727.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c246c9d9-011f-4ffd-81fc-7dffd4bcdc41",
+      "text": "Enabling complex allocation strategies while preserving transparency",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 728.390625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "c246c9d9-011f-4ffd-81fc-7dffd4bcdc41",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 757.390625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7993b3ce-e862-45c3-a3cf-2e2a069b0337",
+      "text": "By addressing these issues, Covalence Prizes aims to create more effective, trustworthy, and versatile incentive mechanisms for DAOs, research institutions, and other decentralized organizations.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 763.390625,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "301685f2-99d6-4460-b89b-66d63423c248",
+      "text": "3. Key Features",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 851.390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "f6b2ed8a-3573-4b5c-badc-e7ae1d2c0c9d",
+      "text": "3.1 Fully Homomorphic Encryption (FHE)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 918.5859375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "09c4f5c5-1017-40e8-b94a-6d6e59b5b676",
+      "text": "Covalence Prizes utilizes FHE to enable computations on encrypted data. This allows for:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 976.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fb39b3ed-777a-4414-a28a-3a5c5063db9c",
+      "text": "Private evaluations: Judges can score submissions without revealing their individual assessments",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1016.5859375,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "fb39b3ed-777a-4414-a28a-3a5c5063db9c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1074.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "5752320a-f615-48e3-9c34-e541899e2da2",
+      "text": "Secure aggregation: Total scores can be computed without exposing individual scores",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1075.5859375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5752320a-f615-48e3-9c34-e541899e2da2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1104.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "20fbfcd1-f778-4b3d-91d3-a1fc111b0373",
+      "text": "Tamper-proof results: Encrypted computations ensure that results cannot be manipulated once submitted",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1105.5859375,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "20fbfcd1-f778-4b3d-91d3-a1fc111b0373",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1158.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7ccde6d3-09e3-4f29-a17a-e311bc48a525",
+      "text": "3.2 Smart Contract-Based Architecture",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1164.5859375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "255927d5-6eeb-4f82-80f7-2318f35e4187",
+      "text": "The system is built on a modular smart contract architecture, consisting of:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1222.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "9e7dadfa-a57c-439d-b39e-2aa129535c15",
+      "text": "PrizeManager: Oversees the creation and management of individual prize instances",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1262.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "9e7dadfa-a57c-439d-b39e-2aa129535c15",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1296.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c3315d6d-2e5b-4d68-95e0-56d2d4bcc1d7",
+      "text": "PrizeContract: Implements the core logic for prize lifecycles",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1297.5859375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c3315d6d-2e5b-4d68-95e0-56d2d4bcc1d7",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1326.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2248b219-538a-453f-b241-a0017e204034",
+      "text": "StrategyRegistry: Manages various allocation strategies, allowing for system flexibility",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1327.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "2248b219-538a-453f-b241-a0017e204034",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1356.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "84762d84-7bc9-42a2-a798-7db7832525f9",
+      "text": "3.3 Flexible Allocation Strategies",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1362.5859375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "2b94505b-4a85-47e0-b54d-d174e060ec39",
+      "text": "Covalence Prizes supports a range of allocation strategies, including:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1420.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "861a4332-8358-4c1b-ba63-1c359d9b76d9",
+      "text": "Linear aggregation (e.g., weighted sums, averages)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1460.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "861a4332-8358-4c1b-ba63-1c359d9b76d9",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1494.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "d43d26f9-d0b7-4dbd-99b2-9fbef7339955",
+      "text": "Threshold-based allocations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1495.5859375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d43d26f9-d0b7-4dbd-99b2-9fbef7339955",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1524.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f858ff62-a46c-4806-9ecc-6985dffb8545",
+      "text": "Approximate ranking methods",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1525.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "f858ff62-a46c-4806-9ecc-6985dffb8545",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1554.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1c2ea4d0-8639-42a7-ad14-06c9b2acc1c6",
+      "text": "These strategies are implemented as FHE-compatible algorithms, ensuring privacy and security throughout the allocation process.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1560.5859375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "ee5a9b5a-802a-4d2a-8e78-d8b0cc308f92",
+      "text": "3.4 Decentralized Governance Integration",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1624.5859375,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "4b5246cf-cf6a-4a1b-9e37-a5efaf0bc0c6",
+      "text": "The system is designed to integrate seamlessly with DAO governance structures, enabling:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1682.5859375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "cf1e007b-891e-47ea-a1fa-e4289336eb6c",
+      "text": "Community-driven proposal evaluation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1722.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "cf1e007b-891e-47ea-a1fa-e4289336eb6c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1756.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "914aeefc-a539-4ddb-8b21-eceee4594d46",
+      "text": "Decentralized resource allocation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1757.5859375,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "914aeefc-a539-4ddb-8b21-eceee4594d46",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1786.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e7b643f4-e599-425f-9a6b-1f1966d615a2",
+      "text": "Transparent yet private decision-making processes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1787.5859375,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "e7b643f4-e599-425f-9a6b-1f1966d615a2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 1816.5859375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "0d8ed3c4-0c60-4430-81c6-1cd66b8b13d7",
+      "text": "4. Theoretical Foundations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1822.5859375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "0853a8ad-c1fd-4bfe-b336-f529024dc09d",
+      "text": "Covalence Prizes is grounded in several key theoretical frameworks:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1889.78125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "87a444b6-7aad-4413-a13f-eca83089c6f6",
+      "text": "4.1 Mechanism Design",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1929.78125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "66e54acb-78ef-4c48-8d4b-fa573df98f3d",
+      "text": "The system applies principles of mechanism design to create incentive-compatible structures. This ensures that participants' best strategies align with the desired outcomes of the prize system.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1987.78125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "58e93b0a-768b-4cfc-bf09-33af36d5aa9f",
+      "text": "4.2 Game Theory",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2075.78125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "dadbcf7a-651c-4ac6-80d9-51a032bf61ee",
+      "text": "Concepts from game theory, particularly Bayesian Nash Equilibrium, inform the design of strategic interactions within the system. This helps in creating stable and predictable participant behavior.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2133.78125,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "70a7492c-ce95-4ede-87c4-b8ac016c60b1",
+      "text": "4.3 Auction Theory",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2221.78125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "0c039f87-5ed6-4bd4-a82a-52a93a70a24d",
+      "text": "The prize allocation process is modeled on all-pay auction theory, where participants invest non-refundable effort or resources to compete for prizes.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2279.78125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "cfc88afb-f0e9-4690-a566-df9ac6500d70",
+      "text": "4.4 Cryptographic Theory",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2343.78125,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "4c7b93d4-3f38-4f02-819e-85b56a3e48f7",
+      "text": "The implementation of FHE is based on advanced cryptographic theories, enabling secure computations on encrypted data.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2401.78125,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "2c4beacd-f4fe-4a62-adb1-02bffc0b3100",
+      "text": "5. System Architecture",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2465.78125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "4f3bb44f-ef6b-4667-ae76-d920f5f8da17",
+      "text": "5.1 Smart Contract Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2532.9765625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "6baafa97-3109-4fb2-afdf-52c079aa353b",
+      "text": "PrizeManager Contract: Manages the lifecycle of prize instances",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2590.9765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "6baafa97-3109-4fb2-afdf-52c079aa353b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2624.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b4605f56-1f6f-40c9-969d-20761c55cc9f",
+      "text": "PrizeContract: Handles submissions, evaluations, and reward distributions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2625.9765625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "b4605f56-1f6f-40c9-969d-20761c55cc9f",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2654.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4f10a815-7070-419f-9fcb-540db796ae0a",
+      "text": "StrategyRegistry: Stores and manages various allocation strategies",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2655.9765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "4f10a815-7070-419f-9fcb-540db796ae0a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2684.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "c9091871-09ef-4269-af30-48058e95c702",
+      "text": "5.2 FHE Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2690.9765625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "ff77da71-1681-4676-91bb-784d28273b56",
+      "text": "Implements homomorphic operations for secure computations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2748.9765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "ff77da71-1681-4676-91bb-784d28273b56",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2782.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9438c4e7-c58c-4473-8ebd-76fa7a2c33cd",
+      "text": "Interfaces with smart contracts to process encrypted data",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2783.9765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "9438c4e7-c58c-4473-8ebd-76fa7a2c33cd",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2812.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7e7f9a1e-3c66-45ec-bc56-8b4dbe9590d8",
+      "text": "5.3 User Interface Layer",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2818.9765625,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "75c53297-7f9a-416e-93db-fb3414e86533",
+      "text": "Provides interfaces for prize creation, submission, evaluation, and result viewing",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2876.9765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "75c53297-7f9a-416e-93db-fb3414e86533",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2910.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "23272f48-5950-41a7-b366-217bb2b02ea2",
+      "text": "Integrates with web3 wallets for secure interactions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2911.9765625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "23272f48-5950-41a7-b366-217bb2b02ea2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 2940.9765625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e311e17c-fde4-4f88-93f5-f91eded4c92f",
+      "text": "6. Use Cases and Applications",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 2946.9765625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "395d39a3-9566-4509-80c1-b6535fb7b9b4",
+      "text": "Covalence Prizes can be applied in various scenarios, including:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3014.171875,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "268a96cb-df5a-4475-aa65-26b49814286a",
+      "text": "Research Grant Allocations: Institutions can run secure, bias-free grant distribution processes",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3054.171875,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "268a96cb-df5a-4475-aa65-26b49814286a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3112.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9e0da54b-5b9f-4ac3-9912-0605003777ef",
+      "text": "Innovation Challenges: Companies can host contests where proprietary ideas remain protected",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3113.171875,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "9e0da54b-5b9f-4ac3-9912-0605003777ef",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3166.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "792a905d-669c-458f-bac9-857f70e6ba53",
+      "text": "DAO Governance: Decentralized organizations can implement transparent yet private voting and resource allocation mechanisms",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3167.171875,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "792a905d-669c-458f-bac9-857f70e6ba53",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3220.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "64bc3d2f-3bd0-4991-8604-477cbc21a303",
+      "text": "Community-Driven Development: Open-source projects can create incentive structures for contributors",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3221.171875,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "64bc3d2f-3bd0-4991-8604-477cbc21a303",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3274.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "ddf41a08-e28d-4629-b5ca-ff949e29c50c",
+      "text": "Educational Competitions: Academic institutions can run fair and secure scholarly competitions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3275.171875,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "ddf41a08-e28d-4629-b5ca-ff949e29c50c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3328.171875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "73dc8c06-d1c9-422d-9b93-24bc26241b25",
+      "text": "7. Advantages and Limitations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3334.171875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "03da6b92-206f-4e03-90c8-26edb0dc0817",
+      "text": "Advantages:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3401.3671875,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "36a7d5ca-ad29-4e03-8a9f-2929ad5fba64",
+      "text": "Enhanced privacy and security in prize allocations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3459.3671875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "36a7d5ca-ad29-4e03-8a9f-2929ad5fba64",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3493.3671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f47dc0f8-d555-4d3d-b864-d91452e4bbe0",
+      "text": "Reduced potential for collusion or manipulation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3494.3671875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "f47dc0f8-d555-4d3d-b864-d91452e4bbe0",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3523.3671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "7ea6b058-499d-49fe-bc93-7bc5530ed13b",
+      "text": "Flexible and adaptable to various prize structures",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3524.3671875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "7ea6b058-499d-49fe-bc93-7bc5530ed13b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3553.3671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8b3620bd-634f-4ee4-afd4-7972dbbeb4b2",
+      "text": "Seamless integration with DAO governance models",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3554.3671875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "8b3620bd-634f-4ee4-afd4-7972dbbeb4b2",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3583.3671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "357c2d27-3322-4ef2-b23d-a52240efc2f5",
+      "text": "Limitations:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3589.3671875,
+        "width": 720,
+        "height": 58
+      }
+    },
+    {
+      "block_id": "6025aba4-8f59-4d16-a50f-496cc337f48c",
+      "text": "Computational overhead of FHE operations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3647.3671875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "6025aba4-8f59-4d16-a50f-496cc337f48c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3681.3671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "4683a64c-0aee-43b7-9b3f-f2163b104fcb",
+      "text": "Complexity in designing and implementing FHE-compatible allocation strategies",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3682.3671875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "4683a64c-0aee-43b7-9b3f-f2163b104fcb",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3711.3671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1ba556c4-8854-4950-bdf6-51c9abedec33",
+      "text": "Limited to operations supported by current FHE frameworks",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3712.3671875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "1ba556c4-8854-4950-bdf6-51c9abedec33",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3741.3671875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a9ee4452-7018-4441-b7ab-9cca57407c32",
+      "text": "8. Future Directions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3747.3671875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "139b8da8-fec5-4679-8a5c-794a7e724cbc",
+      "text": "The development of Covalence Prizes is ongoing, with several areas for future expansion:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3814.5625,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "c48ed699-83ba-47c4-b8e5-1577c02608ef",
+      "text": "Integration of more advanced FHE techniques to support complex computations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3854.5625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "c48ed699-83ba-47c4-b8e5-1577c02608ef",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3888.5625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "6d663523-1728-434f-bce2-79d01cdaa16d",
+      "text": "Development of a wider range of allocation strategies",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3889.5625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6d663523-1728-434f-bce2-79d01cdaa16d",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3918.5625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "e6e9de86-3dd5-4a14-bd18-028e4659bee5",
+      "text": "Implementation of dynamic mechanism designs for multi-stage competitions",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3919.5625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e6e9de86-3dd5-4a14-bd18-028e4659bee5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3948.5625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "a12e8aea-b302-4cd1-860f-5106b6186f29",
+      "text": "Empirical studies on the impact of FHE-based mechanisms on participant behavior",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3949.5625,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "a12e8aea-b302-4cd1-860f-5106b6186f29",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 3978.5625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "2cc44e61-a015-405a-b1d9-638b8e6da358",
+      "text": "Exploration of interoperability with other blockchain-based systems and DAOs",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 3979.5625,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "2cc44e61-a015-405a-b1d9-638b8e6da358",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 4008.5625,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "117feb7b-4aff-46a9-8c1d-ae34768ef42f",
+      "text": "9. Conclusion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4014.5625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "9cde5add-ba38-43ae-b71c-d41dd2362d4e",
+      "text": "Covalence Prizes represents a significant advancement in the field of decentralized incentive mechanisms. By combining cutting-edge cryptography with established economic theories, it offers a novel solution to longstanding challenges in prize systems and DAO governance. As the system evolves and finds real-world applications, it has the potential to reshape how decentralized organizations approach resource allocation, innovation incentives, and collaborative decision-making.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4081.7578125,
+        "width": 720,
+        "height": 160
+      }
+    },
+    {
+      "block_id": "87af0d6c-e99a-4a75-ab8b-a0bf603e8fa5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4241.7578125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f271db9c-0b88-44ac-bc17-38fab270506b",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4281.7578125,
+        "width": 720,
+        "height": 13
+      }
+    },
+    {
+      "block_id": "61e273d1-4ea6-4884-b7e3-df972f9122d4",
+      "text": "Covalence Prizes: Advancing DAO Frameworks through Homomorphic Encryption-Based Incentive Mechanisms",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4294.7578125,
+        "width": 720,
+        "height": 157
+      }
+    },
+    {
+      "block_id": "f06c5a29-8c1e-481d-8c49-adace993049d",
+      "text": "Introduction",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4451.7578125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "9f48cea1-f598-4212-9530-78b541543fda",
+      "text": "Covalence announces the technical demonstration of Covalence Prizes, a module within our DAO framework for developing novel economic and governance institutions. This system aims to address challenges in decentralized incentive mechanisms through the use of fully homomorphic encryption (FHE).",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4518.953125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "71fa6f68-3792-4f30-89e9-3faaf680b50c",
+      "text": "Covalence Prizes represents a significant advancement in decentralized incentive mechanisms. Traditional prize systems face challenges in maintaining privacy, ensuring fairness, and preventing strategic manipulation. By leveraging FHE, Covalence Prizes allows for computations on encrypted data, theoretically enabling privacy-preserving evaluations and tamper-resistant aggregations. This addresses key limitations identified in existing literature on prize mechanisms (Murray et al., 2012).",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4630.953125,
+        "width": 720,
+        "height": 160
+      }
+    },
+    {
+      "block_id": "5de7ed3b-0591-419b-957c-b1807ab5449e",
+      "text": "Theoretical Foundations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4790.953125,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "9150b61d-307a-4d1e-9cef-6dbad6c20561",
+      "text": "Covalence Prizes is grounded in mechanism design, game theory, and auction theory.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4858.1484375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "08b3868e-360b-4283-9c0b-4006036420c3",
+      "text": "The system facilitates Bayesian Nash Equilibria (BNE) where participants' strategies maximize expected utility. In a Bayesian game model of our system, each participant i has a type t_i ∈ T_i, an action space A_i, and a utility function u_i. By designing the mechanism M such that truthful reporting is a dominant strategy, we ensure that the strategy profile s* = (s_1*, ..., s_n*) constitutes a BNE. This follows from the definition of BNE (Fudenberg & Tirole, 1991) and the application of the revelation principle.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 4898.1484375,
+        "width": 720,
+        "height": 160
+      }
+    },
+    {
+      "block_id": "e9b53426-75d0-42d6-9722-fae4ccb425ff",
+      "text": "The system implements direct mechanisms, simplifying design while ensuring truthful reporting. By the revelation principle (Myerson, 1981), for any Bayesian Nash Equilibrium of an indirect mechanism, there exists a direct mechanism with an equivalent equilibrium where agents truthfully report their types. Our implementation of direct mechanisms leverages this principle, reducing strategic complexity while maintaining incentive compatibility.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5058.1484375,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "7ad140de-4677-4fa6-bdb4-bfed9aa52f2c",
+      "text": "The prize structure can be modeled as an all-pay auction. In our system, participants invest non-refundable effort (analogous to bids in an all-pay auction) before knowing the outcome. This aligns with the formal definition of all-pay auctions (Krishna, 2009), where the utility function for participant i is:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5194.1484375,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "4e209d9f-ec57-4b48-8e14-4d4906092179",
+      "text": "u_i(b_1, ..., b_n) = {\nv_i - b_i  if b_i > b_j for all j ≠ i\n-b_i       otherwise\n}",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5306.1484375,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "1a4198d3-86ac-4454-98b3-9a5e78546ddd",
+      "text": "Where b_i is the effort invested and v_i is the prize valuation. This model captures the key dynamics of effort allocation in prize competitions.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5418.1484375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "b1e60c0b-0759-4313-b525-ccb4f0efab87",
+      "text": "Technological Innovation",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5482.1484375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "36f0547b-3b24-4968-abd4-ffd7843a335e",
+      "text": "FHE implementation allows for privacy-preserving computations, verifiable results, and collusion resistance. FHE, as defined by Gentry (2009), allows arbitrary computations on encrypted data. In our system:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5549.34375,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "0f508807-414f-4763-8e9d-4aca8cd62664",
+      "text": "Privacy: Evaluations are performed on encrypted scores, mathematically preventing the disclosure of individual assessments.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5637.34375,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "0f508807-414f-4763-8e9d-4aca8cd62664",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5695.34375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "97b2e104-f29e-4ba9-be1e-c2d62abd6562",
+      "text": "Verifiability: FHE operations produce ciphertexts that can be decrypted to verify results without revealing inputs.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5696.34375,
+        "width": 720,
+        "height": 54
+      }
+    },
+    {
+      "block_id": "97b2e104-f29e-4ba9-be1e-c2d62abd6562",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5749.34375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "06681f65-339f-4ad5-ad00-c313c41aa0ed",
+      "text": "Collusion Resistance: Encrypted inputs and intermediate states make it computationally infeasible for evaluators to coordinate manipulations based on others' assessments.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5750.34375,
+        "width": 720,
+        "height": 59
+      }
+    },
+    {
+      "block_id": "06681f65-339f-4ad5-ad00-c313c41aa0ed",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 5803.34375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "9a26e8b9-d1ab-483d-a99e-063a293f0a22",
+      "text": "These properties follow directly from the mathematical definitions of FHE schemes, though practical limitations in computation efficiency must be considered.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5809.34375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "a011e74a-899d-43d4-ab0d-5aca874093e0",
+      "text": "System Architecture",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5873.34375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "5a50c5fc-2ec0-4237-840d-584c6cd4b4a7",
+      "text": "The Covalence Prizes module consists of several key components, each designed to address specific aspects of the prize allocation problem.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 5940.5390625,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "dfae845c-b86a-4533-8ada-bcbde78ab2bd",
+      "text": "The modular design with PrizeManager, PrizeContract, and StrategyRegistry allows for flexible and extensible prize systems. This architecture follows the principle of separation of concerns (Dijkstra, 1974). The PrizeManager handles the creation and oversight of prize instances, the PrizeContract implements core logic for the prize lifecycle, and the StrategyRegistry allows for modular expansion of allocation strategies. This design facilitates easier updates, better testability, and the ability to adapt to various prize scenarios, as demonstrated in similar modular smart contract systems (Ethereum, 2020).",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6004.5390625,
+        "width": 720,
+        "height": 184
+      }
+    },
+    {
+      "block_id": "b070c7ac-8a15-4292-a948-873f9b8c82c0",
+      "text": "Mechanism Design Considerations",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6188.5390625,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "bae506c1-be0e-49dc-a79c-1c1c7b277fac",
+      "text": "Our design addresses key considerations in optimal mechanism design including incentive compatibility, individual rationality, efficiency, and fairness.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6255.734375,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "57dd3e18-a3e1-48ca-a31c-1263ba83c258",
+      "text": "Argument:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6319.734375,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f2b96bde-3b3b-4484-937a-f2ade74cd297",
+      "text": "Incentive Compatibility: The use of FHE ensures that participants cannot gain advantage from observing others' inputs, aligning best strategies with truthful reporting (following the logic of the Vickrey-Clarke-Groves mechanism).",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6359.734375,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "f2b96bde-3b3b-4484-937a-f2ade74cd297",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6441.734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "eafd6dab-98aa-415e-812d-916dd66daaf3",
+      "text": "Individual Rationality: By design, the expected utility of participation is non-negative, as participants can always choose to not exert effort (bid 0 in the all-pay auction model) for a utility of 0.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6442.734375,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "eafd6dab-98aa-415e-812d-916dd66daaf3",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6519.734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "07d3a3bb-8b3b-4d30-8776-f5d6d755e613",
+      "text": "Efficiency: FHE operations, while computationally intensive, allow for parallel evaluation of submissions without compromising privacy, potentially increasing overall system efficiency compared to sequential private evaluations.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6520.734375,
+        "width": 720,
+        "height": 78
+      }
+    },
+    {
+      "block_id": "07d3a3bb-8b3b-4d30-8776-f5d6d755e613",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6597.734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "b3a544f6-9fba-4161-8692-1e49b864a35c",
+      "text": "Fairness: Encrypted evaluations mathematically prevent evaluators from discriminating based on participant identity, addressing a key concern in prize fairness (Jeppesen & Lakhani, 2010).",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6598.734375,
+        "width": 720,
+        "height": 83
+      }
+    },
+    {
+      "block_id": "b3a544f6-9fba-4161-8692-1e49b864a35c",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6675.734375,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8c53e66e-c9f7-4805-b9c5-dede670444ce",
+      "text": "Implications for DAO Governance",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6681.734375,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "a544453d-f4a8-4d4c-b689-2efc02acf4bb",
+      "text": "Covalence Prizes enables more sophisticated DAO governance mechanisms. Traditional DAO governance faces challenges in privacy, strategic voting, and efficient resource allocation (Buterin et al., 2019). Covalence Prizes addresses these by:",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6748.9296875,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "0148e774-7e98-404a-ab0e-1e101c63f8f5",
+      "text": "Enabling private yet verifiable voting on proposals.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6836.9296875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "0148e774-7e98-404a-ab0e-1e101c63f8f5",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6870.9296875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "1e0e0acd-f934-4283-b05b-f174f2f4642a",
+      "text": "Reducing strategic voting through encrypted intermediate results.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6871.9296875,
+        "width": 720,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1e0e0acd-f934-4283-b05b-f174f2f4642a",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6900.9296875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "8945836a-6892-482f-9102-fa6f35106043",
+      "text": "Providing a framework for merit-based resource allocation in decentralized settings.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6901.9296875,
+        "width": 720,
+        "height": 35
+      }
+    },
+    {
+      "block_id": "8945836a-6892-482f-9102-fa6f35106043",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 6930.9296875,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "14cee52e-4d11-474d-994c-0b6b2ba8a2fd",
+      "text": "These capabilities extend the potential complexity and effectiveness of DAO decision-making processes, though empirical validation in real-world DAO contexts is needed.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 6936.9296875,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "6587d997-b91f-457d-a2dd-90ae2665b9d8",
+      "text": "Conclusion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7000.9296875,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "1e9a569e-7f08-45fc-b973-b387729e5398",
+      "text": "Covalence Prizes represents a novel approach to decentralized incentive mechanisms, combining advanced cryptography with established economic theory. While theoretical arguments support its potential advantages, rigorous empirical testing and real-world implementation are necessary to fully validate its effectiveness and identify potential limitations.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7068.125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "9f6ccbe7-16f6-471b-88b8-00982c5d080e",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 7180.125,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Covalence-Prizes-blog-post-DRAFT-e64f3af8f08f4ac9b650a2c65a91a811?pvs=28",
+    "/p/covalenceteam/Covalence-Soroban-Grant-839fd0575971478e990988f360020dc9?pvs=28",
+    "/p/covalenceteam/open-mutual-credit-system-78c4ed85afab4813aa8819e04610a5e3?pvs=28",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=28",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=18"
+  ]
+}

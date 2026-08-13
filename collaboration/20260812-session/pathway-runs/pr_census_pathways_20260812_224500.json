@@ -1,0 +1,21 @@
+{
+  "schema": "pathway-run/1.0",
+  "pathway_run_id": "pr_census_pathways_20260812_224500",
+  "pathway_id": "Covalence.Catalog.CensusPathways@v1",
+  "status": "completed",
+  "parent_run": "pr_session_20260812_210400",
+  "started_at": "2026-08-13T04:45:00Z",
+  "completed_at": "2026-08-13T04:50:00Z",
+  "inputs": {
+    "roots": [
+      "applications",
+      "collaboration/20260812-ccdp/ccdp-pathways",
+      "collaboration/20260812-120000/covalence-pathways",
+      "collaboration/20260812-session/session-pathways"
+    ]
+  },
+  "outputs": {
+    "census": "collaboration/20260812-session/pathways-census.yaml",
+    "template_count": 151
+  }
+}

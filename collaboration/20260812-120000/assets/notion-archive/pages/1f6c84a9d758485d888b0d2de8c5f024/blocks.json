@@ -1,0 +1,536 @@
+{
+  "blocks": [
+    {
+      "block_id": "222325b2-0d0a-48bc-aac3-33d3679b3d9a",
+      "text": "💾\nCovalence OpenDataHack",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 129,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "2ec10423-8d0d-434e-b653-398074211280",
+      "text": "Work journal",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 160,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "8708f39c-000a-44f8-9ad5-8cc59c3e9fa0",
+      "text": "demo sep 2023",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 191,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "e93a49c2-331a-4025-a83f-b152095e20bd",
+      "text": "ndao",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 222,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "435788b6-74c6-4041-bf8e-3ce42b5fb6ce",
+      "text": "Measuring decentralization in DAOs: Lessons from nation-states",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 253,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "16260dc0-98c1-8098-a400-d382a9ac6947",
+      "text": "covalence.info",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 392,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "15b60dc0-98c1-8096-bd83-c20c072dd579",
+      "text": "@December 13, 2024",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 423,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "13460dc0-98c1-80ac-9e61-e61a5d3b28fc",
+      "text": "Covalence Lens",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 454,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11560dc0-98c1-80af-9630-ed853b7f5d56",
+      "text": "Covalence Prizes",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 485,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "11b60dc0-98c1-80ac-b8f9-f9931a0a9ab9",
+      "text": "Covalence Claims prototype",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 516,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "17560dc0-98c1-808f-955e-fcc5b54184e2",
+      "text": "MediaStakehodlr - Arbitrum Stylus Sprint Application",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 547,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "37ebab86-9733-46f5-b829-1713ff56be47",
+      "text": "⚙️\nProjects",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 578,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "d933d118-e204-4746-8eb2-acd9b78791a9",
+      "text": "🤝\nCRM",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 609,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "c68dadea-8f7b-4bdc-9baa-63e67c4778f8",
+      "text": "🏦\nOrg admin",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 640,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "5ad57a7b-ec99-4487-ace4-961379e4acd1",
+      "text": "📖\nNotes, Wiki",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 671,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "34268773-c111-4e3c-8579-91515c8224cb",
+      "text": "📝\nBlog",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 702,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "465cd2aa-eb18-4619-88ff-acb5ecd5cf2d",
+      "text": "🗓️\nMeetings",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 733,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "84fa71df-7fae-4ecc-8907-624aef88977d",
+      "text": "🌐\nPublic",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 764,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "3fad8fc3-2f26-4d90-8887-69670433b407",
+      "text": "⏳\nStandby",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 795,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "6013220d-fd93-4eb5-af6d-fdbb33ce662e",
+      "text": "🗄️\nArchive",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 826,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "fe3ab68d-f340-4254-a788-2ecd16b0b335",
+      "text": "New page",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 904,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1f6c84a9-d758-485d-888b-0d2de8c5f024",
+      "text": "Trash",
+      "tag": "div",
+      "geometry": {
+        "x": 8,
+        "y": 1284,
+        "width": 254,
+        "height": 30
+      }
+    },
+    {
+      "block_id": "1f6c84a9-d758-485d-888b-0d2de8c5f024",
+      "text": "with 100 Builders",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 156,
+        "width": 720,
+        "height": 48
+      }
+    },
+    {
+      "block_id": "6f3ff593-40f8-4605-b9fc-a183c743d4f5",
+      "text": "a very specific group of people you think would absolutely love to use your project right now",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 220,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "730d781a-d3af-4abd-b369-582365d33360",
+      "text": "Community leaders open to explore new institutions of scalable collaboration valuation models, for their community to share the value that they create. Their community is making legible contributions.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 260,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "5dee5333-f4a6-4925-9a4c-912b3f2216b5",
+      "text": "TBD",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 348,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "356dca84-83e5-4639-9a25-eb45defa7358",
+      "text": "finding them",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 388,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f13c9ffa-7b9c-4ff4-8b5e-390ddfb914a3",
+      "text": "15 minutes are often enough and don't focus on your project, focus on them. Understand their needs, struggles, workflows, and anything that might help you build something that will solve a real need for them.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 428,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "a7a7dfd4-5e30-40ce-a1c2-c3b70708f202",
+      "text": "reaching out",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 516,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f46c0364-7d54-4df2-b3ce-1e68b73b5631",
+      "text": "reach out to >5",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 556,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "f46c0364-7d54-4df2-b3ce-1e68b73b5631",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 407,
+        "y": 590,
+        "width": 682,
+        "height": 0
+      }
+    },
+    {
+      "block_id": "f08d9736-65ab-4c36-a011-68de90fb8e8d",
+      "text": "Subject: Covalence for Collaborative Value Allocation in Your Community?",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 596,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fae428e6-8fea-48f0-895e-41ac537e3a86",
+      "text": "Dear [Recipient's Name],",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 636,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "1dd702f7-ee73-471a-83d6-f10adf722fc7",
+      "text": "I'm Orpheus, lead dev of Covalence. We're starting to build a platform to improve collaborative value allocation and definition. It will allow communities and organisations to determine and share more flexibly value. The app leverages homorphic encryption and blockchain tech to be flexibly private, interoperable, and trustworthy.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 676,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "494930c0-5f80-4b96-b6bb-4e0c6d7825c1",
+      "text": "Your expertise in [field/community] could be invaluable as we refine our system. Would you be open to a quick 15-minute call to explore how Covalence could benefit your community? I'm keen to ensure our tool aligns with real-world needs and challenges, and is directly useful.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 788,
+        "width": 720,
+        "height": 88
+      }
+    },
+    {
+      "block_id": "f9144f8f-1ba7-4933-814b-885253b357d7",
+      "text": "Feel free to reply to this email or schedule me directly using https://calendly.com/orpheuslummis/discussion.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 876,
+        "width": 720,
+        "height": 64
+      }
+    },
+    {
+      "block_id": "a6a648ad-2fa8-4ece-b606-244289560827",
+      "text": "Project on Github: https://github.com/orpheuslummis/covalence (For an early look)",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 940,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "191ef09e-ec23-4485-a5d3-d5575db9edb8",
+      "text": "Best,Orpheus Lummishttps://orpheuslummis.info",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 980,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "bbb4e9af-467b-4c47-ad1d-5d4ae7d58be2",
+      "text": "talk, writing down what I learn",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1020,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "45b2f6a7-c668-4f6b-a9a0-af350f6372b4",
+      "text": "learning, confirmation, confusion",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1060,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "78134d50-d3b6-4d96-b5c3-f4fe6b40aea8",
+      "text": "prototype announcement",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1100,
+        "width": 720,
+        "height": 67.1953125
+      }
+    },
+    {
+      "block_id": "83dbfe53-eae2-4927-bd15-9f421cdb502a",
+      "text": "“Covalence - Enabling collaborative determination and allocation of value”",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1167.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "3e4cc42b-50bb-4be4-8cdf-c59527a4903f",
+      "text": "Next week, we're rolling out the Covalence prototype, a platform engineered to redefine value allocation. Based on homomorphic encryption and blockchain, Covalence allows for scalable, secure, and customizable solutions for asset management, captables, and fund distributions. The web app interface makes it easy for communities, DAOs, and corporations to implement various models of economic cooperation.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1207.1953125,
+        "width": 720,
+        "height": 136
+      }
+    },
+    {
+      "block_id": "534b3bb4-60f7-49fb-8cce-33aca773e21d",
+      "text": "Reach out if you're ready to be part of this game-changing venture.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1343.1953125,
+        "width": 720,
+        "height": 40
+      }
+    },
+    {
+      "block_id": "fa579af4-e3f7-4527-a9d8-880b4485f942",
+      "text": "Additionally, we're still actively seeking technical contributors skilled in mechanism design, Solidity+fhEVM programming, and frontend development, as well as funders willing to empower this initiative. All contributions are quantified and rewarded using Covalence's own valuation metrics.",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1383.1953125,
+        "width": 720,
+        "height": 112
+      }
+    },
+    {
+      "block_id": "6f0837ee-c2fe-4095-8308-9c0bc2a5a5ed",
+      "text": "",
+      "tag": "div",
+      "geometry": {
+        "x": 375,
+        "y": 1495.1953125,
+        "width": 720,
+        "height": 40
+      }
+    }
+  ],
+  "link_hrefs": [
+    "#main",
+    "/p/covalenceteam/Covalence-OpenDataHack-222325b20d0a48bcaac333d3679b3d9a?pvs=28",
+    "/p/covalenceteam/Work-journal-2ec104238d0d434eb653398074211280?pvs=28",
+    "/p/covalenceteam/demo-sep-2023-8708f39c000a44f89ad58cc59c3e9fa0?pvs=28",
+    "/p/covalenceteam/ndao-e93a49c2331a4025a83fb152095e20bd?pvs=28",
+    "/p/covalenceteam/Measuring-decentralization-in-DAOs-Lessons-from-nation-states-435788b674c64041bf8e3ce42b5fb6ce?pvs=28",
+    "/p/covalenceteam/covalence-info-16260dc098c18098a400d382a9ac6947?pvs=13",
+    "/p/covalenceteam/15b60dc098c18096bd83c20c072dd579?pvs=13",
+    "/p/covalenceteam/Covalence-Lens-13460dc098c180ac9e61e61a5d3b28fc?pvs=13",
+    "/p/covalenceteam/Covalence-Prizes-11560dc098c180af9630ed853b7f5d56?pvs=13",
+    "/p/covalenceteam/Covalence-Claims-prototype-11b60dc098c180acb8f9f9931a0a9ab9?pvs=13",
+    "/p/covalenceteam/MediaStakehodlr-Arbitrum-Stylus-Sprint-Application-17560dc098c1808f955efcc5b54184e2?pvs=13",
+    "/p/covalenceteam/37ebab86973346f5b8291713ff56be47?v=b0700bcd8dac4569830e4888b80e04f4&pvs=13",
+    "/p/covalenceteam/CRM-d933d118e20447468eb2acd9b78791a9?pvs=13",
+    "/p/covalenceteam/Org-admin-c68dadea8f7b4bdc9baa63e67c4778f8?pvs=13",
+    "/p/covalenceteam/Notes-Wiki-5ad57a7bec994487ace4961379e4acd1?pvs=13",
+    "/p/covalenceteam/Blog-34268773c1114e3c857991515c8224cb?pvs=13",
+    "/p/covalenceteam/465cd2aaeb18461988ffacb5ecd5cf2d?v=c867a000fc0c4d42af67051213e44942&pvs=13",
+    "/p/covalenceteam/Public-84fa71df7fae4ecc8907624aef88977d?pvs=13",
+    "/p/covalenceteam/Standby-3fad8fc32f264d90888769670433b407?pvs=13",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=13",
+    "/p/covalenceteam/fe3ab68df3404254a7882ecd16b0b335?pvs=12",
+    "/p/37229dc6ae664fdebf1e956b806efd2c?v=97053ddc2059477e95b7a4b8d2fedbac&pvs=196",
+    "/p/covalenceteam/Archive-6013220dfd934eb5af6dfdbb33ce662e?pvs=18"
+  ]
+}
