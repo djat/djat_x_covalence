@@ -83,7 +83,10 @@ The catalog is 151 Pathway templates across the eighteen crystals, CCDP, and thi
 
 The 2026-08-12 portal session is itself a parent recipe, `Covalence.Session.DevelopPortal@v1`, with child Pathways and PathwayRuns under [`collaboration/20260812-session/`](collaboration/20260812-session/). AquaTrees (Aqua Protocol v3.2, local did:key, not TSA-witnessed, not on-chain) sit next to templates and runs as `*.aqua.json`. Index: [`collaboration/20260812-session/aqua-trees-index.yaml`](collaboration/20260812-session/aqua-trees-index.yaml). Signing key stays in `keys/` and is gitignored.
 
-Private GitHub snapshot: [CovalenceNetwork/covalence-collaboration](https://github.com/CovalenceNetwork/covalence-collaboration).
+**Authoritative Git (same history on both; push both when you publish):**
+
+- **Organization (Covalence Network)** — [CovalenceNetwork/covalence-collaboration](https://github.com/CovalenceNetwork/covalence-collaboration) (`origin`, default upstream for this worktree).
+- **Personal private mirror** — [djat/djat_x_covalence](https://github.com/djat/djat_x_covalence) (`personal`).
 
 Re-census / re-aquafy:
 
