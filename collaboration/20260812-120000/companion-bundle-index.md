@@ -27,9 +27,10 @@
 |---------|--------|
 | [covalence-standalone-source.v1.yaml](sidecars/covalence-standalone-source.v1.yaml) | `/Users/djathomson/Projects/Covalence` |
 | [covalence-info-website.v1.yaml](sidecars/covalence-info-website.v1.yaml) | covalence.info website |
-| [artlery-covalence-bridge.v1.yaml](sidecars/artlery-covalence-bridge.v1.yaml) | djat_x_artlery prior art |
+| [artlery-covalence-bridge.v1.yaml](sidecars/artlery-covalence-bridge.v1.yaml) | djat_x_artlery sibling apply-site (reciprocal: Artlery `covalence-sister-bridge.md` + `covalence-asset-crosswalk.yaml`) |
 | [open-earth-topology.v1.yaml](sidecars/open-earth-topology.v1.yaml) | JDA→SPV diagram |
 | [ccdp-playbook.v1.yaml](sidecars/ccdp-playbook.v1.yaml) | CCDP sibling bundle (`collaboration/20260812-ccdp`) — Gasking, Thomson, Velez |
+| [tesseract-metric-perpetual.v1.yaml](sidecars/tesseract-metric-perpetual.v1.yaml) | Tesseract Cooperative metric perpetuals: first reference for the MI perpetuals (perps) gap |
 
 ## Sister bundle — CCDP
 

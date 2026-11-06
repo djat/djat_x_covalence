@@ -90,7 +90,7 @@
         "description": "Participants benefit; the group iterates to improve the methodology."
       }
     ],
-    "mechanism_origin": "The Mechanism Institute library (128 mechanisms, seven functions) is the composable allocation palette rooted in Covalence. Artlery encodes this bridge via Artlery.Ownership.DynamicMechanism@v1: Covalence FHE CoTable + prizes as substrate, Mechanism Institute mirror as the mechanism palette for tranche weights and strategies.",
+    "mechanism_origin": "The Mechanism Institute library (128 mirrored mechanisms, seven functions, plus the local perpetuals entry) is the composable allocation palette rooted in Covalence. Artlery encodes this bridge via Artlery.Ownership.DynamicMechanism@v1: Covalence FHE CoTable + prizes as substrate, Mechanism Institute mirror as the mechanism palette for tranche weights and strategies.",
     "url": "https://github.com/CovalenceNetwork"
   },
   "mechanisms": {
@@ -106,13 +106,106 @@
       "mirror": "/Users/djathomson/Projects/djat_x_artlery/collaboration/20260717-164500/assets/mechanism-institute-mirror/mechanisms-index.yaml",
       "attribution": "assets/mechanism-institute-mirror/MIRROR_ATTRIBUTION.md",
       "index": "assets/mechanism-institute-mirror/mechanisms-index.yaml",
+      "sister": {
+        "repo": "djat_x_artlery",
+        "channel": "djat-artlery-20260717",
+        "path": "collaboration/20260717-164500/assets/mechanism-institute-mirror/mechanisms-index.yaml",
+        "note": "MI prose lives only in the Artlery mirror; this bundle hash-links slugs."
+      },
       "compose_pathway": "Covalence.Mechanism.Compose@v1",
       "evaluate_pathway": "Artlery.Ownership.DynamicMechanism@v1",
       "search_pathway": "Covalence.Mechanism.Search@v1",
       "slug_aliases": {
         "option": "participation-option"
-      }
+      },
+      "local_entries": [
+        {
+          "slug": "perpetual",
+          "name": "Perpetuals",
+          "alias": "Perps",
+          "categories": [
+            "Exchange"
+          ],
+          "provenance": "local",
+          "reference_implementation": "tesseract-metric-perpetual",
+          "summary": "Non-expiring contract that can be held, hedged, and settled without a calendar expiry. Local entry. The public Mechanism Institute library has no perpetuals page. First reference implementation is Tesseract Cooperative metric perpetuals.\n"
+        }
+      ],
+      "library_gaps": [
+        {
+          "id": "web3-perpetuals",
+          "query_terms": [
+            "perpetual",
+            "perpetuals",
+            "perps"
+          ],
+          "mi_function": "Exchange",
+          "status": "local_entry",
+          "local_slug": "perpetual",
+          "local_node": "metric_perpetuals",
+          "note": "The public Mechanism Institute library has no perpetuals (perps) page. The local library entry is perpetual. First reference implementation is Tesseract Cooperative metric perpetuals. Not an Institute publication. Not a live perps venue.\n"
+        }
+      ],
+      "reference_implementations": [
+        {
+          "id": "tesseract-metric-perpetual",
+          "fills_gap": "web3-perpetuals",
+          "status": "not_in_library",
+          "mi_function": "Exchange",
+          "relation": "first_reference_implementation",
+          "remote_graph": "Tesseract Village",
+          "remote_channel": "tesseract-village-20260609",
+          "remote_path": "/Users/djathomson/Projects/Tesseract Village",
+          "snapshot": "collaboration/20260609-160000",
+          "git_head": "0a9d15339c85aaa61f6b9e1a2c1b2f3c24a83c45",
+          "sidecar": "collaboration/20260812-120000/sidecars/tesseract-metric-perpetual.v1.yaml",
+          "remote_ids": [
+            "Term.MetricPerpetual@v1",
+            "Pattern.Village.MetricPerpetualSimulatableState",
+            "Village.Market.MetricPerpetual@v1",
+            "Village.Market.AlgorithmicSettlement@v1",
+            "Village.Market.TransactInSimulatableState@v1"
+          ]
+        }
+      ]
     },
+    "library_gaps": [
+      {
+        "id": "web3-perpetuals",
+        "query_terms": [
+          "perpetual",
+          "perpetuals",
+          "perps"
+        ],
+        "mi_function": "Exchange",
+        "status": "local_entry",
+        "local_slug": "perpetual",
+        "local_node": "metric_perpetuals",
+        "note": "The public Mechanism Institute library has no perpetuals (perps) page. The local library entry is perpetual. First reference implementation is Tesseract Cooperative metric perpetuals. Not an Institute publication. Not a live perps venue.\n"
+      }
+    ],
+    "reference_implementations": [
+      {
+        "id": "tesseract-metric-perpetual",
+        "fills_gap": "web3-perpetuals",
+        "status": "not_in_library",
+        "mi_function": "Exchange",
+        "relation": "first_reference_implementation",
+        "remote_graph": "Tesseract Village",
+        "remote_channel": "tesseract-village-20260609",
+        "remote_path": "/Users/djathomson/Projects/Tesseract Village",
+        "snapshot": "collaboration/20260609-160000",
+        "git_head": "0a9d15339c85aaa61f6b9e1a2c1b2f3c24a83c45",
+        "sidecar": "collaboration/20260812-120000/sidecars/tesseract-metric-perpetual.v1.yaml",
+        "remote_ids": [
+          "Term.MetricPerpetual@v1",
+          "Pattern.Village.MetricPerpetualSimulatableState",
+          "Village.Market.MetricPerpetual@v1",
+          "Village.Market.AlgorithmicSettlement@v1",
+          "Village.Market.TransactInSimulatableState@v1"
+        ]
+      }
+    ],
     "category_to_pillars": {
       "Data": {
         "primary": "attribution",
@@ -162,13 +255,14 @@
         "thesis": "Incentive and sanction designs bind economic rights and reputational credit."
       }
     },
-    "mechanism_count": 128,
+    "mirror_count": 128,
+    "mechanism_count": 129,
     "categories": {
       "Value Capture": 18,
       "Data": 17,
       "Governance": 29,
       "Rewards and Penalties": 20,
-      "Exchange": 23,
+      "Exchange": 24,
       "Fundraising": 18,
       "Allocation": 12
     },
@@ -1586,6 +1680,34 @@
           "COVALENCE_DAO_CONTRIBUTION_ISSUE@v1",
           "COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1"
         ]
+      },
+      {
+        "slug": "perpetual",
+        "name": "Perpetuals",
+        "alias": "Perps",
+        "categories": [
+          "Exchange"
+        ],
+        "source_url": null,
+        "pillars": [
+          "usage_economic"
+        ],
+        "rights": null,
+        "tranches": [
+          "activity"
+        ],
+        "playbooks": [],
+        "provenance": "local",
+        "summary": "Non-expiring contract that can be held, hedged, and settled without a calendar expiry. Local entry. The public Mechanism Institute library has no perpetuals page. First reference implementation is Tesseract Cooperative metric perpetuals.",
+        "remote_ids": [
+          "Term.MetricPerpetual@v1",
+          "Pattern.Village.MetricPerpetualSimulatableState",
+          "Village.Market.MetricPerpetual@v1",
+          "Village.Market.AlgorithmicSettlement@v1",
+          "Village.Market.TransactInSimulatableState@v1"
+        ],
+        "remote_graph": "Tesseract Village",
+        "remote_channel": "tesseract-village-20260609"
       },
       {
         "slug": "points",
@@ -3302,12 +3424,68 @@
     "mechanism_institute": {
       "library_url": "https://mechanism.institute/library/",
       "mirror": "/Users/djathomson/Projects/djat_x_artlery/collaboration/20260717-164500/assets/mechanism-institute-mirror/mechanisms-index.yaml",
+      "sister": {
+        "repo": "djat_x_artlery",
+        "channel": "djat-artlery-20260717",
+        "path": "collaboration/20260717-164500/assets/mechanism-institute-mirror/mechanisms-index.yaml",
+        "note": "MI prose lives only in the Artlery mirror; this bundle hash-links slugs."
+      },
       "compose_pathway": "Covalence.Mechanism.Compose@v1",
       "evaluate_pathway": "Artlery.Ownership.DynamicMechanism@v1",
       "search_pathway": "Covalence.Mechanism.Search@v1",
       "slug_aliases": {
         "option": "participation-option"
-      }
+      },
+      "local_entries": [
+        {
+          "slug": "perpetual",
+          "name": "Perpetuals",
+          "alias": "Perps",
+          "categories": [
+            "Exchange"
+          ],
+          "provenance": "local",
+          "reference_implementation": "tesseract-metric-perpetual",
+          "summary": "Non-expiring contract that can be held, hedged, and settled without a calendar expiry. Local entry. The public Mechanism Institute library has no perpetuals page. First reference implementation is Tesseract Cooperative metric perpetuals.\n"
+        }
+      ],
+      "library_gaps": [
+        {
+          "id": "web3-perpetuals",
+          "query_terms": [
+            "perpetual",
+            "perpetuals",
+            "perps"
+          ],
+          "mi_function": "Exchange",
+          "status": "local_entry",
+          "local_slug": "perpetual",
+          "local_node": "metric_perpetuals",
+          "note": "The public Mechanism Institute library has no perpetuals (perps) page. The local library entry is perpetual. First reference implementation is Tesseract Cooperative metric perpetuals. Not an Institute publication. Not a live perps venue.\n"
+        }
+      ],
+      "reference_implementations": [
+        {
+          "id": "tesseract-metric-perpetual",
+          "fills_gap": "web3-perpetuals",
+          "status": "not_in_library",
+          "mi_function": "Exchange",
+          "relation": "first_reference_implementation",
+          "remote_graph": "Tesseract Village",
+          "remote_channel": "tesseract-village-20260609",
+          "remote_path": "/Users/djathomson/Projects/Tesseract Village",
+          "snapshot": "collaboration/20260609-160000",
+          "git_head": "0a9d15339c85aaa61f6b9e1a2c1b2f3c24a83c45",
+          "sidecar": "collaboration/20260812-120000/sidecars/tesseract-metric-perpetual.v1.yaml",
+          "remote_ids": [
+            "Term.MetricPerpetual@v1",
+            "Pattern.Village.MetricPerpetualSimulatableState",
+            "Village.Market.MetricPerpetual@v1",
+            "Village.Market.AlgorithmicSettlement@v1",
+            "Village.Market.TransactInSimulatableState@v1"
+          ]
+        }
+      ]
     },
     "ccdp_inherited_mechanisms": [
       "peer-review",
@@ -13692,7 +13870,14 @@
       "joint": "Tabletop exists (2026-08-13): two synthetic peers honored a Covalence-channel contribution-valuation near-miss on a local Ember ledger. EXP-CALM-2 PASS against incident-honor-ceremony.flow.calm.json. Evidence package is offline-verifiable. This is not a CAIM API, not a copy of the 35-incident corpus, and not a live ANALYSIS_ID deployment. The public stub on the chain is CAIM-shaped (hazard class, Reported) with query_policy open_derived; sealed evidence stays consent_required."
     },
     "covalence": "Covalence is not a GSAI competitor. It is the collaborative-ownership graph Orpheus already helped author: FHEVM prizes, CoTable waterfall, CCDP (Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis) for contribution valuation with sealed individual inputs, and an application substrate that now inherits Sealed Emergence as a sibling book. Heitzig's force-agents-to-empower-humans and Tan Zhi Xuan's cooperative machines land here as product, not metaphor: private aggregation of contribution, non-delegable human acts, mechanisms as first-class searchable objects.",
-    "dupl_intro": "Every GS certificate is dated. When the spec, the verifier, the tool policy, or the human gate changes, the last proof is stale. GSAI talks largely assume a frozen artifact. Production systems, and seminar-adjacent coding AIs, do not freeze. DUPL is the smallest research object that makes guaranteed survive time.",
+    "dupl_heading": "Dynamic Update Proof Loop as the GSAI starting experiment",
+    "dupl_intro": "DUPL is the Dynamic Update Proof Loop: a six-step ceremony for changing a proven object without breaking the chain of trust. If you are landing here from the GSAI briefing first, this is the smallest research object on this stack that makes a guaranteed-safe style certificate survive time.",
+    "dupl_expand": [
+      "GSAI's triad is a world model, a safety spec, and a verifier. Most of the seventeen talks instantiate that triad on a frozen artifact: a model, a controller, generated code. Production systems do not freeze. Seminar-adjacent coding AIs do not freeze. When the spec, the verifier, the tool policy, or the human gate changes, the last proof is stale. The Dynamic Update Proof Loop is the answer to that dating problem.",
+      "In plain language the loop does this. You seal a collaboration bundle as cryptographic context (Anchor). You apply a recorded update that names the certificate it is allowed to supersede (Update). You prove the delta with platform measurement, not operator narrative (Prove). You write that proof back into the same bundle (Return). A named person confirms, and unauthorized state cannot become active (Confirm). You re-seal so a stranger can check the enlarged package offline (Re-seal).",
+      "On Ember, hypothesis H-EMB-VALIDATE closed those six steps on a real governed release: EmergenceCompare 1.0.0 to 1.0.1. The governed object was Model State Identity as compose hash (image digest, ANALYSIS_ID pin, empty egress), not foundation-model weights. That honesty is load-bearing. The same six names apply later to a Train.* mix pin or an eval digest. They do not yet apply to published LLM weights.",
+      "Why start a GSAI conversation here. Formal verification already dominates the seminar. Cooperation, constructability, and systemic oracles are thin. DUPL is GS AI applied to multi-party process: the world of the run, the spec of the procedure, a verifier a stranger can check. It does not compete with Singh-style neural-net certificates. The full treatment (auditable inference, each user owning their root context, the Train.* invitation) lives on the DUPL tab. The table below is the six steps as they actually ran."
+    ],
     "dupl_warn": "Say this first in any GSAI room: MSI in the Ember run is analysis/deployment compose identity, not foundation-model weights. H-POC-VALIDATE in the AAIS bundle remains open; Ember offers reference evidence via sidecar. That honesty is what makes the work usable as a seminar-grade research starting point rather than an overclaim.",
     "dupl_steps": [
       {
@@ -14835,6 +15020,349 @@
     },
     "repo": "https://github.com/CovalenceNetwork/covalence-prizes"
   },
+  "dupl": {
+    "title": "Dynamic Update Proof Loop",
+    "subtitle": "Auditable inference, cryptographically anchored, so the next training substrate does not scrape the world",
+    "persona": "Collaboration.Validation.DynamicUpdateProofLoop@v1 · H-EMB-VALIDATE · Train.* Phase 0",
+    "catalogued": "2026-08-12",
+    "fit": "A certificate is dated. When the spec, the verifier, the tool policy, or the human gate changes, the last proof is stale. DUPL is the six-step ceremony that lets a governed inference object move without silently voiding the last certificate: Anchor, Update, Prove, Return, Confirm, Re-seal. The same loop is what a next-generation training substrate needs. Mix, allowlist, eval, and release cannot be patched in the dark.",
+    "why_lede": "Pathways names the recipe. A PathwayRun is one attested execution. DUPL is what happens when that recipe, or the measured host it runs on, must change. Inference becomes auditable because the query, the compose, and the bundle digest are cryptographic context, not operator narrative. Training becomes a substrate rather than a scrape because each party keeps their own root context, and the trainer is allowed only an emerged slice.",
+    "honesty": "MSI in the Ember run is analysis and deployment compose identity, not foundation-model weights. H-POC-VALIDATE in the AAIS bundle remains open; Ember offers reference evidence via sidecar. Not a finished cooperative training run. Not DUPL on LLM weights. Not fine-tune on sealed peer corpora inside a TEE. Not FHE-in-TEE. Not a live ANALYSIS_ID training deployment. Not a physics world model.",
+    "letter_url": "https://github.com/CovalenceNetwork/covalence-collaboration/blob/main/collaboration/20260812-120000/outreach/INVITE_GSAI_COOPERATIVE_TRAINING.md",
+    "letter_path": "collaboration/20260812-120000/outreach/INVITE_GSAI_COOPERATIVE_TRAINING.md",
+    "loop": [
+      {
+        "id": "anchor",
+        "step": "1 Anchor",
+        "label": "Cryptographic context",
+        "pathway": "Collaboration.Bundle.CryptographicContextAnchor@v1",
+        "ember": "Sealed bundle djat-ember-20260807 as cryptographic context. Root hash is the world the next update must return to.",
+        "gsai": "The collaboration context is part of the world model of the run. Inference is not a floating API call. It is a query against a named, sealed world.",
+        "exchanged": "Bundle root hash, channel, ANALYSIS_ID pin (sha256 of the pathway YAML), compose identity.",
+        "never": "Raw logs. Unpublished notes. The operator's story of what the enclave did."
+      },
+      {
+        "id": "update",
+        "step": "2 Update",
+        "label": "Recorded model update",
+        "pathway": "Model.Update.Apply@v1",
+        "ember": "EmergenceCompare 1.0.0 to 1.0.1. ANALYSIS_ID pin changed. Changelog embeds the prior root hash.",
+        "gsai": "A spec or query update must name the certificate that authorized it. Silent patch is the failure mode.",
+        "exchanged": "New pathway revision, new compose hash, named prior digest.",
+        "never": "A hot-reload of weights or mix policy with no pin. A changelog that does not cite the last seal."
+      },
+      {
+        "id": "prove",
+        "step": "3 Prove",
+        "label": "Platform evidence",
+        "pathway": "PathwayRun plus Aqua plus silicon quote",
+        "ember": "Before and after compose hashes. Golden inputs yield different report digests. Privacy floor holds.",
+        "gsai": "Verifier evidence is platform measurement, not operator narrative. Auditable inference means a stranger can check the quote.",
+        "exchanged": "Compose hashes, report digests, Aqua genesis plus did:key, empty-egress measurement.",
+        "never": "Self-reported strings. A screenshot of a dashboard. A claim that the model 'felt aligned'."
+      },
+      {
+        "id": "return",
+        "step": "4 Return",
+        "label": "Proof lives with the object",
+        "pathway": "Write into the anchoring bundle",
+        "ember": "Proof JSON written back into assets/validation-proof/ inside the same bundle.",
+        "gsai": "Certificates live with the object they certify. They do not live in a vendor's ticket system.",
+        "exchanged": "dynamic-update-proof.json, pathway-run ledger, sole-signatory confirmation.",
+        "never": "Proof that only exists in Slack. A certificate that cannot be re-fetched from the bundle."
+      },
+      {
+        "id": "confirm",
+        "step": "5 Confirm",
+        "label": "Non-delegable gate",
+        "pathway": "Collaboration.Validation.SoleSignatoryConfirm@v1",
+        "ember": "Sole-signatory plus owner SCA. v1.0.1 held at pending-approval. The gate holding is positive evidence.",
+        "gsai": "Unauthorized state cannot become active. Human power is key arithmetic, not a policy PDF.",
+        "exchanged": "Owner confirmation, pending-approval status as a first-class fact.",
+        "never": "An agent key that commits a release. A model slot that 'approves' its own mix."
+      },
+      {
+        "id": "reseal",
+        "step": "6 Re-seal",
+        "label": "Offline verify",
+        "pathway": "Collaboration.Bundle.SealBundle@v1",
+        "ember": "New CONTENT_MANIFEST plus BUNDLE_SIGNATURE. Offline verify: OK on the enlarged package.",
+        "gsai": "A stranger can check the loop without live access or trusting the authors. That is the verifier of the collaboration-layer triad.",
+        "exchanged": "New bundle root, verify: OK.",
+        "never": "A seal that requires the original operator's laptop. A verify that phones home."
+      }
+    ],
+    "inference": {
+      "title": "Auditable inference with cryptographic anchoring",
+      "lede": "Inference, here, is not a chat completion against an unnamed endpoint. It is a PathwayRun of a pinned recipe (EmergenceCompare, IncidentHonor, a prize evaluation, a CCDP adjustment) against a sealed collaboration bundle. The world of the run is typed: Shared Domain Graph nodes, pathway triples, Reporting Chain context_links. The anchor is cryptographic: bundle root hash, ANALYSIS_ID as sha256 of the YAML, compose hash as Model State Identity, Aqua tree, optional silicon quote.",
+      "body": [
+        "GSAI's triad on a model is world model, safety spec, verifier. The parallel triad on inference is: the world of the run (who submitted what, under which egress and measurement), the spec of the procedure (a versioned Pathway with boundary classes), and a verifier that is offline-checkable (Aqua, bundle seals, Ember quotes, Lit CID-as-key).",
+        "Because the substrate is categorical, a new inference does not overwrite the last world. A report digest, an honor, a playbook digest, or a Train.* mix pin is a hash-linked emergence into the domain it came from. The world can grow without merging private trees or silently voiding prior certificates.",
+        "DUPL is what keeps that world honest across time. Production systems, and seminar-adjacent coding AIs, do not freeze. Every GS certificate is dated. When the query, the tool policy, the privacy floor, or the human gate moves, DUPL names the last certificate, proves the delta on platform measurement, returns the proof into the same bundle, and re-seals so verify still holds. That is auditable inference that survives the next change."
+      ],
+      "msi": "In the Ember H-EMB-VALIDATE run, the governed object is not LLM weights. Model State Identity is compose_sha256 of the rendered app-compose: vendor image digest, all env vars including ANALYSIS_ID, egress policy, ingress topology. What the owner's SCA allowlists on Base is what the CVM receives keys for. Say this first in any GSAI room.",
+      "properties": [
+        {
+          "name": "Named query",
+          "text": "The inference is a pathway triple, not a prompt paste. Bumping version is the only way to evolve the contract."
+        },
+        {
+          "name": "Pinned host",
+          "text": "Compose hash, empty egress, image digest. The runtime is a first-class object you can refuse and DUPL."
+        },
+        {
+          "name": "Sealed world",
+          "text": "The bundle digest is the membership test. Parties already agreed CoTable weights, CCDP baselines, prize strategies, or playbook crystals. Inference reports into that world."
+        },
+        {
+          "name": "Derived facet only",
+          "text": "What travels is a digest, a class, a containment confirmation. Raw logs, payloads, and victim identifiers never enter the shared facet."
+        },
+        {
+          "name": "Offline verifier",
+          "text": "Aqua trees, bundle seals, silicon quotes. A stranger checks without live access."
+        },
+        {
+          "name": "Non-delegable gates",
+          "text": "CosignRelease and sole-signatory are A0. An agent key may propose. Only the named person commits."
+        }
+      ]
+    },
+    "substrate": {
+      "title": "From auditable inference to a training substrate",
+      "lede": "If inference can be a provenanced PathwayRun against a sealed world, training can stop being an unreproducible scrape. The next object is a cooperative training recipe that is itself a safety and security architecture, fully provenanced as Pathways, whose first specialist models are trained in those architectures rather than on whatever bytes an operator could hoover.",
+      "body": [
+        "Conventional training concentrates corpus custody, GPU allocation, and release authority in one operator. Catalog Interop in Tesseract OAL §7 splits those into fingerprintable contracts. GSAI's triad maps onto that split: the world model of the training slice (mix policy, corpus classes A through D, metric envelope) evolves by digest, not by scrape; the safety spec is Train.* I/O contracts, privacy floor, energy caps, and non-delegable Train.Model.Release; the verifier is PathwayRun ledgers, sealed compare of recipe catalogs, and co-signed model_digest / eval_digest.",
+        "The incident fabric produces class C context. Cooperative training consumes only an allowlist. Distinct objects. Fabric honors a near-miss into the bundle it emerged from. Train.Mix.Compose may see report_digest, playbook_digest, pathway_triple, sdg_node, hazard class. It may not see logs, payloads, unpublished notes, or live CAIM rows.",
+        "Ember hosts the measured compose. Pathways owns the catalog. GSAI is asked to own the safety spec of the training process and the eval claims. No lab is asked to dump weights, private eval text, or sealed shards.",
+        "DUPL on this substrate applies to the training compose and the recipe pin: when the mix, the allowlist, or the eval suite moves, the last model_digest is stale until the loop closes. DUPL on published LLM weights is not implemented and is not claimed."
+      ],
+      "train_family": [
+        {
+          "id": "Train.Corpus.RegisterConsent@v1",
+          "autonomy": "A0",
+          "role": "Party declares a sealed corpus handle and consent class. Commitment hash, not bytes."
+        },
+        {
+          "id": "Train.Mix.Compose@v1",
+          "autonomy": "A2",
+          "role": "Fingerprintable mix over classes A-D. Class C is allowlist-only."
+        },
+        {
+          "id": "Train.Job.Plan@v1",
+          "autonomy": "A2",
+          "role": "Plan digest, energy and water envelope, eval pins. No plan prose on the shared facet."
+        },
+        {
+          "id": "Train.Job.Schedule@v1",
+          "autonomy": "A2",
+          "role": "When the job may run. Not a multi-campus GPU scheduler as a shipping claim."
+        },
+        {
+          "id": "Train.Job.Provision@v1",
+          "autonomy": "A2",
+          "role": "Measured host. Empty-egress compare-only is the intended shape."
+        },
+        {
+          "id": "Train.Step.Run@v1",
+          "autonomy": "A2",
+          "role": "One training step as a PathwayRun. Outputs are digests."
+        },
+        {
+          "id": "Train.Eval.Run@v1",
+          "autonomy": "A2",
+          "role": "Public eval suites as class D. Co-signed eval_digest."
+        },
+        {
+          "id": "Train.Model.Release@v1",
+          "autonomy": "A0",
+          "role": "N-party CosignRelease. Non-delegable. Non-claims ledger printed beside it."
+        },
+        {
+          "id": "Train.Settle.Attest@v1",
+          "autonomy": "A2",
+          "role": "Attest the mix, recipe, eval, and model digests back into the anchoring bundles."
+        }
+      ],
+      "classes": [
+        {
+          "id": "A",
+          "name": "Sealed private shards",
+          "text": "A party's root corpus. Never on the shared facet. Fine-tune on sealed peer corpora inside a TEE is not implemented."
+        },
+        {
+          "id": "B",
+          "name": "Consented shards",
+          "text": "Declared through Train.Corpus.RegisterConsent. Still not a scrape. Bytes stay behind the privacy floor until a later measured compose."
+        },
+        {
+          "id": "C",
+          "name": "Emerged derived context",
+          "text": "Allowlisted fields from honor, compare, and playbook digests. An allowlisted slice of the evolving collaboration-layer world, not a dump of it."
+        },
+        {
+          "id": "D",
+          "name": "Public architecture corpora",
+          "text": "Eval suites, GSAI triad encodings, CALM controls, PoC domain graphs, attributed incident-response playbooks as derived context. The first adapter's curriculum."
+        }
+      ]
+    },
+    "roots": {
+      "title": "Each user owns their own root context",
+      "lede": "The departure from raw-data training is not a slogan about 'synthetic data.' It is an ownership rule. Each party holds a root: a sealed collaboration bundle, a PTP corpus facet, a Shared Domain Graph they actually live in. That root is theirs. Training may leverage the full context around the data (who consented, which pathway produced the artifact, which bundle it emerged from, which honor or playbook digest it carries) without ever taking the bytes of the root.",
+      "body": [
+        "PTP already treats corpus as a runtime facet capped at ref_digest for sync. Peers learn that they diverge, never how, unless an HonorInSitu-class act is explicit. A training substrate that respected that floor would consume commitments and emerged digests, not the documents in the instance.",
+        "A TEE is how the one computation that needs two private corpora can run as nobody's agent. That pattern exists for sealed compare. It is not implemented as a trainer over class A/B shards. Specify, do not deliver.",
+        "Covalence's ownership plane is the same rule in product form: CoTable, CCDP, Prizes FHE. Individual rates stay sealed. Allocation runs on encrypted or derived inputs. The person who has to live with the split owns their row. A training substrate that copies that shape lets each user own the root context their data lives in, while the model is trained on the governed context around that data: consent class, license tags, pathway triple, bundle digest, playbook digest, honor class."
+      ],
+      "rules": [
+        {
+          "name": "Root stays home",
+          "text": "Notes, logs, weights, victim identifiers, unpublished GSAI speaker text, live CAIM rows, and class A shards never enter the shared facet and never enter a trainer."
+        },
+        {
+          "name": "Context is first-class",
+          "text": "Consent digest, retention class, license tags, emerged_in.bundle_root_hash, pathway_triple, sdg_node, playbook_digest, honor_digest, eval_digest. These are the training features. They are not metadata to be stripped."
+        },
+        {
+          "name": "Allowlist, not crawl",
+          "text": "CLASS_C_ALLOWLIST.yaml is the only class C a Train.Mix may see. Adding a field is a DUPL on the mix pin, not a silent expansion."
+        },
+        {
+          "name": "Consent is A0",
+          "text": "Train.Corpus.RegisterConsent is non-delegable. A model slot cannot declare that a corpus is in. A scrape is not a consent."
+        },
+        {
+          "name": "Release is A0",
+          "text": "Train.Model.Release is N-party CosignRelease. The last mix_digest, eval_digest, and allowlist revision are named on the release. If any of those moved, DUPL first."
+        },
+        {
+          "name": "Sovereignty invariant",
+          "text": "No remote off-switch on someone else's fork. No lab is asked to dump their root so another lab can pretrain. Alignment is on the triple and the digest, not on merging trees."
+        }
+      ]
+    },
+    "departure": {
+      "title": "Departure from raw data as training",
+      "lede": "Raw-data training treats the world as a pile of tokens: crawl, pack, shuffle, hope the license held, hope the victim was not in the pile, hope the next silent patch does not change the mix. A cryptographically anchored substrate treats the world as a categorical domain: typed, hash-linked, evolvable, owned at the root by the people who live in it.",
+      "rows": [
+        {
+          "raw": "Crawl the open web and whatever shards the operator can reach.",
+          "here": "Register a sealed handle. Class A stays home. Class D is public architecture corpora the labs choose to contribute."
+        },
+        {
+          "raw": "The unit of training is the token sequence. Provenance, if any, is a URL that dies.",
+          "here": "The unit of training is a digest-bound context: pathway triple, bundle root, consent class, playbook or honor digest. The full context around the data is the feature."
+        },
+        {
+          "raw": "Mix policy lives in a private config. Changing it is a silent patch.",
+          "here": "Train.Mix.Compose is a versioned Pathway. Changing the mix is a DUPL on the recipe pin. The last model_digest is stale until the loop closes."
+        },
+        {
+          "raw": "Eval is a leaderboard screenshot.",
+          "here": "Train.Eval.Run emits a co-signed eval_digest against class D suites. Release names that digest."
+        },
+        {
+          "raw": "One operator holds corpus, GPUs, and release.",
+          "here": "Custody, schedule, and CosignRelease are split contracts. Ember hosts the compose. Pathways owns the catalog. GSAI is asked to specify safety of the process."
+        },
+        {
+          "raw": "Incidents, if recorded, are a mailing list. Near-misses never become curriculum.",
+          "here": "The fabric produces class C. An attributed response pattern and playbook digest may enter the trainer. The incident itself does not."
+        },
+        {
+          "raw": "Users do not own a root. Their data is a row in someone else's scrape.",
+          "here": "Each user owns their root context: sealed bundle, PTP corpus facet, SDG they operate in. Training leverages context around that root without taking the root."
+        },
+        {
+          "raw": "The next model overwrite the last one. Certificates, if any, die.",
+          "here": "A new fact is hash-linked emergence. DUPL re-seals so prior certificates remain checkable."
+        }
+      ]
+    },
+    "invitation": {
+      "title": "Invitation: co-author Train.* under Pathways",
+      "to": "Orpheus Lummis as GSAI seminar steward, for the GSAI speaker community. Forwardable as-is. Not a claim of Horizon Omega or GSAI endorsement until Orpheus sends it.",
+      "from": "djat-covalence-20260812, with the Ember incident-honor tabletop of 2026-08-13 as the first emerged class C context.",
+      "ask": "GSAI already knows how to ask for quantitative certificates that a model satisfies a spec relative to a world model. Ember and Pathways can already prove that heterogeneous parties implemented the same capability catalog without merging trees. What is missing is the next object: a cooperative training recipe that is itself a safety and security architecture, fully provenanced as Pathways, whose first specialist models are trained in those architectures rather than on an unreproducible scrape.",
+      "substrate_para": "GSAI's world model is a mathematical description of how the AI affects the outside world. Pathways does not replace that physics model. It supplies the missing categorical domain substrate for the collaboration around the AI: typed Shared Domain Graphs, named pathway triples, and sealed collaboration bundles used as cryptographic context anchors. Because the substrate is categorical, a new fact does not overwrite the last world. An incident, an honor, a playbook digest, or a Train.* mix pin is a hash-linked emergence into the domain it came from. Class C training context is an allowlisted slice of that same evolving world, not a scrape of it.",
+      "split": "Ember hosts the measured compose. Pathways owns the catalog. GSAI owns the safety spec of the training process and the eval claims. No lab is asked to dump weights, private eval text, or sealed shards.",
+      "first_job": "The first job is not a frontier pretrain. It is a small, co-signed adapter whose curriculum is safety and security architectures (GSAI triad encodings, CALM controls, PoC domain graphs, attributed incident-response playbooks as derived context), with mix, recipe, eval, and model digests on PathwayRun ledgers and raw corpora off the shared facet.",
+      "why_gsai": "Labs that already speak this language (cite, do not pin their repos): Ehrenborg, Barrett, GasStationManager, Miyazono on eval contracts and what a release claim may say; Sefas and Martinez Suñé on gatekeepers (empty-egress, allowlisted trainer bindings, spec pin cannot silently swap); Plaut on mix policy as ask-for-help (no try-all exploration on private shards); Ségerie and Gédéon on constructable recipes (training pathway YAML as plain-coded procedure); Bengio on public evidence for conservative bounds (class D benches and CAIM-shaped public stubs, not training on victim PII); Singh, Teuber, Omohundro, Jaburi, Soletskyi as reviewers of the non-claims ledger. This does not replace NN certificates.",
+      "exists": "Proven: 11 August 2026 three-stack catalog and contract compare on Ember Sovereign Mode; permissioned inference provenance; incident-honor tabletop EXP-CALM-2 PASS on a local ledger (report_digest 4fa6ee954ec3f5480d72dae539a7cfd381cc96fcbb2df74974daa86a7f009feb). Phase 0 catalog stubs live on Ember beside the class C allowlist and non-claims ledger. Synthetic only. No GPUs.",
+      "missing": "Not implemented: fine-tune on sealed peer corpora inside a TEE; DUPL on LLM weights; a completed cooperative training run.",
+      "triad": [
+        {
+          "gsai": "World model",
+          "train": "Pathways categorical domain substrate (SDGs, triples, sealed bundles as cryptographic context) plus the training slice: mix policy, corpus classes A-D, metric envelope. Evolves by digest, not by scrape."
+        },
+        {
+          "gsai": "Safety spec",
+          "train": "Train.* I/O contracts, privacy floor, CBA and energy caps, non-delegable Train.Model.Release."
+        },
+        {
+          "gsai": "Verifier",
+          "train": "PathwayRun ledgers, sealed compare of recipe catalogs, co-signed model_digest / eval_digest. DUPL when any of those pins move."
+        }
+      ],
+      "phases": [
+        {
+          "phase": "0 Invitation pack",
+          "what": "This delivery. Train.* stubs, class C allowlist, non-claims ledger, this tab. Synthetic only. No GPUs."
+        },
+        {
+          "phase": "1 Ω Labs / GSAI session",
+          "what": "One Train.Job.Plan with energy and water envelope and class D pins only. List allowed class C fields using the incident-honor package as first emerged context."
+        },
+        {
+          "phase": "2 Class D adapter",
+          "what": "Small public model or adapter. Recipe and mix are Pathways. Release is N-party Train.Model.Release. Still no sealed peer corpora."
+        },
+        {
+          "phase": "3 Class C adaptation",
+          "what": "Fine-tune primarily on emerged honor and compare digests. Requires Phase 1 allowlist enforced in privacy.assert_publishable."
+        },
+        {
+          "phase": "4 Not scheduled",
+          "what": "Class A/B TEE training; federated update aggregation; DUPL on published weights. Specify, do not deliver."
+        }
+      ]
+    },
+    "allowlist": {
+      "allowed": [
+        "report_digest",
+        "ledger_root",
+        "analysis_id",
+        "emerged_in.bundle_root_hash / channel / repo / book_id / pathway_triple / sdg_node",
+        "incident.incident_class / threat_classification / sealed_evidence_ref",
+        "remediation.response_pattern_id / containment_digest / attribution_split / playbook_digest",
+        "caim_stub.stub_id / hazard_class / corroboration",
+        "verdict, honor_digest, reporting_chain_root",
+        "context_links (open_derived only)",
+        "shared_io_contract_digest, binding_map_digest"
+      ],
+      "never": [
+        "log, content, text, payload, victim_id",
+        "raw corpus",
+        "unpublished GSAI notes",
+        "live CAIM rows",
+        "class A shards",
+        "class B consented shards (until a later measured compose)"
+      ]
+    },
+    "non_claims": [
+      "Not a finished cooperative training run.",
+      "Not training on GSAI speakers unpublished notes or CAIM victim data.",
+      "Not Ember-as-GSAI-product. Ember is the host. Pathways is the catalog. GSAI is asked to specify safety of the process.",
+      "Not Tesseract tokenomics, OAL invoke mesh, or multi-campus GPU scheduler as a shipping claim.",
+      "Not a substitute for model-level guaranteed-safe AI.",
+      "Not DUPL on LLM weights. DUPL here applies to the training compose and recipe pin.",
+      "Not fine-tune on sealed peer corpora inside a TEE (class A/B). Unimplemented.",
+      "Not FHE decryption inside a TEE.",
+      "Not a live ANALYSIS_ID training deployment.",
+      "Not a physics world model. The categorical domain substrate is the collaboration-layer world: typed, hash-linked, evolvable."
+    ]
+  },
   "categories": {
     "root": {
       "label": "Root",
@@ -15018,14 +15546,21 @@
       "label": "Mechanism\nInstitute",
       "cat": "mechanisms",
       "r": 15,
-      "desc": "128 MI slugs searchable in-portal. Search/Compose pathways bind crystals to the palette; option aliases to participation-option."
+      "desc": "128 mirrored MI slugs plus the local perpetuals entry. Search/Compose pathways bind crystals to the palette; option aliases to participation-option."
+    },
+    {
+      "id": "metric_perpetuals",
+      "label": "Metric\nPerpetuals",
+      "cat": "mechanisms",
+      "r": 12,
+      "desc": "Local library slug perpetual. The public Mechanism Institute library has no perpetuals page. First reference is Tesseract Cooperative metric perpetuals (hash-linked). Not an MI publication. Not a live perps venue."
     },
     {
       "id": "artlery_compose",
       "label": "Artlery\nCompose",
       "cat": "mechanisms",
       "r": 12,
-      "desc": "Hash-linked Artlery overlay: DynamicMechanism evaluate pathway. Not a fork."
+      "desc": "Hash-linked Artlery overlay: DynamicMechanism evaluate pathway. Sibling-domain apply-site, not a fork or second CoTable."
     },
     {
       "id": "reference_catalog",
@@ -15196,6 +15731,12 @@
     },
     {
       "source": "mechanism_institute",
+      "target": "metric_perpetuals",
+      "label": "gap; first reference",
+      "type": "mechanisms"
+    },
+    {
+      "source": "mechanism_institute",
       "target": "artlery_compose",
       "label": "evaluated via",
       "type": "mechanisms"
@@ -15322,10 +15863,11 @@
         "application_playbooks",
         "application_substrate",
         "mechanism_institute",
+        "metric_perpetuals",
         "artlery_compose",
         "ccdp_protocol"
       ],
-      "desc": "Eighteen crystals sit on the application substrate, search/compose 128 MI slugs, and evaluate through Artlery DynamicMechanism onto CCDP.\n"
+      "desc": "Eighteen crystals sit on the application substrate, search/compose the local Mechanism Institute library, and evaluate through Artlery DynamicMechanism onto CCDP. The public mirror stays 128 slugs. The local library adds perpetual, resolved through metric_perpetuals, the Tesseract Cooperative first reference implementation.\n"
     },
     {
       "id": "he_reference_dual_index",
@@ -15403,7 +15945,7 @@
         "artlery_compose",
         "ccdp_protocol"
       ],
-      "desc": "18 crystals search/compose 128 MI slugs; Artlery DynamicMechanism overlay."
+      "desc": "18 crystals search/compose the local MI library (128 mirrored slugs plus perpetual); Artlery DynamicMechanism overlay."
     }
   ],
   "anchors": [
@@ -15532,9 +16074,10 @@
       "nodes": [
         "covalence:prize_mechanisms",
         "artlery:dynamic_cap_table",
-        "artlery:covalence_prior_art"
+        "artlery:covalence_prior_art",
+        "artlery:covalence_sdg_bridge"
       ],
-      "desc": "Artlery scaffolded on Covalence FHE CoTable; hash-linked, not merged."
+      "desc": "Sibling-domain reintegration: Artlery scaffolded on Covalence FHE CoTable. Canonical index here; Artlery holds apply-sites and a historical vendored snapshot. Hash-linked, not merged. Crosswalk: djat_x_artlery interop/covalence-asset-crosswalk.yaml.\n"
     },
     {
       "id": "xi_covalence_open_earth_governance",
@@ -15572,6 +16115,15 @@
         "covalence:prior_art_corpus"
       ],
       "desc": "Unified public knowledge surface: website live, Notion crawl pending."
+    },
+    {
+      "id": "xi_covalence_tesseract_perpetuals",
+      "label": "MI palette gap ↔ Tesseract metric perpetuals",
+      "nodes": [
+        "covalence:mechanism_institute",
+        "covalence:metric_perpetuals"
+      ],
+      "desc": "The public Mechanism Institute library has no perpetuals (perps) page. The local library slug is perpetual. metric_perpetuals hash-links Tesseract Cooperative metric perpetuals as the first reference implementation. Not an Institute publication. Not a live perps venue.\n"
     }
   ],
   "anchor_ledger": [
@@ -15602,10 +16154,13 @@
       "remote_channel": "djat-artlery-20260717",
       "remote_ids": [
         "covalence_prior_art",
-        "dynamic_cap_table"
+        "dynamic_cap_table",
+        "covalence_sdg_bridge"
       ],
-      "relation": "scaffolded_in_artlery",
-      "sidecar": "sidecars/artlery-covalence-bridge.v1.yaml"
+      "relation": "sibling_domain_apply_site",
+      "sidecar": "sidecars/artlery-covalence-bridge.v1.yaml",
+      "artlery_crosswalk": "interop/covalence-asset-crosswalk.yaml",
+      "note": "Artlery re-integrates this SDG as a sibling domain. Repo-root Covalence/ there is a historical vendored snapshot, not a second index.\n"
     },
     {
       "local_node": "stakeholder_roster",
@@ -15614,7 +16169,8 @@
       "remote_ids": [
         "covalence_collaborators"
       ],
-      "relation": "same_roster"
+      "relation": "same_roster",
+      "note": "Artlery ATTRIBUTION_LEDGER is a projection; this bundle's STAKEHOLDER_TABLE is canonical."
     },
     {
       "local_node": "institutional_topology",
@@ -15738,6 +16294,24 @@
       "ledger_root": "bb0659ce4be37b7c2b8042b68cb105d3a52bab80885cdb461ec409d4cfef93cb",
       "exp_calm_2": "PASS",
       "note": "Local tabletop. Not a live ANALYSIS_ID deployment. Not a CAIM API."
+    },
+    {
+      "local_node": "metric_perpetuals",
+      "remote_graph": "Tesseract Village",
+      "remote_path": "/Users/djathomson/Projects/Tesseract Village",
+      "remote_channel": "tesseract-village-20260609",
+      "snapshot": "collaboration/20260609-160000",
+      "git_head": "0a9d15339c85aaa61f6b9e1a2c1b2f3c24a83c45",
+      "remote_ids": [
+        "Term.MetricPerpetual@v1",
+        "Pattern.Village.MetricPerpetualSimulatableState",
+        "Village.Market.MetricPerpetual@v1",
+        "Village.Market.AlgorithmicSettlement@v1",
+        "Village.Market.TransactInSimulatableState@v1"
+      ],
+      "relation": "first_reference_implementation",
+      "sidecar": "sidecars/tesseract-metric-perpetual.v1.yaml",
+      "note": "Mechanism Institute library has no perpetuals (perps) entry. This pin is the first reference implementation: Tesseract Cooperative metric perpetuals. Not an Institute publication. Not a live perps venue. The Tesseract bundle stays untouched.\n"
     }
   ],
   "stakeholders": {

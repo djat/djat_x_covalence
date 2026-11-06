@@ -4,12 +4,60 @@ parent_book: COVALENCE_APPLICATION_SUBSTRATE@v1
 conformance_target: S
 mechanism_institute:
   library_url: https://mechanism.institute/library/
+  # Local convenience path for portal/playbook generators. Canonical cite is the sister pin.
   mirror: /Users/djathomson/Projects/djat_x_artlery/collaboration/20260717-164500/assets/mechanism-institute-mirror/mechanisms-index.yaml
+  sister:
+    repo: djat_x_artlery
+    channel: djat-artlery-20260717
+    path: collaboration/20260717-164500/assets/mechanism-institute-mirror/mechanisms-index.yaml
+    note: MI prose lives only in the Artlery mirror; this bundle hash-links slugs.
   compose_pathway: Covalence.Mechanism.Compose@v1
   evaluate_pathway: Artlery.Ownership.DynamicMechanism@v1
   search_pathway: Covalence.Mechanism.Search@v1
   slug_aliases:
     option: participation-option
+  local_entries:
+    - slug: perpetual
+      name: Perpetuals
+      alias: Perps
+      categories: [Exchange]
+      provenance: local
+      reference_implementation: tesseract-metric-perpetual
+      summary: >
+        Non-expiring contract that can be held, hedged, and settled without a
+        calendar expiry. Local entry. The public Mechanism Institute library has
+        no perpetuals page. First reference implementation is Tesseract
+        Cooperative metric perpetuals.
+  library_gaps:
+    - id: web3-perpetuals
+      query_terms: [perpetual, perpetuals, perps]
+      mi_function: Exchange
+      status: local_entry
+      local_slug: perpetual
+      local_node: metric_perpetuals
+      note: >
+        The public Mechanism Institute library has no perpetuals (perps) page.
+        The local library entry is perpetual. First reference implementation
+        is Tesseract Cooperative metric perpetuals. Not an Institute publication.
+        Not a live perps venue.
+  reference_implementations:
+    - id: tesseract-metric-perpetual
+      fills_gap: web3-perpetuals
+      status: not_in_library
+      mi_function: Exchange
+      relation: first_reference_implementation
+      remote_graph: Tesseract Village
+      remote_channel: tesseract-village-20260609
+      remote_path: /Users/djathomson/Projects/Tesseract Village
+      snapshot: collaboration/20260609-160000
+      git_head: "0a9d15339c85aaa61f6b9e1a2c1b2f3c24a83c45"
+      sidecar: collaboration/20260812-120000/sidecars/tesseract-metric-perpetual.v1.yaml
+      remote_ids:
+        - Term.MetricPerpetual@v1
+        - Pattern.Village.MetricPerpetualSimulatableState
+        - Village.Market.MetricPerpetual@v1
+        - Village.Market.AlgorithmicSettlement@v1
+        - Village.Market.TransactInSimulatableState@v1
 ccdp_inherited_mechanisms: [peer-review, fair-ranking, schelling-game]
 novella_peers:
   instance_8:

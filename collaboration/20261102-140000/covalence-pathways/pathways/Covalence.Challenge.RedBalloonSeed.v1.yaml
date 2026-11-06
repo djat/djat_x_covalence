@@ -1,0 +1,80 @@
+pathway_template:
+  identity:
+    template_id: Covalence.Challenge.RedBalloonSeed@v1
+    artifact_type: pathway-template
+    triple: { domain: Covalence, subdomain: Challenge, action: RedBalloonSeed }
+    version: 1.0.0
+    display_name: "Seed a time-boxed discovery challenge with recursive incentives"
+    pattern: Pattern.Covalence.RecursiveIncentive
+
+  description: |
+    A reusable template for a discovery challenge in the manner of the 2009
+    DARPA Network Challenge. The organizer seals the targets' ground truth,
+    fixes a budget per target, and pins the payout rule, verification rule,
+    Sybil policy, time limit, and metrics before inviting the first seeds.
+    Instances bind the targets to a domain: hidden compute needs and unlisted
+    supply in the convergence repository's discovery round, or any other
+    commons that needs to find what nobody has posted.
+
+  inputs:
+    - name: targets
+      type: array
+      sealed: true
+      description: "Ground truth for each target; opened only to verify a report and at close"
+    - name: value_per_target_usd
+      type: number
+    - name: payout_rule
+      type: string
+      enum: [direct_reward, recursive_halving, almost_uniform, verification_split]
+    - name: verification_rule
+      type: string
+      description: "How a report is checked against ground truth, and whether parents verify children"
+    - name: sybil_policy
+      type: string
+      description: "collapse_by_controller for linkable identities, or a chain-length-independent rule"
+    - name: time_limit_hours
+      type: number
+    - name: seeds
+      type: array
+      description: "The first invitees; each may invite others"
+
+  preregistered_metrics:
+    - time_to_all_hours
+    - fraction_found
+    - payout_over_budget
+    - false_report_rate
+    - sybil_extraction_share
+    - attributable_recruits
+
+  steps:
+    - id: pin_round
+      order: 1
+      skill: pin_and_seal
+      expected_output: "round record with every input above and the sha256 of the sealed targets"
+    - id: invite
+      order: 2
+      skill: referral_invitation
+      expected_output: "invitation tree; each node knows only its parent and children"
+    - id: verify
+      order: 3
+      skill: verify_against_ground_truth
+      expected_output: "verified finds; false reports and, under parent verification, the parent that passed them"
+    - id: pay
+      order: 4
+      skill: pay_chain
+      expected_output: "payouts per verified find under the pinned rule and Sybil policy; never above the pinned value"
+    - id: report
+      order: 5
+      skill: report_metrics
+      expected_output: "the preregistered metrics, compared against open search and direct reward"
+
+  output:
+    artifact: discovery_round_record
+    fields: [round_sha256, verified_finds, payouts, metrics, sybil_policy_coverage]
+
+  instances:
+    - repo: djat_x_convergence
+      snapshot: collaboration/20261102-120000
+      pathway: Convergence.Discovery.SeedRound@v1
+      round: use-cases/nexus-discovery-round/round.yaml
+      note: "Synthetic; the instance pins these files by sha256 from its side"

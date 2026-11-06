@@ -28,6 +28,7 @@ morphisms:
   - { source: application_playbooks, target: novella_media_bridge, label: "AV crystals hash-link", type: collaboration }
   - { source: application_playbooks, target: ccdp_protocol, label: "valued by", type: valuation }
   - { source: application_playbooks, target: mechanism_institute, label: "searches / composes", type: mechanisms }
+  - { source: mechanism_institute, target: metric_perpetuals, label: "gap; first reference", type: mechanisms }
   - { source: mechanism_institute, target: artlery_compose, label: "evaluated via", type: mechanisms }
   - { source: mechanism_institute, target: prize_mechanisms, label: "palette for", type: product }
   - { source: artlery_compose, target: ccdp_protocol, label: "overlay on", type: valuation }

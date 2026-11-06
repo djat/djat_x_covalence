@@ -35,4 +35,9 @@ included_artifacts:
 mirror:
   repo: djat_x_artlery
   path: /Users/djathomson/Projects/djat_x_artlery/Covalence
-  note: "Vendored copy includes covalence-prizes and covalence.info; hash-linked, not merged."
+  role: historical_vendored_snapshot
+  note: >
+    Artlery repo-root Covalence/ is a historical snapshot of covalence-prizes
+    and covalence.info, not a second corpus. Inventories in this bundle are
+    the index. Artlery Covalence/README.md and
+    interop/covalence-asset-crosswalk.yaml declare the same rule.

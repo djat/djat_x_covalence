@@ -11,15 +11,15 @@ The canonical standalone source tree lives at `/Users/djathomson/Projects/Covale
 | Repo / artifact | Role |
 |---|---|
 | **covalence.info** | Public Astro website — hash-inventoried (115 source files) |
-| **covalence-prizes** | FHEVM prize contracts — dual hash-linked with artlery vendored copy |
+| **covalence-prizes** | FHEVM prize contracts — inventory here; Artlery `Covalence/` is a historical vendored snapshot |
 | **CoTable PDF** | Stakeholder roster + seven-tranche waterfall |
 | **Resources CSV** | Prior-art URL index by collaborator |
 | **Experiment zips** | fheauction, april experiment, prizes-fhevm packages |
 
 ## Three planes
 
-1. **Covalence SDG (this bundle):** vocabulary — ownership, privacy, prizes, corpus nodes
-2. **Artlery CDG:** operational scaffold — dynamic cap table built on Covalence prior art
+1. **Covalence SDG (this bundle):** vocabulary — ownership, privacy, prizes, corpus nodes (canonical index)
+2. **Artlery CDG:** sibling-domain apply-site — dynamic cap table, DynamicMechanism, MI mirror; re-integrates this SDG by hash-link (`covalence_sdg_bridge`)
 3. **Open Earth / Ember:** institutional topology + sealed emergence proof plane
 
 ## Cross-anchoring & remergence (PTP)
@@ -27,10 +27,12 @@ The canonical standalone source tree lives at `/Users/djathomson/Projects/Covale
 Hash-linked anchors in `covalence-domain/ANCHOR_LEDGER.yaml` enable downstream
 remergence via `Pattern.Peering.AnchorRemerge`:
 
-- **Artlery → Covalence:** when FHE substrate or appreciation corpus updates
+- **Artlery ↔ Covalence:** sibling reintegration (Artlery `covalence_sdg_bridge` + this bundle's `artlery-covalence-bridge`); FHE substrate / appreciation updates flow by hash-link, not copy
 - **Offering → Covalence:** CoTable contribution registrations flow back to roster
 - **Notion crawl → Covalence:** periodic corpus refresh updates `notion_knowledge_base` index
 - **Website updates → Covalence:** re-run `inventory_sources.py` on covalence.info HEAD
+- **Tesseract Village → Covalence:** metric perpetuals are the first reference for the local library entry `perpetual`. The public Mechanism Institute mirror stays 128 slugs.
+- **Mechanism Institute → Covalence:** this bundle holds the authoritative offline mirror of the 128-mechanism library at `assets/mechanism-institute-mirror` (origin mechanism.institute, attributed not owned). The Artlery `djat-artlery-20260717` copy is a downstream snapshot. See `assets/mechanism-institute-mirror/MIRROR_PROVENANCE.md`.
 
 ## Notion archive (completed)
 

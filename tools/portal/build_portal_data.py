@@ -21,7 +21,20 @@ CCDP_BUNDLE = ROOT / "collaboration/20260812-ccdp"
 USECASE_INDEX = ROOT / "applications/INDEX.yaml"
 REG = BUNDLE / "covalence-domain/registry"
 OUT = BUNDLE / "assets/covalence-ecosystem-portal"
-ARTLERY = pathlib.Path("/Users/djathomson/Projects/djat_x_artlery/collaboration/20260717-164500")
+def resolve_artlery() -> pathlib.Path:
+    """Canonical cite is djat_x_artlery. This checkout may live under david_x_artlery."""
+    mirror = pathlib.Path("assets/mechanism-institute-mirror/mechanisms-index.yaml")
+    candidates = [
+        pathlib.Path("/Users/djathomson/Projects/djat_x_artlery/collaboration/20260717-164500"),
+        pathlib.Path("/Users/djathomson/Projects/david_x_artlery/collaboration/20260717-164500"),
+    ]
+    for candidate in candidates:
+        if (candidate / mirror).exists():
+            return candidate
+    return candidates[0]
+
+
+ARTLERY = resolve_artlery()
 
 
 def load_yaml(path: pathlib.Path) -> dict:
@@ -159,7 +172,7 @@ WEBSITE_COPY = {
         },
     ],
     "mechanism_origin": (
-        "The Mechanism Institute library (128 mechanisms, seven functions) is the composable "
+        "The Mechanism Institute library (128 mirrored mechanisms, seven functions, plus the local perpetuals entry) is the composable "
         "allocation palette rooted in Covalence. Artlery encodes this bridge via "
         "Artlery.Ownership.DynamicMechanism@v1: Covalence FHE CoTable + prizes as substrate, "
         "Mechanism Institute mirror as the mechanism palette for tranche weights and strategies."
@@ -216,8 +229,29 @@ def load_mechanism_bridge() -> dict:
     index = load_yaml(ARTLERY / "assets/mechanism-institute-mirror/mechanisms-index.yaml")
     usecase = load_usecase_index()
     stakeholders = load_yaml(BUNDLE / "covalence-domain/STAKEHOLDER_TABLE.v1.yaml")
+    mi_index = usecase.get("mechanism_institute") or {}
+    refs_by_id = {r.get("id"): r for r in (mi_index.get("reference_implementations") or [])}
+    mechanisms = list(index.get("mechanisms") or [])
+    mirror_count = index.get("mechanism_count") or len(mechanisms)
+    for entry in mi_index.get("local_entries") or []:
+        slug = entry.get("slug")
+        if not slug or any(m.get("slug") == slug for m in mechanisms):
+            continue
+        mechanisms.append(
+            {
+                "slug": slug,
+                "name": entry.get("name"),
+                "alias": entry.get("alias"),
+                "categories": entry.get("categories") or [],
+                "source_url": entry.get("source_url"),
+                "provenance": entry.get("provenance") or "local",
+                "summary": entry.get("summary"),
+                "reference_implementation": entry.get("reference_implementation"),
+            }
+        )
+    mechanisms.sort(key=lambda m: m.get("slug") or "")
     categories: dict[str, int] = {}
-    for m in index.get("mechanisms") or []:
+    for m in mechanisms:
         for c in m.get("categories") or []:
             categories[c] = categories.get(c, 0) + 1
     curated = rights.get("mechanisms") or {}
@@ -231,7 +265,7 @@ def load_mechanism_bridge() -> dict:
     aliases = (usecase.get("mechanism_institute") or {}).get("slug_aliases") or {}
     reverse_alias = {v: k for k, v in aliases.items()}
     library = []
-    for m in index.get("mechanisms") or []:
+    for m in mechanisms:
         slug = m.get("slug")
         curated_row = curated.get(slug) or {}
         cats = m.get("categories") or []
@@ -258,19 +292,25 @@ def load_mechanism_bridge() -> dict:
             playbooks.extend(slug_to_books.get(planned) or [])
         if slug in aliases:
             playbooks.extend(slug_to_books.get(aliases[slug]) or [])
-        library.append(
-            {
-                "slug": slug,
-                "name": m.get("name"),
-                "alias": m.get("alias") or planned,
-                "categories": cats,
-                "source_url": m.get("source_url"),
-                "pillars": pillars,
-                "rights": curated_row.get("rights"),
-                "tranches": tranches,
-                "playbooks": sorted(set(playbooks)),
-            }
-        )
+        ref = refs_by_id.get(m.get("reference_implementation")) or {}
+        row = {
+            "slug": slug,
+            "name": m.get("name"),
+            "alias": m.get("alias") or planned,
+            "categories": cats,
+            "source_url": m.get("source_url"),
+            "pillars": pillars,
+            "rights": curated_row.get("rights"),
+            "tranches": tranches,
+            "playbooks": sorted(set(playbooks)),
+        }
+        if m.get("provenance"):
+            row["provenance"] = m.get("provenance")
+            row["summary"] = (m.get("summary") or "").strip()
+            row["remote_ids"] = ref.get("remote_ids") or []
+            row["remote_graph"] = ref.get("remote_graph")
+            row["remote_channel"] = ref.get("remote_channel")
+        library.append(row)
     recipes = []
     for r in usecase.get("compose_recipes") or []:
         book = book_by_id.get(r.get("binds_playbook") or "")
@@ -290,10 +330,13 @@ def load_mechanism_bridge() -> dict:
         "source_channel": "djat-artlery-20260717",
         "mechanism_institute": {
             **(rights.get("mechanism_institute") or {}),
-            **(usecase.get("mechanism_institute") or {}),
+            **mi_index,
         },
+        "library_gaps": mi_index.get("library_gaps") or [],
+        "reference_implementations": mi_index.get("reference_implementations") or [],
         "category_to_pillars": cat_pillars,
-        "mechanism_count": index.get("mechanism_count") or len(index.get("mechanisms") or []),
+        "mirror_count": mirror_count,
+        "mechanism_count": len(library),
         "categories": categories,
         "curated_mechanism_count": len(curated),
         "library": library,
@@ -533,6 +576,7 @@ def main() -> None:
         "pathways_briefing": load_json(OUT / "pathways-briefing.json"),
         "incident_fabric": load_json(OUT / "incident-fabric.json"),
         "prizes": load_json(OUT / "prizes-briefing.json"),
+        "dupl": load_json(OUT / "dupl-briefing.json"),
         "categories": domains.get("categories") or {},
         "domains": domains.get("domains") or [],
         "morphisms": morphisms.get("morphisms") or [],

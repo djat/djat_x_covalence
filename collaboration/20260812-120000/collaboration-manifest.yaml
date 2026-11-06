@@ -43,7 +43,11 @@ standalone_source:
 template_lineage:
   - repo: djat_x_artlery
     channel: djat-artlery-20260717
-    role: "Primary FHE CoTable + prizes prior art encoding"
+    role: "Sibling-domain apply-site — FHE CoTable substrate, DynamicMechanism, MI mirror"
+    note: >
+      Reciprocal reintegration declared 2026-08-19. Artlery cites this bundle
+      as the canonical Covalence SDG; Artlery Covalence/ and ATTRIBUTION_LEDGER
+      are projections / historical snapshots.
   - repo: djat_x_open_earth
     channel: djat-open-earth-20260727
     role: "Institutional co-innovation topology (JDA→SPV)"
@@ -62,6 +66,20 @@ template_lineage:
   - repo: djat_x_ember
     channel: djat-ember-20260807
     role: "Sealed Emergence operational proof plane"
+  - repo: Tesseract Village
+    channel: tesseract-village-20260609
+    role: "First reference implementation for web3 perpetuals (metric perpetuals); MI library has no perps entry"
+    note: >
+      Hash-linked via sidecars/tesseract-metric-perpetual.v1.yaml.
+      Not an Institute publication. Not a live perps venue.
+      The Tesseract bundle is not mutated.
+  - repo: djat_x_flow_funding
+    channel: djat-flow-funding-20261005
+    role: "First reference implementation for consent-first funding mechanisms (seven net-new MI-schema mechanisms); owned by the flow funding bundle"
+    note: >
+      Hash-linked via sidecars/flow-funding-mechanisms.v1.yaml.
+      Not an Institute publication. Mechanisms cite upstream MI parents held in
+      assets/mechanism-institute-mirror. The flow funding bundle is not mutated.
 
 technique_provenance:
   prior_art:
@@ -98,3 +116,8 @@ read_order:
   - assets/code-inventory/covalence-prizes.yaml
   - covalence-domain/ANCHOR_LEDGER.yaml
   - covalence-domain/registry/domains.yaml
+  # attributed-offline-mirror: authoritative mirror of the Mechanism Institute library
+  # (origin mechanism.institute, 128 mechanisms, attributed not owned). Artlery copy is a downstream snapshot.
+  - assets/mechanism-institute-mirror/MIRROR_PROVENANCE.md
+  - assets/mechanism-institute-mirror/MIRROR_ATTRIBUTION.md
+  - assets/mechanism-institute-mirror/mechanisms-index.yaml

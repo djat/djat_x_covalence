@@ -1,0 +1,56 @@
+pointer_version: "1.0"
+merge_policy: hash_linked_cross_reference_only
+
+source:
+  repo: djat_x_flow_funding
+  channel: djat-flow-funding-20261005
+  bundle_id: djat-flow-funding-20261005
+  path: /Users/djathomson/Projects/djat_x_flow_funding
+  snapshot: collaboration/20261005-flow-funding
+
+role: |
+  First reference implementation for consent-first funding mechanisms. The flow
+  funding bundle originates and owns seven net-new mechanisms authored in the
+  Mechanism Institute library schema: held gift, pledge and pool, accountable grant,
+  reviewed stream, reserve and pass-through, attribution split, and seasonal return
+  intention. Each cites an upstream Mechanism Institute parent slug (held in this
+  bundle's authoritative mirror at assets/mechanism-institute-mirror). Not an
+  Institute publication. Hash-link only; the flow funding bundle is not mutated.
+
+relation: first_reference_implementation
+local_node: flow_funding_mechanisms
+sdg_node: flow_funding_mechanisms
+
+remote_ids:
+  - FlowFunding.Mechanism.HeldGift
+  - FlowFunding.Mechanism.PledgeAndPool
+  - FlowFunding.Mechanism.AccountableGrant
+  - FlowFunding.Mechanism.ReviewedStream
+  - FlowFunding.Mechanism.ReserveAndPassThrough
+  - FlowFunding.Mechanism.AttributionSplit
+  - FlowFunding.Mechanism.SeasonalReturnIntention
+
+mi_parents:
+  held-gift: [donation, subscription]
+  pledge-pool: [assurance-contract]
+  grant: [grant]
+  stream: [token-stream, streaming-auction]
+  reserve-pass-through: [capped-returns, splitter, waterfall]
+  attribution-split: [splitter, waterfall, revenue-share-token]
+  seasonal-return-intention: [mutual-credit, patronage-dividend]
+
+key_artifacts:
+  - collaboration/20261005-flow-funding/flow-funding-domain/mechanisms/mechanisms-index.yaml
+  - collaboration/20261005-flow-funding/flow-funding-domain/mechanisms/held-gift.md
+  - collaboration/20261005-flow-funding/flow-funding-domain/mechanisms/pledge-pool.md
+  - collaboration/20261005-flow-funding/flow-funding-domain/mechanisms/grant.md
+  - collaboration/20261005-flow-funding/flow-funding-domain/mechanisms/stream.md
+  - collaboration/20261005-flow-funding/flow-funding-domain/mechanisms/reserve-pass-through.md
+  - collaboration/20261005-flow-funding/flow-funding-domain/mechanisms/attribution-split.md
+  - collaboration/20261005-flow-funding/flow-funding-domain/mechanisms/seasonal-return-intention.md
+  - collaboration/20261005-flow-funding/flow-funding-domain/cross-domain/MECHANISMS_AS_MI.md
+
+note: |
+  Net-new consent-first funding mechanisms. First reference implementation.
+  Not an Institute publication. The flow funding bundle owns these and is not
+  mutated. Parents are mirrored, not owned, at assets/mechanism-institute-mirror.

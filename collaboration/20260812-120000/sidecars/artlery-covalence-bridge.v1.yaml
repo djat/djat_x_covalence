@@ -8,17 +8,30 @@ source:
   path: collaboration/20260717-164500
 
 role: |
-  Primary prior-art encoding of Covalence FHE CoTable substrate within Artlery
-  bundle. Canonical for ATTRIBUTION_LEDGER cross-reference; Covalence bundle
-  extracts and re-anchors without merging artlery assets.
+  Artlery apply-site for Covalence FHE CoTable substrate. Covalence is the
+  canonical multi-dimensional index (this bundle). Artlery re-integrates
+  Covalence as a sibling domain via hash-link only: CDG anchors
+  covalence_sdg_bridge / covalence_prior_art / covalence_collaborators,
+  plus interop/covalence-asset-crosswalk.yaml. Do not treat Artlery's
+  ATTRIBUTION_LEDGER or repo-root Covalence/ as a second CoTable.
+
+reciprocal:
+  declared: 2026-08-19
+  artlery_sidecar: sidecars/covalence-sister-bridge.md
+  artlery_crosswalk: interop/covalence-asset-crosswalk.yaml
+  artlery_anchor: interop/cross-bundle-anchor.yaml
+  reintegration_pathway: Company.DomainGraph.AnchorAcross@v1
 
 key_artifacts:
-  - artlery-ownership/ATTRIBUTION_LEDGER.v1.md
+  - artlery-ownership/ATTRIBUTION_LEDGER.v1.md  # projection; canonical is this bundle's STAKEHOLDER_TABLE
   - artlery-ownership/fhe-substrate/FHE_OWNERSHIP_SUBSTRATE.v1.md
   - artlery-pathways/pathways/Artlery.Ownership.DynamicMechanism@v1.yaml
-  - artlery-domain/registry/domains.yaml  # covalence_prior_art, covalence_collaborators
+  - artlery-domain/registry/domains.yaml  # covalence_prior_art, covalence_collaborators, covalence_sdg_bridge
+  - assets/mechanism-institute-mirror/mechanisms-index.yaml  # MI prose host; slugs only here
 
 cdg_nodes:
+  - covalence_sdg_bridge
   - covalence_prior_art
   - covalence_collaborators
   - dynamic_cap_table
+  - ember_emergence_bridge

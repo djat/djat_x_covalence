@@ -80,3 +80,14 @@ anchors:
     engagement_url: "https://www.novella.io/"
     poc_domains: [covalence:novella_media_bridge]
     stops_short: "Hash-linked editorial spine; no repo merge, no guarded-core vendor."
+
+  - id: tm:mechanism-institute
+    proper_name: "Mechanism Institute"
+    steward: "Mechanism Institute"
+    engagement_url: "https://mechanism.institute/library/"
+    poc_domains: [covalence:mechanism_institute]
+    stops_short: >
+      Attribution only, no endorsement. Mechanism Institute originates and owns the
+      128-mechanism library across seven functions. This bundle holds the authoritative
+      offline mirror at assets/mechanism-institute-mirror; mechanism prose is mirrored,
+      not encoded, and not altered.

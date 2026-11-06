@@ -1,0 +1,20 @@
+schema_version: "1.0"
+anchor_kind: cross_bundle_anchor
+channel: djat-covalence-red-balloon-20261102
+merge_policy: hash_linked_cross_reference_only
+
+peers:
+  - repo: djat_x_covalence
+    snapshot: collaboration/20260812-120000
+    relation: genesis
+  - repo: djat_x_convergence
+    snapshot: collaboration/20261102-120000
+    relation: instance
+    pathway: Convergence.Discovery.SeedRound@v1
+    files:
+      - use-cases/nexus-discovery-round/round.yaml
+      - convergence-domain/techniques/RED_BALLOON_PRIOR_ART.v1.md
+    note: >
+      The instance is not yet sealed, so it is cited by path here. It pins this
+      bundle's files by sha256 in its sdg-anchor-registry (sister_sdgs
+      covalence_commons); its bundle root is added here when it seals.

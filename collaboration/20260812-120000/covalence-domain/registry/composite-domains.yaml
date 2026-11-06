@@ -35,4 +35,4 @@ composite_domains:
     r: 12
     pullback: "application_playbooks ×_mi mechanism_institute"
     projections: [application_playbooks, mechanism_institute, artlery_compose, ccdp_protocol]
-    desc: "18 crystals search/compose 128 MI slugs; Artlery DynamicMechanism overlay."
+    desc: "18 crystals search/compose the local MI library (128 mirrored slugs plus perpetual); Artlery DynamicMechanism overlay."

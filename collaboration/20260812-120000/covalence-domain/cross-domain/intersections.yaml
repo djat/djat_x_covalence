@@ -9,7 +9,12 @@ intersections:
       - covalence:prize_mechanisms
       - artlery:dynamic_cap_table
       - artlery:covalence_prior_art
-    desc: "Artlery scaffolded on Covalence FHE CoTable; hash-linked, not merged."
+      - artlery:covalence_sdg_bridge
+    desc: >
+      Sibling-domain reintegration: Artlery scaffolded on Covalence FHE CoTable.
+      Canonical index here; Artlery holds apply-sites and a historical vendored
+      snapshot. Hash-linked, not merged. Crosswalk:
+      djat_x_artlery interop/covalence-asset-crosswalk.yaml.
 
   - id: xi_covalence_open_earth_governance
     label: "Institutional topology ↔ OEF cooperative governance"
@@ -39,3 +44,14 @@ intersections:
       - covalence:notion_knowledge_base
       - covalence:prior_art_corpus
     desc: "Unified public knowledge surface: website live, Notion crawl pending."
+
+  - id: xi_covalence_tesseract_perpetuals
+    label: "MI palette gap ↔ Tesseract metric perpetuals"
+    nodes:
+      - covalence:mechanism_institute
+      - covalence:metric_perpetuals
+    desc: >
+      The public Mechanism Institute library has no perpetuals (perps) page.
+      The local library slug is perpetual. metric_perpetuals hash-links
+      Tesseract Cooperative metric perpetuals as the first reference
+      implementation. Not an Institute publication. Not a live perps venue.

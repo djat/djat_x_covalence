@@ -26,5 +26,5 @@ Reciprocal Novella-side anchor is invitation-only (H-MEDIA-RECIPROCATE) — see 
 
 ## Portal
 
-Mechanisms tab searches all 128 MI slugs and combinability recipes from INDEX.yaml.
+Mechanisms tab searches the local Mechanism Institute library: 128 mirrored slugs plus the local `perpetual` entry, and combinability recipes from INDEX.yaml.
 Use-case cards reverse-link to the three books per category.

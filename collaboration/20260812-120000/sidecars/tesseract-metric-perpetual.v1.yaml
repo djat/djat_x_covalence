@@ -1,0 +1,41 @@
+pointer_version: "1.0"
+merge_policy: hash_linked_cross_reference_only
+
+source:
+  repo: Tesseract Village
+  channel: tesseract-village-20260609
+  bundle_id: tesseract-village-20260609
+  path: /Users/djathomson/Projects/Tesseract Village
+  snapshot: collaboration/20260609-160000
+  git_head: "0a9d15339c85aaa61f6b9e1a2c1b2f3c24a83c45"
+
+role: |
+  First reference implementation for web3 perpetuals (perps). The Mechanism
+  Institute library has no perpetuals entry. Tesseract Cooperative encodes
+  metric-index perpetuals: non-expiring contracts, oracle telemetry, treasury
+  bonding, and transactable state in simulation. Not an Institute publication.
+  Not a live funding-rate perps venue. Hash-link only; the Tesseract bundle
+  is not mutated.
+
+relation: first_reference_implementation
+local_node: metric_perpetuals
+sdg_node: metric_perpetuals
+
+remote_ids:
+  - Term.MetricPerpetual@v1
+  - Pattern.Village.MetricPerpetualSimulatableState
+  - Village.Market.MetricPerpetual@v1
+  - Village.Market.AlgorithmicSettlement@v1
+  - Village.Market.TransactInSimulatableState@v1
+
+key_artifacts:
+  - collaboration/20260609-160000/sidecars/metric-perpetuals-methodology.md
+  - collaboration/20260609-160000/village-pathways/terms/Term.MetricPerpetual.v1.yaml
+  - collaboration/20260609-160000/village-pathways/patterns/Pattern.Village.MetricPerpetualSimulatableState.yaml
+  - collaboration/20260609-160000/village-pathways/pathways/Village.Market.MetricPerpetual.v1.yaml
+  - collaboration/20260609-160000/village-pathways/pathways/Village.Market.AlgorithmicSettlement.v1.yaml
+  - collaboration/20260609-160000/village-pathways/pathways/Village.Market.TransactInSimulatableState.v1.yaml
+
+note: |
+  Library gap for web3 perpetuals. First reference implementation.
+  Not an Institute publication. Not a live perps venue.

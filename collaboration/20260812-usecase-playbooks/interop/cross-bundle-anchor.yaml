@@ -43,6 +43,23 @@ pins:
     pathway: Artlery.Ownership.DynamicMechanism@v1
     index: assets/mechanism-institute-mirror/mechanisms-index.yaml
     note: Structural slugs only; no Mechanism Institute prose copied.
+  tesseract_metric_perpetual:
+    repo: Tesseract Village
+    channel: tesseract-village-20260609
+    snapshot: collaboration/20260609-160000
+    git_head: "0a9d15339c85aaa61f6b9e1a2c1b2f3c24a83c45"
+    local_node: metric_perpetuals
+    relation: first_reference_implementation
+    remote_ids:
+      - Term.MetricPerpetual@v1
+      - Pattern.Village.MetricPerpetualSimulatableState
+      - Village.Market.MetricPerpetual@v1
+      - Village.Market.AlgorithmicSettlement@v1
+      - Village.Market.TransactInSimulatableState@v1
+    sidecar: collaboration/20260812-120000/sidecars/tesseract-metric-perpetual.v1.yaml
+    note: >
+      MI library has no perpetuals (perps) entry. First reference implementation.
+      Not an Institute publication. Not a live perps venue.
 
 interop_facets:
   technique_recipes:

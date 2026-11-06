@@ -150,13 +150,26 @@ domains:
     label: "Mechanism\nInstitute"
     cat: mechanisms
     r: 15
-    desc: "128 MI slugs searchable in-portal. Search/Compose pathways bind crystals to the palette; option aliases to participation-option."
+    anchor_ref: tm:mechanism-institute
+    desc: "128 mirrored MI slugs plus the local perpetuals entry. The authoritative offline mirror lives in this bundle at assets/mechanism-institute-mirror (attributed, not owned; origin mechanism.institute). Search/Compose pathways bind crystals to the palette; option aliases to participation-option."
+
+  - id: metric_perpetuals
+    label: "Metric\nPerpetuals"
+    cat: mechanisms
+    r: 12
+    desc: "Local library slug perpetual. The public Mechanism Institute library has no perpetuals page. First reference is Tesseract Cooperative metric perpetuals (hash-linked). Not an MI publication. Not a live perps venue."
+
+  - id: flow_funding_mechanisms
+    label: "Flow Funding\nMechanisms"
+    cat: mechanisms
+    r: 12
+    desc: "Seven net-new consent-first funding mechanisms originated and owned by the flow funding bundle (djat-flow-funding-20261005): held gift, pledge and pool, accountable grant, reviewed stream, reserve and pass-through, attribution split, seasonal return intention. Each cites an upstream MI parent slug. First reference implementation, hash-linked via sidecars/flow-funding-mechanisms.v1.yaml. Not an MI publication. The flow funding bundle is not mutated."
 
   - id: artlery_compose
     label: "Artlery\nCompose"
     cat: mechanisms
     r: 12
-    desc: "Hash-linked Artlery overlay: DynamicMechanism evaluate pathway. Not a fork."
+    desc: "Hash-linked Artlery overlay: DynamicMechanism evaluate pathway. Sibling-domain apply-site, not a fork or second CoTable."
 
   - id: reference_catalog
     label: "Reference\nCatalog"

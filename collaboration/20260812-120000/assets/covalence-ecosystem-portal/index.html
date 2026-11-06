@@ -37,9 +37,13 @@
   --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
 }
 * { box-sizing: border-box; }
-html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+html, body { margin: 0; height: 100%; max-width: 100%; background: var(--paper); color: var(--ink); font-family: var(--sans); overflow-x: hidden; }
 body { background: linear-gradient(180deg, var(--paper), var(--wash)); }
-#app { display: grid; grid-template-rows: auto auto auto 1fr; height: 100%; min-height: 100vh; min-height: 100dvh; }
+#app {
+  display: grid; grid-template-rows: auto auto auto 1fr; height: 100%;
+  min-height: 100vh; min-height: 100dvh; width: 100%; max-width: 100%; min-width: 0;
+}
+#app > * { min-width: 0; }
 
 /* Header */
 header {
@@ -74,21 +78,25 @@ header {
 #tabs {
   display: flex; gap: 0.25rem; padding: 0.5rem 1.5rem; overflow-x: auto;
   border-bottom: 1px solid var(--line); background: var(--panel);
+  -webkit-overflow-scrolling: touch; scrollbar-width: thin; overscroll-behavior-x: contain;
 }
 #tabs button {
   border: 0; background: transparent; font: inherit; font-size: 0.85rem; font-weight: 500;
-  color: var(--muted); padding: 0.5rem 1rem; cursor: pointer; border-radius: 8px; white-space: nowrap;
+  color: var(--muted); padding: 0.5rem 1rem; cursor: pointer; border-radius: 8px;
+  white-space: nowrap; flex: 0 0 auto;
 }
 #tabs button:hover { color: var(--ink); background: rgba(30, 64, 175, 0.06); }
 #tabs button.active { color: var(--primary); background: rgba(30, 64, 175, 0.1); }
 #subtabs {
   display: none; gap: 0.25rem; padding: 0.35rem 1.5rem 0.45rem; overflow-x: auto;
   border-bottom: 1px solid var(--line); background: var(--wash);
+  -webkit-overflow-scrolling: touch; scrollbar-width: thin; overscroll-behavior-x: contain;
 }
 #subtabs.show { display: flex; }
 #subtabs button {
   border: 0; background: transparent; font: inherit; font-size: 0.8rem; font-weight: 500;
-  color: var(--muted); padding: 0.35rem 0.85rem; cursor: pointer; border-radius: 8px; white-space: nowrap;
+  color: var(--muted); padding: 0.35rem 0.85rem; cursor: pointer; border-radius: 8px;
+  white-space: nowrap; flex: 0 0 auto;
 }
 #subtabs button:hover { color: var(--ink); background: rgba(30, 64, 175, 0.06); }
 #subtabs button.active { color: var(--primary); background: var(--panel); border: 1px solid var(--line); }
@@ -116,8 +124,8 @@ main { min-height: 0; overflow: hidden; flex: 1; display: flex; flex-direction: 
 
 /* Overview */
 .hero { display: grid; grid-template-columns: 1fr 280px; gap: 2rem; align-items: start; margin-bottom: 2rem; }
-.hero h1 { font-family: var(--sans); font-size: 2.4rem; font-weight: 700; line-height: 1.15; margin: 0 0 1rem; letter-spacing: -0.02em; }
-.hero .lede, .lede { font-size: 1.05rem; color: var(--ink2); line-height: 1.55; max-width: 68ch; }
+.hero h1 { font-family: var(--sans); font-size: 2.4rem; font-weight: 700; line-height: 1.15; margin: 0 0 1rem; letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.hero .lede, .lede { font-size: 1.05rem; color: var(--ink2); line-height: 1.55; max-width: 68ch; overflow-wrap: anywhere; }
 .hero .lede + .lede { margin-top: 0.85rem; }
 .persona { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); }
 .hero-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; box-shadow: var(--shadow); text-align: center; }
@@ -479,16 +487,16 @@ tr:hover td { background: rgba(148,104,199,0.04); }
 .brief-card li { margin: 0 0 0.55rem; font-size: 0.85rem; color: var(--ink2); line-height: 1.45; }
 .brief-card li:last-child { margin-bottom: 0; }
 .brief-open { max-width: 78ch; }
-.fabric-loop {
+.fabric-loop, .fab-loop {
   display: flex; flex-wrap: wrap; align-items: stretch; gap: 0.45rem; margin: 0.75rem 0 1rem;
 }
-.fabric-loop button.fab-stage {
-  flex: 1; min-width: 9.5rem; text-align: left; cursor: pointer;
+.fabric-loop button.fab-stage, .fab-loop button.fab-stage {
+  flex: 1; min-width: min(9.5rem, 100%); text-align: left; cursor: pointer;
   border: 1px solid var(--line); background: var(--panel); color: inherit;
   border-radius: var(--radius); padding: 0.85rem 1rem; font: inherit;
 }
-.fabric-loop button.fab-stage:hover { border-color: var(--primary); }
-.fabric-loop button.fab-stage.on {
+.fabric-loop button.fab-stage:hover, .fab-loop button.fab-stage:hover { border-color: var(--primary); }
+.fabric-loop button.fab-stage.on, .fab-loop button.fab-stage.on {
   border-color: var(--primary); background: rgba(30, 64, 175, 0.08);
 }
 .fab-stage .n {
@@ -515,7 +523,7 @@ tr:hover td { background: rgba(148,104,199,0.04); }
 .digest { font-family: var(--mono); font-size: 0.72rem; word-break: break-all; color: var(--ink2); }
 @media (max-width: 900px) {
   .brief-two { grid-template-columns: 1fr; }
-  .brief-bar-row { grid-template-columns: 1fr; }
+  .brief-bar-row { grid-template-columns: 1fr auto; }
 }
 .slug-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.5rem; max-height: 420px; overflow: auto; }
 .slug-card {
@@ -527,6 +535,9 @@ tr:hover td { background: rgba(148,104,199,0.04); }
 .slug-card .books { font-size: 0.7rem; color: var(--accent); margin-top: 0.3rem; word-break: break-word; }
 .slug-card .books a { color: var(--accent); text-decoration: none; }
 .slug-card .books a:hover { text-decoration: underline; }
+.gap-card { margin-top: 0.75rem; border-color: var(--accent); }
+.gap-card h5 { margin: 0 0 0.35rem; font-size: 0.82rem; font-weight: 600; }
+.gap-card code { font-size: 0.72rem; }
 .recipe-card a { color: var(--primary); text-decoration: none; }
 .recipe-card a:hover { text-decoration: underline; }
 .recipe-card {
@@ -539,8 +550,38 @@ tr:hover td { background: rgba(148,104,199,0.04); }
 .use-case .book-link { display: block; font-size: 0.72rem; color: var(--primary); margin-top: 0.25rem; font-family: var(--mono); }
 
 @media (max-width: 900px) {
-  .hero, .stat-grid, .feature-grid, .use-case-grid, .steps, .graph-layout, .notion-split, .code-grid, .mech-layout, .pb-split, .stack-grid, .ref-native { grid-template-columns: 1fr; }
-  .graph-layout, .notion-split, #app.has-subtabs .graph-layout { height: auto; }
+  header { padding: 0.85rem 1rem; gap: 0.65rem; flex-wrap: wrap; }
+  .header-actions { flex-wrap: wrap; justify-content: flex-end; }
+  .badge.live { max-width: 11rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #tabs, #subtabs { padding-left: 0.75rem; padding-right: 0.75rem; }
+  .pane-inner { padding: 1rem; }
+  .hero { grid-template-columns: 1fr; gap: 1.15rem; }
+  .hero h1 { font-size: 1.7rem; }
+  .hero .lede, .lede { font-size: 0.98rem; }
+  .stat-grid, .feature-grid, .use-case-grid, .steps, .graph-layout, .notion-split, .code-grid, .mech-layout, .pb-split, .stack-grid, .ref-native, .sample-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .stat-grid { grid-template-columns: repeat(2, 1fr) !important; }
+  .graph-layout, .notion-split, #app.has-subtabs .graph-layout { height: auto; min-height: 0; }
+  .graph-layout { grid-template-rows: minmax(320px, 55vh) auto; }
+  #graph-aside { border-left: 0; border-top: 1px solid var(--line); }
+  .notion-list { border-right: 0; border-bottom: 1px solid var(--line); max-height: 40vh; }
+  .tranche-row, .tranche-row.wide { grid-template-columns: 1fr; }
+  .asset-grid { grid-template-columns: 1fr; }
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  th, td { word-break: break-word; }
+  code, pre { word-break: break-all; }
+  .toolbar input { min-width: 0; width: 100%; }
+  .slug-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .brand-logo { width: 42px; height: 42px; padding: 6px; }
+  .brand-text { font-size: 1.05rem; }
+  .brand-text small { font-size: 0.6rem; }
+  .header-actions .badge.live { display: none; }
+  .hero h1 { font-size: 1.45rem; }
+  .stat strong { font-size: 1.25rem; }
+  .pane-inner { padding: 0.85rem 0.8rem; }
 }
 </style>
 </head>
@@ -587,13 +628,14 @@ const CAT_COLORS = {
 };
 const GRAPH_LINK = "rgba(71, 85, 105, 0.28)";
 const GRAPH_LINK_DARK = "rgba(148, 163, 184, 0.28)";
-const HASH_ALIASES = { incident: "fabric", incidents: "fabric", prize: "prizes", history: "bundle" };
+const HASH_ALIASES = { incident: "fabric", incidents: "fabric", prize: "prizes", history: "bundle", train: "dupl", training: "dupl", trainstar: "dupl" };
 const TABS = [
   ["overview", "Overview"],
   ["gsai", "GSAI"],
   ["fabric", "Fabric"],
   ["prizes", "Prizes"],
   ["pathways", "Pathways"],
+  ["dupl", "DUPL"],
   ["playbooks", "Playbooks"],
   ["ccdp", "CCDP"],
   ["mechanisms", "Mechanisms"],
@@ -669,6 +711,7 @@ async function boot() {
   renderOverview();
   renderPlaybooksPane();
   renderPathwaysBriefingPane();
+  renderDuplPane();
   renderReferencesPane();
   renderCCDPPane();
   renderBriefingPane();
@@ -823,6 +866,9 @@ function route() {
   if (tabId === "prizes") {
     setBriefSection("prizes", "prizes-subtabs", cat || "flow");
   }
+  if (tabId === "dupl") {
+    setBriefSection("dupl", "dupl-subtabs", cat || "loop");
+  }
 }
 
 function pane(id, html) {
@@ -856,7 +902,7 @@ function renderOverview() {
         <h1>${esc(w.title)}</h1>
         <p class="lede"><strong>Covalence</strong> ${esc((w.subtitle || "").replace(/^Covalence is /, "is "))}</p>
         ${(w.intro || []).map(p => `<p class="lede">${esc(p)}</p>`).join("")}
-        <p class="lede"><a href="#gsai">GSAI briefing</a> · <a href="#fabric">Incident fabric</a> · <a href="#prizes">Prizes</a> · <a href="#pathways">Pathways / PTP / TEE</a> · <a href="#playbooks">Use-case playbooks</a> · <a href="#ccdp">CCDP</a> · <a href="#mechanisms">Mechanisms</a> · <a href="#bundle">History</a> (deck, assets, people, Notion, code, references, map)</p>
+        <p class="lede"><a href="#gsai">GSAI briefing</a> · <a href="#fabric">Incident fabric</a> · <a href="#prizes">Prizes</a> · <a href="#pathways">Pathways / PTP / TEE</a> · <a href="#dupl">DUPL</a> · <a href="#playbooks">Use-case playbooks</a> · <a href="#ccdp">CCDP</a> · <a href="#mechanisms">Mechanisms</a> · <a href="#bundle">History</a> (deck, assets, people, Notion, code, references, map)</p>
       </div>
       <div class="hero-card">
         <div class="logo-wrap">
@@ -1510,6 +1556,151 @@ function renderPathwaysBriefingPane() {
   }
 }
 
+function renderDuplPane() {
+  const d = DATA.dupl || {};
+  if (!d.title) {
+    pane("dupl", `<div class="pane-inner"><p class="section-sub">DUPL briefing missing. Rebuild with <code>.venv/bin/python tools/portal/build_portal_data.py</code>.</p></div>`);
+    return;
+  }
+  const loop = d.loop || [];
+  const first = loop[0] || {};
+  const inf = d.inference || {};
+  const sub = d.substrate || {};
+  const roots = d.roots || {};
+  const dep = d.departure || {};
+  const inv = d.invitation || {};
+  const allow = d.allowlist || {};
+  const loopBtns = loop.map((s, i) => `<button type="button" class="fab-stage${i === 0 ? " on" : ""}" data-stage="${esc(s.id)}"><span class="n">${esc(s.step)}</span><strong>${esc(s.label || s.id)}</strong><span>${esc(s.pathway || "").slice(0, 72)}</span></button>`).join("");
+  const stageHtml = (s) => `
+    <div class="brief-two">
+      <div class="brief-card"><h4>Exchanged</h4><p>${esc(s.exchanged || "")}</p></div>
+      <div class="brief-card"><h4>Never exchanged</h4><p>${esc(s.never || "")}</p></div>
+    </div>
+    <p class="section-sub" style="margin-top:0.35rem"><code>${esc(s.pathway || "")}</code></p>
+    <div class="brief-fit"><strong>What ran on Ember</strong>${esc(s.ember || "")}</div>
+    <div class="brief-fit"><strong>GSAI reading</strong>${esc(s.gsai || "")}</div>`;
+  const infProps = (inf.properties || []).map(p => `<div class="brief-card"><h4>${esc(p.name)}</h4><p>${esc(p.text)}</p></div>`).join("");
+  const infBody = (inf.body || []).map(p => `<p class="lede brief-open">${esc(p)}</p>`).join("");
+  const subBody = (sub.body || []).map(p => `<p class="lede brief-open">${esc(p)}</p>`).join("");
+  const family = (sub.train_family || []).map(t => `<tr><td><code>${esc(t.id)}</code></td><td>${esc(t.autonomy)}</td><td>${esc(t.role)}</td></tr>`).join("");
+  const classes = (sub.classes || []).map(c => `<div class="brief-card"><h4>Class ${esc(c.id)} · ${esc(c.name)}</h4><p>${esc(c.text)}</p></div>`).join("");
+  const rootBody = (roots.body || []).map(p => `<p class="lede brief-open">${esc(p)}</p>`).join("");
+  const rootRules = (roots.rules || []).map(r => `<div class="brief-card"><h4>${esc(r.name)}</h4><p>${esc(r.text)}</p></div>`).join("");
+  const depRows = (dep.rows || []).map(r => `<tr><td>${esc(r.raw)}</td><td>${esc(r.here)}</td></tr>`).join("");
+  const triad = (inv.triad || []).map(t => `<tr><td>${esc(t.gsai)}</td><td>${esc(t.train)}</td></tr>`).join("");
+  const phases = (inv.phases || []).map(p => `<tr><td>${esc(p.phase)}</td><td>${esc(p.what)}</td></tr>`).join("");
+  const allowed = (allow.allowed || []).map(x => `<li><code>${esc(x)}</code></li>`).join("");
+  const never = (allow.never || []).map(x => `<li>${esc(x)}</li>`).join("");
+  const non = (d.non_claims || []).map(x => `<li>${esc(x)}</li>`).join("");
+
+  pane("dupl", `<div class="pane-inner">
+    <p class="persona">${esc(d.persona || "")}</p>
+    <h2 class="section-title">${esc(d.title)}</h2>
+    <p class="section-sub">${esc(d.subtitle || "")}. Catalogued ${esc(d.catalogued || "")}.</p>
+    <p class="lede brief-open">${esc(d.why_lede || "")}</p>
+    <div class="brief-fit"><strong>The loop, in one paragraph</strong>${esc(d.fit || "")}</div>
+    <div class="mech-filters" id="dupl-subtabs">
+      <button type="button" data-sec="loop" class="on">The loop</button>
+      <button type="button" data-sec="inference">Auditable inference</button>
+      <button type="button" data-sec="roots">Root context</button>
+      <button type="button" data-sec="departure">Not a scrape</button>
+      <button type="button" data-sec="invite">Invitation</button>
+      <button type="button" data-sec="honesty">Honesty</button>
+    </div>
+
+    <div class="brief-section on" data-sec="loop">
+      <h3 class="section-title" style="font-size:1.15rem">Six steps that make a certificate survive time</h3>
+      <p class="lede brief-open">H-EMB-VALIDATE closed this loop on a real governed Ember release (EmergenceCompare 1.0.0 to 1.0.1). The governed object was compose identity, not foundation-model weights. The same six names apply when the object is a Train.* mix pin or an eval digest.</p>
+      <div class="fab-loop" id="dupl-loop">${loopBtns}</div>
+      <div id="dupl-stage-detail" class="fab-detail">${stageHtml(first)}</div>
+      <table style="margin-top:1.5rem"><thead><tr><th>Step</th><th>What ran on Ember (H-EMB-VALIDATE)</th><th>GSAI reading</th></tr></thead><tbody>
+        ${loop.map(s => `<tr><td>${esc(s.step)}</td><td>${esc(s.ember)}</td><td>${esc(s.gsai)}</td></tr>`).join("")}
+      </tbody></table>
+      <p class="section-sub"><a href="#pathways">Pathways: the recipe and the run</a> · <a href="#gsai/rd">GSAI: DUPL as starting experiment</a></p>
+    </div>
+
+    <div class="brief-section" data-sec="inference">
+      <h3 class="section-title" style="font-size:1.15rem">${esc(inf.title || "Auditable inference")}</h3>
+      <p class="lede brief-open">${esc(inf.lede || "")}</p>
+      ${infBody}
+      <div class="brief-warn"><strong>Model State Identity</strong>${esc(inf.msi || "")}</div>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">What makes inference auditable</h3>
+      <div class="feature-grid">${infProps}</div>
+      <p class="lede brief-open" style="margin-top:1.25rem">${esc(sub.lede || "")}</p>
+      ${subBody}
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Train.* family (Phase 0 catalog stubs)</h3>
+      <table><thead><tr><th>Pathway</th><th>Band</th><th>Role</th></tr></thead><tbody>${family}</tbody></table>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Corpus classes</h3>
+      <div class="feature-grid">${classes}</div>
+    </div>
+
+    <div class="brief-section" data-sec="roots">
+      <h3 class="section-title" style="font-size:1.15rem">${esc(roots.title || "Root context")}</h3>
+      <p class="lede brief-open">${esc(roots.lede || "")}</p>
+      ${rootBody}
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Ownership rules</h3>
+      <div class="feature-grid">${rootRules}</div>
+      <p class="section-sub" style="margin-top:1rem"><a href="#pathways">Pathways: Trusted Peering corpus facet</a> · <a href="#fabric">Fabric produces class C; it does not train</a></p>
+    </div>
+
+    <div class="brief-section" data-sec="departure">
+      <h3 class="section-title" style="font-size:1.15rem">${esc(dep.title || "Departure")}</h3>
+      <p class="lede brief-open">${esc(dep.lede || "")}</p>
+      <table><thead><tr><th>Raw-data training</th><th>Cryptographically anchored substrate</th></tr></thead><tbody>${depRows}</tbody></table>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Class C allowlist (what a trainer may see)</h3>
+      <div class="brief-two">
+        <div class="brief-card"><h4>Allowed (derived)</h4><ul>${allowed}</ul></div>
+        <div class="brief-card"><h4>Never</h4><ul>${never}</ul></div>
+      </div>
+      <p class="section-sub">Adding a field is a DUPL on the mix pin, not a silent expansion. Source: Ember CLASS_C_ALLOWLIST.yaml, Phase 0 draft.</p>
+    </div>
+
+    <div class="brief-section" data-sec="invite">
+      <h3 class="section-title" style="font-size:1.15rem">${esc(inv.title || "Invitation")}</h3>
+      <p class="section-sub">${esc(inv.to || "")}</p>
+      <p class="section-sub">${esc(inv.from || "")} · Letter: <a href="${esc(d.letter_url || "")}" target="_blank" rel="noopener">INVITE_GSAI_COOPERATIVE_TRAINING.md</a></p>
+      <div class="brief-fit"><strong>The ask</strong>${esc(inv.ask || "")}</div>
+      <p class="lede brief-open">${esc(inv.substrate_para || "")}</p>
+      <p class="lede brief-open">${esc(inv.first_job || "")}</p>
+      <div class="brief-fit"><strong>Who owns what</strong>${esc(inv.split || "")}</div>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">GSAI triad × cooperative training</h3>
+      <table><thead><tr><th>GSAI triad</th><th>Train.* object</th></tr></thead><tbody>${triad}</tbody></table>
+      <h3 class="section-title" style="font-size:1.15rem;margin-top:1.5rem">Why GSAI is the right co-author</h3>
+      <p class="lede brief-open">${esc(inv.why_gsai || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem">What already exists, and what does not</h3>
+      <p class="lede brief-open">${esc(inv.exists || "")}</p>
+      <p class="lede brief-open">${esc(inv.missing || "")}</p>
+      <h3 class="section-title" style="font-size:1.15rem">Possible plan</h3>
+      <table><thead><tr><th>Phase</th><th>What</th></tr></thead><tbody>${phases}</tbody></table>
+      <p class="section-sub"><a href="#gsai/invite">GSAI tab carries the same ask</a> · <a href="#fabric">Incident fabric is the class C producer</a></p>
+    </div>
+
+    <div class="brief-section" data-sec="honesty">
+      <h3 class="section-title" style="font-size:1.15rem">Print on the letter</h3>
+      <div class="brief-warn"><strong>Non-claims ledger</strong><ul style="margin:0.4rem 0 0;padding-left:1.1rem">${non}</ul></div>
+      <p class="section-sub" style="margin-top:1.5rem">${esc(d.honesty || "")}</p>
+    </div>
+  </div>`);
+
+  const tabs = document.getElementById("dupl-subtabs");
+  if (tabs) {
+    tabs.querySelectorAll("button").forEach(btn => {
+      btn.onclick = () => { location.hash = "dupl/" + btn.dataset.sec; };
+    });
+  }
+  const loopEl = document.getElementById("dupl-loop");
+  const detail = document.getElementById("dupl-stage-detail");
+  if (loopEl && detail) {
+    loopEl.querySelectorAll("button.fab-stage").forEach(btn => {
+      btn.onclick = () => {
+        loopEl.querySelectorAll("button.fab-stage").forEach(x => x.classList.toggle("on", x === btn));
+        const s = loop.find(x => x.id === btn.dataset.stage) || first;
+        detail.innerHTML = stageHtml(s);
+      };
+    });
+  }
+}
+
 function renderBriefingPane() {
   const b = DATA.briefing || {};
   if (!b.title) {
@@ -1556,7 +1747,7 @@ function renderBriefingPane() {
       <button type="button" data-sec="thesis" class="on">Thesis</button>
       <button type="button" data-sec="catalog">GSAI catalog</button>
       <button type="button" data-sec="mapping">Stack mapping</button>
-      <button type="button" data-sec="rd">R&amp;D starting points</button>
+      <button type="button" data-sec="rd">Dynamic Update Proof Loop</button>
       <button type="button" data-sec="invite">Invitation</button>
     </div>
 
@@ -1610,8 +1801,10 @@ function renderBriefingPane() {
     </div>
 
     <div class="brief-section" data-sec="rd">
-      <h3 class="section-title" style="font-size:1.15rem">DUPL as the GSAI starting experiment</h3>
+      <h3 class="section-title" style="font-size:1.15rem">${esc(b.dupl_heading || "Dynamic Update Proof Loop as the GSAI starting experiment")}</h3>
+      <p class="section-sub">DUPL · <a href="#dupl">Full treatment on the DUPL tab</a> (auditable inference, root-owned context, Train.* invitation)</p>
       <p class="lede brief-open">${esc(b.dupl_intro || "")}</p>
+      ${(b.dupl_expand || []).map(p => `<p class="lede brief-open">${esc(p)}</p>`).join("")}
       <table><thead><tr><th>Step</th><th>What ran on Ember (H-EMB-VALIDATE)</th><th>GSAI reading</th></tr></thead><tbody>${dupl}</tbody></table>
       <div class="brief-warn"><strong>Say this first in any GSAI room</strong>${esc(b.dupl_warn || "")}</div>
       <h3 class="section-title" style="font-size:1.15rem" id="gsai-vectors">Five concrete R&amp;D and event vectors</h3>
@@ -1622,7 +1815,7 @@ function renderBriefingPane() {
 
     <div class="brief-section" data-sec="invite">
       <h3 class="section-title" style="font-size:1.15rem">${esc(inv.title || "Invitation")}</h3>
-      <p class="section-sub">${esc(inv.to || "")}</p>
+      <p class="section-sub">${esc(inv.to || "")} · <a href="#dupl/invite">Open the full invitation on the DUPL tab</a></p>
       ${b.world_model_substrate ? `<div class="brief-fit"><strong>${esc(b.world_model_substrate.title || "")}</strong>${esc(b.world_model_substrate.lede || "")} ${esc(b.world_model_substrate.body || "")}</div>` : ""}
       <p class="lede brief-open">${esc(inv.ask || "")}</p>
       <div class="brief-fit"><strong>Who owns what</strong>${esc(inv.split || "")}</div>
@@ -2034,14 +2227,14 @@ function renderMechanismsPane() {
   const tranches = m.cotable_tranches || (DATA.stakeholders && DATA.stakeholders.tranches) || [];
   pane("mechanisms", `<div class="pane-inner">
     <h2 class="section-title">Mechanism Institute palette</h2>
-    <p class="section-sub">${esc(m.covalence_lineage || "")} Search 128 slugs; compose purpose recipes; reverse-link playbooks. No Mechanism Institute prose copied.</p>
+    <p class="section-sub">${esc(m.covalence_lineage || "")} Search ${m.mechanism_count || 0} slugs (${m.mirror_count || 0} mirrored from Mechanism Institute, plus local entries). Compose purpose recipes; reverse-link playbooks. No Mechanism Institute prose copied. Perpetuals is a local entry; the first reference is Tesseract Cooperative metric perpetuals.</p>
     <div class="stat-grid" style="grid-template-columns:repeat(4,1fr);margin-bottom:1.5rem">
       <div class="stat"><strong>${m.mechanism_count || 0}</strong><span>Library mechanisms</span></div>
       <div class="stat"><strong>${Object.keys(cats).length}</strong><span>MI functions</span></div>
       <div class="stat"><strong>${(m.compose_recipes || []).length}</strong><span>Compose recipes</span></div>
       <div class="stat"><strong>${(DATA.playbooks && DATA.playbooks.books || []).length}</strong><span>Bound playbooks</span></div>
     </div>
-    <input class="mech-search" id="mech-q" type="search" placeholder="Search slug, name, alias, function, pillar, tranche, playbook…" />
+    <input class="mech-search" id="mech-q" type="search" placeholder="Search slug, name, alias, function, pillar, tranche, or playbook…" />
     <p class="section-sub" style="margin:0 0 0.35rem">Function</p>
     <div class="mech-filters" id="mech-fn">${functions.map(f => `<button type="button" data-fn="${esc(f)}">${esc(f)}</button>`).join("")}</div>
     <p class="section-sub" style="margin:0 0 0.35rem">Artlery pillar</p>
@@ -2050,6 +2243,7 @@ function renderMechanismsPane() {
     <div class="mech-filters" id="mech-tranche">${tranches.map(t => `<button type="button" data-tranche="${esc(t.id)}">${esc(t.label || t.id)}</button>`).join("")}</div>
     <p class="section-sub" id="mech-count"></p>
     <div id="mech-slugs" class="slug-grid"></div>
+    <div id="mech-gaps"></div>
     <div class="mech-layout" style="margin-top:1.5rem">
       <div>
         <h3 class="section-title" style="font-size:1.15rem">Seven functions → ownership pillars</h3>
@@ -2069,16 +2263,52 @@ function renderMechanismsPane() {
 
 function wireMechanismSearch() {
   const lib = (DATA.mechanisms && DATA.mechanisms.library) || [];
+  const gaps = (DATA.mechanisms && DATA.mechanisms.library_gaps) || [];
+  const refs = (DATA.mechanisms && DATA.mechanisms.reference_implementations) || [];
   const qEl = document.getElementById("mech-q");
   const fnEl = document.getElementById("mech-fn");
   const pillarEl = document.getElementById("mech-pillar");
   const trancheEl = document.getElementById("mech-tranche");
   const out = document.getElementById("mech-slugs");
+  const gapOut = document.getElementById("mech-gaps");
   const countEl = document.getElementById("mech-count");
   if (!qEl || !out) return;
   let fn = "";
   let pillar = "";
   let tranche = "";
+  function gapTerms() {
+    return gaps.flatMap(g => (g.query_terms || []).map(t => String(t).toLowerCase()));
+  }
+  function queryHitsGap(q) {
+    if (!q) return false;
+    return gapTerms().some(t => q.includes(t) || t.includes(q));
+  }
+  function openGaps() {
+    return gaps.filter(g => (g.status || "not_in_library") === "not_in_library");
+  }
+  function showGap(q) {
+    const open = openGaps();
+    if (!open.length) return false;
+    if (queryHitsGap(q)) return true;
+    if (q || pillar || tranche) return false;
+    if (fn && fn !== "Exchange") return false;
+    return true;
+  }
+  function gapHtml() {
+    return openGaps().map(g => {
+      const related = refs.filter(r => r.fills_gap === g.id);
+      const shown = related.length ? related : refs;
+      const ids = shown.flatMap(r => r.remote_ids || []);
+      const rel = shown[0] || {};
+      return `<div class="slug-card gap-card">
+        <h5>Library gap · <code>${esc(g.id || "")}</code></h5>
+        <div>${esc(g.note || "")}</div>
+        <div class="meta">${esc(g.mi_function || "")} · ${esc(g.status || "not_in_library")} · ${esc(rel.relation || "")}</div>
+        <div class="books">${ids.map(id => `<code>${esc(id)}</code>`).join(" · ")}</div>
+        <div class="meta">${esc(rel.remote_graph || "")}${rel.remote_channel ? ` · <code>${esc(rel.remote_channel)}</code>` : ""}</div>
+      </div>`;
+    }).join("");
+  }
   function paint() {
     const q = (qEl.value || "").toLowerCase().trim();
     const hits = lib.filter(row => {
@@ -2087,21 +2317,26 @@ function wireMechanismSearch() {
       if (tranche && !(row.tranches || []).includes(tranche)) return false;
       if (!q) return true;
       const blob = [
-        row.slug, row.name, row.alias,
+        row.slug, row.name, row.alias, row.summary, row.provenance,
         (row.categories || []).join(" "),
         (row.pillars || []).join(" "),
         (row.tranches || []).join(" "),
-        (row.playbooks || []).join(" ")
+        (row.playbooks || []).join(" "),
+        (row.remote_ids || []).join(" ")
       ].join(" ").toLowerCase();
       return blob.includes(q);
     });
     if (countEl) countEl.textContent = `${hits.length} of ${lib.length} slugs`;
-    out.innerHTML = hits.slice(0, 128).map(row => `
+    if (gapOut) gapOut.innerHTML = showGap(q) ? gapHtml() : "";
+    out.innerHTML = hits.map(row => `
       <div class="slug-card">
         <h5><code>${esc(row.slug)}</code></h5>
         <div>${esc(row.name || "")}${row.alias ? ` <span style="color:var(--muted)">/ ${esc(row.alias)}</span>` : ""}</div>
-        <div class="meta">${(row.categories || []).map(esc).join(" · ")}</div>
+        <div class="meta">${(row.categories || []).map(esc).join(" · ")}${row.provenance === "local" ? " · local entry" : ""}</div>
         ${(row.pillars || []).length ? `<div class="meta">${(row.pillars || []).map(esc).join(" · ")}</div>` : ""}
+        ${row.summary ? `<div>${esc(row.summary)}</div>` : ""}
+        ${(row.remote_ids || []).length ? `<div class="books">${row.remote_ids.map(id => `<code>${esc(id)}</code>`).join(" · ")}</div>` : ""}
+        ${row.remote_graph ? `<div class="meta">${esc(row.remote_graph)}${row.remote_channel ? ` · <code>${esc(row.remote_channel)}</code>` : ""}</div>` : ""}
         ${(row.playbooks || []).length ? `<div class="books">${row.playbooks.map(id => `<a href="${esc(bookHrefById(id))}">${esc(id)}</a>`).join(" · ")}</div>` : ""}
       </div>`).join("") || `<p class="section-sub">No matches.</p>`;
   }
@@ -2300,7 +2535,7 @@ function nodePortalLink(d) {
   if (d.id === "application_playbooks" || d.id === "application_substrate") {
     return `<p style="font-size:0.78rem;margin-top:0.75rem"><a href="#playbooks">Open Playbooks tab</a></p>`;
   }
-  if (d.id === "mechanism_institute" || d.id === "artlery_compose") {
+  if (d.id === "mechanism_institute" || d.id === "artlery_compose" || d.id === "metric_perpetuals") {
     return `<p style="font-size:0.78rem;margin-top:0.75rem"><a href="#mechanisms">Open Mechanisms tab</a></p>`;
   }
   if (d.id === "reference_catalog" || d.id === "code_prototypes" || d.id === "covalence_products" || d.id === "prior_art_corpus") {

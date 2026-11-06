@@ -1,0 +1,31 @@
+pattern_id: Pattern.Covalence.RecursiveIncentive
+version: 1
+channel: djat-covalence-red-balloon-20261102
+display_name: "Recursive incentive: pay the chain that surfaced a verified find, under rules pinned at open"
+description: >
+  A search for things that only a few people know about (a hidden balloon, an
+  unposted need, an unlisted asset) succeeds when people are paid for telling
+  others as well as for finding. The pattern pays the referral chain behind a
+  verified find from a fixed budget per target, with the payout rule, the
+  verification rule, and the Sybil policy pinned before the first invitation.
+  Prior art: the 2009 DARPA Network Challenge and the mechanism design work
+  that followed it (covalence-domain/RED_BALLOON_PRIOR_ART.md).
+
+structure:
+  pinned_at_open: [targets_sealed, value_per_target, payout_rule, verification_rule, sybil_policy, time_limit, preregistered_metrics]
+  pays_on: verified_find
+  payout_rules:
+    recursive_halving: "depth k of a chain of length L receives v / 2^(L-k+1); total below v (Pickard et al., 2011)"
+    almost_uniform: "each non-finder link receives one beta unit, the finder the rest; total v whenever L <= H (Babaioff et al., 2012)"
+    verification_split: "half split, and a parent that passes a false report is penalized (Naroditskiy et al., 2012)"
+    direct_reward: "finder only; baseline"
+  baselines: [direct_reward, open_search, no_pay_altruism]
+
+invariants:
+  - "Total payout per target never exceeds the pinned value."
+  - "Nobody pays to join, and nobody is paid for recruiting alone."
+  - "The Sybil policy is named; the record says what it does not cover."
+  - "A report pays only after verification against sealed ground truth."
+  - "Results are compared against open search, which pays nobody."
+
+tags: [covalence, mechanism, discovery, referral, sybil-resistance, prior-art]

@@ -1,6 +1,13 @@
-# Attribution Ledger — Covalence Ownership Stakeholder CoTable → Artlery substrate
+# Attribution Ledger — Covalence Ownership Stakeholder CoTable
 
-**Source:** `Covalence/Covalence Ownership Stakeholder CoTable for the Covalence Project.pdf`  
+**Canonical (this bundle):** `covalence-domain/STAKEHOLDER_TABLE.v1.yaml` + this ledger.
+PDF `content_sha256: fb5531cc42631b0b7112366b33cd8621e06321327fc6acb49213abb48cf6de00`.
+
+Artlery (`djat_x_artlery` `artlery-ownership/ATTRIBUTION_LEDGER.v1.md`) holds a
+**projection / apply-site citation**, not a second CoTable. Extend the roster
+here; refresh Artlery's hash-link via `interop/covalence-asset-crosswalk.yaml`.
+
+**Source:** `assets/reference/Covalence Ownership Stakeholder CoTable for the Covalence Project.pdf`  
 **Pathway encoding:** extreme attribution required for all listed collaborators  
 **Special credit:** **Orpheus** — developed the prizes system (`covalence-prizes` FHEVM)
 
@@ -45,8 +52,8 @@ earliest adopters receive largest share.
 ## FHE valuation sketch
 
 Baseline hourly rates submitted privately; aggregate via FHE (Zama / fhEVM) to blended
-rate; apply multipliers for collaboration density and peer-review trust metrics. See
-`fhe-substrate/FHE_OWNERSHIP_SUBSTRATE.v1.md`.
+rate; apply multipliers for collaboration density and peer-review trust metrics. Artlery
+apply-site: `djat_x_artlery` `artlery-ownership/fhe-substrate/FHE_OWNERSHIP_SUBSTRATE.v1.md`.
 
 ## License
 

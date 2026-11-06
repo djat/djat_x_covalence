@@ -1,0 +1,46 @@
+manifest_version: "1.0"
+
+bundle:
+  name: "Covalence Red Balloon Prior Art and Discovery Seed Template"
+  bundle_id: djat-covalence-red-balloon-20261102
+  prepared_by: "DJ Thomson (Pathways encoding)"
+  prepared_for: "Covalence collaborators and Pathways mesh stewards"
+  date: 2026-11-02
+  channel: djat-covalence-red-balloon-20261102
+  purpose: |
+    Primary-source research on the 2009 DARPA Network Challenge and the
+    mechanism design results that followed, encoded as a reusable pattern
+    (recursive incentives under rules pinned at open) and a seed template
+    for discovery challenges. The convergence repository's Nexus discovery
+    round instantiates the template.
+  disclosure_boundary: architecture-and-method
+  contains_code: false
+  collaboration_kind: open-invitation
+  reciprocation_required: false
+  focal_points: [prior-art, mechanisms, discovery, sybil-resistance]
+  status: "ASSEMBLED"
+
+conforms_to_spec: "1.2.0"
+merge_policy: hash_linked_cross_reference_only
+
+read_order:
+  - collaboration-spine.md
+  - companion-bundle-index.md
+  - covalence-domain/RED_BALLOON_PRIOR_ART.md
+  - covalence-pathways/patterns/Pattern.Covalence.RecursiveIncentive.yaml
+  - covalence-pathways/pathways/Covalence.Challenge.RedBalloonSeed.v1.yaml
+  - interop/cross-bundle-anchor.yaml
+
+files:
+  - path: collaboration-spine.md
+    role: thesis
+  - path: companion-bundle-index.md
+    role: read_order
+  - path: covalence-domain/RED_BALLOON_PRIOR_ART.md
+    role: prior_art
+  - path: covalence-pathways/patterns/Pattern.Covalence.RecursiveIncentive.yaml
+    role: pattern
+  - path: covalence-pathways/pathways/Covalence.Challenge.RedBalloonSeed.v1.yaml
+    role: pathway_template
+  - path: interop/cross-bundle-anchor.yaml
+    role: cross_bundle_anchor

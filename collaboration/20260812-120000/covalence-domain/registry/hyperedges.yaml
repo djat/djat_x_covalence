@@ -41,10 +41,13 @@ hyperedges:
 
   - id: he_playbook_compose
     label: "Playbook × Mechanism compose"
-    nodes: [application_playbooks, application_substrate, mechanism_institute, artlery_compose, ccdp_protocol]
+    nodes: [application_playbooks, application_substrate, mechanism_institute, metric_perpetuals, artlery_compose, ccdp_protocol]
     desc: >
-      Eighteen crystals sit on the application substrate, search/compose 128
-      MI slugs, and evaluate through Artlery DynamicMechanism onto CCDP.
+      Eighteen crystals sit on the application substrate, search/compose the
+      local Mechanism Institute library, and evaluate through Artlery
+      DynamicMechanism onto CCDP. The public mirror stays 128 slugs. The
+      local library adds perpetual, resolved through metric_perpetuals, the
+      Tesseract Cooperative first reference implementation.
 
   - id: he_reference_dual_index
     label: "Wiki × CSV dual index"
