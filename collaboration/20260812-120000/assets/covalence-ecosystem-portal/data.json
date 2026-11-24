@@ -129,6 +129,92 @@
           "provenance": "local",
           "reference_implementation": "tesseract-metric-perpetual",
           "summary": "Non-expiring contract that can be held, hedged, and settled without a calendar expiry. Local entry. The public Mechanism Institute library has no perpetuals page. First reference implementation is Tesseract Cooperative metric perpetuals.\n"
+        },
+        {
+          "slug": "held-gift",
+          "name": "Held Gift",
+          "alias": "Consent-First Recurring Gift",
+          "categories": [
+            "Fundraising"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "donation",
+          "summary": "A fixed rate from the giver's own wallet at a chosen rhythm, held until the recipient accepts before any transfer or record is shared.\n"
+        },
+        {
+          "slug": "pledge-pool",
+          "name": "Pledge and Pool",
+          "alias": "Consent-First Refundable Crowdsale",
+          "categories": [
+            "Fundraising"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "assurance-contract",
+          "summary": "A conditional, refundable promise toward a shared target in a pool that proceeds only when the target is met and the transfer settles; otherwise refunded.\n"
+        },
+        {
+          "slug": "accountable-grant",
+          "name": "Accountable Grant",
+          "alias": "Return-If-Unspent Grant",
+          "categories": [
+            "Fundraising"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "grant",
+          "summary": "A sum given for a purpose, optionally with a pre-agreed return-if-unspent term, accounted for by a recipient-written report.\n"
+        },
+        {
+          "slug": "stream",
+          "name": "Reviewed Stream",
+          "alias": "Consent-First Continuous Payment",
+          "categories": [
+            "Fundraising",
+            "Exchange"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "token-stream",
+          "summary": "Continuous value at a rate over time, reviewable and redirectable on a drawer, read as a projection of consented support rather than an automatic draw.\n"
+        },
+        {
+          "slug": "reserve-pass-through",
+          "name": "Reserve and Pass-Through",
+          "alias": "Floor, Ceiling, and Surplus Split",
+          "categories": [
+            "Value Capture",
+            "Allocation"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "capped-returns",
+          "summary": "Keep a floor for costs, optionally cap at a ceiling, and pass a chosen fraction of surplus along named outflows; the threshold holon is the model.\n"
+        },
+        {
+          "slug": "attribution-split",
+          "name": "Attribution Split",
+          "alias": "Gesture-Adjusted Weighted Share",
+          "categories": [
+            "Allocation"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "splitter",
+          "summary": "A defined income slice divided by named parts and weights, each payee seeing only their own row, any computed weight shown as evidence a human adjusts, never a silent score.\n"
+        },
+        {
+          "slug": "seasonal-return-intention",
+          "name": "Seasonal Return Intention",
+          "alias": "Non-Binding Return Gesture",
+          "categories": [
+            "Fundraising"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "mutual-credit",
+          "summary": "An expected later payment back to a larger group, declared not a debt; a missed date is skipped, with no penalty and no claim.\n"
         }
       ],
       "library_gaps": [
@@ -165,6 +251,28 @@
             "Village.Market.MetricPerpetual@v1",
             "Village.Market.AlgorithmicSettlement@v1",
             "Village.Market.TransactInSimulatableState@v1"
+          ]
+        },
+        {
+          "id": "djat-flow-funding-mechanisms",
+          "fills_gap": "consent-first-funding",
+          "status": "extension_not_gap",
+          "relation": "first_reference_implementation",
+          "remote_graph": "djat_x_flow_funding",
+          "remote_channel": "djat-flow-funding-20261005",
+          "remote_path": "/Users/djathomson/Projects/djat_x_flow_funding",
+          "snapshot": "collaboration/20261005-flow-funding",
+          "git_head": null,
+          "sidecar": "collaboration/20260812-120000/sidecars/flow-funding-mechanisms.v1.yaml",
+          "remote_ids": [
+            "Term.FlowFunding.MechanismCatalog@v1",
+            "FlowFunding.Mechanism.HeldGift@v1",
+            "FlowFunding.Mechanism.PledgeAndPool@v1",
+            "FlowFunding.Mechanism.AccountableGrant@v1",
+            "FlowFunding.Mechanism.ReviewedStream@v1",
+            "FlowFunding.Mechanism.ReserveAndPassThrough@v1",
+            "FlowFunding.Mechanism.AttributionSplit@v1",
+            "FlowFunding.Mechanism.SeasonalReturnIntention@v1"
           ]
         }
       ]
@@ -203,6 +311,28 @@
           "Village.Market.MetricPerpetual@v1",
           "Village.Market.AlgorithmicSettlement@v1",
           "Village.Market.TransactInSimulatableState@v1"
+        ]
+      },
+      {
+        "id": "djat-flow-funding-mechanisms",
+        "fills_gap": "consent-first-funding",
+        "status": "extension_not_gap",
+        "relation": "first_reference_implementation",
+        "remote_graph": "djat_x_flow_funding",
+        "remote_channel": "djat-flow-funding-20261005",
+        "remote_path": "/Users/djathomson/Projects/djat_x_flow_funding",
+        "snapshot": "collaboration/20261005-flow-funding",
+        "git_head": null,
+        "sidecar": "collaboration/20260812-120000/sidecars/flow-funding-mechanisms.v1.yaml",
+        "remote_ids": [
+          "Term.FlowFunding.MechanismCatalog@v1",
+          "FlowFunding.Mechanism.HeldGift@v1",
+          "FlowFunding.Mechanism.PledgeAndPool@v1",
+          "FlowFunding.Mechanism.AccountableGrant@v1",
+          "FlowFunding.Mechanism.ReviewedStream@v1",
+          "FlowFunding.Mechanism.ReserveAndPassThrough@v1",
+          "FlowFunding.Mechanism.AttributionSplit@v1",
+          "FlowFunding.Mechanism.SeasonalReturnIntention@v1"
         ]
       }
     ],
@@ -256,15 +386,15 @@
       }
     },
     "mirror_count": 128,
-    "mechanism_count": 129,
+    "mechanism_count": 136,
     "categories": {
-      "Value Capture": 18,
+      "Value Capture": 19,
       "Data": 17,
+      "Fundraising": 23,
       "Governance": 29,
       "Rewards and Penalties": 20,
-      "Exchange": 24,
-      "Fundraising": 18,
-      "Allocation": 12
+      "Exchange": 25,
+      "Allocation": 14
     },
     "curated_mechanism_count": 65,
     "library": [
@@ -292,6 +422,38 @@
         "playbooks": [
           "COVALENCE_AV_MEDIA_BUNDLE_RIGHTS@v1"
         ]
+      },
+      {
+        "slug": "accountable-grant",
+        "name": "Accountable Grant",
+        "alias": "Return-If-Unspent Grant",
+        "categories": [
+          "Fundraising"
+        ],
+        "source_url": null,
+        "pillars": [
+          "usage_economic",
+          "creative_influence"
+        ],
+        "rights": null,
+        "tranches": [
+          "order_based"
+        ],
+        "playbooks": [],
+        "provenance": "flow_funding",
+        "summary": "A sum given for a purpose, optionally with a pre-agreed return-if-unspent term, accounted for by a recipient-written report.",
+        "remote_ids": [
+          "Term.FlowFunding.MechanismCatalog@v1",
+          "FlowFunding.Mechanism.HeldGift@v1",
+          "FlowFunding.Mechanism.PledgeAndPool@v1",
+          "FlowFunding.Mechanism.AccountableGrant@v1",
+          "FlowFunding.Mechanism.ReviewedStream@v1",
+          "FlowFunding.Mechanism.ReserveAndPassThrough@v1",
+          "FlowFunding.Mechanism.AttributionSplit@v1",
+          "FlowFunding.Mechanism.SeasonalReturnIntention@v1"
+        ],
+        "remote_graph": "djat_x_flow_funding",
+        "remote_channel": "djat-flow-funding-20261005"
       },
       {
         "slug": "aggregation-controller",
@@ -420,6 +582,39 @@
         "playbooks": [
           "COVALENCE_OSS_GRANT_MILESTONE@v1"
         ]
+      },
+      {
+        "slug": "attribution-split",
+        "name": "Attribution Split",
+        "alias": "Gesture-Adjusted Weighted Share",
+        "categories": [
+          "Allocation"
+        ],
+        "source_url": null,
+        "pillars": [
+          "usage_economic",
+          "creative_influence"
+        ],
+        "rights": null,
+        "tranches": [
+          "even_social",
+          "resource_sharing"
+        ],
+        "playbooks": [],
+        "provenance": "flow_funding",
+        "summary": "A defined income slice divided by named parts and weights, each payee seeing only their own row, any computed weight shown as evidence a human adjusts, never a silent score.",
+        "remote_ids": [
+          "Term.FlowFunding.MechanismCatalog@v1",
+          "FlowFunding.Mechanism.HeldGift@v1",
+          "FlowFunding.Mechanism.PledgeAndPool@v1",
+          "FlowFunding.Mechanism.AccountableGrant@v1",
+          "FlowFunding.Mechanism.ReviewedStream@v1",
+          "FlowFunding.Mechanism.ReserveAndPassThrough@v1",
+          "FlowFunding.Mechanism.AttributionSplit@v1",
+          "FlowFunding.Mechanism.SeasonalReturnIntention@v1"
+        ],
+        "remote_graph": "djat_x_flow_funding",
+        "remote_channel": "djat-flow-funding-20261005"
       },
       {
         "slug": "automated-market-maker",
@@ -1115,6 +1310,38 @@
         ]
       },
       {
+        "slug": "held-gift",
+        "name": "Held Gift",
+        "alias": "Consent-First Recurring Gift",
+        "categories": [
+          "Fundraising"
+        ],
+        "source_url": null,
+        "pillars": [
+          "usage_economic",
+          "creative_influence"
+        ],
+        "rights": null,
+        "tranches": [
+          "order_based"
+        ],
+        "playbooks": [],
+        "provenance": "flow_funding",
+        "summary": "A fixed rate from the giver's own wallet at a chosen rhythm, held until the recipient accepts before any transfer or record is shared.",
+        "remote_ids": [
+          "Term.FlowFunding.MechanismCatalog@v1",
+          "FlowFunding.Mechanism.HeldGift@v1",
+          "FlowFunding.Mechanism.PledgeAndPool@v1",
+          "FlowFunding.Mechanism.AccountableGrant@v1",
+          "FlowFunding.Mechanism.ReviewedStream@v1",
+          "FlowFunding.Mechanism.ReserveAndPassThrough@v1",
+          "FlowFunding.Mechanism.AttributionSplit@v1",
+          "FlowFunding.Mechanism.SeasonalReturnIntention@v1"
+        ],
+        "remote_graph": "djat_x_flow_funding",
+        "remote_channel": "djat-flow-funding-20261005"
+      },
+      {
         "slug": "holographic-consensus",
         "name": "Holographic Consensus",
         "alias": null,
@@ -1152,6 +1379,7 @@
         ],
         "playbooks": [
           "COVALENCE_AV_TECHNIQUE_COMMONS@v1",
+          "COVALENCE_COOPERATION_WATERFALL_EVALUATION@v1",
           "COVALENCE_DATA_PROVENANCE_PRICE@v1"
         ]
       },
@@ -1677,6 +1905,7 @@
           "COVALENCE_AV_STUDIO_WATERFALL@v1",
           "COVALENCE_AV_TECHNIQUE_COMMONS@v1",
           "COVALENCE_CAPTABLE_PRICED_ROUND@v1",
+          "COVALENCE_COOPERATION_WATERFALL_EVALUATION@v1",
           "COVALENCE_DAO_CONTRIBUTION_ISSUE@v1",
           "COVALENCE_OSS_MAINTAINER_ENDOWMENT@v1"
         ]
@@ -1708,6 +1937,38 @@
         ],
         "remote_graph": "Tesseract Village",
         "remote_channel": "tesseract-village-20260609"
+      },
+      {
+        "slug": "pledge-pool",
+        "name": "Pledge and Pool",
+        "alias": "Consent-First Refundable Crowdsale",
+        "categories": [
+          "Fundraising"
+        ],
+        "source_url": null,
+        "pillars": [
+          "usage_economic",
+          "creative_influence"
+        ],
+        "rights": null,
+        "tranches": [
+          "order_based"
+        ],
+        "playbooks": [],
+        "provenance": "flow_funding",
+        "summary": "A conditional, refundable promise toward a shared target in a pool that proceeds only when the target is met and the transfer settles; otherwise refunded.",
+        "remote_ids": [
+          "Term.FlowFunding.MechanismCatalog@v1",
+          "FlowFunding.Mechanism.HeldGift@v1",
+          "FlowFunding.Mechanism.PledgeAndPool@v1",
+          "FlowFunding.Mechanism.AccountableGrant@v1",
+          "FlowFunding.Mechanism.ReviewedStream@v1",
+          "FlowFunding.Mechanism.ReserveAndPassThrough@v1",
+          "FlowFunding.Mechanism.AttributionSplit@v1",
+          "FlowFunding.Mechanism.SeasonalReturnIntention@v1"
+        ],
+        "remote_graph": "djat_x_flow_funding",
+        "remote_channel": "djat-flow-funding-20261005"
       },
       {
         "slug": "points",
@@ -2054,6 +2315,42 @@
         "playbooks": []
       },
       {
+        "slug": "reserve-pass-through",
+        "name": "Reserve and Pass-Through",
+        "alias": "Floor, Ceiling, and Surplus Split",
+        "categories": [
+          "Value Capture",
+          "Allocation"
+        ],
+        "source_url": null,
+        "pillars": [
+          "usage_economic",
+          "attribution",
+          "creative_influence"
+        ],
+        "rights": null,
+        "tranches": [
+          "activity",
+          "even_social",
+          "resource_sharing"
+        ],
+        "playbooks": [],
+        "provenance": "flow_funding",
+        "summary": "Keep a floor for costs, optionally cap at a ceiling, and pass a chosen fraction of surplus along named outflows; the threshold holon is the model.",
+        "remote_ids": [
+          "Term.FlowFunding.MechanismCatalog@v1",
+          "FlowFunding.Mechanism.HeldGift@v1",
+          "FlowFunding.Mechanism.PledgeAndPool@v1",
+          "FlowFunding.Mechanism.AccountableGrant@v1",
+          "FlowFunding.Mechanism.ReviewedStream@v1",
+          "FlowFunding.Mechanism.ReserveAndPassThrough@v1",
+          "FlowFunding.Mechanism.AttributionSplit@v1",
+          "FlowFunding.Mechanism.SeasonalReturnIntention@v1"
+        ],
+        "remote_graph": "djat_x_flow_funding",
+        "remote_channel": "djat-flow-funding-20261005"
+      },
+      {
         "slug": "revenue-share-token",
         "name": "Revenue Share Token",
         "alias": null,
@@ -2173,6 +2470,38 @@
           "appreciation_gratitude"
         ],
         "playbooks": []
+      },
+      {
+        "slug": "seasonal-return-intention",
+        "name": "Seasonal Return Intention",
+        "alias": "Non-Binding Return Gesture",
+        "categories": [
+          "Fundraising"
+        ],
+        "source_url": null,
+        "pillars": [
+          "usage_economic",
+          "creative_influence"
+        ],
+        "rights": null,
+        "tranches": [
+          "order_based"
+        ],
+        "playbooks": [],
+        "provenance": "flow_funding",
+        "summary": "An expected later payment back to a larger group, declared not a debt; a missed date is skipped, with no penalty and no claim.",
+        "remote_ids": [
+          "Term.FlowFunding.MechanismCatalog@v1",
+          "FlowFunding.Mechanism.HeldGift@v1",
+          "FlowFunding.Mechanism.PledgeAndPool@v1",
+          "FlowFunding.Mechanism.AccountableGrant@v1",
+          "FlowFunding.Mechanism.ReviewedStream@v1",
+          "FlowFunding.Mechanism.ReserveAndPassThrough@v1",
+          "FlowFunding.Mechanism.AttributionSplit@v1",
+          "FlowFunding.Mechanism.SeasonalReturnIntention@v1"
+        ],
+        "remote_graph": "djat_x_flow_funding",
+        "remote_channel": "djat-flow-funding-20261005"
       },
       {
         "slug": "selective-disclosure",
@@ -2350,6 +2679,40 @@
         "playbooks": [
           "COVALENCE_DAO_CONTRIBUTION_ISSUE@v1"
         ]
+      },
+      {
+        "slug": "stream",
+        "name": "Reviewed Stream",
+        "alias": "Consent-First Continuous Payment",
+        "categories": [
+          "Fundraising",
+          "Exchange"
+        ],
+        "source_url": null,
+        "pillars": [
+          "usage_economic",
+          "creative_influence"
+        ],
+        "rights": null,
+        "tranches": [
+          "order_based",
+          "activity"
+        ],
+        "playbooks": [],
+        "provenance": "flow_funding",
+        "summary": "Continuous value at a rate over time, reviewable and redirectable on a drawer, read as a projection of consented support rather than an automatic draw.",
+        "remote_ids": [
+          "Term.FlowFunding.MechanismCatalog@v1",
+          "FlowFunding.Mechanism.HeldGift@v1",
+          "FlowFunding.Mechanism.PledgeAndPool@v1",
+          "FlowFunding.Mechanism.AccountableGrant@v1",
+          "FlowFunding.Mechanism.ReviewedStream@v1",
+          "FlowFunding.Mechanism.ReserveAndPassThrough@v1",
+          "FlowFunding.Mechanism.AttributionSplit@v1",
+          "FlowFunding.Mechanism.SeasonalReturnIntention@v1"
+        ],
+        "remote_graph": "djat_x_flow_funding",
+        "remote_channel": "djat-flow-funding-20261005"
       },
       {
         "slug": "streaming-auction",
@@ -2836,6 +3199,7 @@
         "playbooks": [
           "COVALENCE_AV_STUDIO_WATERFALL@v1",
           "COVALENCE_CAPTABLE_PRICED_ROUND@v1",
+          "COVALENCE_COOPERATION_WATERFALL_EVALUATION@v1",
           "COVALENCE_FUND_GP_NAV@v1"
         ]
       },
@@ -3447,6 +3811,92 @@
           "provenance": "local",
           "reference_implementation": "tesseract-metric-perpetual",
           "summary": "Non-expiring contract that can be held, hedged, and settled without a calendar expiry. Local entry. The public Mechanism Institute library has no perpetuals page. First reference implementation is Tesseract Cooperative metric perpetuals.\n"
+        },
+        {
+          "slug": "held-gift",
+          "name": "Held Gift",
+          "alias": "Consent-First Recurring Gift",
+          "categories": [
+            "Fundraising"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "donation",
+          "summary": "A fixed rate from the giver's own wallet at a chosen rhythm, held until the recipient accepts before any transfer or record is shared.\n"
+        },
+        {
+          "slug": "pledge-pool",
+          "name": "Pledge and Pool",
+          "alias": "Consent-First Refundable Crowdsale",
+          "categories": [
+            "Fundraising"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "assurance-contract",
+          "summary": "A conditional, refundable promise toward a shared target in a pool that proceeds only when the target is met and the transfer settles; otherwise refunded.\n"
+        },
+        {
+          "slug": "accountable-grant",
+          "name": "Accountable Grant",
+          "alias": "Return-If-Unspent Grant",
+          "categories": [
+            "Fundraising"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "grant",
+          "summary": "A sum given for a purpose, optionally with a pre-agreed return-if-unspent term, accounted for by a recipient-written report.\n"
+        },
+        {
+          "slug": "stream",
+          "name": "Reviewed Stream",
+          "alias": "Consent-First Continuous Payment",
+          "categories": [
+            "Fundraising",
+            "Exchange"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "token-stream",
+          "summary": "Continuous value at a rate over time, reviewable and redirectable on a drawer, read as a projection of consented support rather than an automatic draw.\n"
+        },
+        {
+          "slug": "reserve-pass-through",
+          "name": "Reserve and Pass-Through",
+          "alias": "Floor, Ceiling, and Surplus Split",
+          "categories": [
+            "Value Capture",
+            "Allocation"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "capped-returns",
+          "summary": "Keep a floor for costs, optionally cap at a ceiling, and pass a chosen fraction of surplus along named outflows; the threshold holon is the model.\n"
+        },
+        {
+          "slug": "attribution-split",
+          "name": "Attribution Split",
+          "alias": "Gesture-Adjusted Weighted Share",
+          "categories": [
+            "Allocation"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "splitter",
+          "summary": "A defined income slice divided by named parts and weights, each payee seeing only their own row, any computed weight shown as evidence a human adjusts, never a silent score.\n"
+        },
+        {
+          "slug": "seasonal-return-intention",
+          "name": "Seasonal Return Intention",
+          "alias": "Non-Binding Return Gesture",
+          "categories": [
+            "Fundraising"
+          ],
+          "provenance": "flow_funding",
+          "reference_implementation": "djat-flow-funding-mechanisms",
+          "parent_slug": "mutual-credit",
+          "summary": "An expected later payment back to a larger group, declared not a debt; a missed date is skipped, with no penalty and no claim.\n"
         }
       ],
       "library_gaps": [
@@ -3483,6 +3933,28 @@
             "Village.Market.MetricPerpetual@v1",
             "Village.Market.AlgorithmicSettlement@v1",
             "Village.Market.TransactInSimulatableState@v1"
+          ]
+        },
+        {
+          "id": "djat-flow-funding-mechanisms",
+          "fills_gap": "consent-first-funding",
+          "status": "extension_not_gap",
+          "relation": "first_reference_implementation",
+          "remote_graph": "djat_x_flow_funding",
+          "remote_channel": "djat-flow-funding-20261005",
+          "remote_path": "/Users/djathomson/Projects/djat_x_flow_funding",
+          "snapshot": "collaboration/20261005-flow-funding",
+          "git_head": null,
+          "sidecar": "collaboration/20260812-120000/sidecars/flow-funding-mechanisms.v1.yaml",
+          "remote_ids": [
+            "Term.FlowFunding.MechanismCatalog@v1",
+            "FlowFunding.Mechanism.HeldGift@v1",
+            "FlowFunding.Mechanism.PledgeAndPool@v1",
+            "FlowFunding.Mechanism.AccountableGrant@v1",
+            "FlowFunding.Mechanism.ReviewedStream@v1",
+            "FlowFunding.Mechanism.ReserveAndPassThrough@v1",
+            "FlowFunding.Mechanism.AttributionSplit@v1",
+            "FlowFunding.Mechanism.SeasonalReturnIntention@v1"
           ]
         }
       ]
@@ -4939,6 +5411,37 @@
           "Mechanisms tab"
         ],
         "markdown": "# COVALENCE_DAO_TREASURY_ISSUANCE@v1: Application Playbook\n\n**Document type:** Application Playbook (unified-form; Notes crystal + DI richness)\n**Book id:** `COVALENCE_DAO_TREASURY_ISSUANCE@v1`\n**Parent:** [`COVALENCE_APPLICATION_SUBSTRATE@v1`](../../_shared/COVALENCE_APPLICATION_SUBSTRATE@v1.md)\n**Use case:** DAOs\n**User type:** Treasury / issuance steward\n**Conformance target:** S\n**Compose recipe:** `treasury-issuance-pause`\n**Channel:** `djat-covalence-usecase-playbooks-20260812`\n\n> Issuance schedule, vesting, capture-risk across intersecting modules, guardian pause.\n\n## §0 Front Matter\n\n### §0.1 Identity\n\n```yaml\nbook_id: COVALENCE_DAO_TREASURY_ISSUANCE@v1\nparent_books: [COVALENCE_APPLICATION_SUBSTRATE@v1]\ncategory: daos\nuser_type: 'Treasury / issuance steward'\nmechanism_slugs: ['vesting', 'token-lockup', 'timelock', 'rage-quit', 'optimistic-governance']\ncompose_recipe: treasury-issuance-pause\nsdg_nodes: ['collaborative_ownership', 'prize_mechanisms', 'allocation_strategies']\n```\n\n### §0.2 Substrates (pick ONE)\n\n1. **safe-cotable**: Safe + CoTable\n2. **governor-prize-manager**: Governor + PrizeManager\n3. **python-policy-engine**: FastAPI policy engine\n4. **Experimental:** `ember-pause-review-enclave`: Ember empty-egress pause review enclave before guardian signature\n\nRecord the choice in `VARIATIONS.md`.\n\n### §0.3 Mechanisms (required)\n\nBound slugs (Mechanism Institute, hash-linked Artlery mirror; no prose copied):\n`vesting`, `token-lockup`, `timelock`, `rage-quit`, `optimistic-governance`\n\nRecipe `treasury-issuance-pause`: Treasury issuance, vesting, and guardian pause.\nApplicable: treasury-policy, issuance-schedule.\nAnti-patterns (Compose MUST refuse): unguarded-mint.\n\nPointers: `[external_name:mechanism:institute/<slug>]`,\n[`pathway:Covalence.Mechanism.Search@v1`],\n[`pathway:Covalence.Mechanism.Compose@v1`],\n[`pathway:Artlery.Ownership.DynamicMechanism@v1`].\n\n## Part 1: Application Surface\n\n### Chapter 1: Home\n\n**Mode:** NARRATIVE. [`pathway:Covalence.Interface.Page.Home@v1`].\nOrients Treasury / issuance steward to recent runs and this book's suggested pathways.\n\n### Chapter 2: Workbench\n\n**Mode:** NARRATIVE. Surface: policy, vest, module risk, pause A0, Mechanisms tab.\nMutations go through the domain pathways in Appendix D.\n\n### Chapter 3: Mechanisms\n\n**Mode:** NARRATIVE + NORMATIVE. [`pathway:Covalence.Interface.Page.Mechanisms@v1`].\n\nSearch is scoped to this book's `applicable_contexts`. Bound slugs are pinned.\nOne-click compose of `treasury-issuance-pause` previews CoTable/CCDP effect and records a\nPathwayRun. Variation invited: swap a sibling slug and log it in `VARIATIONS.md`.\n\n### Chapter 4: Run viewer, picker, settings\n\nShared interface pathways from the parent substrate.\n\n## Part 2: Cross-Cutting\n\nSession, CoTable/CCDP compose, privacy floor. Peering/ceremony when the stack\nincludes Ember dual-release or PTP.\n\n\n## Part 3: Pathway Catalog\n\nInherited:\n\n- [`pathway:Covalence.Identity.Register@v1`](../../_shared/pathways/Covalence.Identity.Register@v1.yaml)\n- [`pathway:Covalence.Identity.Login@v1`](../../_shared/pathways/Covalence.Identity.Login@v1.yaml)\n- [`pathway:Covalence.Identity.Logout@v1`](../../_shared/pathways/Covalence.Identity.Logout@v1.yaml)\n- [`pathway:Covalence.Identity.DidBind@v1`](../../_shared/pathways/Covalence.Identity.DidBind@v1.yaml)\n- [`pathway:Covalence.CoTable.Roster.Upsert@v1`](../../_shared/pathways/Covalence.CoTable.Roster.Upsert@v1.yaml)\n- [`pathway:Covalence.CoTable.Tranche.Configure@v1`](../../_shared/pathways/Covalence.CoTable.Tranche.Configure@v1.yaml)\n- [`pathway:Covalence.CoTable.Waterfall.Project@v1`](../../_shared/pathways/Covalence.CoTable.Waterfall.Project@v1.yaml)\n- [`pathway:Covalence.CoTable.Holder.View@v1`](../../_shared/pathways/Covalence.CoTable.Holder.View@v1.yaml)\n- [`pathway:Covalence.Interface.Page.Home@v1`](../../_shared/pathways/Covalence.Interface.Page.Home@v1.yaml)\n- [`pathway:Covalence.Interface.Page.Workbench@v1`](../../_shared/pathways/Covalence.Interface.Page.Workbench@v1.yaml)\n- [`pathway:Covalence.Interface.Page.Mechanisms@v1`](../../_shared/pathways/Covalence.Interface.Page.Mechanisms@v1.yaml)\n- [`pathway:Covalence.Interface.Page.RunViewer@v1`](../../_shared/pathways/Covalence.Interface.Page.RunViewer@v1.yaml)\n- [`pathway:Covalence.Interface.Page.Picker@v1`](../../_shared/pathways/Covalence.Interface.Page.Picker@v1.yaml)\n- [`pathway:Covalence.Interface.Page.Settings@v1`](../../_shared/pathways/Covalence.Interface.Page.Settings@v1.yaml)\n- [`pathway:Covalence.Mechanism.Search@v1`](../../_shared/pathways/Covalence.Mechanism.Search@v1.yaml)\n- [`pathway:Covalence.Mechanism.Compose@v1`](../../_shared/pathways/Covalence.Mechanism.Compose@v1.yaml)\n- [`pathway:Covalence.Mechanism.BindPlaybook@v1`](../../_shared/pathways/Covalence.Mechanism.BindPlaybook@v1.yaml)\n- [`pathway:Covalence.Mechanism.Explain@v1`](../../_shared/pathways/Covalence.Mechanism.Explain@v1.yaml)\n- [`pathway:Covalence.Test.Backend.Suite@v1`](../../_shared/pathways/Covalence.Test.Backend.Suite@v1.yaml)\n- [`pathway:Covalence.Test.Frontend.Suite@v1`](../../_shared/pathways/Covalence.Test.Frontend.Suite@v1.yaml)\n- [`pathway:Covalence.Test.Conformance.Suite@v1`](../../_shared/pathways/Covalence.Test.Conformance.Suite@v1.yaml)\n- [`pathway:Covalence.Build.Orchestration.Root@v1`](../../_shared/pathways/Covalence.Build.Orchestration.Root@v1.yaml)\n\nBook-specific:\n\n- [`pathway:DAO.Policy.Issuance@v1`](pathways/DAO.Policy.Issuance@v1.yaml)\n- [`pathway:DAO.Vest.Schedule@v1`](pathways/DAO.Vest.Schedule@v1.yaml)\n- [`pathway:DAO.Module.Risk@v1`](pathways/DAO.Module.Risk@v1.yaml)\n- [`pathway:DAO.Treasury.Disburse@v1`](pathways/DAO.Treasury.Disburse@v1.yaml)\n- [`pathway:DAO.Pause.Guardian@v1`](pathways/DAO.Pause.Guardian@v1.yaml)\n- [`pathway:DAO.Report.Transparency@v1`](pathways/DAO.Report.Transparency@v1.yaml)\n\nExternal compose (hash-linked):\n\n- _(none)_\n\n## Part 4: Substrate\n\nEmber studio: Appendix I as `instructions`; `substrate_profile` when the chosen\nstack includes an Ember pole. Non-Ember stacks are bindings in `build-manifest.yaml`.\n\nSibling-build members match Ember `SEALED_EMERGENCE@v1` §6 so two stacks of this\n`book_id` can be sealed-submitted to EmergenceCompare.\n\n## Part 5: Conformance & variation\n\n| Fixture | Asserts |\n|---|---|\n| NT-1 | Login / session |\n| NT-2 | Workbench loads domain object |\n| NT-3 | Mechanisms search returns bound slugs |\n| NT-4 | Compose recipe succeeds in applicable_contexts |\n| NT-5 | Compose refuses anti_patterns |\n| NT-6 | Primary domain pathway happy path |\n| NT-7 | Primary domain pathway failure case |\n| NT-8 | Waterfall or allocation digest is deterministic |\n| NT-9 | Privacy floor: no private rates in export |\n| NT-10 | Build orchestration writes conformance JSON |\n\n## Appendix D: Book pathway YAML\n\nCanonical files live in [`pathways/`](pathways/). Do not duplicate shared substrate YAML.\n\n## Appendix E: Registry seed\n\nInherit parent Appendix E. Add `external_name` rows for each bound slug under\n`mechanism:institute/<slug>`.\n\n## Appendix F: Extra agents\n\nInherit parent agents. This book may bind `fhe_aggregate` and `privacy` when the\nstack includes FHE or sealed queries.\n\n## Appendix G: Fixtures\n\nNT-1..NT-10 as table above. Canonical YAML in [`fixtures/`](fixtures/).\nMechanism search MUST hit every bound slug.\n\n## Appendix I: Invocation\n\nCopy into a single LLM session that already contains this playbook and the parent substrate:\n\n1. Pick ONE stack from §0.2; write `VARIATIONS.md`.\n2. Seed registry; load parent catalog + this Appendix D.\n3. Implement surface (Home, Workbench, Mechanisms, Run viewer, Settings).\n4. Wire mutations through the executor only.\n5. Run `Covalence.Build.Orchestration.Root@v1`.\n6. Emit Ember §6 sibling-bundle members.\n\n## Appendix J: Lineage\n\nParent `COVALENCE_APPLICATION_SUBSTRATE@v1`. CCDP. Artlery DynamicMechanism.\nNovella peers:\n- _(none; optional)_\n\n## Appendix K: Agentic team\n\nSame as parent. Primary LLM with tool use; file_io and shell required.\n"
+      },
+      {
+        "book_id": "COVALENCE_COOPERATION_WATERFALL_EVALUATION@v1",
+        "category": "cooperation",
+        "user_type": "Cooperation workgroup participant",
+        "thesis": "Seven-tranche CoTable waterfall with prospective/retrospective epochs and internal ledger envelope.",
+        "dir": "applications/cooperation/COVALENCE_COOPERATION_WATERFALL_EVALUATION@v1",
+        "mechanism_slugs": [
+          "waterfall",
+          "peer-review",
+          "impact-certificate"
+        ],
+        "compose_recipe": "cooperation-waterfall-epoch-construction",
+        "sdg_nodes": [
+          "collaborative_ownership",
+          "waterfall_tranches",
+          "ccdp_protocol"
+        ],
+        "stacks": [
+          {
+            "name": "python-fastapi-minimal",
+            "note": "AEF consumer app"
+          }
+        ],
+        "surface": [
+          "prospective",
+          "retrospective",
+          "construction",
+          "ledger"
+        ],
+        "markdown": "# COVALENCE_COOPERATION_WATERFALL_EVALUATION@v1: Application Playbook\n\n**Document type:** Application Playbook (Covalence cooperation crystal)  \n**Book id:** `COVALENCE_COOPERATION_WATERFALL_EVALUATION@v1`  \n**Parent:** [`COVALENCE_APPLICATION_SUBSTRATE@v1`](../../_shared/COVALENCE_APPLICATION_SUBSTRATE@v1.md)  \n**Use case:** Multi-party cooperation epochs with CoTable seven-tranche waterfall  \n**User type:** Cooperation workgroup steward and participants  \n**Conformance target:** S  \n**Compose recipe:** `cooperation-waterfall-epoch-construction`  \n**Channel:** `djat-covalence-usecase-playbooks-20260812`\n\n> Prospective commitments, retrospective attestation, cleartext construction, internal patronage ledger (no FHE hourly baseline in v2).\n\n## §0 Identity\n\n```yaml\nbook_id: COVALENCE_COOPERATION_WATERFALL_EVALUATION@v1\nparent_books: [COVALENCE_APPLICATION_SUBSTRATE@v1, Covalence.Valuation.CCDP@v1]\ncategory: cooperation\nmachine_model: model/SIMPLIFIED_WATERFALL_EVALUATION.v1.yaml\ncotable: collaboration/20260812-120000/covalence-domain/STAKEHOLDER_TABLE.v1.yaml\n```\n\n## Normative\n\n1. Tranche weights default from CoTable; epoch weights = mean of participant weight vectors (each sums to 100%).\n2. Valuation envelope defaults: $1M baseline, 5× internal working value ($5M), $4M uplift pool for ledger math.\n3. Appreciation tranche uses bidirectional self (prospective vs retrospective) plus peer scores.\n4. Transfer pricing / blended hourly rate is **deferred** until FHE (v3).\n5. Treasury and co-staking are **roadmap only** in v2; no issuance runtime.\n\n## AEF composition\n\nConsumer: `AEF_COOPERATION_CONTRIBUTION_VALUATION@v1` on `djat-aef-20261101` via hash pointer (no corpus merge)."
       }
     ]
   },
@@ -15546,7 +16049,8 @@
       "label": "Mechanism\nInstitute",
       "cat": "mechanisms",
       "r": 15,
-      "desc": "128 mirrored MI slugs plus the local perpetuals entry. Search/Compose pathways bind crystals to the palette; option aliases to participation-option."
+      "anchor_ref": "tm:mechanism-institute",
+      "desc": "128 mirrored MI slugs plus local palette extensions (perpetual, seven flow funding consent-first mechanisms). The authoritative offline mirror lives in this bundle at assets/mechanism-institute-mirror (attributed, not owned; origin mechanism.institute). Search/Compose pathways bind crystals to the palette; option aliases to participation-option."
     },
     {
       "id": "metric_perpetuals",
@@ -15554,6 +16058,13 @@
       "cat": "mechanisms",
       "r": 12,
       "desc": "Local library slug perpetual. The public Mechanism Institute library has no perpetuals page. First reference is Tesseract Cooperative metric perpetuals (hash-linked). Not an MI publication. Not a live perps venue."
+    },
+    {
+      "id": "flow_funding_mechanisms",
+      "label": "Flow Funding\nMechanisms",
+      "cat": "mechanisms",
+      "r": 12,
+      "desc": "Seven net-new consent-first funding mechanisms originated and owned by the flow funding bundle (djat-flow-funding-20261005): held gift, pledge and pool, accountable grant, reviewed stream, reserve and pass-through, attribution split, seasonal return intention. Each cites an upstream MI parent slug. First reference implementation, hash-linked via sidecars/flow-funding-mechanisms.v1.yaml. Not an MI publication. The flow funding bundle is not mutated."
     },
     {
       "id": "artlery_compose",
@@ -15582,6 +16093,13 @@
       "cat": "corpus",
       "r": 13,
       "desc": "Live hosts plus wiki nodes: covalence.info, alpha, docs, forum, space/film3, Horizon Events, Prizes, Lens, Claims."
+    },
+    {
+      "id": "mutual_respect_mutual_credit",
+      "label": "Mutual Respect ×\nMutual Credit",
+      "cat": "composite",
+      "r": 11,
+      "desc": "Emergent composite: pairwise expectation matching (appreciation_peer_review plus fhe_valuation) with Mechanism Institute mutual-credit pattern naming and optional CCDP allocation hooks. Hyperedge he_mutual_respect_edge_issuance; see MUTUAL_RESPECT_MUTUAL_CREDIT_ANCHOR_REPORT.md.\n"
     }
   ],
   "morphisms": [
@@ -15737,6 +16255,12 @@
     },
     {
       "source": "mechanism_institute",
+      "target": "flow_funding_mechanisms",
+      "label": "consent-first extensions; first reference",
+      "type": "mechanisms"
+    },
+    {
+      "source": "mechanism_institute",
       "target": "artlery_compose",
       "label": "evaluated via",
       "type": "mechanisms"
@@ -15800,6 +16324,18 @@
       "target": "code_prototypes",
       "label": "prototyped in",
       "type": "privacy"
+    },
+    {
+      "source": "appreciation_peer_review",
+      "target": "fhe_valuation",
+      "label": "sealed expectations to",
+      "type": "privacy"
+    },
+    {
+      "source": "fhe_valuation",
+      "target": "sealed_emergence_bridge",
+      "label": "optional attestation bridge",
+      "type": "collaboration"
     }
   ],
   "hyperedges": [
@@ -15864,10 +16400,11 @@
         "application_substrate",
         "mechanism_institute",
         "metric_perpetuals",
+        "flow_funding_mechanisms",
         "artlery_compose",
         "ccdp_protocol"
       ],
-      "desc": "Eighteen crystals sit on the application substrate, search/compose the local Mechanism Institute library, and evaluate through Artlery DynamicMechanism onto CCDP. The public mirror stays 128 slugs. The local library adds perpetual, resolved through metric_perpetuals, the Tesseract Cooperative first reference implementation.\n"
+      "desc": "Eighteen crystals sit on the application substrate, search/compose the local Mechanism Institute library, and evaluate through Artlery DynamicMechanism onto CCDP. The public mirror stays 128 slugs. The local library adds perpetual, resolved through metric_perpetuals, the Tesseract Cooperative first reference implementation, and seven consent-first flow funding mechanisms via flow_funding_mechanisms (djat-flow-funding-20261005).\n"
     },
     {
       "id": "he_reference_dual_index",
@@ -15889,6 +16426,18 @@
         "code_prototypes"
       ],
       "desc": "Live Covalence hosts and prize contracts sit beside 42 GitHub prototypes extracted from the reference catalog.\n"
+    },
+    {
+      "id": "he_mutual_respect_edge_issuance",
+      "label": "Mutual Respect edge issuance",
+      "nodes": [
+        "mutual_respect_mutual_credit",
+        "appreciation_peer_review",
+        "fhe_valuation",
+        "ccdp_protocol",
+        "mechanism_institute"
+      ],
+      "desc": "Pairwise reflexive expectation matches under sealed or FHE compare induce bilateral edge issuance records; group accepts policy digest and aggregates only, not cleartext expectations. MI mutual-credit pattern names economic semantics; parameters stay private.\n"
     }
   ],
   "composites": [
@@ -15945,7 +16494,22 @@
         "artlery_compose",
         "ccdp_protocol"
       ],
-      "desc": "18 crystals search/compose the local MI library (128 mirrored slugs plus perpetual); Artlery DynamicMechanism overlay."
+      "desc": "18 crystals search/compose the local MI library (128 mirrored slugs plus perpetual and seven flow funding mechanisms); Artlery DynamicMechanism overlay."
+    },
+    {
+      "id": "mutual_respect_mutual_credit",
+      "label": "Mutual Respect ×\nMutual Credit",
+      "cat": "composite",
+      "r": 11,
+      "pullback": "appreciation_peer_review ×_fhe fhe_valuation ×_mi mechanism_institute (mutual-credit pattern)",
+      "projections": [
+        "appreciation_peer_review",
+        "fhe_valuation",
+        "mechanism_institute",
+        "ccdp_protocol",
+        "sealed_emergence_bridge"
+      ],
+      "desc": "Pullback for pairwise expectation matching under private comparison plus MI mutual-credit style bilateral accounting. Mutual and Credit stay implicit in the composite label and citations; anchor domains are appreciation_peer_review, fhe_valuation, mechanism_institute. External naming for Mutual Credit Services is hash-linked in ANCHOR_LEDGER; no corpus merge.\n"
     }
   ],
   "anchors": [
@@ -16065,6 +16629,16 @@
         "covalence:novella_media_bridge"
       ],
       "stops_short": "Hash-linked editorial spine; no repo merge, no guarded-core vendor."
+    },
+    {
+      "id": "tm:mechanism-institute",
+      "proper_name": "Mechanism Institute",
+      "steward": "Mechanism Institute",
+      "engagement_url": "https://mechanism.institute/library/",
+      "poc_domains": [
+        "covalence:mechanism_institute"
+      ],
+      "stops_short": "Attribution only, no endorsement. Mechanism Institute originates and owns the 128-mechanism library across seven functions. This bundle holds the authoritative offline mirror at assets/mechanism-institute-mirror; mechanism prose is mirrored, not encoded, and not altered.\n"
     }
   ],
   "intersections": [
@@ -16128,6 +16702,22 @@
   ],
   "anchor_ledger": [
     {
+      "local_node": "collaboration_bundle_git",
+      "remote_graph": "covalence-collaboration",
+      "remote_channel": "djat-covalence-20260812",
+      "remote_url": "https://github.com/CovalenceNetwork/covalence-collaboration.git",
+      "relation": "authoritative_git_primary",
+      "note": "Covalence Network organization remote (git remote name: origin). Default upstream for collaborators."
+    },
+    {
+      "local_node": "collaboration_bundle_git",
+      "remote_graph": "djat_x_covalence",
+      "remote_channel": "djat-covalence-20260812",
+      "remote_url": "https://github.com/djat/djat_x_covalence.git",
+      "relation": "authoritative_git_mirror",
+      "note": "Private personal mirror (git remote name: personal). Same commits when maintained in parallel with the organization remote."
+    },
+    {
       "local_node": "prize_mechanisms",
       "remote_graph": "Covalence/covalence-prizes",
       "remote_path": "/Users/djathomson/Projects/Covalence/covalence-prizes",
@@ -16154,13 +16744,10 @@
       "remote_channel": "djat-artlery-20260717",
       "remote_ids": [
         "covalence_prior_art",
-        "dynamic_cap_table",
-        "covalence_sdg_bridge"
+        "dynamic_cap_table"
       ],
-      "relation": "sibling_domain_apply_site",
-      "sidecar": "sidecars/artlery-covalence-bridge.v1.yaml",
-      "artlery_crosswalk": "interop/covalence-asset-crosswalk.yaml",
-      "note": "Artlery re-integrates this SDG as a sibling domain. Repo-root Covalence/ there is a historical vendored snapshot, not a second index.\n"
+      "relation": "scaffolded_in_artlery",
+      "sidecar": "sidecars/artlery-covalence-bridge.v1.yaml"
     },
     {
       "local_node": "stakeholder_roster",
@@ -16169,8 +16756,7 @@
       "remote_ids": [
         "covalence_collaborators"
       ],
-      "relation": "same_roster",
-      "note": "Artlery ATTRIBUTION_LEDGER is a projection; this bundle's STAKEHOLDER_TABLE is canonical."
+      "relation": "same_roster"
     },
     {
       "local_node": "institutional_topology",
@@ -16296,22 +16882,31 @@
       "note": "Local tabletop. Not a live ANALYSIS_ID deployment. Not a CAIM API."
     },
     {
-      "local_node": "metric_perpetuals",
-      "remote_graph": "Tesseract Village",
-      "remote_path": "/Users/djathomson/Projects/Tesseract Village",
-      "remote_channel": "tesseract-village-20260609",
-      "snapshot": "collaboration/20260609-160000",
-      "git_head": "0a9d15339c85aaa61f6b9e1a2c1b2f3c24a83c45",
-      "remote_ids": [
-        "Term.MetricPerpetual@v1",
-        "Pattern.Village.MetricPerpetualSimulatableState",
-        "Village.Market.MetricPerpetual@v1",
-        "Village.Market.AlgorithmicSettlement@v1",
-        "Village.Market.TransactInSimulatableState@v1"
-      ],
+      "local_node": "mutual_respect_mutual_credit",
+      "remote_graph": "Mutual Credit Services",
+      "remote_url": "https://www.mutualcredit.services/",
+      "relation": "hash_linked_cross_reference_only",
+      "note": "Public naming reference for mutual credit economics (already in REFERENCE_CATALOG). No endorsement, no merge of site content; composite and pathway cite policy digest only.\n"
+    },
+    {
+      "local_node": "flow_funding_mechanisms",
+      "remote_graph": "djat_x_flow_funding",
+      "remote_channel": "djat-flow-funding-20261005",
+      "remote_path": "collaboration/20261005-flow-funding",
+      "bundle_root_hash": null,
       "relation": "first_reference_implementation",
-      "sidecar": "sidecars/tesseract-metric-perpetual.v1.yaml",
-      "note": "Mechanism Institute library has no perpetuals (perps) entry. This pin is the first reference implementation: Tesseract Cooperative metric perpetuals. Not an Institute publication. Not a live perps venue. The Tesseract bundle stays untouched.\n"
+      "sidecar": "sidecars/flow-funding-mechanisms.v1.yaml",
+      "remote_ids": [
+        "Term.FlowFunding.MechanismCatalog@v1",
+        "FlowFunding.Mechanism.HeldGift@v1",
+        "FlowFunding.Mechanism.PledgeAndPool@v1",
+        "FlowFunding.Mechanism.AccountableGrant@v1",
+        "FlowFunding.Mechanism.ReviewedStream@v1",
+        "FlowFunding.Mechanism.ReserveAndPassThrough@v1",
+        "FlowFunding.Mechanism.AttributionSplit@v1",
+        "FlowFunding.Mechanism.SeasonalReturnIntention@v1"
+      ],
+      "note": "Seven consent-first funding mechanisms owned by the flow funding bundle. Cross-register only; origin bundle is not mutated. Not Mechanism Institute publications.\n"
     }
   ],
   "stakeholders": {

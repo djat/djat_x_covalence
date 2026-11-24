@@ -31,6 +31,7 @@
 | [open-earth-topology.v1.yaml](sidecars/open-earth-topology.v1.yaml) | JDA→SPV diagram |
 | [ccdp-playbook.v1.yaml](sidecars/ccdp-playbook.v1.yaml) | CCDP sibling bundle (`collaboration/20260812-ccdp`) — Gasking, Thomson, Velez |
 | [tesseract-metric-perpetual.v1.yaml](sidecars/tesseract-metric-perpetual.v1.yaml) | Tesseract Cooperative metric perpetuals: first reference for the MI perpetuals (perps) gap |
+| [flow-funding-mechanisms.v1.yaml](sidecars/flow-funding-mechanisms.v1.yaml) | Flow Funding consent-first mechanisms: first reference for seven owned extensions (hash-link to `djat-flow-funding-20261005`) |
 
 ## Sister bundle — CCDP
 

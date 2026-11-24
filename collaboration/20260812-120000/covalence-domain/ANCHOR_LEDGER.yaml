@@ -138,3 +138,31 @@ anchors:
     ledger_root: bb0659ce4be37b7c2b8042b68cb105d3a52bab80885cdb461ec409d4cfef93cb
     exp_calm_2: PASS
     note: "Local tabletop. Not a live ANALYSIS_ID deployment. Not a CAIM API."
+
+  - local_node: mutual_respect_mutual_credit
+    remote_graph: Mutual Credit Services
+    remote_url: "https://www.mutualcredit.services/"
+    relation: hash_linked_cross_reference_only
+    note: >
+      Public naming reference for mutual credit economics (already in REFERENCE_CATALOG). No endorsement,
+      no merge of site content; composite and pathway cite policy digest only.
+
+  - local_node: flow_funding_mechanisms
+    remote_graph: djat_x_flow_funding
+    remote_channel: djat-flow-funding-20261005
+    remote_path: collaboration/20261005-flow-funding
+    bundle_root_hash: null
+    relation: first_reference_implementation
+    sidecar: sidecars/flow-funding-mechanisms.v1.yaml
+    remote_ids:
+      - Term.FlowFunding.MechanismCatalog@v1
+      - FlowFunding.Mechanism.HeldGift@v1
+      - FlowFunding.Mechanism.PledgeAndPool@v1
+      - FlowFunding.Mechanism.AccountableGrant@v1
+      - FlowFunding.Mechanism.ReviewedStream@v1
+      - FlowFunding.Mechanism.ReserveAndPassThrough@v1
+      - FlowFunding.Mechanism.AttributionSplit@v1
+      - FlowFunding.Mechanism.SeasonalReturnIntention@v1
+    note: >
+      Seven consent-first funding mechanisms owned by the flow funding bundle.
+      Cross-register only; origin bundle is not mutated. Not Mechanism Institute publications.

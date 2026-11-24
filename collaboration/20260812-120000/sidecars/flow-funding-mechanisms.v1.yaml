@@ -7,6 +7,7 @@ source:
   bundle_id: djat-flow-funding-20261005
   path: /Users/djathomson/Projects/djat_x_flow_funding
   snapshot: collaboration/20261005-flow-funding
+  git_head: null
 
 role: |
   First reference implementation for consent-first funding mechanisms. The flow
@@ -22,25 +23,35 @@ local_node: flow_funding_mechanisms
 sdg_node: flow_funding_mechanisms
 
 remote_ids:
-  - FlowFunding.Mechanism.HeldGift
-  - FlowFunding.Mechanism.PledgeAndPool
-  - FlowFunding.Mechanism.AccountableGrant
-  - FlowFunding.Mechanism.ReviewedStream
-  - FlowFunding.Mechanism.ReserveAndPassThrough
-  - FlowFunding.Mechanism.AttributionSplit
-  - FlowFunding.Mechanism.SeasonalReturnIntention
+  - Term.FlowFunding.MechanismCatalog@v1
+  - FlowFunding.Mechanism.HeldGift@v1
+  - FlowFunding.Mechanism.PledgeAndPool@v1
+  - FlowFunding.Mechanism.AccountableGrant@v1
+  - FlowFunding.Mechanism.ReviewedStream@v1
+  - FlowFunding.Mechanism.ReserveAndPassThrough@v1
+  - FlowFunding.Mechanism.AttributionSplit@v1
+  - FlowFunding.Mechanism.SeasonalReturnIntention@v1
 
 mi_parents:
   held-gift: [donation, subscription]
   pledge-pool: [assurance-contract]
-  grant: [grant]
+  accountable-grant: [grant]
   stream: [token-stream, streaming-auction]
   reserve-pass-through: [capped-returns, splitter, waterfall]
   attribution-split: [splitter, waterfall, revenue-share-token]
   seasonal-return-intention: [mutual-credit, patronage-dividend]
 
 key_artifacts:
+  - collaboration/20261005-flow-funding/flow-funding-domain/mechanisms/METHODOLOGY.md
   - collaboration/20261005-flow-funding/flow-funding-domain/mechanisms/mechanisms-index.yaml
+  - collaboration/20261005-flow-funding/flow-funding-pathways/terms/Term.FlowFunding.MechanismCatalog.v1.yaml
+  - collaboration/20261005-flow-funding/flow-funding-pathways/pathways/FlowFunding.Mechanism.HeldGift.v1.yaml
+  - collaboration/20261005-flow-funding/flow-funding-pathways/pathways/FlowFunding.Mechanism.PledgeAndPool.v1.yaml
+  - collaboration/20261005-flow-funding/flow-funding-pathways/pathways/FlowFunding.Mechanism.AccountableGrant.v1.yaml
+  - collaboration/20261005-flow-funding/flow-funding-pathways/pathways/FlowFunding.Mechanism.ReviewedStream.v1.yaml
+  - collaboration/20261005-flow-funding/flow-funding-pathways/pathways/FlowFunding.Mechanism.ReserveAndPassThrough.v1.yaml
+  - collaboration/20261005-flow-funding/flow-funding-pathways/pathways/FlowFunding.Mechanism.AttributionSplit.v1.yaml
+  - collaboration/20261005-flow-funding/flow-funding-pathways/pathways/FlowFunding.Mechanism.SeasonalReturnIntention.v1.yaml
   - collaboration/20261005-flow-funding/flow-funding-domain/mechanisms/held-gift.md
   - collaboration/20261005-flow-funding/flow-funding-domain/mechanisms/pledge-pool.md
   - collaboration/20261005-flow-funding/flow-funding-domain/mechanisms/grant.md

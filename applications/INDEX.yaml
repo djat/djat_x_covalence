@@ -28,6 +28,77 @@ mechanism_institute:
         calendar expiry. Local entry. The public Mechanism Institute library has
         no perpetuals page. First reference implementation is Tesseract
         Cooperative metric perpetuals.
+    - slug: held-gift
+      name: Held Gift
+      alias: Consent-First Recurring Gift
+      categories: [Fundraising]
+      provenance: flow_funding
+      reference_implementation: djat-flow-funding-mechanisms
+      parent_slug: donation
+      summary: >
+        A fixed rate from the giver's own wallet at a chosen rhythm, held until
+        the recipient accepts before any transfer or record is shared.
+    - slug: pledge-pool
+      name: Pledge and Pool
+      alias: Consent-First Refundable Crowdsale
+      categories: [Fundraising]
+      provenance: flow_funding
+      reference_implementation: djat-flow-funding-mechanisms
+      parent_slug: assurance-contract
+      summary: >
+        A conditional, refundable promise toward a shared target in a pool that
+        proceeds only when the target is met and the transfer settles; otherwise refunded.
+    - slug: accountable-grant
+      name: Accountable Grant
+      alias: Return-If-Unspent Grant
+      categories: [Fundraising]
+      provenance: flow_funding
+      reference_implementation: djat-flow-funding-mechanisms
+      parent_slug: grant
+      summary: >
+        A sum given for a purpose, optionally with a pre-agreed return-if-unspent
+        term, accounted for by a recipient-written report.
+    - slug: stream
+      name: Reviewed Stream
+      alias: Consent-First Continuous Payment
+      categories: [Fundraising, Exchange]
+      provenance: flow_funding
+      reference_implementation: djat-flow-funding-mechanisms
+      parent_slug: token-stream
+      summary: >
+        Continuous value at a rate over time, reviewable and redirectable on a drawer,
+        read as a projection of consented support rather than an automatic draw.
+    - slug: reserve-pass-through
+      name: Reserve and Pass-Through
+      alias: Floor, Ceiling, and Surplus Split
+      categories: [Value Capture, Allocation]
+      provenance: flow_funding
+      reference_implementation: djat-flow-funding-mechanisms
+      parent_slug: capped-returns
+      summary: >
+        Keep a floor for costs, optionally cap at a ceiling, and pass a chosen
+        fraction of surplus along named outflows; the threshold holon is the model.
+    - slug: attribution-split
+      name: Attribution Split
+      alias: Gesture-Adjusted Weighted Share
+      categories: [Allocation]
+      provenance: flow_funding
+      reference_implementation: djat-flow-funding-mechanisms
+      parent_slug: splitter
+      summary: >
+        A defined income slice divided by named parts and weights, each payee seeing
+        only their own row, any computed weight shown as evidence a human adjusts,
+        never a silent score.
+    - slug: seasonal-return-intention
+      name: Seasonal Return Intention
+      alias: Non-Binding Return Gesture
+      categories: [Fundraising]
+      provenance: flow_funding
+      reference_implementation: djat-flow-funding-mechanisms
+      parent_slug: mutual-credit
+      summary: >
+        An expected later payment back to a larger group, declared not a debt; a missed
+        date is skipped, with no penalty and no claim.
   library_gaps:
     - id: web3-perpetuals
       query_terms: [perpetual, perpetuals, perps]
@@ -58,6 +129,25 @@ mechanism_institute:
         - Village.Market.MetricPerpetual@v1
         - Village.Market.AlgorithmicSettlement@v1
         - Village.Market.TransactInSimulatableState@v1
+    - id: djat-flow-funding-mechanisms
+      fills_gap: consent-first-funding
+      status: extension_not_gap
+      relation: first_reference_implementation
+      remote_graph: djat_x_flow_funding
+      remote_channel: djat-flow-funding-20261005
+      remote_path: /Users/djathomson/Projects/djat_x_flow_funding
+      snapshot: collaboration/20261005-flow-funding
+      git_head: null
+      sidecar: collaboration/20260812-120000/sidecars/flow-funding-mechanisms.v1.yaml
+      remote_ids:
+        - Term.FlowFunding.MechanismCatalog@v1
+        - FlowFunding.Mechanism.HeldGift@v1
+        - FlowFunding.Mechanism.PledgeAndPool@v1
+        - FlowFunding.Mechanism.AccountableGrant@v1
+        - FlowFunding.Mechanism.ReviewedStream@v1
+        - FlowFunding.Mechanism.ReserveAndPassThrough@v1
+        - FlowFunding.Mechanism.AttributionSplit@v1
+        - FlowFunding.Mechanism.SeasonalReturnIntention@v1
 ccdp_inherited_mechanisms: [peer-review, fair-ranking, schelling-game]
 novella_peers:
   instance_8:
@@ -623,3 +713,14 @@ books:
       - { name: python-policy-engine, note: "FastAPI policy engine" }
     experimental_stack: { name: ember-pause-review-enclave, note: "Ember empty-egress pause review enclave before guardian signature" }
     surface: [policy, vest, module risk, pause A0, Mechanisms tab]
+  - book_id: COVALENCE_COOPERATION_WATERFALL_EVALUATION@v1
+    category: cooperation
+    user_type: Cooperation workgroup participant
+    thesis: Seven-tranche CoTable waterfall with prospective/retrospective epochs and internal ledger envelope.
+    dir: applications/cooperation/COVALENCE_COOPERATION_WATERFALL_EVALUATION@v1
+    mechanism_slugs: [waterfall, peer-review, impact-certificate]
+    compose_recipe: cooperation-waterfall-epoch-construction
+    sdg_nodes: [collaborative_ownership, waterfall_tranches, ccdp_protocol]
+    stacks:
+      - { name: python-fastapi-minimal, note: "AEF consumer app" }
+    surface: [prospective, retrospective, construction, ledger]

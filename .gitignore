@@ -11,4 +11,5 @@ __pycache__/
 *.pem
 collaboration/*/assets/notion-archive/auth/
 tools/portal/cf-pages/dist/
+tools/portal/cf-pages/.wrangler/
 tools/aqua/node_modules/

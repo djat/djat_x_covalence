@@ -41,13 +41,14 @@ hyperedges:
 
   - id: he_playbook_compose
     label: "Playbook × Mechanism compose"
-    nodes: [application_playbooks, application_substrate, mechanism_institute, metric_perpetuals, artlery_compose, ccdp_protocol]
+    nodes: [application_playbooks, application_substrate, mechanism_institute, metric_perpetuals, flow_funding_mechanisms, artlery_compose, ccdp_protocol]
     desc: >
       Eighteen crystals sit on the application substrate, search/compose the
       local Mechanism Institute library, and evaluate through Artlery
       DynamicMechanism onto CCDP. The public mirror stays 128 slugs. The
       local library adds perpetual, resolved through metric_perpetuals, the
-      Tesseract Cooperative first reference implementation.
+      Tesseract Cooperative first reference implementation, and seven consent-first
+      flow funding mechanisms via flow_funding_mechanisms (djat-flow-funding-20261005).
 
   - id: he_reference_dual_index
     label: "Wiki × CSV dual index"
@@ -62,3 +63,11 @@ hyperedges:
     desc: >
       Live Covalence hosts and prize contracts sit beside 42 GitHub prototypes
       extracted from the reference catalog.
+
+  - id: he_mutual_respect_edge_issuance
+    label: "Mutual Respect edge issuance"
+    nodes: [mutual_respect_mutual_credit, appreciation_peer_review, fhe_valuation, ccdp_protocol, mechanism_institute]
+    desc: >
+      Pairwise reflexive expectation matches under sealed or FHE compare induce bilateral
+      edge issuance records; group accepts policy digest and aggregates only, not cleartext
+      expectations. MI mutual-credit pattern names economic semantics; parameters stay private.

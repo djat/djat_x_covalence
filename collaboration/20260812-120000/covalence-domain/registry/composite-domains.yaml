@@ -35,4 +35,16 @@ composite_domains:
     r: 12
     pullback: "application_playbooks ×_mi mechanism_institute"
     projections: [application_playbooks, mechanism_institute, artlery_compose, ccdp_protocol]
-    desc: "18 crystals search/compose the local MI library (128 mirrored slugs plus perpetual); Artlery DynamicMechanism overlay."
+    desc: "18 crystals search/compose the local MI library (128 mirrored slugs plus perpetual and seven flow funding mechanisms); Artlery DynamicMechanism overlay."
+
+  - id: mutual_respect_mutual_credit
+    label: "Mutual Respect ×\nMutual Credit"
+    cat: composite
+    r: 11
+    pullback: "appreciation_peer_review ×_fhe fhe_valuation ×_mi mechanism_institute (mutual-credit pattern)"
+    projections: [appreciation_peer_review, fhe_valuation, mechanism_institute, ccdp_protocol, sealed_emergence_bridge]
+    desc: >
+      Pullback for pairwise expectation matching under private comparison plus MI mutual-credit
+      style bilateral accounting. Mutual and Credit stay implicit in the composite label and
+      citations; anchor domains are appreciation_peer_review, fhe_valuation, mechanism_institute.
+      External naming for Mutual Credit Services is hash-linked in ANCHOR_LEDGER; no corpus merge.

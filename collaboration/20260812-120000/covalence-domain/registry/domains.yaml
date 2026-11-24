@@ -151,7 +151,7 @@ domains:
     cat: mechanisms
     r: 15
     anchor_ref: tm:mechanism-institute
-    desc: "128 mirrored MI slugs plus the local perpetuals entry. The authoritative offline mirror lives in this bundle at assets/mechanism-institute-mirror (attributed, not owned; origin mechanism.institute). Search/Compose pathways bind crystals to the palette; option aliases to participation-option."
+    desc: "128 mirrored MI slugs plus local palette extensions (perpetual, seven flow funding consent-first mechanisms). The authoritative offline mirror lives in this bundle at assets/mechanism-institute-mirror (attributed, not owned; origin mechanism.institute). Search/Compose pathways bind crystals to the palette; option aliases to participation-option."
 
   - id: metric_perpetuals
     label: "Metric\nPerpetuals"
@@ -188,3 +188,12 @@ domains:
     cat: corpus
     r: 13
     desc: "Live hosts plus wiki nodes: covalence.info, alpha, docs, forum, space/film3, Horizon Events, Prizes, Lens, Claims."
+
+  - id: mutual_respect_mutual_credit
+    label: "Mutual Respect ×\nMutual Credit"
+    cat: composite
+    r: 11
+    desc: >
+      Emergent composite: pairwise expectation matching (appreciation_peer_review plus fhe_valuation)
+      with Mechanism Institute mutual-credit pattern naming and optional CCDP allocation hooks.
+      Hyperedge he_mutual_respect_edge_issuance; see MUTUAL_RESPECT_MUTUAL_CREDIT_ANCHOR_REPORT.md.

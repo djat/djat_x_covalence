@@ -29,6 +29,7 @@ morphisms:
   - { source: application_playbooks, target: ccdp_protocol, label: "valued by", type: valuation }
   - { source: application_playbooks, target: mechanism_institute, label: "searches / composes", type: mechanisms }
   - { source: mechanism_institute, target: metric_perpetuals, label: "gap; first reference", type: mechanisms }
+  - { source: mechanism_institute, target: flow_funding_mechanisms, label: "consent-first extensions; first reference", type: mechanisms }
   - { source: mechanism_institute, target: artlery_compose, label: "evaluated via", type: mechanisms }
   - { source: mechanism_institute, target: prize_mechanisms, label: "palette for", type: product }
   - { source: artlery_compose, target: ccdp_protocol, label: "overlay on", type: valuation }
@@ -40,3 +41,5 @@ morphisms:
   - { source: prize_mechanisms, target: covalence_products, label: "ships as", type: product }
   - { source: experiment_archives, target: code_prototypes, label: "packaged from", type: product }
   - { source: fhe_valuation, target: code_prototypes, label: "prototyped in", type: privacy }
+  - { source: appreciation_peer_review, target: fhe_valuation, label: "sealed expectations to", type: privacy }
+  - { source: fhe_valuation, target: sealed_emergence_bridge, label: "optional attestation bridge", type: collaboration }

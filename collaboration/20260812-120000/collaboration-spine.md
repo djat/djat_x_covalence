@@ -32,6 +32,7 @@ remergence via `Pattern.Peering.AnchorRemerge`:
 - **Notion crawl → Covalence:** periodic corpus refresh updates `notion_knowledge_base` index
 - **Website updates → Covalence:** re-run `inventory_sources.py` on covalence.info HEAD
 - **Tesseract Village → Covalence:** metric perpetuals are the first reference for the local library entry `perpetual`. The public Mechanism Institute mirror stays 128 slugs.
+- **Flow Funding → Covalence:** seven consent-first funding mechanisms are owned in `djat-flow-funding-20261005` and cross-registered here via `sidecars/flow-funding-mechanisms.v1.yaml` (`first_reference_implementation`). They appear as `local_entries` in `applications/INDEX.yaml`; the 128-mirror index is not extended.
 - **Mechanism Institute → Covalence:** this bundle holds the authoritative offline mirror of the 128-mechanism library at `assets/mechanism-institute-mirror` (origin mechanism.institute, attributed not owned). The Artlery `djat-artlery-20260717` copy is a downstream snapshot. See `assets/mechanism-institute-mirror/MIRROR_PROVENANCE.md`.
 
 ## Notion archive (completed)
