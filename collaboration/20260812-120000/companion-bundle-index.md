@@ -30,8 +30,11 @@
 | [artlery-covalence-bridge.v1.yaml](sidecars/artlery-covalence-bridge.v1.yaml) | djat_x_artlery sibling apply-site (reciprocal: Artlery `covalence-sister-bridge.md` + `covalence-asset-crosswalk.yaml`) |
 | [open-earth-topology.v1.yaml](sidecars/open-earth-topology.v1.yaml) | JDA→SPV diagram |
 | [ccdp-playbook.v1.yaml](sidecars/ccdp-playbook.v1.yaml) | CCDP sibling bundle (`collaboration/20260812-ccdp`) — Gasking, Thomson, Velez |
+| [coop-guidance-aef.v1.yaml](sidecars/coop-guidance-aef.v1.yaml) | AEF genesis cooperative legal guidance (KPMG/Orrick/upside.coop SEC paper pin); CCDP synergy in crosswalk |
 | [tesseract-metric-perpetual.v1.yaml](sidecars/tesseract-metric-perpetual.v1.yaml) | Tesseract Cooperative metric perpetuals: first reference for the MI perpetuals (perps) gap |
 | [flow-funding-mechanisms.v1.yaml](sidecars/flow-funding-mechanisms.v1.yaml) | Flow Funding consent-first mechanisms: first reference for seven owned extensions (hash-link to `djat-flow-funding-20261005`) |
+| [taurus-ecosmart-whisper-valley.v1.yaml](sidecars/taurus-ecosmart-whisper-valley.v1.yaml) | Taurus Whisper Valley / EcoSmart deck (April 2018), primary source for the community asset finance mechanisms; site snapshot in `covalence-domain/REFERENCE_SNAPSHOTS.v1.yaml` |
+| [cemt-reference.v1.yaml](sidecars/cemt-reference.v1.yaml) | Community Equity Mutual Treasury concept paper: lineage for asset registration, insurance pool, cross-asset priority (originator to confirm) |
 
 ## Sister bundle — CCDP
 
@@ -40,6 +43,15 @@
 | CCDP Application Playbook | [`../20260812-ccdp/`](../20260812-ccdp/) |
 | Authors (equal credit) | Linc Gasking · David Thomson · Natalia Velez · Orpheus Lummis |
 | Portal tab | **CCDP** in ecosystem portal |
+
+## Sister bundle — AEF cooperative legal guidance
+
+| Artifact | Path |
+|----------|------|
+| Anchor report | [COOPERATIVE_LEGAL_GUIDANCE_COVALENCE_ANCHOR_REPORT.md](COOPERATIVE_LEGAL_GUIDANCE_COVALENCE_ANCHOR_REPORT.md) |
+| Peer bundle | `pathways_x_aef` / `collaboration/20261101-aef-genesis` (channel `djat-aef-20261101`) |
+| SEC submission | [Crypto Task Force written input (2025-04-30)](https://www.sec.gov/about/crypto-task-force/written-submission/ctf-written-input-cooperatives-ownership-model-digital-networks-orrick-kpmg-upside-coop-043025) |
+| Covalence synergy | `coop.subchapter_t` → `Covalence.Valuation.CCDP@v1` in AEF `coop-guidance-to-ecosystem.v1.yaml` |
 
 ## Source code repos (hash-linked, not copied)
 

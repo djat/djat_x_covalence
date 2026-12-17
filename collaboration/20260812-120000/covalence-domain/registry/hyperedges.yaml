@@ -32,6 +32,14 @@ hyperedges:
       CCDP protocol composes CoTable ownership, optional FHE private inputs,
       and allocation strategy selection. Authors: Gasking, Thomson, Velez.
 
+  - id: he_coop_guidance_ccdp_anchor
+    label: "Cooperative legal guidance × CCDP anchor"
+    nodes: [cooperative_legal_guidance, ccdp_protocol, collaborative_ownership]
+    desc: >
+      AEF-pinned KPMG/Orrick/upside.coop cooperative paper (SEC written submission) crosswalks
+      participation-weighted patronage themes to Covalence.Valuation.CCDP@v1. CoTable ownership
+      models multi-stakeholder splits; encoded guidance stays reference-only in Covalence.
+
   - id: he_novella_media
     label: "Novella × Covalence media stack"
     nodes: [novella_media_bridge, collaborative_ownership, ccdp_protocol, sealed_emergence_bridge]
@@ -41,7 +49,7 @@ hyperedges:
 
   - id: he_playbook_compose
     label: "Playbook × Mechanism compose"
-    nodes: [application_playbooks, application_substrate, mechanism_institute, metric_perpetuals, flow_funding_mechanisms, artlery_compose, ccdp_protocol]
+    nodes: [application_playbooks, application_substrate, mechanism_institute, metric_perpetuals, flow_funding_mechanisms, mutual_credit_mechanism, mutual_credit_composite, artlery_compose, ccdp_protocol]
     desc: >
       Eighteen crystals sit on the application substrate, search/compose the
       local Mechanism Institute library, and evaluate through Artlery
@@ -64,10 +72,23 @@ hyperedges:
       Live Covalence hosts and prize contracts sit beside 42 GitHub prototypes
       extracted from the reference catalog.
 
+  - id: he_mutual_credit_covalence_anchor
+    label: "Mutual Credit Covalence anchor"
+    nodes: [mutual_credit_composite, mutual_credit_mechanism, mechanism_institute, collaborative_ownership]
+    standing: encoding_rule
+    claim: >
+      Covalence prose that presents mutual credit as a core economic idea must cite both
+      mutual_credit_composite and mutual_credit_mechanism, or a playbook identity block that lists
+      them in sdg_nodes alongside mechanism_slugs mutual-credit.
+    falsifier: >
+      Application playbook or executive uses mechanism slug mutual-credit without
+      mutual_credit_composite in sdg_nodes and without a registry cross-ref to
+      mutual-credit-mechanism.v1.yaml or MUTUAL_CREDIT_COVALENCE_ANCHOR_REPORT.md.
+
   - id: he_mutual_respect_edge_issuance
     label: "Mutual Respect edge issuance"
-    nodes: [mutual_respect_mutual_credit, appreciation_peer_review, fhe_valuation, ccdp_protocol, mechanism_institute]
+    nodes: [mutual_respect_mutual_credit, mutual_credit_composite, appreciation_peer_review, fhe_valuation, ccdp_protocol, mechanism_institute, mutual_credit_mechanism]
     desc: >
       Pairwise reflexive expectation matches under sealed or FHE compare induce bilateral
       edge issuance records; group accepts policy digest and aggregates only, not cleartext
-      expectations. MI mutual-credit pattern names economic semantics; parameters stay private.
+      expectations. Builds on mutual_credit_composite; MI mutual-credit pattern names semantics.

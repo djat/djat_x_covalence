@@ -1,0 +1,63 @@
+pointer_version: "1.0"
+merge_policy: hash_linked_cross_reference_only
+
+source:
+  repo: pathways_x_aef
+  channel: djat-aef-20261101
+  bundle_id: djat-aef-genesis-20261101
+  path: /Users/djathomson/Projects/pathways_x_aef
+  snapshot: collaboration/20261101-aef-genesis
+
+role: |
+  Legal-context reference for cooperatives on digital networks (KPMG, Orrick, upside.coop,
+  January 2023), published by the SEC Crypto Task Force as written input on April 30, 2025.
+  AEF genesis pins the PDF, encodes provisions under LCP, and crosswalks spirit-of-law synergies
+  to Covalence.Valuation.CCDP@v1 for participation-weighted patronage scoring. Covalence does not
+  copy encoded JSON or provide legal advice; hash-link only.
+
+relation: legal_context_reference_peer
+local_nodes:
+  - cooperative_legal_guidance
+  - collaborative_ownership
+  - ccdp_protocol
+
+covalence_pathways:
+  - Covalence.Valuation.CCDP@v1
+
+aef_crosswalk_alignments:
+  - provision_id: coop.subchapter_t
+    spirit: sealed contribution weights
+    pathway: Covalence.Valuation.CCDP@v1
+    posture: synergy
+  - provision_id: coop.subchapter_t
+    spirit: participation-weighted economics
+    note: Also maps to djat_x_flow_funding in AEF crosswalk; Covalence cites CCDP path here.
+
+sec_publication:
+  html: https://www.sec.gov/about/crypto-task-force/written-submission/ctf-written-input-cooperatives-ownership-model-digital-networks-orrick-kpmg-upside-coop-043025
+  pdf: https://www.sec.gov/files/ctf-written-input-cooperatives-ownership-model-digital-networks-orrick-kpmg-upside-coop-043025.pdf
+  published: 2026-04-30
+  boundary: Written submission is SEC-published input, not guidance, rule, or no-action position.
+
+source_document:
+  label: "Cooperatives: An Ownership Model for Digital Networks"
+  paper_date: 2023-01-17
+  sha256: "aa2328bf9a40c926f986c94f0c33276f7dee770e6f5250cd309a5a9251938da2"
+  bundle_path: instruments/source/cooperatives-digital-networks-orrick-kpmg-upside-coop-2023.pdf
+
+key_artifacts:
+  - instruments/source/cooperatives-digital-networks-orrick-kpmg-upside-coop-2023.pdf
+  - instruments/encoded/cooperatives-digital-networks-guidance.v1.json
+  - instruments/crosswalks/coop-guidance-to-ecosystem.v1.yaml
+  - executive-summaries/ECOSYSTEM_COOPERATIVE_CODESIGN.md
+  - LEGAL_CONTEXT_PROTOCOL_REPORT.md
+  - playbooks/PLAYBOOK_AEF_COOPERATIVE_LEGAL_GUIDANCE.md
+  - aef-pathways/pathways/AEF.Research.ParticipationMeasurement.v1.yaml
+  - aef-pathways/pathways/AEF.Research.PatronageUnitTokenization.v1.yaml
+  - applications/AEF_COOPERATION_CONTRIBUTION_VALUATION@v1/
+
+distri_public_mirror:
+  repo: pathways_x_distri
+  report: collaboration/executive-summaries/SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md
+
+covalence_report: COOPERATIVE_LEGAL_GUIDANCE_COVALENCE_ANCHOR_REPORT.md

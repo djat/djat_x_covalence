@@ -42,6 +42,15 @@ domains:
     anchor_ref: tm:covalence-cotable
     desc: "CoTable stakeholder table and seven-tranche waterfall model."
 
+  - id: cooperative_legal_guidance
+    label: "Coop legal\nguidance (ref)"
+    cat: ownership
+    r: 12
+    anchor_ref: tm:coop-guidance-sec
+    desc: >
+      Hash-linked AEF pin of KPMG/Orrick/upside.coop cooperative ownership paper (SEC written
+      submission). Spirit-of-law synergy to CCDP for participation scoring; not legal advice here.
+
   - id: waterfall_tranches
     label: "Waterfall\nTranches"
     cat: ownership
@@ -165,6 +174,17 @@ domains:
     r: 12
     desc: "Seven net-new consent-first funding mechanisms originated and owned by the flow funding bundle (djat-flow-funding-20261005): held gift, pledge and pool, accountable grant, reviewed stream, reserve and pass-through, attribution split, seasonal return intention. Each cites an upstream MI parent slug. First reference implementation, hash-linked via sidecars/flow-funding-mechanisms.v1.yaml. Not an MI publication. The flow funding bundle is not mutated."
 
+  - id: mutual_credit_mechanism
+    label: "Mutual Credit\nMechanism"
+    cat: mechanisms
+    r: 12
+    mi_slug: mutual-credit
+    mirror_ref: assets/mechanism-institute-mirror/mechanisms/mutual-credit.md
+    desc: >
+      Covalence economic mechanism for bilateral and club ledger accounting (Mechanism Institute
+      mutual-credit pattern). MI attribution only; structural SDG authority peers to
+      djat-mutual-credit-20261208 via sidecars/mutual-credit-sdg.v1.yaml. Not an MCS endorsement.
+
   - id: artlery_compose
     label: "Artlery\nCompose"
     cat: mechanisms
@@ -189,11 +209,34 @@ domains:
     r: 13
     desc: "Live hosts plus wiki nodes: covalence.info, alpha, docs, forum, space/film3, Horizon Events, Prizes, Lens, Claims."
 
+  - id: mutual_credit_composite
+    label: "Mutual Credit\nComposite"
+    cat: composite
+    r: 12
+    desc: >
+      Cognitive SDG anchor: mutual credit mechanism composed with collaborative ownership for
+      fund and mesh accounting stories. Covalence-facing pullback; quartet authority peers to
+      djat-mutual-credit-20261208. See MUTUAL_CREDIT_COVALENCE_ANCHOR_REPORT.md.
+
   - id: mutual_respect_mutual_credit
     label: "Mutual Respect ×\nMutual Credit"
     cat: composite
     r: 11
     desc: >
       Emergent composite: pairwise expectation matching (appreciation_peer_review plus fhe_valuation)
-      with Mechanism Institute mutual-credit pattern naming and optional CCDP allocation hooks.
+      extending mutual_credit_composite with MI mutual-credit pattern and optional CCDP hooks.
       Hyperedge he_mutual_respect_edge_issuance; see MUTUAL_RESPECT_MUTUAL_CREDIT_ANCHOR_REPORT.md.
+
+  - id: community_asset_finance
+    label: "Community Asset\nFinance"
+    cat: mechanisms
+    r: 12
+    anchor_ref: tm:taurus-ecosmart-whisper-valley
+    desc: >
+      Multi-asset community finance mechanisms: per-parcel equity lines, equity-line secured
+      debt, lien priority and subordination, tariff step-down until payoff, operator service
+      fee, insurance pool, tax credit allocation, counterparty agreement map. Package
+      applications/community-finance/COVALENCE_COMMUNITY_ASSET_FINANCE@v1. Reference sources
+      tm:taurus-ecosmart-whisper-valley (Taurus deck) and tm:cemt (lineage, originator to
+      confirm). First consumer: Taurus Whisper Valley packaged encoding hosted by Tesseract
+      Cooperative (proposed).

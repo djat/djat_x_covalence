@@ -98,6 +98,24 @@ anchors:
     source_sha256: "4bd48bd16fae2e0be264bc067b6c53e99e64b71a9aa7147561eb3d3472a56123"
     authors: [Linc Gasking, David Thomson, Natalia Velez, Orpheus Lummis]
 
+  - local_node: cooperative_legal_guidance
+    remote_graph: pathways_x_aef
+    remote_channel: djat-aef-20261101
+    remote_path: collaboration/20261101-aef-genesis
+    relation: legal_context_reference_peer
+    sidecar: sidecars/coop-guidance-aef.v1.yaml
+    source_sha256: "aa2328bf9a40c926f986c94f0c33276f7dee770e6f5250cd309a5a9251938da2"
+    remote_ids:
+      - cooperatives-digital-networks-guidance
+      - coop-guidance
+      - AEF.Research.ParticipationMeasurement@v1
+      - AEF.Research.PatronageUnitTokenization@v1
+    sec_page: "https://www.sec.gov/about/crypto-task-force/written-submission/ctf-written-input-cooperatives-ownership-model-digital-networks-orrick-kpmg-upside-coop-043025"
+    note: >
+      KPMG/Orrick/upside.coop cooperative ownership paper (SEC written submission, 2025-04-30).
+      AEF owns PDF pin and LCP encoding. Crosswalk cites Covalence.Valuation.CCDP@v1 for
+      coop.subchapter_t synergy. Hash-link only; not legal advice.
+
   - local_node: novella_media_bridge
     remote_graph: djat_x_novella
     remote_channel: djat-novella-20260603
@@ -145,7 +163,32 @@ anchors:
     relation: hash_linked_cross_reference_only
     note: >
       Public naming reference for mutual credit economics (already in REFERENCE_CATALOG). No endorsement,
-      no merge of site content; composite and pathway cite policy digest only.
+      no merge of site content; composite and pathway cite policy digest only. Structural SDG peer is
+      djat-mutual-credit-20261208 via mutual_credit_composite anchor rows below.
+
+  - local_node: mutual_credit_composite
+    remote_graph: djat_x_mutual_credit
+    remote_channel: djat-mutual-credit-20261208
+    remote_path: collaboration/20261208-mutual-credit-genesis
+    relation: sdg_authority_peer
+    sidecar: sidecars/mutual-credit-sdg.v1.yaml
+    remote_ids:
+      - mutual_credit_composite
+      - shared_ledger
+      - trust
+      - exchange
+      - he_zero_sum
+    note: Covalence-facing pullback; genesis peer owns quartet law.
+
+  - local_node: mutual_credit_mechanism
+    remote_graph: djat_x_mutual_credit
+    remote_channel: djat-mutual-credit-20261208
+    remote_path: collaboration/20261208-mutual-credit-genesis
+    relation: sdg_authority_peer
+    sidecar: sidecars/mutual-credit-sdg.v1.yaml
+    remote_ids: [mutual_credit, mutual_credit_composite]
+    note: >
+      MI slug mutual-credit mirrored locally; mechanism compose anchor in Covalence SDG.
 
   - local_node: flow_funding_mechanisms
     remote_graph: djat_x_flow_funding
@@ -166,3 +209,20 @@ anchors:
     note: >
       Seven consent-first funding mechanisms owned by the flow funding bundle.
       Cross-register only; origin bundle is not mutated. Not Mechanism Institute publications.
+
+  - local_node: community_asset_finance
+    remote_graph: "Tesseract Cooperative"
+    remote_channel: tesseract-village-20260609
+    remote_path: collaboration/20260609-160000/taurus-advanced-communities-pathways
+    relation: mechanism_consumer
+    sidecar: sidecars/taurus-ecosmart-whisper-valley.v1.yaml
+    note: >
+      Taurus-owned packaged encoding (proposed) composes Covalence community asset finance
+      mechanisms by id and hash. Covalence owns the generic mechanisms; Taurus owns the
+      scenario; Tesseract Cooperative hosts and seals the package.
+
+  - local_node: community_asset_finance
+    remote_graph: djat_x_dia
+    remote_path: anchors/taurus-whisper-valley.anchor.yaml
+    relation: scenario_anchor
+    note: "DI Domain Anchors scenario pack; resolves through law, finance, energy, insurance, and cooperative economics lenses."

@@ -10,7 +10,7 @@ This repository is the collaboration-layer workbench behind that thesis: a Share
 
 ## Humans are the loop
 
-The portal is a collaboration-layer briefing: GSAI, incident fabric, prizes, pathways. Humans stay in the loop. The gate is a password landing on Cloudflare Pages. The SHA-256 lives in Functions middleware only. The site is not indexed.
+The portal is a collaboration-layer briefing: GSAI, incident fabric, prizes, pathways. Humans stay in the loop. Cloudflare Pages serves it at the URL below (root redirects into the portal). The site is not indexed.
 
 Live: [https://covalence-ecosystem-portal.pages.dev/](https://covalence-ecosystem-portal.pages.dev/)
 
@@ -123,4 +123,5 @@ Hash-linked only. No repo merge.
 | [djat_x_novella](https://github.com/djat/djat_x_novella) | Media Bundle / Studio / Ella |
 | [djat_x_open_earth](https://github.com/djat/djat_x_open_earth) | JDA→SPV institutional topology |
 | [djat_x_offering](https://github.com/djat/djat_x_offering) | CoTable contribution registration |
+| [pathways_x_aef](https://github.com/djat/pathways_x_aef) | Cooperative legal guidance (SEC paper pin); CCDP synergy in crosswalk |
 | poc_shared_domain_hypergraph | Categorical SDG; incident fabric pins; sealed July bundle untouched |

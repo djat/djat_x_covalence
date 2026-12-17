@@ -80,6 +80,13 @@ template_lineage:
       Hash-linked via sidecars/flow-funding-mechanisms.v1.yaml.
       Not an Institute publication. Mechanisms cite upstream MI parents held in
       assets/mechanism-institute-mirror. The flow funding bundle is not mutated.
+  - repo: pathways_x_aef
+    channel: djat-aef-20261101
+    role: "Cooperative legal guidance pin (KPMG/Orrick/upside.coop SEC paper) and LCP encoding"
+    note: >
+      Hash-linked via sidecars/coop-guidance-aef.v1.yaml. Crosswalk cites
+      Covalence.Valuation.CCDP@v1 for participation-weighted patronage synergy.
+      Reference only; not legal advice. The AEF genesis bundle is not mutated.
 
 technique_provenance:
   prior_art:
@@ -115,7 +122,12 @@ read_order:
   - assets/code-inventory/covalence-info.yaml
   - assets/code-inventory/covalence-prizes.yaml
   - covalence-domain/ANCHOR_LEDGER.yaml
+  - COOPERATIVE_LEGAL_GUIDANCE_COVALENCE_ANCHOR_REPORT.md
   - covalence-domain/registry/domains.yaml
+  - sidecars/coop-guidance-aef.v1.yaml
+  - sidecars/taurus-ecosmart-whisper-valley.v1.yaml
+  - sidecars/cemt-reference.v1.yaml
+  - covalence-domain/REFERENCE_SNAPSHOTS.v1.yaml
   # attributed-offline-mirror: authoritative mirror of the Mechanism Institute library
   # (origin mechanism.institute, 128 mechanisms, attributed not owned). Artlery copy is a downstream snapshot.
   - assets/mechanism-institute-mirror/MIRROR_PROVENANCE.md

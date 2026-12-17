@@ -17,6 +17,8 @@ morphisms:
   - { source: notion_knowledge_base, target: prior_art_corpus, label: "extends", type: corpus }
   - { source: covalence, target: collaborative_ownership, label: "centers on", type: ownership }
   - { source: collaborative_ownership, target: ccdp_protocol, label: "valued by", type: valuation }
+  - { source: cooperative_legal_guidance, target: ccdp_protocol, label: "patronage scoring synergy", type: reference }
+  - { source: cooperative_legal_guidance, target: collaborative_ownership, label: "parent-coop context for", type: reference }
   - { source: fhe_valuation, target: ccdp_protocol, label: "private inputs to", type: privacy }
   - { source: ccdp_protocol, target: allocation_strategies, label: "selects", type: product }
   - { source: collaborative_ownership, target: novella_media_bridge, label: "economic spine for", type: collaboration }
@@ -30,6 +32,11 @@ morphisms:
   - { source: application_playbooks, target: mechanism_institute, label: "searches / composes", type: mechanisms }
   - { source: mechanism_institute, target: metric_perpetuals, label: "gap; first reference", type: mechanisms }
   - { source: mechanism_institute, target: flow_funding_mechanisms, label: "consent-first extensions; first reference", type: mechanisms }
+  - { source: mechanism_institute, target: mutual_credit_mechanism, label: "searches / composes", type: mechanisms }
+  - { source: mutual_credit_mechanism, target: mutual_credit_composite, label: instantiates, type: mechanisms }
+  - { source: mutual_credit_composite, target: mutual_respect_mutual_credit, label: extends, type: composite }
+  - { source: mutual_credit_composite, target: application_playbooks, label: composed in, type: applications }
+  - { source: collaborative_ownership, target: mutual_credit_composite, label: ownership base for, type: ownership }
   - { source: mechanism_institute, target: artlery_compose, label: "evaluated via", type: mechanisms }
   - { source: mechanism_institute, target: prize_mechanisms, label: "palette for", type: product }
   - { source: artlery_compose, target: ccdp_protocol, label: "overlay on", type: valuation }
@@ -43,3 +50,7 @@ morphisms:
   - { source: fhe_valuation, target: code_prototypes, label: "prototyped in", type: privacy }
   - { source: appreciation_peer_review, target: fhe_valuation, label: "sealed expectations to", type: privacy }
   - { source: fhe_valuation, target: sealed_emergence_bridge, label: "optional attestation bridge", type: collaboration }
+  - { source: waterfall_tranches, target: community_asset_finance, label: "cross-asset-class priority order", type: mechanisms }
+  - { source: mechanism_institute, target: community_asset_finance, label: "composed by", type: mechanisms }
+  - { source: community_asset_finance, target: application_playbooks, label: "community-finance playbook", type: applications }
+  - { source: community_asset_finance, target: community_asset_finance, label: "counterparty integrity screen over map", type: mechanisms }

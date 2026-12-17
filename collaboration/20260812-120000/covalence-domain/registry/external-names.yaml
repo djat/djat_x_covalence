@@ -74,6 +74,15 @@ anchors:
     poc_domains: [covalence:ccdp_protocol, ccdp:ccdp]
     stops_short: "Valuation methodology; full text in CCDP bundle reference PDF."
 
+  - id: tm:coop-guidance-sec
+    proper_name: "Cooperatives: An Ownership Model for Digital Networks (KPMG, Orrick, upside.coop)"
+    steward: "AEF genesis (pinned instrument)"
+    engagement_url: "https://www.sec.gov/about/crypto-task-force/written-submission/ctf-written-input-cooperatives-ownership-model-digital-networks-orrick-kpmg-upside-coop-043025"
+    poc_domains: [covalence:cooperative_legal_guidance]
+    stops_short: >
+      SEC Crypto Task Force written submission (2025-04-30), not SEC guidance. PDF and LCP
+      encoding live in pathways_x_aef; Covalence hash-links via coop-guidance-aef sidecar.
+
   - id: tm:novella-media-bundle
     proper_name: "Novella Media Bundle / Studio / Ella"
     steward: "Novella / Gasper Chiaramonte"
@@ -91,3 +100,43 @@ anchors:
       128-mechanism library across seven functions. This bundle holds the authoritative
       offline mirror at assets/mechanism-institute-mirror; mechanism prose is mirrored,
       not encoded, and not altered.
+
+  - id: tm:djat-mutual-credit-genesis
+    proper_name: "Mutual Credit genesis SDG (Pathways)"
+    steward: "djat stewards"
+    engagement_url: null
+    poc_domains: [covalence:mutual_credit_composite, covalence:mutual_credit_mechanism]
+    stops_short: >
+      Channel djat-mutual-credit-20261208 hash-linked only. Not Mutual Credit Services
+      endorsement; MCS site is a separate docs_reference. Covalence owns mechanism-compose
+      anchoring; genesis peer owns SDG quartet authority.
+
+  - id: tm:cemt
+    proper_name: "Community Equity Mutual Treasury (CEMT)"
+    steward: null
+    originator: to_confirm
+    engagement_url: null
+    reference_artifact: assets/reference/Community_Equity_Mutual_Treasury.pdf
+    content_sha256: "b0c0cdbea13d4a7fcb97e4e3b7806bfd0e9d9f093e72c00ba3bf96b03e2890d1"
+    sidecar: sidecars/cemt-reference.v1.yaml
+    poc_domains: [covalence:community_asset_finance]
+    stops_short: >
+      Concept paper, six pages, no author named in the document. Originator attribution is
+      an open item; until confirmed, cite as "CEMT concept paper (originator to confirm)".
+      Lineage only for asset registration, per-asset-class funding order, shared insurance
+      pool, and prioritized payout order. Prose is not encoded.
+
+  - id: tm:taurus-ecosmart-whisper-valley
+    proper_name: "Whisper Valley / EcoSmart: The Model for Sustainable Communities"
+    steward: "Taurus Investment Holdings, LLC"
+    delivery_partner: "EcoSmart Solution (contact of record Axel Lerche)"
+    engagement_url: "https://www.whispervalleyaustin.com/"
+    reference_artifact: assets/reference/EcoSmartzero_Lerche.pdf
+    content_sha256: "313f78c41764cb69e25ce8dac11ca06fe7ab7d0f833d0340b429dfb6519860f2"
+    sidecar: sidecars/taurus-ecosmart-whisper-valley.v1.yaml
+    poc_domains: [covalence:community_asset_finance]
+    stops_short: >
+      Taurus deck, April 2018. Taurus originates and owns the Whisper Valley scenario; the
+      packaged encoding is hosted by Tesseract Cooperative and stays PROPOSED until Taurus
+      attests. No endorsement or adoption by Taurus, EcoSmart, lenders, insurers, or the
+      utility is implied. Deck facts are historical; the tax credit date is 2021.
