@@ -19,12 +19,14 @@ PDF pin (AEF genesis): sha256 `aa2328bf9a40c926f986c94f0c33276f7dee770e6f5250cd3
 | Covalence anchor report | [COOPERATIVE_LEGAL_GUIDANCE_COVALENCE_ANCHOR_REPORT.md](./COOPERATIVE_LEGAL_GUIDANCE_COVALENCE_ANCHOR_REPORT.md) |
 | AEF instrument sidecar | [sidecars/coop-guidance-aef.v1.yaml](./sidecars/coop-guidance-aef.v1.yaml) |
 | Pathways mesh reverse pointer | [../../sidecars/cross-published/djat-pathways-coop-guidance-mesh/pointer.v1.yaml](../../sidecars/cross-published/djat-pathways-coop-guidance-mesh/pointer.v1.yaml) |
+| Distri leverage report (this bundle) | [SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md](./SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md) |
 
 Registry node: `cooperative_legal_guidance` (Covalence ecosystem portal).
 
 GitHub URLs after push:
 
 - This mesh index: `https://github.com/djat/djat_x_covalence/blob/main/collaboration/20260812-120000/COOPERATIVE_OWNERSHIP_PAPER_PATHWAYS_MESH.md`
+- Distri leverage report: `https://github.com/djat/djat_x_covalence/blob/main/collaboration/20260812-120000/SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md`
 - Anchor report: `https://github.com/djat/djat_x_covalence/blob/main/collaboration/20260812-120000/COOPERATIVE_LEGAL_GUIDANCE_COVALENCE_ANCHOR_REPORT.md`
 
 ## Pathways portal edition

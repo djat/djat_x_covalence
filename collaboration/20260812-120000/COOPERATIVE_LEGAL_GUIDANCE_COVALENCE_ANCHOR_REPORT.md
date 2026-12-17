@@ -55,7 +55,7 @@ CCDP answers the paper’s allowance for a scoring algorithm using variables oth
 ## 5. Boundary
 
 - Covalence does **not** classify securities or choose entity type.  
-- Distri public site (`pathways_x_distri`) cites the same SEC URL and mirrors co-design tables; see the Pathways mesh index [COOPERATIVE_OWNERSHIP_PAPER_PATHWAYS_MESH.md](./COOPERATIVE_OWNERSHIP_PAPER_PATHWAYS_MESH.md) and the Distri leverage report on [djat_x_pathways](https://github.com/djat/djat_x_pathways/blob/main/collaboration/20261027-090000/reports/SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md).  
+- Distri public site (`pathways_x_distri`) cites the same SEC URL and mirrors co-design tables; see [COOPERATIVE_OWNERSHIP_PAPER_PATHWAYS_MESH.md](./COOPERATIVE_OWNERSHIP_PAPER_PATHWAYS_MESH.md) and [SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md](./SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md) (Pathways mirror on [djat_x_pathways](https://github.com/djat/djat_x_pathways/blob/main/collaboration/20261027-090000/reports/SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md)).  
 - Tokenized patronage remains **open research** in AEF (`AEF.Research.PatronageUnitTokenization@v1`); Covalence playbooks that refuse mint-from-unattested-logs align with securities caution in co-design, not with a legal conclusion.
 
 ---

@@ -58,7 +58,9 @@ key_artifacts:
 
 distri_public_mirror:
   repo: pathways_x_distri
-  report: collaboration/executive-summaries/SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md
+  workspace_path: collaboration/executive-summaries/SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md
+  covalence_bundle_path: SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md
+  pathways_github: https://github.com/djat/djat_x_pathways/blob/main/collaboration/20261027-090000/reports/SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md
 
 covalence_report: COOPERATIVE_LEGAL_GUIDANCE_COVALENCE_ANCHOR_REPORT.md
 pathways_mesh_index: COOPERATIVE_OWNERSHIP_PAPER_PATHWAYS_MESH.md

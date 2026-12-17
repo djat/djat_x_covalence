@@ -49,6 +49,7 @@
 | Artifact | Path |
 |----------|------|
 | Mesh index | [COOPERATIVE_OWNERSHIP_PAPER_PATHWAYS_MESH.md](COOPERATIVE_OWNERSHIP_PAPER_PATHWAYS_MESH.md) |
+| Distri leverage report | [SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md](SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md) |
 | Anchor report | [COOPERATIVE_LEGAL_GUIDANCE_COVALENCE_ANCHOR_REPORT.md](COOPERATIVE_LEGAL_GUIDANCE_COVALENCE_ANCHOR_REPORT.md) |
 | Peer bundle | `pathways_x_aef` / `collaboration/20261101-aef-genesis` (channel `djat-aef-20261101`) |
 | SEC submission | [Crypto Task Force written input (2025-04-30)](https://www.sec.gov/about/crypto-task-force/written-submission/ctf-written-input-cooperatives-ownership-model-digital-networks-orrick-kpmg-upside-coop-043025) |
