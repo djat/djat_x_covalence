@@ -1,0 +1,11 @@
+schema: cross_publish_pointer.v1
+source_channel: djat-pathways-portal-20261027
+source_repo: djat_x_pathways
+source_snapshot: collaboration/20261027-090000
+relation: cooperative_ownership_paper_mesh_anchor
+merge_policy: hash_linked_cross_reference_only
+github:
+  mesh_index: https://github.com/djat/djat_x_pathways/blob/main/collaboration/20261027-090000/reports/COOPERATIVE_OWNERSHIP_PAPER_PATHWAYS_MESH.md
+  distri_leverage_report: https://github.com/djat/djat_x_pathways/blob/main/collaboration/20261027-090000/reports/SEC_COOPERATIVE_OWNERSHIP_PAPER_LEVERAGE_IN_DISTRI.md
+  mesh_sidecar: https://github.com/djat/djat_x_pathways/blob/main/collaboration/20261027-090000/sidecars/djat-covalence-coop-guidance-20261217.v1.yaml
+local_reverse_of: sidecars/djat-covalence-coop-guidance-20261217.v1.yaml
