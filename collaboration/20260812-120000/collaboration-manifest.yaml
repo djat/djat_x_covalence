@@ -122,6 +122,7 @@ read_order:
   - assets/code-inventory/covalence-info.yaml
   - assets/code-inventory/covalence-prizes.yaml
   - covalence-domain/ANCHOR_LEDGER.yaml
+  - COOPERATIVE_OWNERSHIP_PAPER_PATHWAYS_MESH.md
   - COOPERATIVE_LEGAL_GUIDANCE_COVALENCE_ANCHOR_REPORT.md
   - covalence-domain/registry/domains.yaml
   - sidecars/coop-guidance-aef.v1.yaml
